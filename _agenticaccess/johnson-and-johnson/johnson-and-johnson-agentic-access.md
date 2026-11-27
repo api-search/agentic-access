@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Johnson And Johnson Agentic Access
+name: Johnson & Johnson Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

@@ -22,12 +22,6 @@ api_specs:
   slug: snap-render-com-schedules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/snap-render-com/openapi/snap-render-com-schedules-api-openapi.yml
-- filename: snap-render-com-screenshot-api-openapi.yml
-  format: yaml
-  label: snap-render-com Screenshot API
-  slug: snap-render-com-screenshot-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/snap-render-com/openapi/snap-render-com-screenshot-api-openapi.yml
 - filename: snap-render-com-usage-api-openapi.yml
   format: yaml
   label: snap-render-com Usage API
@@ -40,6 +34,12 @@ api_specs:
   slug: snap-render-com-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/snap-render-com/openapi/snap-render-com-webhooks-api-openapi.yml
+- filename: snap-render-com-screenshot-api-openapi.yml
+  format: yaml
+  label: SnapRender Screenshot API
+  slug: snap-render-com-screenshot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/snap-render-com/openapi/snap-render-com-screenshot-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 12
@@ -49,7 +49,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Snap Render Com Agentic Access
+name: SnapRender Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -58,14 +58,14 @@ notable_actions:
   method: POST
   path: /v1/webhooks/{webhookId}/test
 operation_count: 23
-overview: 'snap-render-com exposes 23 API operations that an AI agent could call, of which 11 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'SnapRender exposes 23 API operations that an AI agent could call, of which 11 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 12 read, 10 write, and 1 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: snap-render-com
+provider_name: SnapRender
 provider_slug: snap-render-com
 slug: snap-render-com-agentic-access
 source_filename: snap-render-com-agentic-access.yml

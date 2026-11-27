@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: probed
-name: Meredith Agentic Access
+name: Dotdash Meredith / People Inc Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 0

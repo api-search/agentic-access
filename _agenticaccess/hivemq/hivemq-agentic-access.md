@@ -9,7 +9,7 @@ api_specs:
   label: HiveMQ MQTT over WebSocket
   slug: mqtt-websocket
   spec_type: AsyncAPI
-  url: https://raw.githubusercontent.com/api-evangelist/hivemq/refs/heads/main/asyncapi/hivemq-asyncapi.yml
+  url: https://artifacts.apis.io/hivemq/asyncapi/hivemq-asyncapi.yml
 - filename: hivemq-data-hub-api-openapi.yml
   format: yaml
   label: HiveMQ Data Hub API
@@ -37,7 +37,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Hivemq Agentic Access
+name: HiveMQ Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

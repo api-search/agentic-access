@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Api2Cart Agentic Access
+name: Lexy Mayko Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: probed
-name: Export Import Bank Of The United States Agentic Access
+name: Export-Import Bank of the United States Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

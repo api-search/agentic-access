@@ -440,6 +440,5 @@ tags:
 - SLO
 - Infrastructure as Code
 - MCP
-- Agent Ready
 - A2A
 ---

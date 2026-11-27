@@ -1,8 +1,8 @@
 ---
-acting_count: 172
+acting_count: 170
 action_class_counts:
-  acting: 172
-  connected: 176
+  acting: 170
+  connected: 178
 api_specs:
 - filename: lone-wolf-authentisign-api-openapi.yml
   format: yaml
@@ -395,8 +395,8 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lone-wolf/openapi/lone-wolf-c-cs-api-openapi.yml
 consequence_counts:
-  physical: 13
-  read: 176
+  physical: 11
+  read: 178
   safety-critical: 1
   write: 158
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -404,7 +404,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Lone Wolf Agentic Access
+name: Lone Wolf Technologies Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -412,16 +412,6 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /api/v1/signings/{id}/reset
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /api/v1/participants/{participantId}/email
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/v1/signings/{id}/resend-invitation
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -478,10 +468,10 @@ notable_actions:
   method: POST
   path: /v1/transactions/{transactionId}/deposits
 operation_count: 348
-overview: 'Lone Wolf Technologies exposes 348 API operations that an AI agent could call, of which 172 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Lone Wolf Technologies exposes 348 API operations that an AI agent could call, of which 170 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 176 read, 158 write, 13 physical, and 1 safety-critical.
+  By consequence: 178 read, 158 write, 11 physical, and 1 safety-critical.
 
 
   1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -494,10 +484,10 @@ slug: lone-wolf-agentic-access
 source_filename: lone-wolf-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/lone-wolf-accounts-api-openapi.yml, openapi/lone-wolf-authentication-api-openapi.yml,\n  openapi/lone-wolf-authentisign-api-openapi.yml, openapi/lone-wolf-authorization-api-openapi.yml,\n  openapi/lone-wolf-business-contact-api-openapi.yml, openapi/lone-wolf-business-contacts-api-openapi.yml,\n  openapi/lone-wolf-c-cs-api-openapi.yml, openapi/lone-wolf-classification-api-openapi.yml,\n  openapi/lone-wolf-classifications-api-openapi.yml, openapi/lone-wolf-client-contact-api-openapi.yml,\n  openapi/lone-wolf-client-contacts-api-openapi.yml, openapi/lone-wolf-commission-api-openapi.yml,\n  openapi/lone-wolf-commission-fees-api-openapi.yml, openapi/lone-wolf-commissions-api-openapi.yml,\n  openapi/lone-wolf-condition-api-openapi.yml, openapi/lone-wolf-condition-type-api-openapi.yml,\n  openapi/lone-wolf-condition-types-api-openapi.yml, openapi/lone-wolf-conditions-api-openapi.yml,\n  openapi/lone-wolf-contact-type-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/lone-wolf-accounts-api-openapi.yml, openapi/lone-wolf-authentication-api-openapi.yml,\n  openapi/lone-wolf-authentisign-api-openapi.yml, openapi/lone-wolf-authorization-api-openapi.yml,\n  openapi/lone-wolf-business-contact-api-openapi.yml, openapi/lone-wolf-business-contacts-api-openapi.yml,\n  openapi/lone-wolf-c-cs-api-openapi.yml, openapi/lone-wolf-classification-api-openapi.yml,\n  openapi/lone-wolf-classifications-api-openapi.yml, openapi/lone-wolf-client-contact-api-openapi.yml,\n  openapi/lone-wolf-client-contacts-api-openapi.yml, openapi/lone-wolf-commission-api-openapi.yml,\n  openapi/lone-wolf-commission-fees-api-openapi.yml, openapi/lone-wolf-commissions-api-openapi.yml,\n  openapi/lone-wolf-condition-api-openapi.yml, openapi/lone-wolf-condition-type-api-openapi.yml,\n  openapi/lone-wolf-condition-types-api-openapi.yml, openapi/lone-wolf-conditions-api-openapi.yml,\n  openapi/lone-wolf-contact-type-api-openapi.yml,\
   \ openapi/lone-wolf-contact-types-api-openapi.yml,\n  openapi/lone-wolf-contacts-api-openapi.yml, openapi/lone-wolf-deal-api-openapi.yml, openapi/lone-wolf-deposit-api-openapi.yml,\n  openapi/lone-wolf-deposits-api-openapi.yml, openapi/lone-wolf-documents-api-openapi.yml, openapi/lone-wolf-employees-api-openapi.yml,\n  openapi/lone-wolf-external-agent-api-openapi.yml, openapi/lone-wolf-external-agents-api-openapi.yml,\n  openapi/lone-wolf-external-commission-api-openapi.yml, openapi/lone-wolf-external-commissions-api-openapi.yml,\n  openapi/lone-wolf-features-api-openapi.yml, openapi/lone-wolf-folders-api-openapi.yml, openapi/lone-wolf-form-libraries-api-openapi.yml,\n  openapi/lone-wolf-forms-and-documents-api-openapi.yml, openapi/lone-wolf-history-api-openapi.yml,\n  openapi/lone-wolf-layouts-api-openapi.yml, openapi/lone-wolf-members-api-openapi.yml, openapi/lone-wolf-metadata-api-openapi.yml,\n  openapi/lone-wolf-offers-api-openapi.yml, openapi/lone-wolf-offices-api-openapi.yml, openapi/lone-wolf-other-endpoints-api-openapi.yml,\n\
   \  openapi/lone-wolf-participants-api-openapi.yml, openapi/lone-wolf-property-type-api-openapi.yml,\n  openapi/lone-wolf-property-types-api-openapi.yml, openapi/lone-wolf-share-groups-api-openapi.yml,\n  openapi/lone-wolf-signings-api-openapi.yml, openapi/lone-wolf-single-sign-on-api-openapi.yml,\n  openapi/lone-wolf-source-of-business-api-openapi.yml, openapi/lone-wolf-sources-of-business-api-openapi.yml,\n  openapi/lone-wolf-sso-api-openapi.yml, openapi/lone-wolf-teams-api-openapi.yml, openapi/lone-wolf-templates-api-openapi.yml,\n  openapi/lone-wolf-tier-api-openapi.yml, openapi/lone-wolf-tiers-api-openapi.yml, openapi/lone-wolf-title-integration-api-openapi.yml,\n  openapi/lone-wolf-transaction-contact-types-api-openapi.yml, openapi/lone-wolf-transaction-contacts-api-openapi.yml,\n  openapi/lone-wolf-transaction-documents-api-openapi.yml, openapi/lone-wolf-transaction-forms-api-openapi.yml,\n  openapi/lone-wolf-transaction-statuses-api-openapi.yml, openapi/lone-wolf-transaction-summary-api-openapi.yml,\n\
-  \  openapi/lone-wolf-transaction-templates-api-openapi.yml, openapi/lone-wolf-transaction-types-api-openapi.yml,\n  openapi/lone-wolf-transactions-api-openapi.yml, openapi/lone-wolf-users-and-offices-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 348\n  by_action_class:\n    acting: 172\n    connected: 176\n  by_consequence:\n    write: 158\n    read: 176\n    physical: 13\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /api/v1/accounts/email-signature\n  method: post\n  operationId: UpdateEmailSignature\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n  \
+  \  openapi/lone-wolf-transaction-templates-api-openapi.yml, openapi/lone-wolf-transaction-types-api-openapi.yml,\n  openapi/lone-wolf-transactions-api-openapi.yml, openapi/lone-wolf-users-and-offices-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 348\n  by_action_class:\n    acting: 170\n    connected: 178\n  by_consequence:\n    write: 158\n    read: 178\n    physical: 11\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /api/v1/accounts/email-signature\n  method: post\n  operationId: UpdateEmailSignature\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n  \
   \    triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/login\n  method: post\n  operationId: postV1Login\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /oauth/token\n  method: post\n  operationId: postOauthToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/user\n  method: post\n  operationId: postAuthUser\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
   \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/external-id\n  method: post\n  operationId: postAuthExternalId\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/end-session\n  method: post\n  operationId: postAuthEndSession\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/unlink\n  method: post\n  operationId: postAuthUnlink\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n   \
   \   max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/unlink\n  method: get\n  operationId: getAuthUnlink\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /transactions/{transactionId}/get-authentisign-url\n  method: get\n  operationId: getTransactionsByTransactionIdGetAuthentisignUrl\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /oauth/token\n  method: post\n  operationId: getToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /business-contacts/{businessContactId}\n\
@@ -529,7 +519,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/lone-w
   \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/contact-types/{contactTypeId}\n  method: get\n  operationId: get-v1-contact-types-contacttypeid\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/contact-types/{contactTypeId}\n  method: patch\n  operationId: patch-v1-contact-types-contacttypeid\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /wolfconnect/contact-types/v1/\n  method: get\n  operationId: getContactTypes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
   - path: /transact-workflow/v1/Contacts\n  method: post\n  operationId: createContact\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /transact-workflow/v1/users/{userId}/Contacts\n  method: get\n  operationId: getContacts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (108 KB total) ---\n# Full source: https://artifacts.apis.io/lone-wolf/agentic-access/lone-wolf-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/lone-wolf/agentic-access/lone-wolf-agentic-access.yml
-summary_line: 348 operations · 172 acting · 1 human-in-the-loop
+summary_line: 348 operations · 170 acting · 1 human-in-the-loop
 tags:
 - Real Estate
 - United States

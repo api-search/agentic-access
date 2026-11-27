@@ -11,7 +11,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Aireiter Com Agentic Access
+name: AIReiter Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 8
@@ -38,5 +38,5 @@ tags:
 - Multi-Modal
 - Generation
 - OpenAI-Compatible
-- Credit-Pricing
+- Credit Pricing
 ---

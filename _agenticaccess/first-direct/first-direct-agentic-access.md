@@ -217,7 +217,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: First Direct Agentic Access
+name: first direct Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

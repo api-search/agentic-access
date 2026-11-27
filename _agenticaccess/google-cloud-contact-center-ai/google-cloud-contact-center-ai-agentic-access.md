@@ -4,24 +4,12 @@ action_class_counts:
   acting: 5
   connected: 3
 api_specs:
-- filename: google-cloud-contact-center-ai-analyses-api-openapi.yml
+- filename: google-cloud-contact-center-ai-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Contact Center AI Analyses API
-  slug: google-cloud-contact-center-ai-analyses-api
+  label: Google Cloud Contact Center AI Projects API
+  slug: google-cloud-contact-center-ai-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-contact-center-ai/openapi/google-cloud-contact-center-ai-analyses-api-openapi.yml
-- filename: google-cloud-contact-center-ai-conversations-api-openapi.yml
-  format: yaml
-  label: Google Cloud Contact Center AI Conversations API
-  slug: google-cloud-contact-center-ai-conversations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-contact-center-ai/openapi/google-cloud-contact-center-ai-conversations-api-openapi.yml
-- filename: google-cloud-contact-center-ai-insights-api-openapi.yml
-  format: yaml
-  label: Google Cloud Contact Center AI Insights API
-  slug: google-cloud-contact-center-ai-insights-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-contact-center-ai/openapi/google-cloud-contact-center-ai-insights-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-contact-center-ai/openapi/google-cloud-contact-center-ai-projects-api-openapi.yml
 consequence_counts:
   read: 3
   write: 5
@@ -30,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Contact Center Ai Agentic Access
+name: Google Cloud Contact Center AI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 8

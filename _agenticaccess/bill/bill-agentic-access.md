@@ -9,7 +9,7 @@ api_specs:
   label: BILL v3 API
   slug: v3-api
   spec_type: AsyncAPI
-  url: https://raw.githubusercontent.com/api-evangelist/bill/refs/heads/main/asyncapi/bill-webhooks-asyncapi.yml
+  url: https://artifacts.apis.io/bill/asyncapi/bill-webhooks-asyncapi.yml
 - filename: bill-authentication-api-openapi.yml
   format: yaml
   label: BILL Authentication API
@@ -73,7 +73,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bill Agentic Access
+name: BILL Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

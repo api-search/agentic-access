@@ -108,7 +108,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Sap Bi Tools Agentic Access
+name: SAP BI Tools Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 32

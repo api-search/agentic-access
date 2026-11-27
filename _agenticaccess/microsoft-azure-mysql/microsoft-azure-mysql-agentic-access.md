@@ -16,6 +16,114 @@ api_specs:
   slug: microsoft-azure-mysql-servers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-servers-api-openapi.yml
+- filename: microsoft-azure-mysql-advancedthreatprotectionsettings-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Advanced Threat Protection Settings API
+  slug: microsoft-azure-mysql-advancedthreatprotectionsettings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-advancedthreatprotectionsettings-api-openapi.yml
+- filename: microsoft-azure-mysql-azureadadministrators-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Azure AD Administrators API
+  slug: microsoft-azure-mysql-azureadadministrators-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-azureadadministrators-api-openapi.yml
+- filename: microsoft-azure-mysql-backupandexport-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Backup And Export API
+  slug: microsoft-azure-mysql-backupandexport-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-backupandexport-api-openapi.yml
+- filename: microsoft-azure-mysql-backups-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Backups API
+  slug: microsoft-azure-mysql-backups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-backups-api-openapi.yml
+- filename: microsoft-azure-mysql-configurations-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Configurations API
+  slug: microsoft-azure-mysql-configurations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-configurations-api-openapi.yml
+- filename: microsoft-azure-mysql-databases-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Databases API
+  slug: microsoft-azure-mysql-databases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-databases-api-openapi.yml
+- filename: microsoft-azure-mysql-locationbasedcapabilityset-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Location Based Capability Set API
+  slug: microsoft-azure-mysql-locationbasedcapabilityset-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-locationbasedcapabilityset-api-openapi.yml
+- filename: microsoft-azure-mysql-logfiles-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Log Files API
+  slug: microsoft-azure-mysql-logfiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-logfiles-api-openapi.yml
+- filename: microsoft-azure-mysql-longrunningbackup-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Long Running Backup API
+  slug: microsoft-azure-mysql-longrunningbackup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-longrunningbackup-api-openapi.yml
+- filename: microsoft-azure-mysql-longrunningbackups-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Long Running Backups API
+  slug: microsoft-azure-mysql-longrunningbackups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-longrunningbackups-api-openapi.yml
+- filename: microsoft-azure-mysql-maintenances-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Maintenances API
+  slug: microsoft-azure-mysql-maintenances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-maintenances-api-openapi.yml
+- filename: microsoft-azure-mysql-privatelinkresources-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Private Link Resources API
+  slug: microsoft-azure-mysql-privatelinkresources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-privatelinkresources-api-openapi.yml
+- filename: microsoft-azure-mysql-providers-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Providers API
+  slug: microsoft-azure-mysql-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-providers-api-openapi.yml
+- filename: microsoft-azure-mysql-replicas-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Replicas API
+  slug: microsoft-azure-mysql-replicas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-replicas-api-openapi.yml
+- filename: microsoft-azure-mysql-serversmigration-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Servers Migration API
+  slug: microsoft-azure-mysql-serversmigration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-serversmigration-api-openapi.yml
+- filename: microsoft-azure-mysql-subscriptions-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Subscriptions API
+  slug: microsoft-azure-mysql-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-subscriptions-api-openapi.yml
+- filename: microsoft-azure-mysql-firewall-rules-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Firewall Rules API
+  slug: microsoft-azure-mysql-firewall-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-firewall-rules-api-openapi.yml
+- filename: microsoft-azure-mysql-private-endpoint-connections-api-openapi.yml
+  format: yaml
+  label: Azure Database for MySQL Private Endpoint Connections API
+  slug: microsoft-azure-mysql-private-endpoint-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-mysql/openapi/microsoft-azure-mysql-private-endpoint-connections-api-openapi.yml
 consequence_counts:
   read: 4
   write: 3
@@ -24,7 +132,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Mysql Agentic Access
+name: Azure Database for MySQL Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

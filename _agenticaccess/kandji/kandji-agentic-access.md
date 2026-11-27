@@ -103,7 +103,7 @@ human_in_the_loop: 10
 kind: agentic-access
 layout: agentic-access
 method: searched
-name: Kandji Agentic Access
+name: Iru Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

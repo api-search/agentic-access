@@ -126,7 +126,7 @@ summary_line: 40 operations · 27 acting
 tags:
 - Company
 - E-Invoicing
-- PEPPOL
+- Peppol
 - Tax Compliance
 - Invoicing
 - Accounting

@@ -22,6 +22,12 @@ api_specs:
   slug: amazon-codepipeline-aws-codepipeline-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amazon-codepipeline/openapi/amazon-codepipeline-aws-codepipeline-api-openapi.yml
+- filename: amazon-codepipeline-operations-api-openapi.yml
+  format: yaml
+  label: Amazon CodePipeline Codepipeline Operations API
+  slug: amazon-codepipeline-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amazon-codepipeline/openapi/amazon-codepipeline-operations-api-openapi.yml
 consequence_counts:
   read: 15
   safety-critical: 2
@@ -31,7 +37,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Amazon Codepipeline Agentic Access
+name: Amazon CodePipeline Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

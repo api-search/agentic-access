@@ -206,7 +206,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Photoprism Agentic Access
+name: PhotoPrism Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

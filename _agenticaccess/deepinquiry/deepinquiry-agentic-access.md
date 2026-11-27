@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Deepinquiry Agentic Access
+name: DeepInquiry Verified Facts API (Machine Accountability Corp) Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

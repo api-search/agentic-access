@@ -72,7 +72,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: United States National Library Of Medicine Agentic Access
+name: United States National Library of Medicine Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 17

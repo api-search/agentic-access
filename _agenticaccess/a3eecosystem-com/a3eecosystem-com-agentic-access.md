@@ -54,7 +54,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: A3Eecosystem Com Agentic Access
+name: A3E Ecosystem Inc. Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 18

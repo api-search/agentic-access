@@ -150,7 +150,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Ai Gateway Agentic Access
+name: AI Gateway Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 60

@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fastdrop Dev Agentic Access
+name: FastDrop Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7
@@ -53,9 +53,10 @@ source_yaml: "generated: '2026-11-07'\nmethod: generated\nsource: openapi/fastdr
 source_yaml_url: https://artifacts.apis.io/fastdrop-dev/agentic-access/fastdrop-dev-agentic-access.yml
 summary_line: 7 operations · 1 acting
 tags:
-- launch-board
+- Company
+- Launch board
 - MCP
-- AI-agents
-- software-discovery
-- free-service
+- Artificial Intelligence
+- Developer Tools
+- Platform
 ---

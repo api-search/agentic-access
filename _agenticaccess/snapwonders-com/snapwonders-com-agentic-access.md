@@ -61,7 +61,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Snapwonders Com Agentic Access
+name: snapwonders-com Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -98,7 +98,7 @@ summary_line: 33 operations · 13 acting
 tags:
 - Forensics
 - Steganography
-- MediaConversion
+- Media Conversion
 - Privacy
 - Open Source
 ---

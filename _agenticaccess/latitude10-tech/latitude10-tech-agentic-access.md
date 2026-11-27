@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Latitude10 Tech Agentic Access
+name: latitude10-tech Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 24

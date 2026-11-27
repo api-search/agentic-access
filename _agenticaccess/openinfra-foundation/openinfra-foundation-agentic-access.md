@@ -73,7 +73,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Openinfra Foundation Agentic Access
+name: OpenInfra Foundation Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

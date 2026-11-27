@@ -49,7 +49,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Dumpthis Sh Agentic Access
+name: V Tracer Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

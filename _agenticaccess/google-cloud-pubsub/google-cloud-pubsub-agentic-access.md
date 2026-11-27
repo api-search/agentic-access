@@ -4,24 +4,30 @@ action_class_counts:
   acting: 8
   connected: 5
 api_specs:
-- filename: google-cloud-pubsub-schemas-api-openapi.yml
+- filename: google-cloud-pubsub-admin-api-openapi.yml
   format: yaml
-  label: Google Cloud Pub/Sub Schemas API
-  slug: google-cloud-pubsub-schemas-api
+  label: Google Cloud Pub/Sub Admin API
+  slug: google-cloud-pubsub-admin-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-pubsub/openapi/google-cloud-pubsub-schemas-api-openapi.yml
-- filename: google-cloud-pubsub-subscriptions-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-pubsub/openapi/google-cloud-pubsub-admin-api-openapi.yml
+- filename: google-cloud-pubsub-cursor-api-openapi.yml
   format: yaml
-  label: Google Cloud Pub/Sub Subscriptions API
-  slug: google-cloud-pubsub-subscriptions-api
+  label: Google Cloud Pub/Sub Cursor API
+  slug: google-cloud-pubsub-cursor-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-pubsub/openapi/google-cloud-pubsub-subscriptions-api-openapi.yml
-- filename: google-cloud-pubsub-topics-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-pubsub/openapi/google-cloud-pubsub-cursor-api-openapi.yml
+- filename: google-cloud-pubsub-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Pub/Sub Topics API
-  slug: google-cloud-pubsub-topics-api
+  label: Google Cloud Pub/Sub Projects API
+  slug: google-cloud-pubsub-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-pubsub/openapi/google-cloud-pubsub-topics-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-pubsub/openapi/google-cloud-pubsub-projects-api-openapi.yml
+- filename: google-cloud-pubsub-topicstats-api-openapi.yml
+  format: yaml
+  label: Google Cloud Pub/Sub Topic Stats API
+  slug: google-cloud-pubsub-topicstats-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-pubsub/openapi/google-cloud-pubsub-topicstats-api-openapi.yml
 consequence_counts:
   read: 5
   write: 8
@@ -30,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Pubsub Agentic Access
+name: Google Cloud Pub/Sub Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 13

@@ -54,7 +54,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Alphabotpro Cloud Agentic Access
+name: AlphaBotPro Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

@@ -60,7 +60,7 @@ human_in_the_loop: 10
 kind: agentic-access
 layout: agentic-access
 method: derived
-name: Cj Affiliate Agentic Access
+name: CJ Affiliate Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 24

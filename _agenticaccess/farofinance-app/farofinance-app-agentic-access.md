@@ -4,72 +4,12 @@ action_class_counts:
   acting: 51
   connected: 37
 api_specs:
-- filename: farofinance-app-alerts-api-openapi.yml
-  format: yaml
-  label: farofinance-app Alerts API
-  slug: farofinance-app-alerts-api
+- filename: farofinance-app-api-openapi.json
+  format: json
+  label: Faro Api API
+  slug: faro-api-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-alerts-api-openapi.yml
-- filename: farofinance-app-attestations-api-openapi.yml
-  format: yaml
-  label: farofinance-app Attestations API
-  slug: farofinance-app-attestations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-attestations-api-openapi.yml
-- filename: farofinance-app-credentials-api-openapi.yml
-  format: yaml
-  label: farofinance-app Credentials API
-  slug: farofinance-app-credentials-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-credentials-api-openapi.yml
-- filename: farofinance-app-dashboard-api-openapi.yml
-  format: yaml
-  label: farofinance-app Dashboard API
-  slug: farofinance-app-dashboard-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-dashboard-api-openapi.yml
-- filename: farofinance-app-keys-api-openapi.yml
-  format: yaml
-  label: farofinance-app Keys API
-  slug: farofinance-app-keys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-keys-api-openapi.yml
-- filename: farofinance-app-receipts-api-openapi.yml
-  format: yaml
-  label: farofinance-app Receipts API
-  slug: farofinance-app-receipts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-receipts-api-openapi.yml
-- filename: farofinance-app-reports-api-openapi.yml
-  format: yaml
-  label: farofinance-app Reports API
-  slug: farofinance-app-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-reports-api-openapi.yml
-- filename: farofinance-app-suite-api-openapi.yml
-  format: yaml
-  label: farofinance-app Suite API
-  slug: farofinance-app-suite-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-suite-api-openapi.yml
-- filename: farofinance-app-system-api-openapi.yml
-  format: yaml
-  label: farofinance-app System API
-  slug: farofinance-app-system-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-system-api-openapi.yml
-- filename: farofinance-app-verify-api-openapi.yml
-  format: yaml
-  label: farofinance-app Verify API
-  slug: farofinance-app-verify-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-verify-api-openapi.yml
-- filename: farofinance-app-webhooks-api-openapi.yml
-  format: yaml
-  label: farofinance-app Webhooks API
-  slug: farofinance-app-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-webhooks-api-openapi.yml
+  url: https://artifacts.apis.io/farofinance-app/openapi/_original/farofinance-app-api-openapi.json
 consequence_counts:
   physical: 5
   read: 37
@@ -80,7 +20,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Farofinance App Agentic Access
+name: Faro Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -124,7 +64,7 @@ notable_actions:
   method: POST
   path: /v1/verify/payment-intent
 operation_count: 88
-overview: 'farofinance-app exposes 88 API operations that an AI agent could call, of which 51 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Faro exposes 88 API operations that an AI agent could call, of which 51 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 37 read, 43 write, 5 physical, and 3 safety-critical.
@@ -134,7 +74,7 @@ overview: 'farofinance-app exposes 88 API operations that an AI agent could call
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: farofinance-app
+provider_name: Faro
 provider_slug: farofinance-app
 slug: farofinance-app-agentic-access
 source_filename: farofinance-app-agentic-access.yml
@@ -174,4 +114,8 @@ source_yaml_url: https://artifacts.apis.io/farofinance-app/agentic-access/farofi
 summary_line: 88 operations · 51 acting · 3 human-in-the-loop
 tags:
 - Company
+- Security
+- Fraud Prevention
+- Verification
+- Payments
 ---

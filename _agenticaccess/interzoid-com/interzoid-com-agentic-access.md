@@ -1,0 +1,81 @@
+---
+acting_count: 0
+action_class_counts:
+  connected: 57
+api_specs:
+- filename: interzoid-com-data-enhancement-api-openapi.yml
+  format: yaml
+  label: Interzoid Data Enhancement API
+  slug: interzoid-com-data-enhancement-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/interzoid-com/openapi/interzoid-com-data-enhancement-api-openapi.yml
+- filename: interzoid-com-data-enrichment-api-openapi.yml
+  format: yaml
+  label: Interzoid Data Enrichment API
+  slug: interzoid-com-data-enrichment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/interzoid-com/openapi/interzoid-com-data-enrichment-api-openapi.yml
+- filename: interzoid-com-data-matching-api-openapi.yml
+  format: yaml
+  label: Interzoid Data Matching API
+  slug: interzoid-com-data-matching-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/interzoid-com/openapi/interzoid-com-data-matching-api-openapi.yml
+- filename: interzoid-com-data-standardization-api-openapi.yml
+  format: yaml
+  label: Interzoid Data Standardization API
+  slug: interzoid-com-data-standardization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/interzoid-com/openapi/interzoid-com-data-standardization-api-openapi.yml
+- filename: interzoid-com-utility-api-openapi.yml
+  format: yaml
+  label: Interzoid Utility API
+  slug: interzoid-com-utility-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/interzoid-com/openapi/interzoid-com-utility-api-openapi.yml
+consequence_counts:
+  read: 57
+description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
+human_in_the_loop: 0
+kind: agentic-access
+layout: agentic-access
+method: generated
+name: Interzoid Agentic Access
+name_suffix: Agentic Access
+notable_actions: []
+operation_count: 57
+overview: 'Interzoid exposes 57 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+
+
+  By consequence: 57 read.
+
+
+  Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
+provider_name: Interzoid
+provider_slug: interzoid-com
+slug: interzoid-com-agentic-access
+source_filename: interzoid-com-agentic-access.yml
+source_heading: Agentic Access
+source_url: ''
+source_yaml: "generated: '2026-11-12'\nmethod: generated\nsource: openapi/interzoid-com-openapi.json\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 57\n  by_action_class:\n    connected: 57\n  by_consequence:\n    read: 57\n  human_in_the_loop_required: 0\noperations:\n- path: /addressparse\n  method: get\n  operationId: addressparse\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /emailtrustscore\n  method: get\n  operationId: emailtrustscore\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getaddressandfullnamematch\n  method: get\n  operationId:\
+  \ getaddressandfullnamematch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getaddressmatchadvanced\n  method: get\n  operationId: getaddressmatchadvanced\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getbuildingprofile\n  method: get\n  operationId: getbuildingprofile\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getbusinessinfo\n  method: get\n  operationId: getbusinessinfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getbusinessinfoname\n  method: get\n  operationId: getbusinessinfoname\n  x-agentic-access:\n    action-class: connected\n    consequence:\
+  \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getbuyingsignals\n  method: get\n  operationId: getbuyingsignals\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getcitystandard\n  method: get\n  operationId: getcitystandard\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getcompanyandaddressmatch\n  method: get\n  operationId: getcompanyandaddressmatch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getcompanyandfullnamematch\n  method: get\n  operationId: getcompanyandfullnamematch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
+  - path: /getcompanymatchadvanced\n  method: get\n  operationId: getcompanymatchadvanced\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getcompanyverification\n  method: get\n  operationId: getcompanyverification\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getcompetitoranalysis\n  method: get\n  operationId: getcompetitoranalysis\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getcountryinfo\n  method: get\n  operationId: getcountryinfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getcountrystandard\n  method: get\n  operationId: getcountrystandard\n  x-agentic-access:\n\
+  \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getcustomsdutyrates\n  method: get\n  operationId: getcustomsdutyrates\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getemaildomaintype\n  method: get\n  operationId: getemaildomaintype\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getentitytype\n  method: get\n  operationId: getentitytype\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getesgprofile\n  method: get\n  operationId: getesgprofile\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
+  \ none\n- path: /geteuvatrates\n  method: get\n  operationId: geteuvatrates\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getexecutiveprofile\n  method: get\n  operationId: getexecutiveprofile\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getfacilitiesprofile\n  method: get\n  operationId: getfacilitiesprofile\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getfullnamematch\n  method: get\n  operationId: getfullnamematch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getfullnamematchscore\n  method: get\n  operationId: getfullnamematchscore\n  x-agentic-access:\n\
+  \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getgender\n  method: get\n  operationId: getgender\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getglobaladdressmatch\n  method: get\n  operationId: getglobaladdressmatch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getglobalweather\n  method: get\n  operationId: getglobalweather\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getgovcontracts\n  method: get\n  operationId: getgovcontracts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
+  - path: /getindustrycodes\n  method: get\n  operationId: getindustrycodes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getipprofile\n  method: get\n  operationId: getipprofile\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getirsperdiemrates\n  method: get\n  operationId: getirsperdiemrates\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getmuniissuerprofile\n  method: get\n  operationId: getmuniissuerprofile\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getnameorigin\n  method: get\n  operationId: getnameorigin\n  x-agentic-access:\n    action-class: connected\n\
+  \    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getnearestcoffeeshops\n  method: get\n  operationId: getnearestcoffeeshops\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getorgmatchscore\n  method: get\n  operationId: getorgmatchscore\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getorgstandard\n  method: get\n  operationId: getorgstandard\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getparentcompanyinfo\n  method: get\n  operationId: getparentcompanyinfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path:\
+  \ /getphoneprofile\n  method: get\n  operationId: getphoneprofile\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getprivatecompanydealintel\n  method: get\n  operationId: getprivatecompanydealintel\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getproductmatch\n  method: get\n  operationId: getproductmatch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getproductrecallinfo\n  method: get\n  operationId: getproductrecallinfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getpropertyhistory\n  method: get\n  operationId: getpropertyhistory\n  x-agentic-access:\n\
+  \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getrecentnews\n  method: get\n  operationId: getrecentnews\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getsalesusetaxrates\n  method: get\n  operationId: getsalesusetaxrates\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getstateabbreviation\n  method: get\n  operationId: getstateabbreviation\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getstockinfo\n  method: get\n  operationId: getstockinfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
+  \ none\n- path: /gettechstack\n  method: get\n  operationId: gettechstack\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getuniversityinfo\n  method: get\n  operationId: getuniversityinfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getuserxhandle\n  method: get\n  operationId: getuserxhandle\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getxlast3\n  method: get\n  operationId: getxlast3\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getxuserprofile\n  method: get\n  operationId: getxuserprofile\n  x-agentic-access:\n    action-class: connected\n    consequence:\
+  \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /getzipcodeinfo\n  method: get\n  operationId: getzipcodeinfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /globallatency\n  method: get\n  operationId: globallatency\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /identifylanguage\n  method: get\n  operationId: identifylanguage\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /translatetoany\n  method: get\n  operationId: translatetoany\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /translatetoenglish\n  method: get\n  operationId:\
+  \ translatetoenglish\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml_url: https://artifacts.apis.io/interzoid-com/agentic-access/interzoid-com-agentic-access.yml
+summary_line: 57 operations
+tags:
+- Data
+- Data Enrichment
+- Matching
+- Business Intelligence
+---

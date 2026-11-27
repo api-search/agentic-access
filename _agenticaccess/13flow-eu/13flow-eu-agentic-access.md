@@ -168,7 +168,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 13Flow Eu Agentic Access
+name: 13FLOW Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 34

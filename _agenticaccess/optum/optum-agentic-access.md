@@ -1,8 +1,8 @@
 ---
-acting_count: 89
+acting_count: 85
 action_class_counts:
-  acting: 89
-  connected: 330
+  acting: 85
+  connected: 334
 api_specs:
 - filename: optum-auth-referral-submission-api-openapi.yml
   format: yaml
@@ -10,12 +10,6 @@ api_specs:
   slug: optum-real-medical-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-auth-referral-submission-api-openapi.yml
-- filename: optum-ambulance-fee-schedule-apis-api-openapi.yml
-  format: yaml
-  label: Optum Ambulance Fee Schedule APIs API
-  slug: optum-ambulance-fee-schedule-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-ambulance-fee-schedule-apis-api-openapi.yml
 - filename: optum-anesthesia-fee-apis-api-openapi.yml
   format: yaml
   label: Optum Anesthesia Fee APIs API
@@ -76,30 +70,12 @@ api_specs:
   slug: optum-authorization-orchestration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-authorization-orchestration-api-openapi.yml
-- filename: optum-average-sales-price-apis-api-openapi.yml
-  format: yaml
-  label: Optum Average Sales Price APIs API
-  slug: optum-average-sales-price-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-average-sales-price-apis-api-openapi.yml
 - filename: optum-cc-mcc-code-and-excludes-list-for-i10cm-and-i9v1-apis-api-openapi.yml
   format: yaml
   label: Optum CC/MCC Code and Excludes List for I10CM and I9V1 APIs API
   slug: optum-cc-mcc-code-and-excludes-list-for-i10cm-and-i9v1-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-cc-mcc-code-and-excludes-list-for-i10cm-and-i9v1-apis-api-openapi.yml
-- filename: optum-cci-edits-apis-api-openapi.yml
-  format: yaml
-  label: Optum CCI Edits APIs API
-  slug: optum-cci-edits-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-cci-edits-apis-api-openapi.yml
-- filename: optum-cci-edits-code-validator-api-api-openapi.yml
-  format: yaml
-  label: Optum CCI Edits Code Validator API
-  slug: optum-cci-edits-code-validator-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-cci-edits-code-validator-api-api-openapi.yml
 - filename: optum-cdi-and-coding-support-pdf-information-api-openapi.yml
   format: yaml
   label: Optum CDI and Coding Support PDF Information API
@@ -166,30 +142,6 @@ api_specs:
   slug: optum-claimprecheck-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-claimprecheck-api-openapi.yml
-- filename: optum-clinical-diagnostic-laboratory-apis-api-openapi.yml
-  format: yaml
-  label: Optum Clinical Diagnostic Laboratory APIs API
-  slug: optum-clinical-diagnostic-laboratory-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-clinical-diagnostic-laboratory-apis-api-openapi.yml
-- filename: optum-cms-hcc-apis-api-openapi.yml
-  format: yaml
-  label: Optum CMS HCC APIs API
-  slug: optum-cms-hcc-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-cms-hcc-apis-api-openapi.yml
-- filename: optum-cms-iom-s-policy-apis-api-openapi.yml
-  format: yaml
-  label: Optum CMS IOM's Policy APIs API
-  slug: optum-cms-iom-s-policy-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-cms-iom-s-policy-apis-api-openapi.yml
-- filename: optum-cms-transmittal-apis-api-openapi.yml
-  format: yaml
-  label: Optum CMS Transmittal APIs API
-  slug: optum-cms-transmittal-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-cms-transmittal-apis-api-openapi.yml
 - filename: optum-code-book-apis-api-openapi.yml
   format: yaml
   label: Optum Code Book APIs API
@@ -232,12 +184,6 @@ api_specs:
   slug: optum-code-specific-guidelines-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-code-specific-guidelines-api-openapi.yml
-- filename: optum-code-specific-guidelines-apis-api-openapi.yml
-  format: yaml
-  label: Optum Code Specific Guidelines APIs API
-  slug: optum-code-specific-guidelines-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-code-specific-guidelines-apis-api-openapi.yml
 - filename: optum-coding-documentation-guideline-apis-api-openapi.yml
   format: yaml
   label: Optum Coding Documentation Guideline APIs API
@@ -268,18 +214,6 @@ api_specs:
   slug: optum-color-codes-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-color-codes-apis-api-openapi.yml
-- filename: optum-compliance-apis-api-openapi.yml
-  format: yaml
-  label: Optum Compliance APIs API
-  slug: optum-compliance-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-compliance-apis-api-openapi.yml
-- filename: optum-consumer-code-manager-api-api-openapi.yml
-  format: yaml
-  label: Optum Consumer Code Manager API
-  slug: optum-consumer-code-manager-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-consumer-code-manager-api-api-openapi.yml
 - filename: optum-coverage-discovery-api-openapi.yml
   format: yaml
   label: Optum Coverage Discovery API
@@ -292,12 +226,6 @@ api_specs:
   slug: optum-create-attachments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-create-attachments-api-openapi.yml
-- filename: optum-cross-coder-api-api-openapi.yml
-  format: yaml
-  label: Optum Cross Coder API
-  slug: optum-cross-coder-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-cross-coder-api-api-openapi.yml
 - filename: optum-data-file-api-openapi.yml
   format: yaml
   label: Optum Data File API
@@ -346,12 +274,6 @@ api_specs:
   slug: optum-discovery-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-discovery-api-openapi.yml
-- filename: optum-dme-and-pen-fee-schedule-apis-api-openapi.yml
-  format: yaml
-  label: Optum DME and PEN Fee Schedule APIs API
-  slug: optum-dme-and-pen-fee-schedule-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-dme-and-pen-fee-schedule-apis-api-openapi.yml
 - filename: optum-documentretrieve-api-openapi.yml
   format: yaml
   label: Optum Document Retrieve API
@@ -382,12 +304,6 @@ api_specs:
   slug: optum-dtrcapabilitystatement-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-dtrcapabilitystatement-api-openapi.yml
-- filename: optum-eligibility-api-openapi.yml
-  format: yaml
-  label: Optum Eligibility API
-  slug: optum-eligibility-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-eligibility-api-openapi.yml
 - filename: optum-eligibility-requests-api-openapi.yml
   format: yaml
   label: Optum Eligibility Requests API
@@ -412,12 +328,6 @@ api_specs:
   slug: optum-exports-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-exports-api-openapi.yml
-- filename: optum-facility-compliance-apis-api-openapi.yml
-  format: yaml
-  label: Optum Facility Compliance APIs API
-  slug: optum-facility-compliance-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-facility-compliance-apis-api-openapi.yml
 - filename: optum-federal-register-addendum-b-api-api-openapi.yml
   format: yaml
   label: Optum Federal Register Addendum B API
@@ -496,12 +406,6 @@ api_specs:
   slug: optum-health-care-decision-reason-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-health-care-decision-reason-api-api-openapi.yml
-- filename: optum-health-check-api-openapi.yml
-  format: yaml
-  label: Optum Health Check API
-  slug: optum-health-check-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-health-check-api-openapi.yml
 - filename: optum-i-oce-edits-apis-api-openapi.yml
   format: yaml
   label: Optum I-OCE Edits APIs API
@@ -532,12 +436,6 @@ api_specs:
   slug: optum-image-intelligence-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-image-intelligence-api-openapi.yml
-- filename: optum-inquiry-api-openapi.yml
-  format: yaml
-  label: Optum Inquiry API
-  slug: optum-inquiry-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-inquiry-api-openapi.yml
 - filename: optum-institutional-claims-api-openapi.yml
   format: yaml
   label: Optum Institutional Claims API
@@ -580,30 +478,6 @@ api_specs:
   slug: optum-mdc-optimizing-tips-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-mdc-optimizing-tips-apis-api-openapi.yml
-- filename: optum-medically-unlikely-edits-mues-apis-api-openapi.yml
-  format: yaml
-  label: Optum Medically Unlikely Edits(MUEs) APIs API
-  slug: optum-medically-unlikely-edits-mues-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-medically-unlikely-edits-mues-apis-api-openapi.yml
-- filename: optum-medicare-carrier-localities-api-openapi.yml
-  format: yaml
-  label: Optum Medicare Carrier Localities API
-  slug: optum-medicare-carrier-localities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-medicare-carrier-localities-api-openapi.yml
-- filename: optum-medicare-coverage-policy-for-part-a-and-part-b-apis-api-openapi.yml
-  format: yaml
-  label: Optum Medicare Coverage Policy for part A and Part B APIs API
-  slug: optum-medicare-coverage-policy-for-part-a-and-part-b-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-medicare-coverage-policy-for-part-a-and-part-b-apis-api-openapi.yml
-- filename: optum-medicare-fee-schedule-apis-api-openapi.yml
-  format: yaml
-  label: Optum Medicare Fee Schedule APIs API
-  slug: optum-medicare-fee-schedule-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-medicare-fee-schedule-apis-api-openapi.yml
 - filename: optum-medicare-policy-api-openapi.yml
   format: yaml
   label: Optum Medicare Policy API
@@ -616,12 +490,6 @@ api_specs:
   slug: optum-merck-manual-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-merck-manual-api-api-openapi.yml
-- filename: optum-modifier-crosswalk-api-api-openapi.yml
-  format: yaml
-  label: Optum Modifier CrossWalk API
-  slug: optum-modifier-crosswalk-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-modifier-crosswalk-api-api-openapi.yml
 - filename: optum-modifiers-api-openapi.yml
   format: yaml
   label: Optum Modifiers API
@@ -646,12 +514,6 @@ api_specs:
   slug: optum-national-charge-data-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-national-charge-data-api-api-openapi.yml
-- filename: optum-national-drug-code-api-api-openapi.yml
-  format: yaml
-  label: Optum National Drug Code API
-  slug: optum-national-drug-code-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-national-drug-code-api-api-openapi.yml
 - filename: optum-nextquestion-api-openapi.yml
   format: yaml
   label: Optum Next Question API
@@ -664,12 +526,6 @@ api_specs:
   slug: optum-noa-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-noa-api-openapi.yml
-- filename: optum-not-otherwise-classified-noc-drug-pricing-apis-api-openapi.yml
-  format: yaml
-  label: Optum Not Otherwise Classified (NOC) Drug Pricing APIs API
-  slug: optum-not-otherwise-classified-noc-drug-pricing-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-not-otherwise-classified-noc-drug-pricing-apis-api-openapi.yml
 - filename: optum-notes-information-apis-api-openapi.yml
   format: yaml
   label: Optum Notes Information APIs API
@@ -754,12 +610,6 @@ api_specs:
   slug: optum-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-payments-api-openapi.yml
-- filename: optum-policy-lookup-apis-api-openapi.yml
-  format: yaml
-  label: Optum Policy Lookup APIs API
-  slug: optum-policy-lookup-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-policy-lookup-apis-api-openapi.yml
 - filename: optum-prepaydme-api-openapi.yml
   format: yaml
   label: Optum Prepaydme API
@@ -790,12 +640,6 @@ api_specs:
   slug: optum-professional-claims-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-professional-claims-api-openapi.yml
-- filename: optum-prometheus-api-openapi.yml
-  format: yaml
-  label: Optum Prometheus API
-  slug: optum-prometheus-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-prometheus-api-openapi.yml
 - filename: optum-provider-lookup-apis-api-openapi.yml
   format: yaml
   label: Optum Provider Lookup APIs API
@@ -850,12 +694,6 @@ api_specs:
   slug: optum-reference-code-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-reference-code-api-openapi.yml
-- filename: optum-release-dates-api-api-openapi.yml
-  format: yaml
-  label: Optum Release Dates API
-  slug: optum-release-dates-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-release-dates-api-api-openapi.yml
 - filename: optum-remittance-advice-remark-codes-apis-api-openapi.yml
   format: yaml
   label: Optum Remittance Advice Remark Codes APIs API
@@ -898,12 +736,6 @@ api_specs:
   slug: optum-roster-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-roster-management-api-openapi.yml
-- filename: optum-state-list-fee-schedule-apis-api-openapi.yml
-  format: yaml
-  label: Optum State List Fee Schedule APIs API
-  slug: optum-state-list-fee-schedule-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/optum/openapi/optum-state-list-fee-schedule-apis-api-openapi.yml
 - filename: optum-submission-api-openapi.yml
   format: yaml
   label: Optum Submission API
@@ -964,25 +796,193 @@ api_specs:
   slug: optum-wage-index-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-wage-index-api-api-openapi.yml
+- filename: optum-ambulance-fee-schedule-apis-api-openapi.yml
+  format: yaml
+  label: Optum Ambulance Fee Schedule APIs API
+  slug: optum-ambulance-fee-schedule-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-ambulance-fee-schedule-apis-api-openapi.yml
+- filename: optum-average-sales-price-apis-api-openapi.yml
+  format: yaml
+  label: Optum Average Sales Price APIs API
+  slug: optum-average-sales-price-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-average-sales-price-apis-api-openapi.yml
+- filename: optum-cci-edits-apis-api-openapi.yml
+  format: yaml
+  label: Optum CCI Edits APIs API
+  slug: optum-cci-edits-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-cci-edits-apis-api-openapi.yml
+- filename: optum-cci-edits-code-validator-api-api-openapi.yml
+  format: yaml
+  label: Optum CCI Edits Code Validator API
+  slug: optum-cci-edits-code-validator-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-cci-edits-code-validator-api-api-openapi.yml
+- filename: optum-clinical-diagnostic-laboratory-apis-api-openapi.yml
+  format: yaml
+  label: Optum Clinical Diagnostic Laboratory APIs API
+  slug: optum-clinical-diagnostic-laboratory-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-clinical-diagnostic-laboratory-apis-api-openapi.yml
+- filename: optum-cms-hcc-apis-api-openapi.yml
+  format: yaml
+  label: Optum CMS HCC APIs API
+  slug: optum-cms-hcc-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-cms-hcc-apis-api-openapi.yml
+- filename: optum-cms-iom-s-policy-apis-api-openapi.yml
+  format: yaml
+  label: Optum CMS IOM's Policy APIs API
+  slug: optum-cms-iom-s-policy-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-cms-iom-s-policy-apis-api-openapi.yml
+- filename: optum-cms-transmittal-apis-api-openapi.yml
+  format: yaml
+  label: Optum CMS Transmittal APIs API
+  slug: optum-cms-transmittal-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-cms-transmittal-apis-api-openapi.yml
+- filename: optum-code-specific-guidelines-apis-api-openapi.yml
+  format: yaml
+  label: Optum Code Specific Guidelines APIs API
+  slug: optum-code-specific-guidelines-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-code-specific-guidelines-apis-api-openapi.yml
+- filename: optum-compliance-apis-api-openapi.yml
+  format: yaml
+  label: Optum Compliance APIs API
+  slug: optum-compliance-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-compliance-apis-api-openapi.yml
+- filename: optum-consumer-code-manager-api-api-openapi.yml
+  format: yaml
+  label: Optum Consumer Code Manager API
+  slug: optum-consumer-code-manager-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-consumer-code-manager-api-api-openapi.yml
+- filename: optum-cross-coder-api-api-openapi.yml
+  format: yaml
+  label: Optum Cross Coder API
+  slug: optum-cross-coder-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-cross-coder-api-api-openapi.yml
+- filename: optum-dme-and-pen-fee-schedule-apis-api-openapi.yml
+  format: yaml
+  label: Optum DME and PEN Fee Schedule APIs API
+  slug: optum-dme-and-pen-fee-schedule-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-dme-and-pen-fee-schedule-apis-api-openapi.yml
 - filename: optum-document-reference-api-openapi.yml
   format: yaml
   label: Optum Document Reference API
   slug: optum-document-reference-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-document-reference-api-openapi.yml
+- filename: optum-eligibility-api-openapi.yml
+  format: yaml
+  label: Optum Eligibility API
+  slug: optum-eligibility-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-eligibility-api-openapi.yml
+- filename: optum-facility-compliance-apis-api-openapi.yml
+  format: yaml
+  label: Optum Facility Compliance APIs API
+  slug: optum-facility-compliance-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-facility-compliance-apis-api-openapi.yml
+- filename: optum-health-check-api-openapi.yml
+  format: yaml
+  label: Optum Health Check API
+  slug: optum-health-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-health-check-api-openapi.yml
+- filename: optum-inquiry-api-openapi.yml
+  format: yaml
+  label: Optum Inquiry API
+  slug: optum-inquiry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-inquiry-api-openapi.yml
+- filename: optum-medically-unlikely-edits-mues-apis-api-openapi.yml
+  format: yaml
+  label: Optum Medically Unlikely Edits(MUEs) APIs API
+  slug: optum-medically-unlikely-edits-mues-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-medically-unlikely-edits-mues-apis-api-openapi.yml
+- filename: optum-medicare-carrier-localities-api-openapi.yml
+  format: yaml
+  label: Optum Medicare Carrier Localities API
+  slug: optum-medicare-carrier-localities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-medicare-carrier-localities-api-openapi.yml
+- filename: optum-medicare-coverage-policy-for-part-a-and-part-b-apis-api-openapi.yml
+  format: yaml
+  label: Optum Medicare Coverage Policy for part A and Part B APIs API
+  slug: optum-medicare-coverage-policy-for-part-a-and-part-b-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-medicare-coverage-policy-for-part-a-and-part-b-apis-api-openapi.yml
+- filename: optum-medicare-fee-schedule-apis-api-openapi.yml
+  format: yaml
+  label: Optum Medicare Fee Schedule APIs API
+  slug: optum-medicare-fee-schedule-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-medicare-fee-schedule-apis-api-openapi.yml
+- filename: optum-modifier-crosswalk-api-api-openapi.yml
+  format: yaml
+  label: Optum Modifier CrossWalk API
+  slug: optum-modifier-crosswalk-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-modifier-crosswalk-api-api-openapi.yml
+- filename: optum-national-drug-code-api-api-openapi.yml
+  format: yaml
+  label: Optum National Drug Code API
+  slug: optum-national-drug-code-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-national-drug-code-api-api-openapi.yml
+- filename: optum-not-otherwise-classified-noc-drug-pricing-apis-api-openapi.yml
+  format: yaml
+  label: Optum Not Otherwise Classified (NOC) Drug Pricing APIs API
+  slug: optum-not-otherwise-classified-noc-drug-pricing-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-not-otherwise-classified-noc-drug-pricing-apis-api-openapi.yml
+- filename: optum-policy-lookup-apis-api-openapi.yml
+  format: yaml
+  label: Optum Policy Lookup APIs API
+  slug: optum-policy-lookup-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-policy-lookup-apis-api-openapi.yml
+- filename: optum-prometheus-api-openapi.yml
+  format: yaml
+  label: Optum Prometheus API
+  slug: optum-prometheus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-prometheus-api-openapi.yml
 - filename: optum-query-service-api-openapi.yml
   format: yaml
   label: Optum Query Service API
   slug: optum-query-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/optum/openapi/optum-query-service-api-openapi.yml
+- filename: optum-release-dates-api-api-openapi.yml
+  format: yaml
+  label: Optum Release Dates API
+  slug: optum-release-dates-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-release-dates-api-api-openapi.yml
+- filename: optum-state-list-fee-schedule-apis-api-openapi.yml
+  format: yaml
+  label: Optum State List Fee Schedule APIs API
+  slug: optum-state-list-fee-schedule-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/optum/openapi/optum-state-list-fee-schedule-apis-api-openapi.yml
 consequence_counts:
-  physical: 4
-  read: 330
-  safety-critical: 2
-  write: 83
+  physical: 5
+  read: 334
+  safety-critical: 1
+  write: 79
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 2
+human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -994,11 +994,6 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /app/optum/facility/claim/reset
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /pharmacy-claims
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -1019,14 +1014,19 @@ notable_actions:
   human_in_the_loop: conditional
   method: PATCH
   path: /payments/pes-payer-enrollments/v1
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /pharmacy-claims
 operation_count: 419
-overview: 'Optum exposes 419 API operations that an AI agent could call, of which 89 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Optum exposes 419 API operations that an AI agent could call, of which 85 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 330 read, 83 write, 4 physical, and 2 safety-critical.
+  By consequence: 334 read, 79 write, 5 physical, and 1 safety-critical.
 
 
-  2 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -1036,7 +1036,7 @@ slug: optum-agentic-access
 source_filename: optum-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/optum-ambulance-fee-schedule-apis-api-openapi.yml, openapi/optum-anesthesia-fee-apis-api-openapi.yml,\n  openapi/optum-apc-calculator-apis-api-openapi.yml, openapi/optum-apc-cross-codes-apis-api-openapi.yml,\n  openapi/optum-application-wadl-api-openapi.yml, openapi/optum-attachment-api-openapi.yml,\n  openapi/optum-attachment-document-api-openapi.yml, openapi/optum-attachment-status-api-openapi.yml,\n  openapi/optum-attachment-submission-api-openapi.yml, openapi/optum-auth-referral-submission-api-openapi.yml,\n  openapi/optum-authentication-api-openapi.yml, openapi/optum-authorization-orchestration-api-openapi.yml,\n  openapi/optum-average-sales-price-apis-api-openapi.yml, openapi/optum-benefit-check-api-openapi.yml,\n  openapi/optum-cc-mcc-code-and-excludes-list-for-i10cm-and-i9v1-apis-api-openapi.yml, openapi/optum-cci-edits-apis-api-openapi.yml,\n  openapi/optum-cci-edits-code-validator-api-api-openapi.yml, openapi/optum-cdi-and-coding-support-pdf-information-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/optum-ambulance-fee-schedule-apis-api-openapi.yml, openapi/optum-anesthesia-fee-apis-api-openapi.yml,\n  openapi/optum-apc-calculator-apis-api-openapi.yml, openapi/optum-apc-cross-codes-apis-api-openapi.yml,\n  openapi/optum-application-wadl-api-openapi.yml, openapi/optum-attachment-api-openapi.yml,\n  openapi/optum-attachment-document-api-openapi.yml, openapi/optum-attachment-status-api-openapi.yml,\n  openapi/optum-attachment-submission-api-openapi.yml, openapi/optum-auth-referral-submission-api-openapi.yml,\n  openapi/optum-authentication-api-openapi.yml, openapi/optum-authorization-orchestration-api-openapi.yml,\n  openapi/optum-average-sales-price-apis-api-openapi.yml, openapi/optum-benefit-check-api-openapi.yml,\n  openapi/optum-cc-mcc-code-and-excludes-list-for-i10cm-and-i9v1-apis-api-openapi.yml, openapi/optum-cci-edits-apis-api-openapi.yml,\n  openapi/optum-cci-edits-code-validator-api-api-openapi.yml, openapi/optum-cdi-and-coding-support-pdf-information-api-openapi.yml,\n\
   \  openapi/optum-cdi-information-api-openapi.yml, openapi/optum-check-enhanced-dental-eligibility-api-openapi.yml,\n  openapi/optum-claim-actions-api-openapi.yml, openapi/optum-claim-adjustment-reasons-codes-apis-api-openapi.yml,\n  openapi/optum-claim-api-openapi.yml, openapi/optum-claim-inquiry-api-openapi.yml, openapi/optum-claim-review-api-openapi.yml,\n  openapi/optum-claim-status-api-api-openapi.yml, openapi/optum-claim-status-api-openapi.yml,\n  openapi/optum-claim-status-category-code-apis-api-openapi.yml, openapi/optum-claim-status-code-apis-api-openapi.yml,\n  openapi/optum-claimprecheck-api-openapi.yml, openapi/optum-clinical-diagnostic-laboratory-apis-api-openapi.yml,\n  openapi/optum-cms-hcc-apis-api-openapi.yml, openapi/optum-cms-iom-s-policy-apis-api-openapi.yml,\n  openapi/optum-cms-transmittal-apis-api-openapi.yml, openapi/optum-code-book-apis-api-openapi.yml,\n  openapi/optum-code-fee-api-openapi.yml, openapi/optum-code-history-apis-api-openapi.yml, openapi/optum-code-image-apis-api-openapi.yml,\n\
   \  openapi/optum-code-information-api-openapi.yml, openapi/optum-code-information-apis-api-openapi.yml,\n  openapi/optum-code-specific-guidelines-api-openapi.yml, openapi/optum-code-specific-guidelines-apis-api-openapi.yml,\n  openapi/optum-coding-documentation-guideline-apis-api-openapi.yml, openapi/optum-coding-support-api-openapi.yml,\n  openapi/optum-coding-tips-api-api-openapi.yml, openapi/optum-color-codes-api-openapi.yml,\n  openapi/optum-color-codes-apis-api-openapi.yml, openapi/optum-compliance-apis-api-openapi.yml,\n  openapi/optum-consumer-code-manager-api-api-openapi.yml, openapi/optum-coverage-discovery-api-openapi.yml,\n  openapi/optum-create-attachments-api-openapi.yml, openapi/optum-cross-coder-api-api-openapi.yml,\n  openapi/optum-data-file-api-openapi.yml, openapi/optum-decisionsupportrecordservice-api-openapi.yml,\n  openapi/optum-dental-claim-actions-api-openapi.yml, openapi/optum-determination-api-openapi.yml,\n  openapi/optum-device-codes-apis-api-openapi.yml, openapi/optum-device-offset-codes-pair-apis-api-openapi.yml,\n\
   \  openapi/optum-diagnostic-related-groups-drg-indicators-apis-api-openapi.yml, openapi/optum-discovery-api-openapi.yml,\n  openapi/optum-dme-and-pen-fee-schedule-apis-api-openapi.yml, openapi/optum-document-reference-api-openapi.yml,\n  openapi/optum-document-search-api-openapi.yml, openapi/optum-documentretrieve-api-openapi.yml,\n  openapi/optum-drg-calculator-apis-api-openapi.yml, openapi/optum-drg-codes-api-openapi.yml,\n  openapi/optum-drg-information-apis-api-openapi.yml, openapi/optum-dtrcapabilitystatement-api-openapi.yml,\n  openapi/optum-eligibility-api-openapi.yml, openapi/optum-eligibility-requests-api-openapi.yml,\n  openapi/optum-eligibility-transactions-api-openapi.yml, openapi/optum-era-enrollment-api-api-openapi.yml,\n  openapi/optum-exports-api-openapi.yml, openapi/optum-facility-compliance-apis-api-openapi.yml,\n  openapi/optum-federal-register-addendum-b-api-api-openapi.yml, openapi/optum-federal-register-addendum-b-history-api-api-openapi.yml,\n  openapi/optum-fields-api-openapi.yml,\
@@ -1044,7 +1044,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/optum-
   \  openapi/optum-mce-associated-icd9-apis-api-openapi.yml, openapi/optum-mce-edits-icd9-and-icd10-api-api-openapi.yml,\n  openapi/optum-mdc-optimizing-tips-apis-api-openapi.yml, openapi/optum-medically-unlikely-edits-mues-apis-api-openapi.yml,\n  openapi/optum-medicare-carrier-localities-api-openapi.yml, openapi/optum-medicare-coverage-policy-for-part-a-and-part-b-apis-api-openapi.yml,\n  openapi/optum-medicare-fee-schedule-apis-api-openapi.yml, openapi/optum-medicare-policy-api-openapi.yml,\n  openapi/optum-merck-manual-api-api-openapi.yml, openapi/optum-modifier-crosswalk-api-api-openapi.yml,\n  openapi/optum-modifiers-api-openapi.yml, openapi/optum-modifiers-apis-api-openapi.yml, openapi/optum-mpfs-national-payment-table-facility-apis-api-openapi.yml,\n  openapi/optum-national-charge-data-api-api-openapi.yml, openapi/optum-national-drug-code-api-api-openapi.yml,\n  openapi/optum-nextquestion-api-openapi.yml, openapi/optum-noa-api-openapi.yml, openapi/optum-not-otherwise-classified-noc-drug-pricing-apis-api-openapi.yml,\n\
   \  openapi/optum-notes-information-apis-api-openapi.yml, openapi/optum-oihub-api-openapi.yml,\n  openapi/optum-operationdefinition-api-openapi.yml, openapi/optum-opps-cross-codes-api-api-openapi.yml,\n  openapi/optum-opps-crosscode-code-api-openapi.yml, openapi/optum-opsi-codes-apis-api-openapi.yml,\n  openapi/optum-optum-specialty-articles-api-openapi.yml, openapi/optum-order-management-api-openapi.yml,\n  openapi/optum-ordersign-api-openapi.yml, openapi/optum-outages-api-openapi.yml, openapi/optum-pascapabilitystatement-api-openapi.yml,\n  openapi/optum-payers-api-openapi.yml, openapi/optum-payersheet-api-openapi.yml, openapi/optum-payments-api-openapi.yml,\n  openapi/optum-policy-lookup-apis-api-openapi.yml, openapi/optum-prepaydme-api-openapi.yml,\n  openapi/optum-prepaylab-api-openapi.yml, openapi/optum-print-code-detail-summary-api-api-openapi.yml,\n  openapi/optum-prior-auth-api-api-openapi.yml, openapi/optum-professional-claims-api-openapi.yml,\n  openapi/optum-prometheus-api-openapi.yml,\
   \ openapi/optum-provider-lookup-apis-api-openapi.yml,\n  openapi/optum-provider-participation-list-api-openapi.yml, openapi/optum-provideraccessbulkmembermatch-api-openapi.yml,\n  openapi/optum-provideraccessbulkmembermatchstatus-api-openapi.yml, openapi/optum-provideraccessdavinciexport-api-openapi.yml,\n  openapi/optum-provideraccessdavinciexportdownload-api-openapi.yml, openapi/optum-qpp-mips-apis-api-openapi.yml,\n  openapi/optum-query-service-api-openapi.yml, openapi/optum-questionnairepackage-api-openapi.yml,\n  openapi/optum-reference-code-api-openapi.yml, openapi/optum-release-dates-api-api-openapi.yml,\n  openapi/optum-remittance-advice-remark-codes-apis-api-openapi.yml, openapi/optum-report-api-openapi.yml,\n  openapi/optum-reports-api-openapi.yml, openapi/optum-revenue-code-api-openapi.yml, openapi/optum-revenue-codes-api-api-openapi.yml,\n  openapi/optum-review-attachments-api-openapi.yml, openapi/optum-roster-management-api-openapi.yml,\n  openapi/optum-state-list-fee-schedule-apis-api-openapi.yml,\
-  \ openapi/optum-submission-api-openapi.yml,\n  openapi/optum-submit-api-openapi.yml, openapi/optum-submitattachment-api-openapi.yml, openapi/optum-submitter-api-request-http-controller-api-openapi.yml,\n  openapi/optum-supporting-documentation-apis-api-openapi.yml, openapi/optum-telecom-format-api-openapi.yml,\n  openapi/optum-type-of-bill-i-oce-edit-opps-api-openapi.yml, openapi/optum-ub04-code-lists-api-openapi.yml,\n  openapi/optum-v3-ingestion-api-openapi.yml, openapi/optum-wage-index-api-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 419\n  by_action_class:\n    connected: 330\n    acting: 89\n  by_consequence:\n    read: 330\n    write: 83\n    safety-critical: 2\n    physical: 4\n  human_in_the_loop_required: 2\noperations:\n- path:\
+  \ openapi/optum-submission-api-openapi.yml,\n  openapi/optum-submit-api-openapi.yml, openapi/optum-submitattachment-api-openapi.yml, openapi/optum-submitter-api-request-http-controller-api-openapi.yml,\n  openapi/optum-supporting-documentation-apis-api-openapi.yml, openapi/optum-telecom-format-api-openapi.yml,\n  openapi/optum-type-of-bill-i-oce-edit-opps-api-openapi.yml, openapi/optum-ub04-code-lists-api-openapi.yml,\n  openapi/optum-v3-ingestion-api-openapi.yml, openapi/optum-wage-index-api-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 419\n  by_action_class:\n    connected: 334\n    acting: 85\n  by_consequence:\n    read: 334\n    write: 79\n    safety-critical: 1\n    physical: 5\n  human_in_the_loop_required: 1\noperations:\n- path:\
   \ /api/cms/common/ambulance/medicare-localities\n  method: get\n  operationId: getMedicareCarrierLocalities\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/cms/common/ambulance/ambulance-fee-schedule/{carrier}/{locality}\n  method: get\n  operationId: getAmbulanceFees\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/optum/physician/anesthesia-fee/{codetype}/{code}\n  method: get\n  operationId: fetchAnesthesiaFee\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/optum/facility/outpatient-claims/\n  method: post\n  operationId: outpatientClaims\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n \
   \   token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/cms/facility/{apctype}\n  method: get\n  operationId: fetchAPCCrossCodes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/cms/facility/{apctype}/{code}\n  method: get\n  operationId: fetchCodeSpecificAPCCrossCodes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/cms/facility/{apcCode}/apc-cross-codes\n  method: get\n  operationId: fetchAPCCrossCodeDetail\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /application.wadl/{path}\n  method: get\n  operationId: getExternalGrammar\n  x-agentic-access:\n\
   \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /application.wadl\n  method: get\n  operationId: getWadl\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dentalnetwork/attachments/v1/CreateAttachment\n  method: post\n  operationId: postDentalnetworkAttachmentsV1CreateAttachment\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /dentalnetwork/attachments/v1/AddAttachment\n  method: post\n  operationId: postDentalnetworkAttachmentsV1AddAttachment\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n\
@@ -1071,7 +1071,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/optum-
   \ connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /codetype/{codetype}/{code}/anesbaseunit\n  method: get\n  operationId: getAnesBaseUnit\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /codetype/{codetype}/{code}/{facNonFac}\n  method: get\n  operationId: getColumnCci\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /codetype/{codetype}/{code}/codehistory\n  method: get\n  operationId: getCodehistory\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /codetype/{codetype}/{code}/properties\n  method: get\n  operationId: getProperty\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n   \
   \ subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /codetype/{codetype}/{code}/images\n  method: get\n  operationId: getCodeImageLinks\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (119 KB total) ---\n# Full source: https://artifacts.apis.io/optum/agentic-access/optum-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/optum/agentic-access/optum-agentic-access.yml
-summary_line: 419 operations · 89 acting · 2 human-in-the-loop
+summary_line: 419 operations · 85 acting · 1 human-in-the-loop
 tags:
 - Company
 - Healthcare

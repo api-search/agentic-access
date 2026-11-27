@@ -55,7 +55,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Filingpulse Io Agentic Access
+name: FilingPulse Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -92,7 +92,7 @@ tags:
 - 8-K
 - S-1 / IPO Registrations
 - Financial Data
-- Webhooks
+- Webhook
 - REST API
 - MCP Server
 ---

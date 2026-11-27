@@ -4,6 +4,18 @@ action_class_counts:
   acting: 6
   connected: 11
 api_specs:
+- filename: microsoft-onenote-groups-site-api-openapi.yml
+  format: yaml
+  label: Microsoft OneNote Groups.site API
+  slug: microsoft-onenote-groups-site-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onenote/openapi/microsoft-onenote-groups-site-api-openapi.yml
+- filename: microsoft-onenote-me-onenote-api-openapi.yml
+  format: yaml
+  label: Microsoft OneNote Me.onenote API
+  slug: microsoft-onenote-me-onenote-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onenote/openapi/microsoft-onenote-me-onenote-api-openapi.yml
 - filename: microsoft-onenote-notebooks-api-openapi.yml
   format: yaml
   label: Microsoft OneNote Notebooks API
@@ -18,7 +30,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-onenote/openapi/microsoft-onenote-pages-api-openapi.yml
 - filename: microsoft-onenote-sectiongroups-api-openapi.yml
   format: yaml
-  label: Microsoft OneNote SectionGroups API
+  label: Microsoft OneNote Section Groups API
   slug: microsoft-onenote-sectiongroups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-onenote/openapi/microsoft-onenote-sectiongroups-api-openapi.yml
@@ -54,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Onenote Agentic Access
+name: Microsoft OneNote Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 17

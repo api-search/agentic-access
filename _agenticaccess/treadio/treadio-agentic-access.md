@@ -1,8 +1,8 @@
 ---
-acting_count: 400
+acting_count: 399
 action_class_counts:
-  acting: 400
-  connected: 396
+  acting: 399
+  connected: 397
 api_specs:
 - filename: treadio-accountexternaltruckidentifier-api-openapi.yml
   format: yaml
@@ -353,16 +353,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/treadio/openapi/treadio-iam-roles-api-openapi.yml
 consequence_counts:
-  physical: 94
-  read: 396
+  physical: 82
+  read: 397
   safety-critical: 2
-  write: 304
+  write: 315
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Treadio Agentic Access
+name: tread.io Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -395,16 +395,6 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /v1/auth/otp_sms
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/companies/{company-id}/fuel_price_indices
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/companies/{company-id}/fuel_surcharge_schedules
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -490,11 +480,21 @@ notable_actions:
   human_in_the_loop: conditional
   method: PUT
   path: /v1/companies/{company-id}/managed_companies/{managed-company-id}/users/{user-id}/invite/sms
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /v1/companies/{company-id}/orders
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /v1/companies/{company-id}/orders/estimate
 operation_count: 796
-overview: 'tread.io exposes 796 API operations that an AI agent could call, of which 400 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'tread.io exposes 796 API operations that an AI agent could call, of which 399 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 396 read, 304 write, 94 physical, and 2 safety-critical.
+  By consequence: 397 read, 315 write, 82 physical, and 2 safety-critical.
 
 
   2 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -507,10 +507,10 @@ slug: treadio-agentic-access
 source_filename: treadio-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/treadio-accountexternaltruckidentifier-api-openapi.yml, openapi/treadio-accounts-api-openapi.yml,\n  openapi/treadio-add-ons-api-openapi.yml, openapi/treadio-addoncharges-api-openapi.yml, openapi/treadio-agave-api-openapi.yml,\n  openapi/treadio-approvalassignments-api-openapi.yml, openapi/treadio-authentication-api-openapi.yml,\n  openapi/treadio-autoaddonassignments-api-openapi.yml, openapi/treadio-companies-api-openapi.yml,\n  openapi/treadio-companydayjobstats-api-openapi.yml, openapi/treadio-companyshares-api-openapi.yml,\n  openapi/treadio-compliance-api-openapi.yml, openapi/treadio-compliancedocuments-api-openapi.yml,\n  openapi/treadio-departments-api-openapi.yml, openapi/treadio-driverdays-api-openapi.yml, openapi/treadio-drivers-api-openapi.yml,\n  openapi/treadio-driverstateevent-api-openapi.yml, openapi/treadio-equipment-api-openapi.yml,\n  openapi/treadio-equipmenttype-api-openapi.yml, openapi/treadio-file-attachments-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/treadio-accountexternaltruckidentifier-api-openapi.yml, openapi/treadio-accounts-api-openapi.yml,\n  openapi/treadio-add-ons-api-openapi.yml, openapi/treadio-addoncharges-api-openapi.yml, openapi/treadio-agave-api-openapi.yml,\n  openapi/treadio-approvalassignments-api-openapi.yml, openapi/treadio-authentication-api-openapi.yml,\n  openapi/treadio-autoaddonassignments-api-openapi.yml, openapi/treadio-companies-api-openapi.yml,\n  openapi/treadio-companydayjobstats-api-openapi.yml, openapi/treadio-companyshares-api-openapi.yml,\n  openapi/treadio-compliance-api-openapi.yml, openapi/treadio-compliancedocuments-api-openapi.yml,\n  openapi/treadio-departments-api-openapi.yml, openapi/treadio-driverdays-api-openapi.yml, openapi/treadio-drivers-api-openapi.yml,\n  openapi/treadio-driverstateevent-api-openapi.yml, openapi/treadio-equipment-api-openapi.yml,\n  openapi/treadio-equipmenttype-api-openapi.yml, openapi/treadio-file-attachments-api-openapi.yml,\n\
   \  openapi/treadio-foremen-api-openapi.yml, openapi/treadio-fuelsurcharges-api-openapi.yml, openapi/treadio-geofencetriggers-api-openapi.yml,\n  openapi/treadio-iam-roles-api-openapi.yml, openapi/treadio-integrations-api-openapi.yml, openapi/treadio-invoices-api-openapi.yml,\n  openapi/treadio-jobassignments-api-openapi.yml, openapi/treadio-jobs-api-openapi.yml, openapi/treadio-jobsummaries-api-openapi.yml,\n  openapi/treadio-kmlfiles-api-openapi.yml, openapi/treadio-labels-api-openapi.yml, openapi/treadio-lineitemtype-api-openapi.yml,\n  openapi/treadio-loadcycles-api-openapi.yml, openapi/treadio-loads-api-openapi.yml, openapi/treadio-loadsummaries-api-openapi.yml,\n  openapi/treadio-locationhistories-api-openapi.yml, openapi/treadio-materialrates-api-openapi.yml,\n  openapi/treadio-materials-api-openapi.yml, openapi/treadio-materialtype-api-openapi.yml, openapi/treadio-omnireports-api-openapi.yml,\n  openapi/treadio-orders-api-openapi.yml, openapi/treadio-projects-api-openapi.yml, openapi/treadio-rates-api-openapi.yml,\n\
   \  openapi/treadio-reflection-api-openapi.yml, openapi/treadio-resourcescopes-api-openapi.yml,\n  openapi/treadio-resourceusagelogs-api-openapi.yml, openapi/treadio-serviceclass-api-openapi.yml,\n  openapi/treadio-services-api-openapi.yml, openapi/treadio-settlements-api-openapi.yml, openapi/treadio-siterateschedules-api-openapi.yml,\n  openapi/treadio-sites-api-openapi.yml, openapi/treadio-telematics-api-openapi.yml, openapi/treadio-tickets-api-openapi.yml,\n  openapi/treadio-travelleddistances-api-openapi.yml, openapi/treadio-twiliointegrations-api-openapi.yml,\n  openapi/treadio-typeaheads-api-openapi.yml, openapi/treadio-userdevicepermission-api-openapi.yml,\n  openapi/treadio-users-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 796\n\
-  \  by_action_class:\n    connected: 396\n    acting: 400\n  by_consequence:\n    read: 396\n    write: 304\n    physical: 94\n    safety-critical: 2\n  human_in_the_loop_required: 2\noperations:\n- path: /v1/companies/{company-id}/account_external_truck_identifiers\n  method: get\n  operationId: get-v1-companies-company-id-account-external-truck-identifiers\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/companies/{company-id}/account_external_truck_identifiers/{id}\n  method: get\n  operationId: get-v1-companies-account_external_truck_identifiers-id\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/companies/{company-id}/account_external_truck_identifiers/{id}\n  method: patch\n  operationId: patch-v1-companies-account_external_truck_identifiers-id\n  x-agentic-access:\n\
+  \  by_action_class:\n    connected: 397\n    acting: 399\n  by_consequence:\n    read: 397\n    write: 315\n    physical: 82\n    safety-critical: 2\n  human_in_the_loop_required: 2\noperations:\n- path: /v1/companies/{company-id}/account_external_truck_identifiers\n  method: get\n  operationId: get-v1-companies-company-id-account-external-truck-identifiers\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/companies/{company-id}/account_external_truck_identifiers/{id}\n  method: get\n  operationId: get-v1-companies-account_external_truck_identifiers-id\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/companies/{company-id}/account_external_truck_identifiers/{id}\n  method: patch\n  operationId: patch-v1-companies-account_external_truck_identifiers-id\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/companies/{company-id}/account_external_truck_identifiers/{id}\n  method: delete\n  operationId: delete-v1-companies-account_external_truck_identifiers-id\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounts\n  method: post\n  operationId: post-v1-accounts\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
   \      - high-value\n    audit: required\n- path: /v1/accounts\n  method: get\n  operationId: get-v1-accounts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/accounts/bulk_update\n  method: patch\n  operationId: patch-v1-accounts-bulk_update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounts/connected\n  method: post\n  operationId: post-v1-accounts-connected\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
   - path: /v1/accounts/connected\n  method: get\n  operationId: get-v1-accounts-connected\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/accounts/invite\n  method: post\n  operationId: post-v1-accounts-invite\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounts/typeahead\n  method: get\n  operationId: get-v1-accounts-typeahead\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/accounts/{account-id}/scheduled_time_offs\n  method: post\n  operationId: post-v1-accounts-id-scheduled_time_offs\n  x-agentic-access:\n    action-class: acting\n\
@@ -542,7 +542,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/treadi
   \  method: get\n  operationId: get-v1-driver-days-driver-day-id-driver_day_approvals\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/jobs/{job-id}/approval_status\n  method: get\n  operationId: get-v1-job-job-id-driver_status\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/jobs/{job-id}/approvals\n  method: get\n  operationId: get-v1-jobs-job-id-job_approvals\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/loads/{load-id}/approvals\n  method: get\n  operationId: get-v1-loads-load-id-load_approvals\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/auth/forgot_password\n\
   \  method: post\n  operationId: post-v1-auth-forgot_password\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (259 KB total) ---\n# Full source: https://artifacts.apis.io/treadio/agentic-access/treadio-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/treadio/agentic-access/treadio-agentic-access.yml
-summary_line: 796 operations · 400 acting · 2 human-in-the-loop
+summary_line: 796 operations · 399 acting · 2 human-in-the-loop
 tags:
 - Company
 - Construction

@@ -10,12 +10,18 @@ api_specs:
   slug: google-cloud-video-intelligence-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-video-intelligence/openapi/google-cloud-video-intelligence-operations-api-openapi.yml
-- filename: google-cloud-video-intelligence-videos-annotate-api-openapi.yml
+- filename: google-cloud-video-intelligence-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Video Intelligence Videos:annotate API
-  slug: google-cloud-video-intelligence-videos-annotate-api
+  label: Google Cloud Video Intelligence Cloud Video Intelligence Projects API
+  slug: google-cloud-video-intelligence-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-video-intelligence/openapi/google-cloud-video-intelligence-videos-annotate-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-video-intelligence/openapi/google-cloud-video-intelligence-projects-api-openapi.yml
+- filename: google-cloud-video-intelligence-videos-api-openapi.yml
+  format: yaml
+  label: Google Cloud Video Intelligence Cloud Video Intelligence Videos API
+  slug: google-cloud-video-intelligence-videos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-video-intelligence/openapi/google-cloud-video-intelligence-videos-api-openapi.yml
 consequence_counts:
   read: 1
   write: 2

@@ -1,8 +1,8 @@
 ---
-acting_count: 214
+acting_count: 219
 action_class_counts:
-  acting: 214
-  connected: 252
+  acting: 219
+  connected: 259
 api_specs:
 - filename: xero-accounting-api-openapi.yml
   format: yaml
@@ -83,17 +83,23 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xero/openapi/xero-bank-feeds-api-openapi.yml
 consequence_counts:
-  physical: 41
-  read: 252
-  write: 173
+  physical: 36
+  read: 259
+  safety-critical: 1
+  write: 182
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 0
+human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
 name: Xero Agentic Access
 name_suffix: Agentic Access
 notable_actions:
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /FeedConnections/DeleteRequests
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -188,21 +194,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: PUT
-  path: /Overpayments/{OverpaymentID}/Allocations
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /Overpayments/{OverpaymentID}/Allocations/{AllocationID}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /Overpayments/{OverpaymentID}/History
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
   path: /PaymentServices
 - action_class: acting
   consequence: physical
@@ -219,11 +210,24 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /Payments/{PaymentID}
-operation_count: 466
-overview: 'Xero exposes 466 API operations that an AI agent could call, of which 214 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /Payments/{PaymentID}/History
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /PurchaseOrders
+operation_count: 478
+overview: 'Xero exposes 478 API operations that an AI agent could call, of which 219 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 252 read, 173 write, and 41 physical.
+  By consequence: 259 read, 182 write, 36 physical, and 1 safety-critical.
+
+
+  1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -233,8 +237,9 @@ slug: xero-agentic-access
 source_filename: xero-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-07-15'\nmethod: generated\nsource: openapi/xero-accounting-openapi.yml, openapi/xero-assets-openapi.yml, openapi/xero-bankfeeds-openapi.yml,\n  openapi/xero-files-openapi.yml, openapi/xero-finance-openapi.yml, openapi/xero-identity-openapi.yml,\n  openapi/xero-payroll-au-openapi.yml, openapi/xero-payroll-nz-openapi.yml, openapi/xero-payroll-uk-openapi.yml,\n  openapi/xero-projects-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 466\n  by_action_class:\n    connected: 252\n    acting: 214\n  by_consequence:\n    read: 252\n    write: 173\n    physical: 41\n  human_in_the_loop_required: 0\noperations:\n- path: /Accounts\n  method: get\n  operationId: getAccounts\n  x-agentic-access:\n    action-class: connected\n \
-  \   consequence: read\n    subject: optional\n    scope:\n    - accounting.settings\n    - accounting.settings.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Accounts\n  method: put\n  operationId: createAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.settings\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Accounts/{AccountID}\n  method: get\n  operationId: getAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.settings\n    - accounting.settings.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Accounts/{AccountID}\n  method: post\n  operationId: updateAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/xero-accountdata-api-openapi.yml, openapi/xero-accounting-api-openapi.yml, openapi/xero-app-store-api-openapi.yml,\n  openapi/xero-asset-api-openapi.yml, openapi/xero-bank-feeds-api-openapi.yml, openapi/xero-feedconnections-api-openapi.yml,\n  openapi/xero-files-api-openapi.yml, openapi/xero-finance-api-openapi.yml, openapi/xero-identity-api-openapi.yml,\n  openapi/xero-payrollau-api-openapi.yml, openapi/xero-payrollnz-api-openapi.yml, openapi/xero-payrolluk-api-openapi.yml,\n  openapi/xero-project-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 478\n  by_action_class:\n    connected: 259\n    acting: 219\n  by_consequence:\n    read: 259\n    write: 182\n    physical:\
+  \ 36\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /account-balances\n  method: get\n  operationId: getAccountBalances\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accountdata.balances.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account-movements\n  method: get\n  operationId: getAccountMovements\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accountdata.movements.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account-transactions\n  method: get\n  operationId: getAccountTransactions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accountdata.transactions.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Accounts\n  method: get\n  operationId: getAccounts\n  x-agentic-access:\n    action-class: connected\n\
+  \    consequence: read\n    subject: optional\n    scope:\n    - accounting.settings\n    - accounting.settings.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Accounts\n  method: put\n  operationId: createAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.settings\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Accounts/{AccountID}\n  method: get\n  operationId: getAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.settings\n    - accounting.settings.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Accounts/{AccountID}\n  method: post\n  operationId: updateAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
   \    scope:\n    - accounting.settings\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Accounts/{AccountID}\n  method: delete\n  operationId: deleteAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.settings\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Accounts/{AccountID}/Attachments\n  method: get\n  operationId: getAccountAttachments\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.attachments\n    - accounting.attachments.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Accounts/{AccountID}/Attachments/{AttachmentID}\n  method:\
   \ get\n  operationId: getAccountAttachmentById\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.attachments\n    - accounting.attachments.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Accounts/{AccountID}/Attachments/{FileName}\n  method: get\n  operationId: getAccountAttachmentByFileName\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.attachments\n    - accounting.attachments.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Accounts/{AccountID}/Attachments/{FileName}\n  method: post\n  operationId: updateAccountAttachmentByFileName\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.attachments\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
   \      - high-value\n    audit: required\n- path: /Accounts/{AccountID}/Attachments/{FileName}\n  method: put\n  operationId: createAccountAttachmentByFileName\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.attachments\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /BatchPayments\n  method: get\n  operationId: getBatchPayments\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.transactions\n    - accounting.transactions.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /BatchPayments\n  method: put\n  operationId: createBatchPayment\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    scope:\n    - accounting.transactions\n    audience:\
@@ -265,10 +270,9 @@ source_yaml: "generated: '2026-07-15'\nmethod: generated\nsource: openapi/xero-a
   \  operationId: getCreditNoteAsPdf\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.transactions\n    - accounting.transactions.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /CreditNotes/{CreditNoteID}/Allocations\n  method: put\n  operationId: createCreditNoteAllocation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.transactions\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /CreditNotes/{CreditNoteID}/Allocations/{AllocationID}\n  method: delete\n  operationId: deleteCreditNoteAllocations\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.transactions\n    audience: null\n    token:\n      max-ttl: 900\n\
   \    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /CreditNotes/{CreditNoteID}/History\n  method: get\n  operationId: getCreditNoteHistory\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.transactions\n    - accounting.transactions.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /CreditNotes/{CreditNoteID}/History\n  method: put\n  operationId: createCreditNoteHistory\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.transactions\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Currencies\n  method: get\n  operationId: getCurrencies\n  x-agentic-access:\n    action-class: connected\n    consequence:\
   \ read\n    subject: optional\n    scope:\n    - accounting.settings\n    - accounting.settings.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Currencies\n  method: put\n  operationId: createCurrency\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.settings\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Employees\n  method: get\n  operationId: getEmployees\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.settings\n    - accounting.settings.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Employees\n  method: put\n  operationId: createEmployees\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.settings\n\
-  \    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Employees\n  method: post\n  operationId: updateOrCreateEmployees\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.settings\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Employees/{EmployeeID}\n  method: get\n  operationId: getEmployee\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.settings\n    - accounting.settings.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /ExpenseClaims\n  method: get\n  operationId: getExpenseClaims\n  x-agentic-access:\n    action-class: connected\n    consequence:\
-  \ read\n    subject: optional\n    scope:\n    - accounting.transactions\n    - accounting.transactions.read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /ExpenseClaims\n  method: put\n  operationId: createExpenseClaims\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.transactions\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /ExpenseClaims/{ExpenseClaimID}\n  method: get\n  operationId: getExpenseClaim\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.transactions\n    - accounting.transactions.read\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (155 KB total) ---\n# Full source: https://artifacts.apis.io/xero/agentic-access/xero-agentic-access.yml\n"
+  \    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Employees\n  method: post\n  operationId: updateOrCreateEmployees\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - accounting.settings\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Employees/{EmployeeID}\n  method: get\n  operationId: getEmployee\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - accounting.settings\n    - accounting.settings.read\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (158 KB total) ---\n# Full source: https://artifacts.apis.io/xero/agentic-access/xero-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/xero/agentic-access/xero-agentic-access.yml
-summary_line: 466 operations · 214 acting
+summary_line: 478 operations · 219 acting · 1 human-in-the-loop
 tags:
 - Accounting
 - Bank Feeds

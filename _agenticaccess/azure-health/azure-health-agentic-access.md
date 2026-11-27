@@ -10,12 +10,6 @@ api_specs:
   slug: azure-health-collection-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-health/openapi/azure-health-collection-api-openapi.yml
-- filename: azure-health-deid-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Health Data Services Deid API
-  slug: azure-health-deid-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-health/openapi/azure-health-deid-api-openapi.yml
 - filename: azure-health-dicomservices-api-openapi.yml
   format: yaml
   label: Microsoft Azure Health Data Services DicomServices API
@@ -34,12 +28,6 @@ api_specs:
   slug: azure-health-iotconnectors-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-health/openapi/azure-health-iotconnectors-api-openapi.yml
-- filename: azure-health-jobs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Health Data Services Jobs API
-  slug: azure-health-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-health/openapi/azure-health-jobs-api-openapi.yml
 - filename: azure-health-privatelinkresources-api-openapi.yml
   format: yaml
   label: Microsoft Azure Health Data Services PrivateLinkResources API
@@ -90,7 +78,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Azure Health Agentic Access
+name: Microsoft Azure Health Data Services Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 53

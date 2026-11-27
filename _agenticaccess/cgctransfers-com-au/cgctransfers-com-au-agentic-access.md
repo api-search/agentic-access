@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cgctransfers Com Au Agentic Access
+name: CGC Airport Transfers Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2
@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/cgctransfers-com-au/agentic-access/cg
 summary_line: 2 operations
 tags:
 - Airport Transfers
-- PrivateTransport
+- Private Transport
 - Australia
 - GoldCoast
 - Brisbane

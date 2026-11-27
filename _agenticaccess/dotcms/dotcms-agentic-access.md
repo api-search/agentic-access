@@ -1,8 +1,8 @@
 ---
-acting_count: 404
+acting_count: 403
 action_class_counts:
-  acting: 404
-  connected: 364
+  acting: 403
+  connected: 365
 api_specs:
 - filename: dotcms-accessibility-agent-api-openapi.yml
   format: yaml
@@ -437,8 +437,8 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dotcms/openapi/dotcms-workflow-api-openapi.yml
 consequence_counts:
-  physical: 5
-  read: 364
+  physical: 4
+  read: 365
   safety-critical: 13
   write: 386
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -446,7 +446,7 @@ human_in_the_loop: 13
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Dotcms Agentic Access
+name: dotCMS Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -522,11 +522,6 @@ notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
-  method: DELETE
-  path: /api/v1/osgi/jar/{jar}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
   method: PUT
   path: /api/v1/osgi/jar/{jar}/_deploy
 - action_class: acting
@@ -540,10 +535,10 @@ notable_actions:
   method: PUT
   path: /api/v1/workflow/reorder/steps/{stepId}/actions/{actionId}
 operation_count: 768
-overview: 'dotCMS exposes 768 API operations that an AI agent could call, of which 404 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'dotCMS exposes 768 API operations that an AI agent could call, of which 403 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 364 read, 386 write, 5 physical, and 13 safety-critical.
+  By consequence: 365 read, 386 write, 4 physical, and 13 safety-critical.
 
 
   13 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -556,10 +551,10 @@ slug: dotcms-agentic-access
 source_filename: dotcms-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/dotcms-accessibility-agent-api-openapi.yml, openapi/dotcms-accessibility-checker-api-openapi.yml,\n  openapi/dotcms-administration-api-openapi.yml, openapi/dotcms-ai-api-openapi.yml, openapi/dotcms-announcements-api-openapi.yml,\n  openapi/dotcms-api-token-api-openapi.yml, openapi/dotcms-apps-api-openapi.yml, openapi/dotcms-authentication-api-openapi.yml,\n  openapi/dotcms-browser-tree-api-openapi.yml, openapi/dotcms-bundle-api-openapi.yml, openapi/dotcms-cache-management-api-openapi.yml,\n  openapi/dotcms-categories-api-openapi.yml, openapi/dotcms-cluster-management-api-openapi.yml,\n  openapi/dotcms-containers-api-openapi.yml, openapi/dotcms-content-analytics-api-openapi.yml,\n  openapi/dotcms-content-api-openapi.yml, openapi/dotcms-content-delivery-api-openapi.yml, openapi/dotcms-content-import-api-openapi.yml,\n  openapi/dotcms-content-report-api-openapi.yml, openapi/dotcms-content-type-api-openapi.yml,\n  openapi/dotcms-content-type-field-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/dotcms-accessibility-agent-api-openapi.yml, openapi/dotcms-accessibility-checker-api-openapi.yml,\n  openapi/dotcms-administration-api-openapi.yml, openapi/dotcms-ai-api-openapi.yml, openapi/dotcms-announcements-api-openapi.yml,\n  openapi/dotcms-api-token-api-openapi.yml, openapi/dotcms-apps-api-openapi.yml, openapi/dotcms-authentication-api-openapi.yml,\n  openapi/dotcms-browser-tree-api-openapi.yml, openapi/dotcms-bundle-api-openapi.yml, openapi/dotcms-cache-management-api-openapi.yml,\n  openapi/dotcms-categories-api-openapi.yml, openapi/dotcms-cluster-management-api-openapi.yml,\n  openapi/dotcms-containers-api-openapi.yml, openapi/dotcms-content-analytics-api-openapi.yml,\n  openapi/dotcms-content-api-openapi.yml, openapi/dotcms-content-delivery-api-openapi.yml, openapi/dotcms-content-import-api-openapi.yml,\n  openapi/dotcms-content-report-api-openapi.yml, openapi/dotcms-content-type-api-openapi.yml,\n  openapi/dotcms-content-type-field-api-openapi.yml,\
   \ openapi/dotcms-data-integrity-api-openapi.yml,\n  openapi/dotcms-dotauth-api-openapi.yml, openapi/dotcms-elasticsearch-content-search-api-openapi.yml,\n  openapi/dotcms-environment-api-openapi.yml, openapi/dotcms-experiment-api-openapi.yml, openapi/dotcms-file-assets-api-openapi.yml,\n  openapi/dotcms-folders-api-openapi.yml, openapi/dotcms-forms-api-openapi.yml, openapi/dotcms-getpagescontenttypes-api-openapi.yml,\n  openapi/dotcms-health-api-openapi.yml, openapi/dotcms-internationalization-api-openapi.yml,\n  openapi/dotcms-javascript-api-openapi.yml, openapi/dotcms-job-queue-api-openapi.yml, openapi/dotcms-language-api-openapi.yml,\n  openapi/dotcms-layout-api-openapi.yml, openapi/dotcms-license-api-openapi.yml, openapi/dotcms-maintenance-api-openapi.yml,\n  openapi/dotcms-navigation-api-openapi.yml, openapi/dotcms-notifications-api-openapi.yml, openapi/dotcms-osgi-plugins-api-openapi.yml,\n  openapi/dotcms-page-api-openapi.yml, openapi/dotcms-permissions-api-openapi.yml, openapi/dotcms-personalization-api-openapi.yml,\n\
   \  openapi/dotcms-personas-api-openapi.yml, openapi/dotcms-portlets-api-openapi.yml, openapi/dotcms-publishing-api-openapi.yml,\n  openapi/dotcms-relationships-api-openapi.yml, openapi/dotcms-roles-api-openapi.yml, openapi/dotcms-rules-engine-api-openapi.yml,\n  openapi/dotcms-saml-authentication-api-openapi.yml, openapi/dotcms-search-index-api-openapi.yml,\n  openapi/dotcms-site-api-openapi.yml, openapi/dotcms-system-api-openapi.yml, openapi/dotcms-system-configuration-api-openapi.yml,\n  openapi/dotcms-system-logging-api-openapi.yml, openapi/dotcms-system-monitoring-api-openapi.yml,\n  openapi/dotcms-system-storage-api-openapi.yml, openapi/dotcms-tag-v1-api-openapi.yml, openapi/dotcms-tags-api-openapi.yml,\n  openapi/dotcms-taillog-api-openapi.yml, openapi/dotcms-template-api-openapi.yml, openapi/dotcms-templates-api-openapi.yml,\n  openapi/dotcms-temporary-files-api-openapi.yml, openapi/dotcms-testresource-api-openapi.yml,\n  openapi/dotcms-theme-api-openapi.yml, openapi/dotcms-usage-api-openapi.yml,\
-  \ openapi/dotcms-users-api-openapi.yml,\n  openapi/dotcms-variants-api-openapi.yml, openapi/dotcms-web-assets-api-openapi.yml, openapi/dotcms-widgets-api-openapi.yml,\n  openapi/dotcms-workflow-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 768\n  by_action_class:\n    acting: 404\n    connected: 364\n  by_consequence:\n    write: 386\n    safety-critical: 13\n    read: 364\n    physical: 5\n  human_in_the_loop_required: 13\noperations:\n- path: /api/v1/agents/a11y/fix\n  method: post\n  operationId: runA11yAgentFix\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n    \
+  \ openapi/dotcms-users-api-openapi.yml,\n  openapi/dotcms-variants-api-openapi.yml, openapi/dotcms-web-assets-api-openapi.yml, openapi/dotcms-widgets-api-openapi.yml,\n  openapi/dotcms-workflow-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 768\n  by_action_class:\n    acting: 403\n    connected: 365\n  by_consequence:\n    write: 386\n    safety-critical: 13\n    read: 365\n    physical: 4\n  human_in_the_loop_required: 13\noperations:\n- path: /api/v1/agents/a11y/fix\n  method: post\n  operationId: runA11yAgentFix\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n    \
   \  - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/agents/a11y/fix/stream\n  method: post\n  operationId: streamA11yAgentFix\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/agents/a11y/stop\n  method: post\n  operationId: stopA11yAgentRun\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /api/v1/achecker/guidelines\n  method: get\n  operationId: getAccessibilityGuidelines\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
   \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/achecker/_validate\n  method: post\n  operationId: postValidateContent\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/page-scanner/a11y/check\n  method: post\n  operationId: a11yCheck\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/page-scanner/geo/check\n  method: post\n  operationId: geoCheck\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n     \
   \ max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/restexample/layout/{params}\n  method: get\n  operationId: getLayout_2\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/restexample/test/{params}\n  method: get\n  operationId: loadJson\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/util/encodeQueryParamValue/{params}\n  method: get\n  operationId: getLoggedInUser\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/ws/v1/system/events\n  method: get\n  operationId: getEvents\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
@@ -591,7 +586,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/dotcms
   - path: /api/v1/caches/provider/{provider}/object/{group}/{id}\n  method: get\n  operationId: showObject\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/caches/provider/{provider}/objects/{group}\n  method: get\n  operationId: showObjects\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/caches/providers/{group}\n  method: get\n  operationId: showProviders\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/caches/provider/{provider}/{group}\n  method: get\n  operationId: showProviders_1\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/categories\n\
   \  method: get\n  operationId: getCategories\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/categories\n  method: put\n  operationId: updateCategory\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/categories\n  method: post\n  operationId: createCategory\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (223 KB total) ---\n# Full source: https://artifacts.apis.io/dotcms/agentic-access/dotcms-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/dotcms/agentic-access/dotcms-agentic-access.yml
-summary_line: 768 operations · 404 acting · 13 human-in-the-loop
+summary_line: 768 operations · 403 acting · 13 human-in-the-loop
 tags:
 - CMS
 - Content

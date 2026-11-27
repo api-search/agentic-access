@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Randomuser Agentic Access
+name: Random User Generator Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2
@@ -42,5 +42,4 @@ tags:
 - Mock Data
 - Open Source
 - Public APIs
-- Free API
 ---

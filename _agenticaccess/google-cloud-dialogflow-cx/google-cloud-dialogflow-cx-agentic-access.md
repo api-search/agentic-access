@@ -4,30 +4,12 @@ action_class_counts:
   acting: 6
   connected: 4
 api_specs:
-- filename: google-cloud-dialogflow-cx-agents-api-openapi.yml
+- filename: google-cloud-dialogflow-cx-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Dialogflow CX Agents API
-  slug: google-cloud-dialogflow-cx-agents-api
+  label: Google Cloud Dialogflow CX Cloud Dialogflow Cx Projects API
+  slug: google-cloud-dialogflow-cx-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-dialogflow-cx/openapi/google-cloud-dialogflow-cx-agents-api-openapi.yml
-- filename: google-cloud-dialogflow-cx-flows-api-openapi.yml
-  format: yaml
-  label: Google Cloud Dialogflow CX Flows API
-  slug: google-cloud-dialogflow-cx-flows-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-dialogflow-cx/openapi/google-cloud-dialogflow-cx-flows-api-openapi.yml
-- filename: google-cloud-dialogflow-cx-intents-api-openapi.yml
-  format: yaml
-  label: Google Cloud Dialogflow CX Intents API
-  slug: google-cloud-dialogflow-cx-intents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-dialogflow-cx/openapi/google-cloud-dialogflow-cx-intents-api-openapi.yml
-- filename: google-cloud-dialogflow-cx-sessions-api-openapi.yml
-  format: yaml
-  label: Google Cloud Dialogflow CX Sessions API
-  slug: google-cloud-dialogflow-cx-sessions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-dialogflow-cx/openapi/google-cloud-dialogflow-cx-sessions-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-dialogflow-cx/openapi/google-cloud-dialogflow-cx-projects-api-openapi.yml
 consequence_counts:
   read: 4
   write: 6
@@ -36,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Dialogflow Cx Agentic Access
+name: Google Cloud Dialogflow CX Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 10

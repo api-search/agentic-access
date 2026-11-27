@@ -4,24 +4,30 @@ action_class_counts:
   acting: 4
   connected: 1
 api_specs:
-- filename: microsoft-azure-notification-hubs-installations-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-hubs-api-openapi.yml
   format: yaml
-  label: Azure Notification Hubs Installations API
-  slug: microsoft-azure-notification-hubs-installations-api
+  label: Azure Notification Hubs Hubs API
+  slug: microsoft-azure-notification-hubs-hubs-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-installations-api-openapi.yml
-- filename: microsoft-azure-notification-hubs-notifications-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-hubs-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-namespaces-api-openapi.yml
   format: yaml
-  label: Azure Notification Hubs Notifications API
-  slug: microsoft-azure-notification-hubs-notifications-api
+  label: Azure Notification Hubs Namespaces API
+  slug: microsoft-azure-notification-hubs-namespaces-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-notifications-api-openapi.yml
-- filename: microsoft-azure-notification-hubs-registrations-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-namespaces-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-operations-api-openapi.yml
   format: yaml
-  label: Azure Notification Hubs Registrations API
-  slug: microsoft-azure-notification-hubs-registrations-api
+  label: Azure Notification Hubs Operations API
+  slug: microsoft-azure-notification-hubs-operations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-registrations-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-operations-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-private-link-api-openapi.yml
+  format: yaml
+  label: Azure Notification Hubs Private Link API
+  slug: microsoft-azure-notification-hubs-private-link-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-private-link-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 1
@@ -31,7 +37,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Notification Hubs Agentic Access
+name: Azure Notification Hubs Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

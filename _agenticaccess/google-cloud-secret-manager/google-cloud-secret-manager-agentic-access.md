@@ -4,18 +4,12 @@ action_class_counts:
   acting: 5
   connected: 4
 api_specs:
-- filename: google-cloud-secret-manager-secret-versions-api-openapi.yml
+- filename: google-cloud-secret-manager-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Secret Manager Secret Versions API
-  slug: google-cloud-secret-manager-secret-versions-api
+  label: Google Cloud Secret Manager Projects API
+  slug: google-cloud-secret-manager-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-secret-manager/openapi/google-cloud-secret-manager-secret-versions-api-openapi.yml
-- filename: google-cloud-secret-manager-secrets-api-openapi.yml
-  format: yaml
-  label: Google Cloud Secret Manager Secrets API
-  slug: google-cloud-secret-manager-secrets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-secret-manager/openapi/google-cloud-secret-manager-secrets-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-secret-manager/openapi/google-cloud-secret-manager-projects-api-openapi.yml
 consequence_counts:
   read: 4
   write: 5

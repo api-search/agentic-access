@@ -10,30 +10,18 @@ api_specs:
   slug: google-people-people-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-people/openapi/google-people-people-api-openapi.yml
-- filename: google-people-people-batchget-api-openapi.yml
+- filename: google-people-othercontacts-api-openapi.yml
   format: yaml
-  label: Google People:batchGet API
-  slug: google-people-people-batchget-api
+  label: Google People Other Contacts API
+  slug: google-people-othercontacts-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-people/openapi/google-people-people-batchget-api-openapi.yml
+  url: https://artifacts.apis.io/google-people/openapi/google-people-othercontacts-api-openapi.yml
 - filename: google-people-contact-groups-api-openapi.yml
   format: yaml
   label: Google People Contact Groups API
   slug: google-people-contact-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-people/openapi/google-people-contact-groups-api-openapi.yml
-- filename: google-people-people-create-contact-api-openapi.yml
-  format: yaml
-  label: Google People People:create Contact API
-  slug: google-people-people-create-contact-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-people/openapi/google-people-people-create-contact-api-openapi.yml
-- filename: google-people-people-search-contacts-api-openapi.yml
-  format: yaml
-  label: Google People People:search Contacts API
-  slug: google-people-people-search-contacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-people/openapi/google-people-people-search-contacts-api-openapi.yml
 consequence_counts:
   read: 6
   write: 6

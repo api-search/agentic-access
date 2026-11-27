@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Dibind Com Agentic Access
+name: Dibblee Industries Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

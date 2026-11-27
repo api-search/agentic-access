@@ -27,6 +27,18 @@ api_specs:
   slug: scento-search-the-compendium-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/scento/openapi/scento-search-the-compendium-api-openapi.yml
+- filename: scento-get-a-perfume-s-notes-and-profile-api-openapi.yml
+  format: yaml
+  label: Scento Compendium API Get a perfume's notes and profile API
+  slug: scento-get-a-perfume-s-notes-and-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scento/openapi/scento-get-a-perfume-s-notes-and-profile-api-openapi.yml
+- filename: scento-search-perfumes-houses-and-notes-api-openapi.yml
+  format: yaml
+  label: Scento Compendium API Search perfumes, houses and notes API
+  slug: scento-search-perfumes-houses-and-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scento/openapi/scento-search-perfumes-houses-and-notes-api-openapi.yml
 consequence_counts:
   read: 5
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -34,7 +46,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Scento Agentic Access
+name: Scento Compendium API Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

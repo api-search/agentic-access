@@ -67,7 +67,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Shopify Admin Agentic Access
+name: Shopify Admin API Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

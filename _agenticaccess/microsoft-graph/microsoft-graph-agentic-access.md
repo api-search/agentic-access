@@ -4,6 +4,192 @@ action_class_counts:
   acting: 7536
   connected: 8405
 api_specs:
+- filename: microsoft-graph-admin-configurationmanagement-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Admin.configuration Management API
+  slug: microsoft-graph-admin-configurationmanagement-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-admin-configurationmanagement-api-openapi.yml
+- filename: microsoft-graph-admin-exchangeadmin-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Admin.exchange Admin API
+  slug: microsoft-graph-admin-exchangeadmin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-admin-exchangeadmin-api-openapi.yml
+- filename: microsoft-graph-admin-teamsadminroot-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Admin.teams Admin Root API
+  slug: microsoft-graph-admin-teamsadminroot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-admin-teamsadminroot-api-openapi.yml
+- filename: microsoft-graph-chats-targetedchatmessage-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Chats.targeted Chat Message API
+  slug: microsoft-graph-chats-targetedchatmessage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-chats-targetedchatmessage-api-openapi.yml
+- filename: microsoft-graph-communications-adhoccall-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Communications.adhoc Call API
+  slug: microsoft-graph-communications-adhoccall-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-communications-adhoccall-api-openapi.yml
+- filename: microsoft-graph-directory-recovery-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Directory.recovery API
+  slug: microsoft-graph-directory-recovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-directory-recovery-api-openapi.yml
+- filename: microsoft-graph-directory-remotetenantgroup-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Directory.remote Tenant Group API
+  slug: microsoft-graph-directory-remotetenantgroup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-directory-remotetenantgroup-api-openapi.yml
+- filename: microsoft-graph-directory-tenantgovernance-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Directory.tenant Governance API
+  slug: microsoft-graph-directory-tenantgovernance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-directory-tenantgovernance-api-openapi.yml
+- filename: microsoft-graph-identity-identityverifiedidroot-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Identity.identity Verified ID Root API
+  slug: microsoft-graph-identity-identityverifiedidroot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-identity-identityverifiedidroot-api-openapi.yml
+- filename: microsoft-graph-identitygovernance-accesspackagecatalog-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Identity Governance.access Package Catalog API
+  slug: microsoft-graph-identitygovernance-accesspackagecatalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-identitygovernance-accesspackagecatalog-api-openapi.yml
+- filename: microsoft-graph-me-adhoccall-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Me.adhoc Call API
+  slug: microsoft-graph-me-adhoccall-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-me-adhoccall-api-openapi.yml
+- filename: microsoft-graph-me-note-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Me.note API
+  slug: microsoft-graph-me-note-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-me-note-api-openapi.yml
+- filename: microsoft-graph-me-onpremisessyncbehavior-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Me.on Premises Sync Behavior API
+  slug: microsoft-graph-me-onpremisessyncbehavior-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-me-onpremisessyncbehavior-api-openapi.yml
+- filename: microsoft-graph-policies-federatedtokenvalidationpolicy-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Policies.federated Token Validation Policy API
+  slug: microsoft-graph-policies-federatedtokenvalidationpolicy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-policies-federatedtokenvalidationpolicy-api-openapi.yml
+- filename: microsoft-graph-policies-ownerlessgrouppolicy-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Policies.ownerless Group Policy API
+  slug: microsoft-graph-policies-ownerlessgrouppolicy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-policies-ownerlessgrouppolicy-api-openapi.yml
+- filename: microsoft-graph-security-auditcoreroot-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Security.audit Core Root API
+  slug: microsoft-graph-security-auditcoreroot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-security-auditcoreroot-api-openapi.yml
+- filename: microsoft-graph-security-collaborationroot-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Security.collaboration Root API
+  slug: microsoft-graph-security-collaborationroot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-security-collaborationroot-api-openapi.yml
+- filename: microsoft-graph-security-rulesroot-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Security.rules Root API
+  slug: microsoft-graph-security-rulesroot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-security-rulesroot-api-openapi.yml
+- filename: microsoft-graph-solutions-migrationsroot-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Solutions.migrations Root API
+  slug: microsoft-graph-solutions-migrationsroot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-solutions-migrationsroot-api-openapi.yml
+- filename: microsoft-graph-subscriptions-subscription-functions-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Subscriptions.subscription.Functions API
+  slug: microsoft-graph-subscriptions-subscription-functions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-subscriptions-subscription-functions-api-openapi.yml
+- filename: microsoft-graph-users-adhoccall-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Users.adhoc Call API
+  slug: microsoft-graph-users-adhoccall-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-adhoccall-api-openapi.yml
+- filename: microsoft-graph-users-note-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Users.note API
+  slug: microsoft-graph-users-note-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-note-api-openapi.yml
+- filename: microsoft-graph-users-onpremisessyncbehavior-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Users.on Premises Sync Behavior API
+  slug: microsoft-graph-users-onpremisessyncbehavior-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-onpremisessyncbehavior-api-openapi.yml
+- filename: microsoft-graph-agreement-acceptances-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Agreement Acceptances API
+  slug: microsoft-graph-agreement-acceptances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreement-acceptances-api-openapi.yml
+- filename: microsoft-graph-agreement-file-localizations-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Agreement File Localizations API
+  slug: microsoft-graph-agreement-file-localizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreement-file-localizations-api-openapi.yml
+- filename: microsoft-graph-agreement-file-versions-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Agreement File Versions API
+  slug: microsoft-graph-agreement-file-versions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreement-file-versions-api-openapi.yml
+- filename: microsoft-graph-agreement-files-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Agreement Files API
+  slug: microsoft-graph-agreement-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreement-files-api-openapi.yml
+- filename: microsoft-graph-agreements-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Agreements API
+  slug: microsoft-graph-agreements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreements-api-openapi.yml
+- filename: microsoft-graph-current-user-acceptances-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Current User Acceptances API
+  slug: microsoft-graph-current-user-acceptances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-current-user-acceptances-api-openapi.yml
+- filename: microsoft-graph-identity-governance-acceptances-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph Identity Governance Acceptances API
+  slug: microsoft-graph-identity-governance-acceptances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-identity-governance-acceptances-api-openapi.yml
+- filename: microsoft-graph-user-acceptances-api-openapi.yml
+  format: yaml
+  label: Microsoft Graph User Acceptances API
+  slug: microsoft-graph-user-acceptances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-user-acceptances-api-openapi.yml
 - filename: microsoft-graph-admin-admin-api-openapi.yml
   format: yaml
   label: Microsoft Graph Admin.admin API
@@ -12,13 +198,13 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-admin-admin-api-openapi.yml
 - filename: microsoft-graph-admin-adminmicrosoft365apps-api-openapi.yml
   format: yaml
-  label: Microsoft Graph admin.adminMicrosoft365Apps API
+  label: Microsoft Graph Admin.admin Microsoft365 Apps API
   slug: microsoft-graph-admin-adminmicrosoft365apps-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-admin-adminmicrosoft365apps-api-openapi.yml
 - filename: microsoft-graph-admin-adminreportsettings-api-openapi.yml
   format: yaml
-  label: Microsoft Graph admin.adminReportSettings API
+  label: Microsoft Graph Admin.admin Report Settings API
   slug: microsoft-graph-admin-adminreportsettings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-admin-adminreportsettings-api-openapi.yml
@@ -46,30 +232,6 @@ api_specs:
   slug: microsoft-graph-admin-sharepoint-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-admin-sharepoint-api-openapi.yml
-- filename: microsoft-graph-agreement-acceptances-api-openapi.yml
-  format: yaml
-  label: Microsoft Graph Agreement Acceptances API
-  slug: microsoft-graph-agreement-acceptances-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreement-acceptances-api-openapi.yml
-- filename: microsoft-graph-agreement-file-localizations-api-openapi.yml
-  format: yaml
-  label: Microsoft Graph Agreement File Localizations API
-  slug: microsoft-graph-agreement-file-localizations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreement-file-localizations-api-openapi.yml
-- filename: microsoft-graph-agreement-file-versions-api-openapi.yml
-  format: yaml
-  label: Microsoft Graph Agreement File Versions API
-  slug: microsoft-graph-agreement-file-versions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreement-file-versions-api-openapi.yml
-- filename: microsoft-graph-agreement-files-api-openapi.yml
-  format: yaml
-  label: Microsoft Graph Agreement Files API
-  slug: microsoft-graph-agreement-files-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreement-files-api-openapi.yml
 - filename: microsoft-graph-agreementacceptances-agreementacceptance-api-openapi.yml
   format: yaml
   label: Microsoft Graph Agreement Acceptances.agreement Acceptance API
@@ -78,7 +240,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreementacceptances-agreementacceptance-api-openapi.yml
 - filename: microsoft-graph-agreements-agreement-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Agreements.agreement API
+  label: Microsoft Graph Agreements agreement API
   slug: microsoft-graph-agreements-agreement-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreements-agreement-api-openapi.yml
@@ -100,12 +262,6 @@ api_specs:
   slug: microsoft-graph-agreements-agreementfilelocalization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreements-agreementfilelocalization-api-openapi.yml
-- filename: microsoft-graph-agreements-api-openapi.yml
-  format: yaml
-  label: Microsoft Graph Agreements API
-  slug: microsoft-graph-agreements-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-agreements-api-openapi.yml
 - filename: microsoft-graph-appcatalogs-appcatalogs-api-openapi.yml
   format: yaml
   label: Microsoft Graph App Catalogs.app Catalogs API
@@ -126,7 +282,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-applications-application-actions-api-openapi.yml
 - filename: microsoft-graph-applications-application-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Applications.application API
+  label: Microsoft Graph Applications application API
   slug: microsoft-graph-applications-application-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-applications-application-api-openapi.yml
@@ -168,7 +324,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-applications-homerealmdiscoverypolicy-api-openapi.yml
 - filename: microsoft-graph-applications-synchronization-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Applications Synchronization API
+  label: Microsoft Graph Applications synchronization API
   slug: microsoft-graph-applications-synchronization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-applications-synchronization-api-openapi.yml
@@ -432,7 +588,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-contracts-contract-actions-api-openapi.yml
 - filename: microsoft-graph-contracts-contract-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Contracts.contract API
+  label: Microsoft Graph Contracts contract API
   slug: microsoft-graph-contracts-contract-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-contracts-contract-api-openapi.yml
@@ -478,12 +634,6 @@ api_specs:
   slug: microsoft-graph-copilot-copilotroot-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-copilot-copilotroot-api-openapi.yml
-- filename: microsoft-graph-current-user-acceptances-api-openapi.yml
-  format: yaml
-  label: Microsoft Graph Current User Acceptances API
-  slug: microsoft-graph-current-user-acceptances-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-current-user-acceptances-api-openapi.yml
 - filename: microsoft-graph-datapolicyoperations-datapolicyoperation-api-openapi.yml
   format: yaml
   label: Microsoft Graph Data Policy Operations.data Policy Operation API
@@ -780,31 +930,31 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-termsandconditions-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthapplicationperformance-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsAppHealthApplicationPerformance API
+  label: Microsoft Graph Device Management.user Experience Analytics App Health Application Performance API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthapplicationperformance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsapphealthapplicationperformance-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthappperformancebyappversiondetails-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsAppHealthAppPerformanceByAppVersionDetails API
+  label: Microsoft Graph Device Management.user Experience Analytics App Health App Performance By App Version Details API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthappperformancebyappversiondetails-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsapphealthappperformancebyappversiondetails-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthappperformancebyappversiondeviceid-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsAppHealthAppPerformanceByAppVersionDeviceId API
+  label: Microsoft Graph Device Management.user Experience Analytics App Health App Performance By App Version Device ID API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthappperformancebyappversiondeviceid-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsapphealthappperformancebyappversiondeviceid-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthappperformancebyosversion-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsAppHealthAppPerformanceByOSVersion API
+  label: Microsoft Graph Device Management.user Experience Analytics App Health App Performance By OS Version API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthappperformancebyosversion-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsapphealthappperformancebyosversion-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthdevicemodelperformance-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsAppHealthDeviceModelPerformance API
+  label: Microsoft Graph Device Management.user Experience Analytics App Health Device Model Performance API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthdevicemodelperformance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsapphealthdevicemodelperformance-api-openapi.yml
@@ -816,13 +966,13 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsapphealthdeviceperformance-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthdeviceperformancedetails-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsAppHealthDevicePerformanceDetails API
+  label: Microsoft Graph Device Management.user Experience Analytics App Health Device Performance Details API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthdeviceperformancedetails-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsapphealthdeviceperformancedetails-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthosversionperformance-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsAppHealthOSVersionPerformance API
+  label: Microsoft Graph Device Management.user Experience Analytics App Health OS Version Performance API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsapphealthosversionperformance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsapphealthosversionperformance-api-openapi.yml
@@ -864,7 +1014,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsdevicestartupprocess-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsdevicestartupprocessperformance-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsDeviceStartupProcessPerformance API
+  label: Microsoft Graph Device Management.user Experience Analytics Device Startup Process Performance API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsdevicestartupprocessperformance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsdevicestartupprocessperformance-api-openapi.yml
@@ -894,7 +1044,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsscorehistory-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsworkfromanywherehardwarereadinessmetric-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsWorkFromAnywhereHardwareReadinessMetric API
+  label: Microsoft Graph Device Management.user Experience Analytics Work From Anywhere Hardware Readiness Metric API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsworkfromanywherehardwarereadinessmetric-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsworkfromanywherehardwarereadinessmetric-api-openapi.yml
@@ -906,7 +1056,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsworkfromanywheremetric-api-openapi.yml
 - filename: microsoft-graph-devicemanagement-userexperienceanalyticsworkfromanywheremodelperformance-api-openapi.yml
   format: yaml
-  label: Microsoft Graph deviceManagement.userExperienceAnalyticsWorkFromAnywhereModelPerformance API
+  label: Microsoft Graph Device Management.user Experience Analytics Work From Anywhere Model Performance API
   slug: microsoft-graph-devicemanagement-userexperienceanalyticsworkfromanywheremodelperformance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devicemanagement-userexperienceanalyticsworkfromanywheremodelperformance-api-openapi.yml
@@ -948,7 +1098,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devices-device-actions-api-openapi.yml
 - filename: microsoft-graph-devices-device-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Devices.device API
+  label: Microsoft Graph Devices device API
   slug: microsoft-graph-devices-device-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devices-device-api-openapi.yml
@@ -966,7 +1116,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devices-directoryobject-api-openapi.yml
 - filename: microsoft-graph-devices-extension-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Devices.extension API
+  label: Microsoft Graph Devices extension API
   slug: microsoft-graph-devices-extension-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-devices-extension-api-openapi.yml
@@ -1002,7 +1152,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-directory-devicelocalcredentialinfo-api-openapi.yml
 - filename: microsoft-graph-directory-directory-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Directory.directory API
+  label: Microsoft Graph Directory directory API
   slug: microsoft-graph-directory-directory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-directory-directory-api-openapi.yml
@@ -1116,7 +1266,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-domains-domain-actions-api-openapi.yml
 - filename: microsoft-graph-domains-domain-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Domains.domain API
+  label: Microsoft Graph Domains domain API
   slug: microsoft-graph-domains-domain-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-domains-domain-api-openapi.yml
@@ -1284,7 +1434,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-groups-calendar-api-openapi.yml
 - filename: microsoft-graph-groups-conversation-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Groups.conversation API
+  label: Microsoft Graph Groups conversation API
   slug: microsoft-graph-groups-conversation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-groups-conversation-api-openapi.yml
@@ -1314,7 +1464,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-groups-event-api-openapi.yml
 - filename: microsoft-graph-groups-extension-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Groups.extension API
+  label: Microsoft Graph Groups extension API
   slug: microsoft-graph-groups-extension-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-groups-extension-api-openapi.yml
@@ -1326,7 +1476,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-groups-group-actions-api-openapi.yml
 - filename: microsoft-graph-groups-group-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Groups.group API
+  label: Microsoft Graph Groups group API
   slug: microsoft-graph-groups-group-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-groups-group-api-openapi.yml
@@ -1450,12 +1600,6 @@ api_specs:
   slug: microsoft-graph-identity-customauthenticationextension-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-identity-customauthenticationextension-api-openapi.yml
-- filename: microsoft-graph-identity-governance-acceptances-api-openapi.yml
-  format: yaml
-  label: Microsoft Graph Identity Governance Acceptances API
-  slug: microsoft-graph-identity-governance-acceptances-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-identity-governance-acceptances-api-openapi.yml
 - filename: microsoft-graph-identity-identityapiconnector-api-openapi.yml
   format: yaml
   label: Microsoft Graph Identity.identity API Connector API
@@ -1596,13 +1740,13 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-invitations-directoryobject-api-openapi.yml
 - filename: microsoft-graph-invitations-invitation-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Invitations.invitation API
+  label: Microsoft Graph Invitations invitation API
   slug: microsoft-graph-invitations-invitation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-invitations-invitation-api-openapi.yml
 - filename: microsoft-graph-invitations-user-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Invitations.user API
+  label: Microsoft Graph Invitations user API
   slug: microsoft-graph-invitations-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-invitations-user-api-openapi.yml
@@ -1902,7 +2046,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-organization-certificatebasedauthconfiguration-api-openapi.yml
 - filename: microsoft-graph-organization-extension-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Organization.extension API
+  label: Microsoft Graph Organization extension API
   slug: microsoft-graph-organization-extension-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-organization-extension-api-openapi.yml
@@ -1914,7 +2058,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-organization-organization-actions-api-openapi.yml
 - filename: microsoft-graph-organization-organization-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Organization.organization API
+  label: Microsoft Graph Organization organization API
   slug: microsoft-graph-organization-organization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-organization-organization-api-openapi.yml
@@ -2286,7 +2430,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-search-searchentity-api-openapi.yml
 - filename: microsoft-graph-security-alert-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Security.alert API
+  label: Microsoft Graph Security alert API
   slug: microsoft-graph-security-alert-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-security-alert-api-openapi.yml
@@ -2664,13 +2808,13 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-subscriptions-subscription-actions-api-openapi.yml
 - filename: microsoft-graph-subscriptions-subscription-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Subscriptions.subscription API
+  label: Microsoft Graph Subscriptions subscription API
   slug: microsoft-graph-subscriptions-subscription-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-subscriptions-subscription-api-openapi.yml
 - filename: microsoft-graph-teams-channel-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Teams.channel API
+  label: Microsoft Graph Teams channel API
   slug: microsoft-graph-teams-channel-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-teams-channel-api-openapi.yml
@@ -2818,12 +2962,6 @@ api_specs:
   slug: microsoft-graph-tenantrelationships-tenantrelationship-functions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-tenantrelationships-tenantrelationship-functions-api-openapi.yml
-- filename: microsoft-graph-user-acceptances-api-openapi.yml
-  format: yaml
-  label: Microsoft Graph User Acceptances API
-  slug: microsoft-graph-user-acceptances-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-user-acceptances-api-openapi.yml
 - filename: microsoft-graph-users-agreementacceptance-api-openapi.yml
   format: yaml
   label: Microsoft Graph Users.agreement Acceptance API
@@ -2838,7 +2976,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-approleassignment-api-openapi.yml
 - filename: microsoft-graph-users-authentication-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Users.authentication API
+  label: Microsoft Graph Users authentication API
   slug: microsoft-graph-users-authentication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-authentication-api-openapi.yml
@@ -2916,7 +3054,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-event-api-openapi.yml
 - filename: microsoft-graph-users-extension-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Users.extension API
+  label: Microsoft Graph Users extension API
   slug: microsoft-graph-users-extension-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-extension-api-openapi.yml
@@ -3048,7 +3186,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-team-api-openapi.yml
 - filename: microsoft-graph-users-todo-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Users.todo API
+  label: Microsoft Graph Users todo API
   slug: microsoft-graph-users-todo-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-todo-api-openapi.yml
@@ -3060,7 +3198,7 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-user-actions-api-openapi.yml
 - filename: microsoft-graph-users-user-api-openapi.yml
   format: yaml
-  label: Microsoft Graph Users.user API
+  label: Microsoft Graph Users user API
   slug: microsoft-graph-users-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-user-api-openapi.yml
@@ -3101,12 +3239,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-graph/openapi/microsoft-graph-users-userteamwork-api-openapi.yml
 consequence_counts:
-  physical: 117
+  physical: 70
   read: 8405
-  safety-critical: 44
-  write: 7375
+  safety-critical: 41
+  write: 7425
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 44
+human_in_the_loop: 41
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -3138,11 +3276,6 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /deviceManagement/managedDevices/{managedDevice-id}/resetPasscode
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /deviceManagement/managedDevices/{managedDevice-id}/shutDown
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -3238,14 +3371,19 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /me/managedDevices/{managedDevice-id}/rebootNow
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /me/managedDevices/{managedDevice-id}/resetPasscode
 operation_count: 15941
 overview: 'Microsoft Graph exposes 15941 API operations that an AI agent could call, of which 7536 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 8405 read, 7375 write, 117 physical, and 44 safety-critical.
+  By consequence: 8405 read, 7425 write, 70 physical, and 41 safety-critical.
 
 
-  44 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  41 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -3255,7 +3393,7 @@ slug: microsoft-graph-agentic-access
 source_filename: microsoft-graph-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/microsoft-graph-admin-admin-api-openapi.yml, openapi/microsoft-graph-admin-adminmicrosoft365apps-api-openapi.yml,\n  openapi/microsoft-graph-admin-adminreportsettings-api-openapi.yml, openapi/microsoft-graph-admin-edge-api-openapi.yml,\n  openapi/microsoft-graph-admin-peopleadminsettings-api-openapi.yml, openapi/microsoft-graph-admin-serviceannouncement-api-openapi.yml,\n  openapi/microsoft-graph-admin-sharepoint-api-openapi.yml, openapi/microsoft-graph-agreement-acceptances-api-openapi.yml,\n  openapi/microsoft-graph-agreement-file-localizations-api-openapi.yml, openapi/microsoft-graph-agreement-file-versions-api-openapi.yml,\n  openapi/microsoft-graph-agreement-files-api-openapi.yml, openapi/microsoft-graph-agreementacceptances-agreementacceptance-api-openapi.yml,\n  openapi/microsoft-graph-agreements-agreement-api-openapi.yml, openapi/microsoft-graph-agreements-agreementacceptance-api-openapi.yml,\n  openapi/microsoft-graph-agreements-agreementfile-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/microsoft-graph-admin-admin-api-openapi.yml, openapi/microsoft-graph-admin-adminmicrosoft365apps-api-openapi.yml,\n  openapi/microsoft-graph-admin-adminreportsettings-api-openapi.yml, openapi/microsoft-graph-admin-edge-api-openapi.yml,\n  openapi/microsoft-graph-admin-peopleadminsettings-api-openapi.yml, openapi/microsoft-graph-admin-serviceannouncement-api-openapi.yml,\n  openapi/microsoft-graph-admin-sharepoint-api-openapi.yml, openapi/microsoft-graph-agreement-acceptances-api-openapi.yml,\n  openapi/microsoft-graph-agreement-file-localizations-api-openapi.yml, openapi/microsoft-graph-agreement-file-versions-api-openapi.yml,\n  openapi/microsoft-graph-agreement-files-api-openapi.yml, openapi/microsoft-graph-agreementacceptances-agreementacceptance-api-openapi.yml,\n  openapi/microsoft-graph-agreements-agreement-api-openapi.yml, openapi/microsoft-graph-agreements-agreementacceptance-api-openapi.yml,\n  openapi/microsoft-graph-agreements-agreementfile-api-openapi.yml,\
   \ openapi/microsoft-graph-agreements-agreementfilelocalization-api-openapi.yml,\n  openapi/microsoft-graph-agreements-api-openapi.yml, openapi/microsoft-graph-appcatalogs-appcatalogs-api-openapi.yml,\n  openapi/microsoft-graph-appcatalogs-teamsapp-api-openapi.yml, openapi/microsoft-graph-applications-application-actions-api-openapi.yml,\n  openapi/microsoft-graph-applications-application-api-openapi.yml, openapi/microsoft-graph-applications-application-functions-api-openapi.yml,\n  openapi/microsoft-graph-applications-appmanagementpolicy-api-openapi.yml, openapi/microsoft-graph-applications-directoryobject-api-openapi.yml,\n  openapi/microsoft-graph-applications-extensionproperty-api-openapi.yml, openapi/microsoft-graph-applications-federatedidentitycredential-api-openapi.yml,\n  openapi/microsoft-graph-applications-homerealmdiscoverypolicy-api-openapi.yml, openapi/microsoft-graph-applications-synchronization-api-openapi.yml,\n  openapi/microsoft-graph-applications-tokenissuancepolicy-api-openapi.yml,\
   \ openapi/microsoft-graph-applications-tokenlifetimepolicy-api-openapi.yml,\n  openapi/microsoft-graph-applicationtemplates-applicationtemplate-actions-api-openapi.yml,\n  openapi/microsoft-graph-applicationtemplates-applicationtemplate-api-openapi.yml, openapi/microsoft-graph-auditlogs-auditlogroot-api-openapi.yml,\n  openapi/microsoft-graph-auditlogs-directoryaudit-api-openapi.yml, openapi/microsoft-graph-auditlogs-provisioningobjectsummary-api-openapi.yml,\n  openapi/microsoft-graph-auditlogs-signin-api-openapi.yml, openapi/microsoft-graph-authenticationmethodconfigurations-authenticationmethodconfiguration-api-openapi.yml,\n  openapi/microsoft-graph-authenticationmethodspolicy-authenticationmethodconfiguration-api-openapi.yml,\n  openapi/microsoft-graph-authenticationmethodspolicy-authenticationmethodspolicy-api-openapi.yml,\n  openapi/microsoft-graph-certificatebasedauthconfiguration-certificatebasedauthconfiguration-api-openapi.yml,\n  openapi/microsoft-graph-chats-chat-actions-api-openapi.yml,\
   \ openapi/microsoft-graph-chats-chat-api-openapi.yml,\n  openapi/microsoft-graph-chats-chat-functions-api-openapi.yml, openapi/microsoft-graph-chats-chatmessage-api-openapi.yml,\n  openapi/microsoft-graph-chats-chatmessageinfo-api-openapi.yml, openapi/microsoft-graph-chats-conversationmember-api-openapi.yml,\n  openapi/microsoft-graph-chats-pinnedchatmessageinfo-api-openapi.yml, openapi/microsoft-graph-chats-resourcespecificpermissiongrant-api-openapi.yml,\n  openapi/microsoft-graph-chats-teamsappinstallation-api-openapi.yml, openapi/microsoft-graph-chats-teamstab-api-openapi.yml,\n  openapi/microsoft-graph-communications-call-api-openapi.yml, openapi/microsoft-graph-communications-callrecord-api-openapi.yml,\n  openapi/microsoft-graph-communications-cloudcommunications-actions-api-openapi.yml, openapi/microsoft-graph-communications-cloudcommunications-api-openapi.yml,\n  openapi/microsoft-graph-communications-cloudcommunications-functions-api-openapi.yml, openapi/microsoft-graph-communications-onlinemeeting-api-openapi.yml,\n\
@@ -3287,9 +3425,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/micros
   \  openapi/microsoft-graph-serviceprincipals-directoryobject-api-openapi.yml, openapi/microsoft-graph-serviceprincipals-endpoint-api-openapi.yml,\n  openapi/microsoft-graph-serviceprincipals-federatedidentitycredential-api-openapi.yml, openapi/microsoft-graph-serviceprincipals-homerealmdiscoverypolicy-api-openapi.yml,\n  openapi/microsoft-graph-serviceprincipals-oauth2permissiongrant-api-openapi.yml, openapi/microsoft-graph-serviceprincipals-remotedesktopsecurityconfiguration-api-openapi.yml,\n  openapi/microsoft-graph-serviceprincipals-serviceprincipal-actions-api-openapi.yml, openapi/microsoft-graph-serviceprincipals-serviceprincipal-api-openapi.yml,\n  openapi/microsoft-graph-serviceprincipals-serviceprincipal-functions-api-openapi.yml, openapi/microsoft-graph-serviceprincipals-synchronization-api-openapi.yml,\n  openapi/microsoft-graph-serviceprincipals-tokenissuancepolicy-api-openapi.yml, openapi/microsoft-graph-serviceprincipals-tokenlifetimepolicy-api-openapi.yml,\n  openapi/microsoft-graph-shares-driveitem-api-openapi.yml,\
   \ openapi/microsoft-graph-shares-list-api-openapi.yml,\n  openapi/microsoft-graph-shares-listitem-api-openapi.yml, openapi/microsoft-graph-shares-permission-api-openapi.yml,\n  openapi/microsoft-graph-shares-shareddriveitem-api-openapi.yml, openapi/microsoft-graph-shares-site-api-openapi.yml,\n  openapi/microsoft-graph-shares-user-api-openapi.yml, openapi/microsoft-graph-sites-baseitem-api-openapi.yml,\n  openapi/microsoft-graph-sites-basesitepage-api-openapi.yml, openapi/microsoft-graph-sites-columndefinition-api-openapi.yml,\n  openapi/microsoft-graph-sites-contenttype-api-openapi.yml, openapi/microsoft-graph-sites-drive-api-openapi.yml,\n  openapi/microsoft-graph-sites-itemanalytics-api-openapi.yml, openapi/microsoft-graph-sites-list-api-openapi.yml,\n  openapi/microsoft-graph-sites-onenote-api-openapi.yml, openapi/microsoft-graph-sites-permission-api-openapi.yml,\n  openapi/microsoft-graph-sites-richlongrunningoperation-api-openapi.yml, openapi/microsoft-graph-sites-site-actions-api-openapi.yml,\n\
   \  openapi/microsoft-graph-sites-site-api-openapi.yml, openapi/microsoft-graph-sites-site-functions-api-openapi.yml,\n  openapi/microsoft-graph-sites-store-api-openapi.yml, openapi/microsoft-graph-sites-user-api-openapi.yml,\n  openapi/microsoft-graph-solutions-backuprestoreroot-api-openapi.yml, openapi/microsoft-graph-solutions-bookingbusiness-api-openapi.yml,\n  openapi/microsoft-graph-solutions-bookingcurrency-api-openapi.yml, openapi/microsoft-graph-solutions-solutionsroot-api-openapi.yml,\n  openapi/microsoft-graph-solutions-virtualeventsroot-api-openapi.yml, openapi/microsoft-graph-storage-filestorage-api-openapi.yml,\n  openapi/microsoft-graph-storage-storage-api-openapi.yml, openapi/microsoft-graph-storage-storagesettings-api-openapi.yml,\n  openapi/microsoft-graph-subscribedskus-subscribedsku-api-openapi.yml, openapi/microsoft-graph-subscriptions-subscription-actions-api-openapi.yml,\n  openapi/microsoft-graph-subscriptions-subscription-api-openapi.yml, openapi/microsoft-graph-teams-channel-api-openapi.yml,\n\
-  \  openapi/microsoft-graph-teams-conversationmember-ap\n\n# --- truncated at 32 KB (5893 KB total) ---\n# Full source: https://artifacts.apis.io/microsoft-graph/agentic-access/microsoft-graph-agentic-access.yml\n"
+  \  openapi/microsoft-graph-teams-conversationmember-ap\n\n# --- truncated at 32 KB (5890 KB total) ---\n# Full source: https://artifacts.apis.io/microsoft-graph/agentic-access/microsoft-graph-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/microsoft-graph/agentic-access/microsoft-graph-agentic-access.yml
-summary_line: 15941 operations · 7536 acting · 44 human-in-the-loop
+summary_line: 15941 operations · 7536 acting · 41 human-in-the-loop
 tags:
 - Microsoft Graph
 - Azure AD

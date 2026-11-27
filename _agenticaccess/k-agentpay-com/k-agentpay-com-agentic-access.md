@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: K Agentpay Com Agentic Access
+name: k-agentpay-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7
@@ -52,7 +52,7 @@ summary_line: 7 operations
 tags:
 - Company
 - Travel
-- K-Pop
+- K-pop
 - Data
 - South Korea
 ---

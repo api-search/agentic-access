@@ -1,8 +1,8 @@
 ---
-acting_count: 302
+acting_count: 298
 action_class_counts:
-  acting: 302
-  connected: 204
+  acting: 298
+  connected: 208
 api_specs:
 - filename: langchain-access-policies-api-openapi.yml
   format: yaml
@@ -401,16 +401,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/langchain/openapi/langchain-oauth-api-openapi.yml
 consequence_counts:
-  physical: 8
-  read: 204
+  physical: 6
+  read: 208
   safety-critical: 8
-  write: 286
+  write: 284
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 8
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Langchain Agentic Access
+name: LangChain Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -477,16 +477,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/v1/repos/{owner}/{repo}/owners
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /api/v1/repos/{owner}/{repo}/owners
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /api/v1/sso/email-verification/send
 - action_class: acting
   consequence: physical
@@ -494,10 +484,10 @@ notable_actions:
   method: POST
   path: /aws-marketplace/register
 operation_count: 506
-overview: 'LangChain exposes 506 API operations that an AI agent could call, of which 302 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'LangChain exposes 506 API operations that an AI agent could call, of which 298 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 204 read, 286 write, 8 physical, and 8 safety-critical.
+  By consequence: 208 read, 284 write, 6 physical, and 8 safety-critical.
 
 
   8 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -510,10 +500,10 @@ slug: langchain-agentic-access
 source_filename: langchain-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/langchain-access-policies-api-openapi.yml, openapi/langchain-ace-api-openapi.yml,\n  openapi/langchain-alert-rules-api-openapi.yml, openapi/langchain-annotation-queues-api-openapi.yml,\n  openapi/langchain-api-key-api-openapi.yml, openapi/langchain-audit-logs-api-openapi.yml, openapi/langchain-auth-api-openapi.yml,\n  openapi/langchain-aws-marketplace-api-openapi.yml, openapi/langchain-backfills-api-openapi.yml,\n  openapi/langchain-beacon-api-openapi.yml, openapi/langchain-bulk-exports-api-openapi.yml,\n  openapi/langchain-charts-api-openapi.yml, openapi/langchain-comments-api-openapi.yml, openapi/langchain-commits-api-openapi.yml,\n  openapi/langchain-data-planes-api-openapi.yml, openapi/langchain-datasets-api-openapi.yml,\n  openapi/langchain-evaluators-api-openapi.yml, openapi/langchain-examples-api-openapi.yml,\n  openapi/langchain-experiment-view-overrides-api-openapi.yml, openapi/langchain-experiments-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/langchain-access-policies-api-openapi.yml, openapi/langchain-ace-api-openapi.yml,\n  openapi/langchain-alert-rules-api-openapi.yml, openapi/langchain-annotation-queues-api-openapi.yml,\n  openapi/langchain-api-key-api-openapi.yml, openapi/langchain-audit-logs-api-openapi.yml, openapi/langchain-auth-api-openapi.yml,\n  openapi/langchain-aws-marketplace-api-openapi.yml, openapi/langchain-backfills-api-openapi.yml,\n  openapi/langchain-beacon-api-openapi.yml, openapi/langchain-bulk-exports-api-openapi.yml,\n  openapi/langchain-charts-api-openapi.yml, openapi/langchain-comments-api-openapi.yml, openapi/langchain-commits-api-openapi.yml,\n  openapi/langchain-data-planes-api-openapi.yml, openapi/langchain-datasets-api-openapi.yml,\n  openapi/langchain-evaluators-api-openapi.yml, openapi/langchain-examples-api-openapi.yml,\n  openapi/langchain-experiment-view-overrides-api-openapi.yml, openapi/langchain-experiments-api-openapi.yml,\n\
   \  openapi/langchain-features-api-openapi.yml, openapi/langchain-feedback-api-openapi.yml, openapi/langchain-feedback-configs-api-openapi.yml,\n  openapi/langchain-fleet-github-app-api-openapi.yml, openapi/langchain-fleet-integrations-api-openapi.yml,\n  openapi/langchain-fleet-mcp-api-openapi.yml, openapi/langchain-fleet-usage-api-openapi.yml,\n  openapi/langchain-fleet-webhooks-api-openapi.yml, openapi/langchain-hub-environments-api-openapi.yml,\n  openapi/langchain-info-api-openapi.yml, openapi/langchain-integrations-api-openapi.yml, openapi/langchain-likes-api-openapi.yml,\n  openapi/langchain-mcp-api-openapi.yml, openapi/langchain-mcp-vendors-api-openapi.yml, openapi/langchain-me-api-openapi.yml,\n  openapi/langchain-metrics-api-openapi.yml, openapi/langchain-model-price-map-api-openapi.yml,\n  openapi/langchain-nps-api-openapi.yml, openapi/langchain-oauth-api-openapi.yml, openapi/langchain-ok-api-openapi.yml,\n  openapi/langchain-optimization-jobs-api-openapi.yml, openapi/langchain-organizations-api-openapi.yml,\n\
   \  openapi/langchain-orgs-api-openapi.yml, openapi/langchain-ownerships-api-openapi.yml, openapi/langchain-playground-settings-api-openapi.yml,\n  openapi/langchain-prompt-webhooks-api-openapi.yml, openapi/langchain-prompts-api-openapi.yml,\n  openapi/langchain-public-api-openapi.yml, openapi/langchain-repos-api-openapi.yml, openapi/langchain-run-api-openapi.yml,\n  openapi/langchain-runs-api-openapi.yml, openapi/langchain-sandboxes-api-openapi.yml, openapi/langchain-sandboxes-internal-api-openapi.yml,\n  openapi/langchain-scim-tokens-api-openapi.yml, openapi/langchain-service-accounts-api-openapi.yml,\n  openapi/langchain-sessions-api-openapi.yml, openapi/langchain-settings-api-openapi.yml, openapi/langchain-tag-transitions-api-openapi.yml,\n  openapi/langchain-tags-api-openapi.yml, openapi/langchain-tenant-api-openapi.yml, openapi/langchain-threads-api-openapi.yml,\n  openapi/langchain-tools-api-openapi.yml, openapi/langchain-tracer-sessions-api-openapi.yml,\n  openapi/langchain-ttl-settings-api-openapi.yml,\
-  \ openapi/langchain-usage-limits-api-openapi.yml,\n  openapi/langchain-workspaces-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 506\n  by_action_class:\n    connected: 204\n    acting: 302\n  by_consequence:\n    read: 204\n    write: 286\n    physical: 8\n    safety-critical: 8\n  human_in_the_loop_required: 8\noperations:\n- path: /v1/platform/orgs/current/access-policies\n  method: get\n  operationId: getV1PlatformOrgsCurrentAccessPolicies\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/platform/orgs/current/access-policies\n  method: post\n  operationId: postV1PlatformOrgsCurrentAccessPolicies\n  x-agentic-access:\n    action-class:\
+  \ openapi/langchain-usage-limits-api-openapi.yml,\n  openapi/langchain-workspaces-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 506\n  by_action_class:\n    connected: 208\n    acting: 298\n  by_consequence:\n    read: 208\n    write: 284\n    physical: 6\n    safety-critical: 8\n  human_in_the_loop_required: 8\noperations:\n- path: /v1/platform/orgs/current/access-policies\n  method: get\n  operationId: getV1PlatformOrgsCurrentAccessPolicies\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/platform/orgs/current/access-policies\n  method: post\n  operationId: postV1PlatformOrgsCurrentAccessPolicies\n  x-agentic-access:\n    action-class:\
   \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/platform/orgs/current/access-policies/roles/{role_id}/access-policies\n  method: post\n  operationId: postV1PlatformOrgsCurrentAccessPoliciesRolesByRoleIdAccessPolicies\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/platform/orgs/current/access-policies/{access_policy_id}\n  method: get\n  operationId: getV1PlatformOrgsCurrentAccessPoliciesByAccessPolicyId\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
   - path: /v1/platform/orgs/current/access-policies/{access_policy_id}\n  method: delete\n  operationId: deleteV1PlatformOrgsCurrentAccessPoliciesByAccessPolicyId\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/ace/execute\n  method: post\n  operationId: execute_api_v1_ace_execute_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/platform/alerts/{session_id}\n  method: post\n  operationId: postV1PlatformAlertsBySessionId\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
   \    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/platform/alerts/{session_id}/test\n  method: post\n  operationId: postV1PlatformAlertsBySessionIdTest\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/platform/alerts/{session_id}/{alert_rule_id}\n  method: get\n  operationId: getV1PlatformAlertsBySessionIdByAlertRuleId\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/platform/alerts/{session_id}/{alert_rule_id}\n  method: delete\n  operationId: deleteV1PlatformAlertsBySessionIdByAlertRuleId\n  x-agentic-access:\n\
@@ -545,7 +535,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/langch
   \      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/org-charts/create\n  method: post\n  operationId: org_create_chart_api_v1_org_charts_create_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/org-charts/{chart_id}\n  method: post\n  operationId: org_read_single_chart_api_v1_org_charts__chart_id__post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/org-charts/{chart_id}\n  method: patch\n  operationId: org_update_chart_api_v1_org_charts__chart_id__patch\n\
   \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/org-charts/{chart_id}\n  method: delete\n  operationId: org_delete_chart_api_v1_org_charts__chart_id__delete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (172 KB total) ---\n# Full source: https://artifacts.apis.io/langchain/agentic-access/langchain-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/langchain/agentic-access/langchain-agentic-access.yml
-summary_line: 506 operations · 302 acting · 8 human-in-the-loop
+summary_line: 506 operations · 298 acting · 8 human-in-the-loop
 tags:
 - LLM
 - LangChain

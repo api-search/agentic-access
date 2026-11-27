@@ -1,8 +1,8 @@
 ---
-acting_count: 416
+acting_count: 415
 action_class_counts:
-  acting: 416
-  connected: 398
+  acting: 415
+  connected: 399
 api_specs:
 - filename: jira-issue-comments-api-openapi.yml
   format: yaml
@@ -767,12 +767,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jira/openapi/jira-request-type-api-openapi.yml
 consequence_counts:
-  physical: 7
-  read: 398
-  safety-critical: 4
-  write: 405
+  physical: 5
+  read: 399
+  safety-critical: 3
+  write: 407
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 4
+human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -787,11 +787,6 @@ notable_actions:
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
-  method: PUT
-  path: /rest/api/3/issuesecurityschemes/project
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
   method: DELETE
   path: /rest/api/3/user/columns
 - action_class: acting
@@ -802,11 +797,6 @@ notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
-  method: PUT
-  path: /rest/api/3/field/{fieldId}/context/{contextId}/option/move
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
   method: POST
   path: /rest/api/3/issue/{issueIdOrKey}/notify
 - action_class: acting
@@ -814,11 +804,6 @@ notable_actions:
   human_in_the_loop: conditional
   method: PUT
   path: /rest/api/3/issuetypescheme/{issueTypeSchemeId}/issuetype/move
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /rest/api/3/project/{projectId}/email
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -835,13 +820,13 @@ notable_actions:
   method: DELETE
   path: /rest/deployments/0.1/pipelines/{pipelineId}/environments/{environmentId}/deployments/{deploymentSequenceNumber}
 operation_count: 814
-overview: 'Jira exposes 814 API operations that an AI agent could call, of which 416 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Jira exposes 814 API operations that an AI agent could call, of which 415 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 398 read, 405 write, 7 physical, and 4 safety-critical.
+  By consequence: 399 read, 407 write, 5 physical, and 3 safety-critical.
 
 
-  4 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  3 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -851,13 +836,13 @@ slug: jira-agentic-access
 source_filename: jira-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/jira-announcement-banner-api-openapi.yml, openapi/jira-app-data-policies-api-openapi.yml,\n  openapi/jira-app-migration-api-openapi.yml, openapi/jira-app-properties-api-openapi.yml, openapi/jira-application-roles-api-openapi.yml,\n  openapi/jira-assets-api-openapi.yml, openapi/jira-audit-records-api-openapi.yml, openapi/jira-avatars-api-openapi.yml,\n  openapi/jira-backlog-api-openapi.yml, openapi/jira-board-api-openapi.yml, openapi/jira-builds-api-openapi.yml,\n  openapi/jira-classification-levels-api-openapi.yml, openapi/jira-customer-api-openapi.yml,\n  openapi/jira-dashboards-api-openapi.yml, openapi/jira-deployments-api-openapi.yml, openapi/jira-development-information-api-openapi.yml,\n  openapi/jira-devops-components-api-openapi.yml, openapi/jira-dynamic-modules-api-openapi.yml,\n  openapi/jira-epic-api-openapi.yml, openapi/jira-feature-flags-api-openapi.yml, openapi/jira-field-schemes-api-openapi.yml,\n  openapi/jira-filter-sharing-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/jira-announcement-banner-api-openapi.yml, openapi/jira-app-data-policies-api-openapi.yml,\n  openapi/jira-app-migration-api-openapi.yml, openapi/jira-app-properties-api-openapi.yml, openapi/jira-application-roles-api-openapi.yml,\n  openapi/jira-assets-api-openapi.yml, openapi/jira-audit-records-api-openapi.yml, openapi/jira-avatars-api-openapi.yml,\n  openapi/jira-backlog-api-openapi.yml, openapi/jira-board-api-openapi.yml, openapi/jira-builds-api-openapi.yml,\n  openapi/jira-classification-levels-api-openapi.yml, openapi/jira-customer-api-openapi.yml,\n  openapi/jira-dashboards-api-openapi.yml, openapi/jira-deployments-api-openapi.yml, openapi/jira-development-information-api-openapi.yml,\n  openapi/jira-devops-components-api-openapi.yml, openapi/jira-dynamic-modules-api-openapi.yml,\n  openapi/jira-epic-api-openapi.yml, openapi/jira-feature-flags-api-openapi.yml, openapi/jira-field-schemes-api-openapi.yml,\n  openapi/jira-filter-sharing-api-openapi.yml,\
   \ openapi/jira-filters-api-openapi.yml, openapi/jira-group-and-user-picker-api-openapi.yml,\n  openapi/jira-groups-api-openapi.yml, openapi/jira-info-api-openapi.yml, openapi/jira-issue-api-openapi.yml,\n  openapi/jira-issue-attachments-api-openapi.yml, openapi/jira-issue-bulk-operations-api-openapi.yml,\n  openapi/jira-issue-comment-properties-api-openapi.yml, openapi/jira-issue-comments-api-openapi.yml,\n  openapi/jira-issue-custom-field-associations-api-openapi.yml, openapi/jira-issue-custom-field-configuration-apps-api-openapi.yml,\n  openapi/jira-issue-custom-field-contexts-api-openapi.yml, openapi/jira-issue-custom-field-options-api-openapi.yml,\n  openapi/jira-issue-custom-field-options-apps-api-openapi.yml, openapi/jira-issue-custom-field-values-apps-api-openapi.yml,\n  openapi/jira-issue-field-configurations-api-openapi.yml, openapi/jira-issue-fields-api-openapi.yml,\n  openapi/jira-issue-link-types-api-openapi.yml, openapi/jira-issue-links-api-openapi.yml, openapi/jira-issue-navigator-settings-api-openapi.yml,\n\
   \  openapi/jira-issue-notification-schemes-api-openapi.yml, openapi/jira-issue-panels-api-openapi.yml,\n  openapi/jira-issue-priorities-api-openapi.yml, openapi/jira-issue-properties-api-openapi.yml,\n  openapi/jira-issue-redaction-api-openapi.yml, openapi/jira-issue-remote-links-api-openapi.yml,\n  openapi/jira-issue-resolutions-api-openapi.yml, openapi/jira-issue-search-api-openapi.yml,\n  openapi/jira-issue-security-level-api-openapi.yml, openapi/jira-issue-security-schemes-api-openapi.yml,\n  openapi/jira-issue-statuses-api-openapi.yml, openapi/jira-issue-transitions-api-openapi.yml,\n  openapi/jira-issue-type-properties-api-openapi.yml, openapi/jira-issue-type-schemes-api-openapi.yml,\n  openapi/jira-issue-type-screen-schemes-api-openapi.yml, openapi/jira-issue-types-api-openapi.yml,\n  openapi/jira-issue-votes-api-openapi.yml, openapi/jira-issue-watchers-api-openapi.yml, openapi/jira-issue-worklog-properties-api-openapi.yml,\n  openapi/jira-issue-worklogs-api-openapi.yml, openapi/jira-issues-api-openapi.yml,\
   \ openapi/jira-jira-expressions-api-openapi.yml,\n  openapi/jira-jira-settings-api-openapi.yml, openapi/jira-jql-api-openapi.yml, openapi/jira-jql-functions-apps-api-openapi.yml,\n  openapi/jira-knowledge-base-api-openapi.yml, openapi/jira-labels-api-openapi.yml, openapi/jira-license-metrics-api-openapi.yml,\n  openapi/jira-migration-of-connect-modules-to-forge-api-openapi.yml, openapi/jira-myself-api-openapi.yml,\n  openapi/jira-operations-api-openapi.yml, openapi/jira-organization-api-openapi.yml, openapi/jira-permission-schemes-api-openapi.yml,\n  openapi/jira-permissions-api-openapi.yml, openapi/jira-plans-api-openapi.yml, openapi/jira-priority-schemes-api-openapi.yml,\n  openapi/jira-project-avatars-api-openapi.yml, openapi/jira-project-categories-api-openapi.yml,\n  openapi/jira-project-classification-levels-api-openapi.yml, openapi/jira-project-components-api-openapi.yml,\n  openapi/jira-project-email-api-openapi.yml, openapi/jira-project-features-api-openapi.yml,\n  openapi/jira-project-key-and-name-validation-api-openapi.yml,\
   \ openapi/jira-project-permission-schemes-api-openapi.yml,\n  openapi/jira-project-properties-api-openapi.yml, openapi/jira-project-role-actors-api-openapi.yml,\n  openapi/jira-project-roles-api-openapi.yml, openapi/jira-project-templates-api-openapi.yml,\n  openapi/jira-project-types-api-openapi.yml, openapi/jira-project-versions-api-openapi.yml,\n  openapi/jira-projects-api-openapi.yml, openapi/jira-remote-links-api-openapi.yml, openapi/jira-request-api-openapi.yml,\n  openapi/jira-request-type-api-openapi.yml, openapi/jira-rest-api-openapi.yml, openapi/jira-screen-schemes-api-openapi.yml,\n  openapi/jira-screen-tab-fields-api-openapi.yml, openapi/jira-screen-tabs-api-openapi.yml,\n  openapi/jira-screens-api-openapi.yml, openapi/jira-security-information-api-openapi.yml, openapi/jira-server-info-api-openapi.yml,\n  openapi/jira-service-registry-api-openapi.yml, openapi/jira-servicedesk-api-openapi.yml, openapi/jira-sprint-api-openapi.yml,\n  openapi/jira-status-api-openapi.yml, openapi/jira-tasks-api-openapi.yml,\
   \ openapi/jira-teams-in-plan-api-openapi.yml,\n  openapi/jira-time-tracking-api-openapi.yml, openapi/jira-ui-modifications-apps-api-openapi.yml,\n  openapi/jira-user-properties-api-openapi.yml, openapi/jira-user-search-api-openapi.yml, openapi/jira-users-api-openapi.yml,\n  openapi/jira-webhooks-api-openapi.yml, openapi/jira-workflow-scheme-drafts-api-openapi.yml,\n  openapi/jira-workflow-scheme-project-associations-api-openapi.yml, openapi/jira-workflow-schemes-api-openapi.yml,\n  openapi/jira-workflow-status-categories-api-openapi.yml, openapi/jira-workflow-statuses-api-openapi.yml,\n  openapi/jira-workflow-transition-rules-api-openapi.yml, openapi/jira-workflows-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 814\n  by_action_class:\n\
-  \    connected: 398\n    acting: 416\n  by_consequence:\n    read: 398\n    write: 405\n    safety-critical: 4\n    physical: 7\n  human_in_the_loop_required: 4\noperations:\n- path: /rest/api/3/announcementBanner\n  method: get\n  operationId: getBanner\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - manage:jira-configuration\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /rest/api/3/announcementBanner\n  method: put\n  operationId: setBanner\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - manage:jira-configuration\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rest/api/3/data-policy\n  method: get\n  operationId: getPolicy\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n  \
+  \    connected: 399\n    acting: 415\n  by_consequence:\n    read: 399\n    write: 407\n    safety-critical: 3\n    physical: 5\n  human_in_the_loop_required: 3\noperations:\n- path: /rest/api/3/announcementBanner\n  method: get\n  operationId: getBanner\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - manage:jira-configuration\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /rest/api/3/announcementBanner\n  method: put\n  operationId: setBanner\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - manage:jira-configuration\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rest/api/3/data-policy\n  method: get\n  operationId: getPolicy\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n  \
   \  subject: optional\n    scope:\n    - read:jira-work\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /rest/api/3/data-policy/project\n  method: get\n  operationId: getPolicies\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - read:jira-work\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /rest/atlassian-connect/1/migration/field\n  method: put\n  operationId: AppIssueFieldValueUpdateResource.updateIssueFields_put\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rest/atlassian-connect/1/migration/properties/{entityType}\n  method: put\n  operationId: MigrationResource.updateEntityPropertiesValue_put\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
   \    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rest/atlassian-connect/1/migration/workflow/rule/search\n  method: post\n  operationId: MigrationResource.workflowRuleSearch_post\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /rest/atlassian-connect/1/addons/{addonKey}/properties\n  method: get\n  operationId: AddonPropertiesResource.getAddonProperties_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /rest/atlassian-connect/1/addons/{addonKey}/properties/{propertyKey}\n  method: delete\n  operationId: AddonPropertiesResource.deleteAddonProperty_delete\n  x-agentic-access:\n    action-class: acting\n    consequence:\
   \ write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rest/atlassian-connect/1/addons/{addonKey}/properties/{propertyKey}\n  method: get\n  operationId: AddonPropertiesResource.getAddonProperty_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /rest/atlassian-connect/1/addons/{addonKey}/properties/{propertyKey}\n  method: put\n  operationId: AddonPropertiesResource.putAddonProperty_put\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rest/forge/1/app/properties\n  method: get\n\
@@ -886,7 +871,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/jira-a
   \      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rest/api/3/dashboard/{dashboardId}/gadget/{gadgetId}\n  method: delete\n  operationId: removeGadget\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - write:jira-work\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rest/api/3/dashboard/{dashboardId}/gadget/{gadgetId}\n  method: put\n  operationId: updateGadget\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - write:jira-work\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path:\
   \ /rest/api/3/dashboard/{dashboardId}/items/{itemId}/properties\n  method: get\n  operationId: getDashboardItemPropertyKeys\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - read:jira-work\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (277 KB total) ---\n# Full source: https://artifacts.apis.io/jira/agentic-access/jira-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/jira/agentic-access/jira-agentic-access.yml
-summary_line: 814 operations · 416 acting · 4 human-in-the-loop
+summary_line: 814 operations · 415 acting · 3 human-in-the-loop
 tags:
 - Agile
 - Issue Tracking

@@ -3,18 +3,6 @@ acting_count: 0
 action_class_counts:
   connected: 27
 api_specs:
-- filename: marketcheck-vin-decoder-api-openapi.yml
-  format: yaml
-  label: MarketCheck VIN Decoder API
-  slug: marketcheck-vin-decoder-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-vin-decoder-api-openapi.yml
-- filename: marketcheck-dealer-api-openapi.yml
-  format: yaml
-  label: MarketCheck Dealer API
-  slug: marketcheck-dealer-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-dealer-api-openapi.yml
 - filename: marketcheck-dealer-api-openapi.yml
   format: yaml
   label: MarketCheck Dealer API
@@ -63,6 +51,156 @@ api_specs:
   slug: marketcheck-vin-decoder-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-vin-decoder-api-openapi.yml
+- filename: marketcheck-cars-dealership-syndication-api-openapi.yml
+  format: yaml
+  label: MarketCheck Cars / Dealership Syndication API
+  slug: marketcheck-cars-dealership-syndication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-cars-dealership-syndication-api-openapi.yml
+- filename: marketcheck-cars-dealerships-api-openapi.yml
+  format: yaml
+  label: MarketCheck Cars / Dealerships API
+  slug: marketcheck-cars-dealerships-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-cars-dealerships-api-openapi.yml
+- filename: marketcheck-cars-incentives-api-openapi.yml
+  format: yaml
+  label: MarketCheck Cars / Incentives API
+  slug: marketcheck-cars-incentives-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-cars-incentives-api-openapi.yml
+- filename: marketcheck-cars-inventory-api-openapi.yml
+  format: yaml
+  label: MarketCheck Cars / Inventory API
+  slug: marketcheck-cars-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-cars-inventory-api-openapi.yml
+- filename: marketcheck-cars-market-insights-api-openapi.yml
+  format: yaml
+  label: MarketCheck Cars / Market Insights API
+  slug: marketcheck-cars-market-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-cars-market-insights-api-openapi.yml
+- filename: marketcheck-cars-third-party-api-openapi.yml
+  format: yaml
+  label: MarketCheck Cars / Third Party API
+  slug: marketcheck-cars-third-party-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-cars-third-party-api-openapi.yml
+- filename: marketcheck-cars-vehicle-history-api-openapi.yml
+  format: yaml
+  label: MarketCheck Cars / Vehicle History API
+  slug: marketcheck-cars-vehicle-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-cars-vehicle-history-api-openapi.yml
+- filename: marketcheck-cars-vehicle-listing-api-openapi.yml
+  format: yaml
+  label: MarketCheck Cars / Vehicle Listing API
+  slug: marketcheck-cars-vehicle-listing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-cars-vehicle-listing-api-openapi.yml
+- filename: marketcheck-cars-vehicle-specs-api-openapi.yml
+  format: yaml
+  label: MarketCheck Cars / Vehicle Specs API
+  slug: marketcheck-cars-vehicle-specs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-cars-vehicle-specs-api-openapi.yml
+- filename: marketcheck-heavy-equipments-dealerships-api-openapi.yml
+  format: yaml
+  label: MarketCheck Heavy Equipments / Dealerships API
+  slug: marketcheck-heavy-equipments-dealerships-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-heavy-equipments-dealerships-api-openapi.yml
+- filename: marketcheck-heavy-equipments-inventory-api-openapi.yml
+  format: yaml
+  label: MarketCheck Heavy Equipments / Inventory API
+  slug: marketcheck-heavy-equipments-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-heavy-equipments-inventory-api-openapi.yml
+- filename: marketcheck-heavy-equipments-vehicle-listing-api-openapi.yml
+  format: yaml
+  label: MarketCheck Heavy Equipments / Vehicle Listing API
+  slug: marketcheck-heavy-equipments-vehicle-listing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-heavy-equipments-vehicle-listing-api-openapi.yml
+- filename: marketcheck-motorcycles-dealerships-api-openapi.yml
+  format: yaml
+  label: MarketCheck Motorcycles / Dealerships API
+  slug: marketcheck-motorcycles-dealerships-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-motorcycles-dealerships-api-openapi.yml
+- filename: marketcheck-motorcycles-inventory-api-openapi.yml
+  format: yaml
+  label: MarketCheck Motorcycles / Inventory API
+  slug: marketcheck-motorcycles-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-motorcycles-inventory-api-openapi.yml
+- filename: marketcheck-motorcycles-vehicle-listing-api-openapi.yml
+  format: yaml
+  label: MarketCheck Motorcycles / Vehicle Listing API
+  slug: marketcheck-motorcycles-vehicle-listing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-motorcycles-vehicle-listing-api-openapi.yml
+- filename: marketcheck-recreational-vehicles-dealerships-api-openapi.yml
+  format: yaml
+  label: MarketCheck Recreational Vehicles / Dealerships API
+  slug: marketcheck-recreational-vehicles-dealerships-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-recreational-vehicles-dealerships-api-openapi.yml
+- filename: marketcheck-recreational-vehicles-inventory-api-openapi.yml
+  format: yaml
+  label: MarketCheck Recreational Vehicles / Inventory API
+  slug: marketcheck-recreational-vehicles-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-recreational-vehicles-inventory-api-openapi.yml
+- filename: marketcheck-recreational-vehicles-vehicle-listing-api-openapi.yml
+  format: yaml
+  label: MarketCheck Recreational Vehicles / Vehicle Listing API
+  slug: marketcheck-recreational-vehicles-vehicle-listing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-recreational-vehicles-vehicle-listing-api-openapi.yml
+- filename: marketcheck-uk-cars-dealerships-api-openapi.yml
+  format: yaml
+  label: MarketCheck UK Cars / Dealerships API
+  slug: marketcheck-uk-cars-dealerships-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-uk-cars-dealerships-api-openapi.yml
+- filename: marketcheck-uk-cars-inventory-api-openapi.yml
+  format: yaml
+  label: MarketCheck UK Cars / Inventory API
+  slug: marketcheck-uk-cars-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-uk-cars-inventory-api-openapi.yml
+- filename: marketcheck-uk-cars-market-insights-api-openapi.yml
+  format: yaml
+  label: MarketCheck UK Cars / Market Insights API
+  slug: marketcheck-uk-cars-market-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-uk-cars-market-insights-api-openapi.yml
+- filename: marketcheck-uk-cars-vehicle-history-api-openapi.yml
+  format: yaml
+  label: MarketCheck UK Cars / Vehicle History API
+  slug: marketcheck-uk-cars-vehicle-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-uk-cars-vehicle-history-api-openapi.yml
+- filename: marketcheck-uk-cars-vehicle-listing-api-openapi.yml
+  format: yaml
+  label: MarketCheck UK Cars / Vehicle Listing API
+  slug: marketcheck-uk-cars-vehicle-listing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-uk-cars-vehicle-listing-api-openapi.yml
+- filename: marketcheck-uk-recreational-vehicles-inventory-api-openapi.yml
+  format: yaml
+  label: MarketCheck UK Recreational Vehicles / Inventory API
+  slug: marketcheck-uk-recreational-vehicles-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-uk-recreational-vehicles-inventory-api-openapi.yml
+- filename: marketcheck-uk-recreational-vehicles-vehicle-listing-api-openapi.yml
+  format: yaml
+  label: MarketCheck UK Recreational Vehicles / Vehicle Listing API
+  slug: marketcheck-uk-recreational-vehicles-vehicle-listing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/marketcheck/openapi/marketcheck-uk-recreational-vehicles-vehicle-listing-api-openapi.yml
 consequence_counts:
   read: 27
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -70,7 +208,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Marketcheck Agentic Access
+name: MarketCheck Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 27

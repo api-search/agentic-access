@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Propel Data Agentic Access
+name: Propel Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2
@@ -48,5 +48,5 @@ tags:
 - GraphQL
 - Data Warehouse
 - Metrics
-- Customer Facing Analytics
+- Customer-Facing Analytics
 ---

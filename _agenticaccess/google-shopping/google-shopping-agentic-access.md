@@ -10,24 +10,6 @@ api_specs:
   slug: google-shopping-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-shopping/openapi/google-shopping-accounts-api-openapi.yml
-- filename: google-shopping-orders-api-openapi.yml
-  format: yaml
-  label: Google Content API for Shopping Orders API
-  slug: google-shopping-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-shopping/openapi/google-shopping-orders-api-openapi.yml
-- filename: google-shopping-products-api-openapi.yml
-  format: yaml
-  label: Google Content API for Shopping Products API
-  slug: google-shopping-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-shopping/openapi/google-shopping-products-api-openapi.yml
-- filename: google-shopping-data-feeds-api-openapi.yml
-  format: yaml
-  label: Google Content API for Shopping Data Feeds API
-  slug: google-shopping-data-feeds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-shopping/openapi/google-shopping-data-feeds-api-openapi.yml
 consequence_counts:
   read: 5
   write: 2
@@ -36,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Shopping Agentic Access
+name: Google Content API for Shopping Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

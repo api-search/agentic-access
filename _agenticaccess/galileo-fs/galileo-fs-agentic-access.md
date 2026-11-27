@@ -62,7 +62,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Galileo Fs Agentic Access
+name: Galileo Financial Technologies Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

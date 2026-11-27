@@ -37,7 +37,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Judge Me Agentic Access
+name: Judge.me Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

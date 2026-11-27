@@ -94,7 +94,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Department Of Homeland Security Agentic Access
+name: Department of Homeland Security Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 14

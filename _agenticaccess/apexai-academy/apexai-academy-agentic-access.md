@@ -66,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Apexai Academy Agentic Access
+name: Apex AI Academy Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 12

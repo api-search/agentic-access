@@ -60,7 +60,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Nodeping Agentic Access
+name: NodePing Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 25

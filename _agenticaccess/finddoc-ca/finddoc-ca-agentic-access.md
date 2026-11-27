@@ -40,7 +40,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Finddoc Ca Agentic Access
+name: FindDoc Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 15
@@ -65,7 +65,6 @@ source_yaml_url: https://artifacts.apis.io/finddoc-ca/agentic-access/finddoc-ca-
 summary_line: 15 operations
 tags:
 - Healthcare
-- API
 - Doctors
 - Clinics
 - Canada

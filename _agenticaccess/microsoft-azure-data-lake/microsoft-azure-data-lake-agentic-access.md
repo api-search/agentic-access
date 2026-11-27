@@ -4,12 +4,54 @@ action_class_counts:
   acting: 4
   connected: 3
 api_specs:
-- filename: microsoft-azure-data-lake-filesystems-api-openapi.yml
+- filename: microsoft-azure-data-lake-accounts-api-openapi.yml
   format: yaml
-  label: Azure Data Lake Storage Filesystems API
-  slug: microsoft-azure-data-lake-filesystems-api
+  label: Azure Data Lake Storage Accounts API
+  slug: microsoft-azure-data-lake-accounts-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-filesystems-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-accounts-api-openapi.yml
+- filename: microsoft-azure-data-lake-azure-data-lake-storage-rest-api-api-openapi.yml
+  format: yaml
+  label: Azure Data Lake Storage Azure Data Lake Storage REST API
+  slug: microsoft-azure-data-lake-azure-data-lake-storage-rest-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-azure-data-lake-storage-rest-api-api-openapi.yml
+- filename: microsoft-azure-data-lake-locations-api-openapi.yml
+  format: yaml
+  label: Azure Data Lake Storage Locations API
+  slug: microsoft-azure-data-lake-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-locations-api-openapi.yml
+- filename: microsoft-azure-data-lake-locationusage-api-openapi.yml
+  format: yaml
+  label: Azure Data Lake Storage Location Usage API
+  slug: microsoft-azure-data-lake-locationusage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-locationusage-api-openapi.yml
+- filename: microsoft-azure-data-lake-operations-api-openapi.yml
+  format: yaml
+  label: Azure Data Lake Storage Operations API
+  slug: microsoft-azure-data-lake-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-operations-api-openapi.yml
+- filename: microsoft-azure-data-lake-trustedidproviders-api-openapi.yml
+  format: yaml
+  label: Azure Data Lake Storage Trusted ID Providers API
+  slug: microsoft-azure-data-lake-trustedidproviders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-trustedidproviders-api-openapi.yml
+- filename: microsoft-azure-data-lake-virtualnetworkrules-api-openapi.yml
+  format: yaml
+  label: Azure Data Lake Storage Virtual Network Rules API
+  slug: microsoft-azure-data-lake-virtualnetworkrules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-virtualnetworkrules-api-openapi.yml
+- filename: microsoft-azure-data-lake-firewall-rules-api-openapi.yml
+  format: yaml
+  label: Azure Data Lake Storage Firewall Rules API
+  slug: microsoft-azure-data-lake-firewall-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-firewall-rules-api-openapi.yml
 consequence_counts:
   read: 3
   write: 4
@@ -18,7 +60,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Data Lake Agentic Access
+name: Azure Data Lake Storage Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

@@ -234,7 +234,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 1Gateway Dev Agentic Access
+name: 1gateway Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 99

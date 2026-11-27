@@ -102,7 +102,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 7Shifts Agentic Access
+name: 7shifts Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 33

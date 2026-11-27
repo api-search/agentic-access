@@ -24,7 +24,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Aiogeoprotocol Com Agentic Access
+name: AIO.GEO Protocol Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

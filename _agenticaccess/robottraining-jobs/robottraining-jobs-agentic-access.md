@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Robottraining Jobs Agentic Access
+name: RobotTraining.jobs Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

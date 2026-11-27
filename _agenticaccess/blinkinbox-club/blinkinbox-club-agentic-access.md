@@ -43,7 +43,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Blinkinbox Club Agentic Access
+name: blinkinbox-club Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

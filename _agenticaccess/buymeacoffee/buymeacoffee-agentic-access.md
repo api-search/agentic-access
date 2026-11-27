@@ -3,6 +3,12 @@ acting_count: 0
 action_class_counts:
   connected: 6
 api_specs:
+- filename: buymeacoffee-webhooks-openapi.json
+  format: json
+  label: Buy Me a Coffee Webhooks
+  slug: buymeacoffee-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/buymeacoffee/openapi/buymeacoffee-webhooks-openapi.json
 - filename: buymeacoffee.postman_collection.json
   format: json
   label: Buy Me a Coffee Extras API
@@ -28,7 +34,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Buymeacoffee Agentic Access
+name: Buy Me a Coffee Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

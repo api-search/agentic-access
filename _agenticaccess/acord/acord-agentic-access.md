@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Acord Agentic Access
+name: ACORD Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 10

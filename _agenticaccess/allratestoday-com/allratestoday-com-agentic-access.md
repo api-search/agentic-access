@@ -48,7 +48,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Allratestoday Com Agentic Access
+name: allratestoday-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 23

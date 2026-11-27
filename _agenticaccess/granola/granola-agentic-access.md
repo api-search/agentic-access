@@ -1,7 +1,8 @@
 ---
-acting_count: 0
+acting_count: 9
 action_class_counts:
-  connected: 2
+  acting: 9
+  connected: 4
 api_specs:
 - filename: granola-inbox-messages-api-openapi.yml
   format: yaml
@@ -22,7 +23,8 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/granola/openapi/granola-trigger-inbox-api-api-openapi.yml
 consequence_counts:
-  read: 2
+  read: 4
+  write: 9
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
@@ -31,11 +33,11 @@ method: generated
 name: Granola Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
-operation_count: 2
-overview: 'Granola exposes 2 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+operation_count: 13
+overview: 'Granola exposes 13 API operations that an AI agent could call, of which 9 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 2 read.
+  By consequence: 4 read and 9 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -45,9 +47,14 @@ slug: granola-agentic-access
 source_filename: granola-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-07-15'\nmethod: generated\nsource: openapi/granola-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 2\n  by_action_class:\n    connected: 2\n  by_consequence:\n    read: 2\n  human_in_the_loop_required: 0\noperations:\n- path: /notes\n  method: get\n  operationId: listNotes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /notes/{id}\n  method: get\n  operationId: getNote\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/granola-inbox-messages-api-openapi.yml, openapi/granola-inboxes-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 13\n  by_action_class:\n    connected: 4\n    acting: 9\n  by_consequence:\n    read: 4\n    write: 9\n  human_in_the_loop_required: 0\noperations:\n- path: /trigger-inbox/v1/inboxes/{inbox_id}/messages\n  method: get\n  operationId: listTriggerInboxMessages\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - external\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /trigger-inbox/v1/inboxes/{inbox_id}/messages/lease\n  method: post\n  operationId: leaseTriggerInboxMessages\n  x-agentic-access:\n\
+  \    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - external\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /trigger-inbox/v1/inboxes/{inbox_id}/messages/ack\n  method: post\n  operationId: acknowledgeTriggerInboxMessages\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - external\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /trigger-inbox/v1/inboxes/{inbox_id}/messages/release\n  method: post\n  operationId: releaseTriggerInboxMessages\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - external\n    audience: null\n    token:\n      max-ttl:\
+  \ 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /trigger-inbox/v1/inboxes\n  method: get\n  operationId: listTriggerInboxes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - external\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /trigger-inbox/v1/inboxes\n  method: post\n  operationId: createTriggerInbox\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - external\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /trigger-inbox/v1/inboxes\n  method: put\n  operationId: ensureTriggerInbox\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - external\n    audience:\
+  \ null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /trigger-inbox/v1/inboxes/{id}\n  method: get\n  operationId: getTriggerInbox\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - external\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /trigger-inbox/v1/inboxes/{id}\n  method: patch\n  operationId: patchTriggerInbox\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - external\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /trigger-inbox/v1/inboxes/{id}\n  method: delete\n  operationId: deleteTriggerInbox\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject:\
+  \ required\n    scope:\n    - external\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /trigger-inbox/v1/inboxes/{id}/pause\n  method: post\n  operationId: pauseTriggerInbox\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - external\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /trigger-inbox/v1/inboxes/{id}/resume\n  method: post\n  operationId: resumeTriggerInbox\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - external\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
+  \    audit: required\n- path: /trigger-inbox/v1/inboxes/{inbox_id}/events\n  method: get\n  operationId: getTriggerInboxEvents\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - external\n    token:\n      max-ttl: 3600\n    audit: none\n"
 source_yaml_url: https://artifacts.apis.io/granola/agentic-access/granola-agentic-access.yml
-summary_line: 2 operations
+summary_line: 13 operations · 9 acting
 tags:
 - Artificial Intelligence
 - Meeting Notes

@@ -128,7 +128,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Mails Ai Agentic Access
+name: mails-ai Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

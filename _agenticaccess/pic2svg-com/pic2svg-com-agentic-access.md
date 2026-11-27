@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Pic2Svg Com Agentic Access
+name: pic2svg Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

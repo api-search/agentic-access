@@ -4,12 +4,24 @@ action_class_counts:
   acting: 17
   connected: 12
 api_specs:
-- filename: google-gmail-gmail-api-openapi.yml
+- filename: google-gmail-domains-api-openapi.yml
   format: yaml
-  label: Google Gmail API
-  slug: google-gmail-gmail-api
+  label: Google Gmail Domains API
+  slug: google-gmail-domains-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-gmail/openapi/google-gmail-gmail-api-openapi.yml
+  url: https://artifacts.apis.io/google-gmail/openapi/google-gmail-domains-api-openapi.yml
+- filename: google-gmail-domainstats-api-openapi.yml
+  format: yaml
+  label: Google Gmail Domain Stats API
+  slug: google-gmail-domainstats-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-gmail/openapi/google-gmail-domainstats-api-openapi.yml
+- filename: google-gmail-users-api-openapi.yml
+  format: yaml
+  label: Google Gmail Users API
+  slug: google-gmail-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-gmail/openapi/google-gmail-users-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 12

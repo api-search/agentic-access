@@ -90,7 +90,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Liquilens Agentic Access
+name: LIQUILENS PRIVATE LIMITED -- LiquiLens financial research APIs Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 14

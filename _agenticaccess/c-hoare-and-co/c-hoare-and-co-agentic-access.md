@@ -133,7 +133,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: C Hoare And Co Agentic Access
+name: C. Hoare & Co. Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

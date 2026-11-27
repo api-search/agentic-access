@@ -9,7 +9,7 @@ api_specs:
   label: AI21 Jamba Chat Completions API
   slug: chat-completions
   spec_type: AsyncAPI
-  url: https://raw.githubusercontent.com/api-evangelist/ai21-labs/refs/heads/main/asyncapi/ai21-labs-asyncapi.yml
+  url: https://artifacts.apis.io/ai21-labs/asyncapi/ai21-labs-asyncapi.yml
 - filename: ai21-labs-library-api-openapi.yml
   format: yaml
   label: AI21 Labs Library API
@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Ai21 Labs Agentic Access
+name: AI21 Labs Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bureau Of Industry And Security Agentic Access
+name: Bureau of Industry and Security Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2

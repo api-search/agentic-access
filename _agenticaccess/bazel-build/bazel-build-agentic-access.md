@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bazel Build Agentic Access
+name: Bazel Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

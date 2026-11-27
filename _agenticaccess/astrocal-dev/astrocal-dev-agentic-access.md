@@ -134,7 +134,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Astrocal Dev Agentic Access
+name: Astrocal Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

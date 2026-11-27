@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Oscar Lopez Com Agentic Access
+name: oscar-lopez-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

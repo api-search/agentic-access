@@ -1,8 +1,8 @@
 ---
-acting_count: 150
+acting_count: 149
 action_class_counts:
-  acting: 150
-  connected: 131
+  acting: 149
+  connected: 132
 api_specs:
 - filename: sarj-ai-developer-api-agent-profiles-api-openapi.yml
   format: yaml
@@ -300,15 +300,15 @@ api_specs:
   url: https://artifacts.apis.io/sarj-ai-developer-api/openapi/sarj-ai-developer-api-zoho-integration-api-openapi.yml
 consequence_counts:
   physical: 15
-  read: 131
-  safety-critical: 4
+  read: 132
+  safety-critical: 3
   write: 131
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 4
+human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Sarj Ai Developer Api Agentic Access
+name: Sarj AI Developer API Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -321,11 +321,6 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /v1/beta/sip-connections/{sip_connection_id}/disable
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v1/beta/sip-connections/{sip_connection_id}/dispatcher-destinations/no-ping
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -407,13 +402,13 @@ notable_actions:
   method: POST
   path: /v1/beta/sip-connections/{sip_connection_id}/verify
 operation_count: 281
-overview: 'Sarj AI Developer API exposes 281 API operations that an AI agent could call, of which 150 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Sarj AI Developer API exposes 281 API operations that an AI agent could call, of which 149 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 131 read, 131 write, 15 physical, and 4 safety-critical.
+  By consequence: 132 read, 131 write, 15 physical, and 3 safety-critical.
 
 
-  4 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  3 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -423,10 +418,10 @@ slug: sarj-ai-developer-api-agentic-access
 source_filename: sarj-ai-developer-api-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/sarj-ai-developer-api-agent-profiles-api-openapi.yml, openapi/sarj-ai-developer-api-analytics-api-openapi.yml,\n  openapi/sarj-ai-developer-api-api-keys-api-openapi.yml, openapi/sarj-ai-developer-api-audio-api-openapi.yml,\n  openapi/sarj-ai-developer-api-batch-api-openapi.yml, openapi/sarj-ai-developer-api-call-flags-api-openapi.yml,\n  openapi/sarj-ai-developer-api-calls-api-openapi.yml, openapi/sarj-ai-developer-api-custom-scenarios-api-openapi.yml,\n  openapi/sarj-ai-developer-api-debug-api-openapi.yml, openapi/sarj-ai-developer-api-health-api-openapi.yml,\n  openapi/sarj-ai-developer-api-integrations-api-openapi.yml, openapi/sarj-ai-developer-api-kamailio-state-api-openapi.yml,\n  openapi/sarj-ai-developer-api-knowledge-bases-api-openapi.yml, openapi/sarj-ai-developer-api-livez-api-openapi.yml,\n  openapi/sarj-ai-developer-api-messaging-api-openapi.yml, openapi/sarj-ai-developer-api-messaging-settings-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/sarj-ai-developer-api-agent-profiles-api-openapi.yml, openapi/sarj-ai-developer-api-analytics-api-openapi.yml,\n  openapi/sarj-ai-developer-api-api-keys-api-openapi.yml, openapi/sarj-ai-developer-api-audio-api-openapi.yml,\n  openapi/sarj-ai-developer-api-batch-api-openapi.yml, openapi/sarj-ai-developer-api-call-flags-api-openapi.yml,\n  openapi/sarj-ai-developer-api-calls-api-openapi.yml, openapi/sarj-ai-developer-api-custom-scenarios-api-openapi.yml,\n  openapi/sarj-ai-developer-api-debug-api-openapi.yml, openapi/sarj-ai-developer-api-health-api-openapi.yml,\n  openapi/sarj-ai-developer-api-integrations-api-openapi.yml, openapi/sarj-ai-developer-api-kamailio-state-api-openapi.yml,\n  openapi/sarj-ai-developer-api-knowledge-bases-api-openapi.yml, openapi/sarj-ai-developer-api-livez-api-openapi.yml,\n  openapi/sarj-ai-developer-api-messaging-api-openapi.yml, openapi/sarj-ai-developer-api-messaging-settings-api-openapi.yml,\n\
   \  openapi/sarj-ai-developer-api-metrics-api-openapi.yml, openapi/sarj-ai-developer-api-models-api-openapi.yml,\n  openapi/sarj-ai-developer-api-openai-api-openapi.yml, openapi/sarj-ai-developer-api-organization-batch-settings-api-openapi.yml,\n  openapi/sarj-ai-developer-api-organization-settings-api-openapi.yml, openapi/sarj-ai-developer-api-organization-sip-api-openapi.yml,\n  openapi/sarj-ai-developer-api-organization-variables-api-openapi.yml, openapi/sarj-ai-developer-api-organizations-api-openapi.yml,\n  openapi/sarj-ai-developer-api-phone-numbers-api-openapi.yml, openapi/sarj-ai-developer-api-phone-provider-api-openapi.yml,\n  openapi/sarj-ai-developer-api-readyz-api-openapi.yml, openapi/sarj-ai-developer-api-report-templates-api-openapi.yml,\n  openapi/sarj-ai-developer-api-reports-api-openapi.yml, openapi/sarj-ai-developer-api-salesforce-integration-api-openapi.yml,\n  openapi/sarj-ai-developer-api-salla-integration-api-openapi.yml, openapi/sarj-ai-developer-api-sarj-stt-api-api-openapi.yml,\n\
   \  openapi/sarj-ai-developer-api-scenario-generation-api-openapi.yml, openapi/sarj-ai-developer-api-scenario-insights-api-openapi.yml,\n  openapi/sarj-ai-developer-api-scenario-templates-api-openapi.yml, openapi/sarj-ai-developer-api-schedule-configs-api-openapi.yml,\n  openapi/sarj-ai-developer-api-settings-api-openapi.yml, openapi/sarj-ai-developer-api-sip-api-openapi.yml,\n  openapi/sarj-ai-developer-api-sip-connection-api-openapi.yml, openapi/sarj-ai-developer-api-sip-connections-api-openapi.yml,\n  openapi/sarj-ai-developer-api-sip-provisioning-api-openapi.yml, openapi/sarj-ai-developer-api-sip-trunk-api-openapi.yml,\n  openapi/sarj-ai-developer-api-system-api-openapi.yml, openapi/sarj-ai-developer-api-task-api-openapi.yml,\n  openapi/sarj-ai-developer-api-task-management-api-openapi.yml, openapi/sarj-ai-developer-api-users-api-openapi.yml,\n  openapi/sarj-ai-developer-api-voices-api-openapi.yml, openapi/sarj-ai-developer-api-webhooks-api-openapi.yml,\n  openapi/sarj-ai-developer-api-zoho-integration-api-openapi.yml\n\
-  description: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 281\n  by_action_class:\n    connected: 131\n    acting: 150\n  by_consequence:\n    read: 131\n    write: 131\n    physical: 15\n    safety-critical: 4\n  human_in_the_loop_required: 4\noperations:\n- path: /v1/agent-profiles/list\n  method: post\n  operationId: agentProfilesListAgentProfiles\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/agent-profiles/\n  method: post\n  operationId: agentProfilesCreateAgentProfile\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
+  description: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 281\n  by_action_class:\n    connected: 132\n    acting: 149\n  by_consequence:\n    read: 132\n    write: 131\n    physical: 15\n    safety-critical: 3\n  human_in_the_loop_required: 3\noperations:\n- path: /v1/agent-profiles/list\n  method: post\n  operationId: agentProfilesListAgentProfiles\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/agent-profiles/\n  method: post\n  operationId: agentProfilesCreateAgentProfile\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
   \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/agent-profiles/{profile_id}/ensure\n  method: put\n  operationId: agentProfilesEnsureAgentProfile\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/agent-profiles/{profile_id}\n  method: put\n  operationId: agentProfilesUpdateAgentProfile\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/agent-profiles/{profile_id}\n  method: get\n  operationId: agentProfilesGetAgentProfile\n  x-agentic-access:\n    action-class:\
   \ connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/agent-profiles/{profile_id}\n  method: delete\n  operationId: agentProfilesDeleteAgentProfile\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/agent-profiles/{profile_id}/set-default\n  method: post\n  operationId: agentProfilesSetAgentProfileDefault\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/analytics/dashboard\n  method: post\n  operationId: analyticsGetDashboard\n  x-agentic-access:\n\
   \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/beta/api-keys/\n  method: post\n  operationId: apiKeysInsert\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/beta/api-keys/user/{user_id}\n  method: get\n  operationId: apiKeysForUser\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/beta/api-keys/{id_}\n  method: delete\n  operationId: apiKeysDeleteKey\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n   \
@@ -458,7 +453,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/sarj-a
   \ x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /openai/v1/audio/transcriptions\n  method: post\n  operationId: groq_transcriptions_endpoint_openai_v1_audio_transcriptions_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/beta/organizations/{organization_id}/batch-settings\n  method: get\n  operationId: organizationsGetOrganizationBatchSettings\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/beta/organizations/{organization_id}/batch-settings\n  method: put\n  operationId: organizationsUpdateOrganizationBatchSettings\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/beta/organizations/{organization_id}/batch-settings\n  method: delete\n  operationId: organizationsDeleteOrganizationBatchSettings\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (89 KB total) ---\n# Full source: https://artifacts.apis.io/sarj-ai-developer-api/agentic-access/sarj-ai-developer-api-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/sarj-ai-developer-api/agentic-access/sarj-ai-developer-api-agentic-access.yml
-summary_line: 281 operations · 150 acting · 4 human-in-the-loop
+summary_line: 281 operations · 149 acting · 3 human-in-the-loop
 tags:
 - Voice AI
 - Voice Agents

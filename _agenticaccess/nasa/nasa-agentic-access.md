@@ -228,7 +228,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Nasa Agentic Access
+name: NASA Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 74

@@ -48,7 +48,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Onpay Agentic Access
+name: OnPay Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 58
@@ -90,7 +90,7 @@ tags:
 - Payroll
 - Human Resources
 - Employee Benefits
-- payroll-tax
+- Payroll Tax
 - Small Business
 - Workforce Management
 - Fintech

@@ -1,8 +1,8 @@
 ---
-acting_count: 1883
+acting_count: 1878
 action_class_counts:
-  acting: 1883
-  connected: 2040
+  acting: 1878
+  connected: 2045
 api_specs:
 - filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
   format: yaml
@@ -3545,12 +3545,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-user-accounts-api-openapi.yml
 consequence_counts:
-  physical: 21
-  read: 2040
-  safety-critical: 55
-  write: 1807
+  physical: 20
+  read: 2045
+  safety-critical: 48
+  write: 1810
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 55
+human_in_the_loop: 48
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -3592,11 +3592,6 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /api/v34.03/cloud/discovery/stop
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/v34.03/defenders/eks-fargate.yaml
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -3651,11 +3646,6 @@ notable_actions:
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /api/v34.04/defenders/eks-fargate.yaml
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
   path: /api/v34.04/registry/stop
 - action_class: acting
   consequence: safety-critical
@@ -3682,14 +3672,24 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /api/v34.04/vms/stop
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /app-override-rules
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: PUT
+  path: /app-override-rules/{id}
 operation_count: 3923
-overview: 'Palo Alto Networks exposes 3923 API operations that an AI agent could call, of which 1883 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Palo Alto Networks exposes 3923 API operations that an AI agent could call, of which 1878 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 2040 read, 1807 write, 21 physical, and 55 safety-critical.
+  By consequence: 2045 read, 1810 write, 20 physical, and 48 safety-critical.
 
 
-  55 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  48 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -3699,7 +3699,7 @@ slug: palo-alto-networks-agentic-access
 source_filename: palo-alto-networks-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/palo-alto-networks-5g-deregistered-trend-api-openapi.yml, openapi/palo-alto-networks-5g-network-interconnects-and-bandwidth-api-openapi.yml,\n  openapi/palo-alto-networks-5g-registered-trend-api-openapi.yml, openapi/palo-alto-networks-5g-unknown-ips-trend-api-openapi.yml,\n  openapi/palo-alto-networks-access-keys-api-openapi.yml, openapi/palo-alto-networks-access-policies-api-openapi.yml,\n  openapi/palo-alto-networks-account-groups-api-openapi.yml, openapi/palo-alto-networks-action-plan-management-apis-api-openapi.yml,\n  openapi/palo-alto-networks-active-mappings-api-openapi.yml, openapi/palo-alto-networks-adapters-api-openapi.yml,\n  openapi/palo-alto-networks-added-and-cleared-mappings-api-openapi.yml, openapi/palo-alto-networks-address-groups-api-openapi.yml,\n  openapi/palo-alto-networks-addresses-api-openapi.yml, openapi/palo-alto-networks-adoption-advisor-api-openapi.yml,\n  openapi/palo-alto-networks-advanced-device-objects-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/palo-alto-networks-5g-deregistered-trend-api-openapi.yml, openapi/palo-alto-networks-5g-network-interconnects-and-bandwidth-api-openapi.yml,\n  openapi/palo-alto-networks-5g-registered-trend-api-openapi.yml, openapi/palo-alto-networks-5g-unknown-ips-trend-api-openapi.yml,\n  openapi/palo-alto-networks-access-keys-api-openapi.yml, openapi/palo-alto-networks-access-policies-api-openapi.yml,\n  openapi/palo-alto-networks-account-groups-api-openapi.yml, openapi/palo-alto-networks-action-plan-management-apis-api-openapi.yml,\n  openapi/palo-alto-networks-active-mappings-api-openapi.yml, openapi/palo-alto-networks-adapters-api-openapi.yml,\n  openapi/palo-alto-networks-added-and-cleared-mappings-api-openapi.yml, openapi/palo-alto-networks-address-groups-api-openapi.yml,\n  openapi/palo-alto-networks-addresses-api-openapi.yml, openapi/palo-alto-networks-adoption-advisor-api-openapi.yml,\n  openapi/palo-alto-networks-advanced-device-objects-api-openapi.yml,\
   \ openapi/palo-alto-networks-advanced-threat-prevention-api-openapi.yml,\n  openapi/palo-alto-networks-advisories-api-openapi.yml, openapi/palo-alto-networks-agent-authentication-settings-api-openapi.yml,\n  openapi/palo-alto-networks-agent-controller-api-openapi.yml, openapi/palo-alto-networks-agent-users-api-api-openapi.yml,\n  openapi/palo-alto-networks-agent-versions-api-openapi.yml, openapi/palo-alto-networks-agentless-api-openapi.yml,\n  openapi/palo-alto-networks-agentless-users-api-api-openapi.yml, openapi/palo-alto-networks-agents-api-openapi.yml,\n  openapi/palo-alto-networks-agentscores-api-openapi.yml, openapi/palo-alto-networks-aggregate-interfaces-api-openapi.yml,\n  openapi/palo-alto-networks-aggregation-queries-api-openapi.yml, openapi/palo-alto-networks-ai-sec-profile-api-openapi.yml,\n  openapi/palo-alto-networks-alert-rules-api-openapi.yml, openapi/palo-alto-networks-alerts-api-openapi.yml,\n  openapi/palo-alto-networks-anomalies-api-openapi.yml, openapi/palo-alto-networks-anti-spyware-profiles-api-openapi.yml,\n\
   \  openapi/palo-alto-networks-anti-spyware-signatures-api-openapi.yml, openapi/palo-alto-networks-api-key-api-openapi.yml,\n  openapi/palo-alto-networks-api-stats-api-openapi.yml, openapi/palo-alto-networks-app-catalog-api-openapi.yml,\n  openapi/palo-alto-networks-application-api-api-openapi.yml, openapi/palo-alto-networks-application-control-api-openapi.yml,\n  openapi/palo-alto-networks-application-controller-api-openapi.yml, openapi/palo-alto-networks-application-defaults-api-openapi.yml,\n  openapi/palo-alto-networks-application-filters-api-openapi.yml, openapi/palo-alto-networks-application-groups-api-openapi.yml,\n  openapi/palo-alto-networks-application-monitor-resource-api-api-openapi.yml, openapi/palo-alto-networks-application-override-rules-api-openapi.yml,\n  openapi/palo-alto-networks-application-settings-api-openapi.yml, openapi/palo-alto-networks-applications-api-openapi.yml,\n  openapi/palo-alto-networks-applicationscores-api-openapi.yml, openapi/palo-alto-networks-apps-api-openapi.yml,\n\
   \  openapi/palo-alto-networks-archived-assets-api-openapi.yml, openapi/palo-alto-networks-asset-explorer-api-openapi.yml,\n  openapi/palo-alto-networks-asset-inventory-api-openapi.yml, openapi/palo-alto-networks-asset-relationship-definitions-api-openapi.yml,\n  openapi/palo-alto-networks-assets-api-openapi.yml, openapi/palo-alto-networks-associaterulestacks-api-openapi.yml,\n  openapi/palo-alto-networks-atp-api-openapi.yml, openapi/palo-alto-networks-attachments-api-openapi.yml,\n  openapi/palo-alto-networks-attack-categories-api-openapi.yml, openapi/palo-alto-networks-attacksurfacerules-api-openapi.yml,\n  openapi/palo-alto-networks-audit-api-openapi.yml, openapi/palo-alto-networks-audit-logs-api-openapi.yml,\n  openapi/palo-alto-networks-audits-api-openapi.yml, openapi/palo-alto-networks-auth-service-api-openapi.yml,\n  openapi/palo-alto-networks-authenticate-api-openapi.yml, openapi/palo-alto-networks-authenticate-client-api-openapi.yml,\n  openapi/palo-alto-networks-authentication-api-openapi.yml,\
@@ -3731,9 +3731,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/palo-a
   \  openapi/palo-alto-networks-subscribed-tenants-api-openapi.yml, openapi/palo-alto-networks-subscriptions-api-openapi.yml,\n  openapi/palo-alto-networks-summary-api-api-openapi.yml, openapi/palo-alto-networks-suppressions-api-openapi.yml,\n  openapi/palo-alto-networks-syslog-destinations-api-openapi.yml, openapi/palo-alto-networks-syslog-server-profiles-api-openapi.yml,\n  openapi/palo-alto-networks-syslogprofiles-api-openapi.yml, openapi/palo-alto-networks-system-api-openapi.yml,\n  openapi/palo-alto-networks-system-match-list-api-openapi.yml, openapi/palo-alto-networks-tacacs-server-profiles-api-openapi.yml,\n  openapi/palo-alto-networks-tag-rules-api-openapi.yml, openapi/palo-alto-networks-tags-api-openapi.yml,\n  openapi/palo-alto-networks-target-api-openapi.yml, openapi/palo-alto-networks-targets-api-openapi.yml,\n  openapi/palo-alto-networks-tas-droplets-api-openapi.yml, openapi/palo-alto-networks-tcp-settings-api-openapi.yml,\n  openapi/palo-alto-networks-technologies-api-openapi.yml,\
   \ openapi/palo-alto-networks-templates-api-openapi.yml,\n  openapi/palo-alto-networks-tenant-api-api-openapi.yml, openapi/palo-alto-networks-tenant-api-openapi.yml,\n  openapi/palo-alto-networks-tenant-group-lifecycle-endpoints-api-openapi.yml, openapi/palo-alto-networks-tenant-resources-api-api-openapi.yml,\n  openapi/palo-alto-networks-tenant-service-groups-api-openapi.yml, openapi/palo-alto-networks-tenants-api-openapi.yml,\n  openapi/palo-alto-networks-tenantservicegroup-api-openapi.yml, openapi/palo-alto-networks-tests-api-openapi.yml,\n  openapi/palo-alto-networks-threat-prevention-api-openapi.yml, openapi/palo-alto-networks-threats-api-openapi.yml,\n  openapi/palo-alto-networks-throughput-trend-api-openapi.yml, openapi/palo-alto-networks-tls-server-endpoints-api-openapi.yml,\n  openapi/palo-alto-networks-tls-service-profiles-api-openapi.yml, openapi/palo-alto-networks-total-number-of-configured-users-api-openapi.yml,\n  openapi/palo-alto-networks-total-proxies-api-openapi.yml, openapi/palo-alto-networks-total-tenants-api-openapi.yml,\n\
   \  openapi/palo-alto-networks-traffic-steering-rules-api-openapi.yml, openapi/palo-alto-networks-trust-api-openapi.yml,\n  openapi/palo-alto-networks-trust-information-api-openapi.yml, openapi/palo-alto-networks-trust-validations-api-openapi.yml,\n  openapi/palo-alto-networks-trusted-certificate-authorities-api-openapi.yml, openapi/palo-alto-networks-trusted-tenants-overview-api-openapi.yml,\n  openapi/palo-alto-networks-trusts-api-openapi.yml, openapi/palo-alto-networks-tunnel-interfaces-api-openapi.yml,\n  openapi/palo-alto-networks-tunnel-settings-api-openapi.yml, openapi/palo-alto-networks-ue-enrichment-api-openapi.yml,\n  openapi/palo-alto-networks-ue-info-resource-api-api-openapi.yml, openapi/palo-alto-networks-ue-ip-region-api-openapi.yml,\n  openapi/palo-alto-networks-ue-mappings-api-openapi.yml, openapi/palo-alto-networks-unknown-ip-regions-api-openapi.yml,\n  openapi/palo-alto-networks-unknown-ue-mappings-api-openapi.yml, openapi/palo-alto-networks-update-schedule-settings-api-openapi.yml,\n\
-  \  openapi/palo-alto-networks-url-access-pr\n\n# --- truncated at 32 KB (1182 KB total) ---\n# Full source: https://artifacts.apis.io/palo-alto-networks/agentic-access/palo-alto-networks-agentic-access.yml\n"
+  \  openapi/palo-alto-networks-url-access-pr\n\n# --- truncated at 32 KB (1183 KB total) ---\n# Full source: https://artifacts.apis.io/palo-alto-networks/agentic-access/palo-alto-networks-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/palo-alto-networks/agentic-access/palo-alto-networks-agentic-access.yml
-summary_line: 3923 operations · 1883 acting · 55 human-in-the-loop
+summary_line: 3923 operations · 1878 acting · 48 human-in-the-loop
 tags:
 - Cloud Security
 - Cybersecurity

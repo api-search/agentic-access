@@ -90,7 +90,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 3Gppscout Com Agentic Access
+name: 3GPP Scout Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 82

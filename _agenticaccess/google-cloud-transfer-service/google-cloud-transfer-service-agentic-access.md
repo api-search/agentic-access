@@ -4,24 +4,30 @@ action_class_counts:
   acting: 4
   connected: 4
 api_specs:
+- filename: google-cloud-transfer-service-projects-api-openapi.yml
+  format: yaml
+  label: Google Cloud Transfer Service Cloud Transfer Service Projects API
+  slug: google-cloud-transfer-service-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-transfer-service/openapi/google-cloud-transfer-service-projects-api-openapi.yml
+- filename: google-cloud-transfer-service-googleserviceaccounts-api-openapi.yml
+  format: yaml
+  label: Google Cloud Transfer Service Google Service Accounts API
+  slug: google-cloud-transfer-service-googleserviceaccounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-transfer-service/openapi/google-cloud-transfer-service-googleserviceaccounts-api-openapi.yml
 - filename: google-cloud-transfer-service-transferjobs-api-openapi.yml
   format: yaml
-  label: Google Cloud Transfer Service TransferJobs API
+  label: Google Cloud Transfer Service Transfer Jobs API
   slug: google-cloud-transfer-service-transferjobs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-transfer-service/openapi/google-cloud-transfer-service-transferjobs-api-openapi.yml
 - filename: google-cloud-transfer-service-transferoperations-api-openapi.yml
   format: yaml
-  label: Google Cloud Transfer Service TransferOperations API
+  label: Google Cloud Transfer Service Transfer Operations API
   slug: google-cloud-transfer-service-transferoperations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-transfer-service/openapi/google-cloud-transfer-service-transferoperations-api-openapi.yml
-- filename: google-cloud-transfer-service-agent-pools-api-openapi.yml
-  format: yaml
-  label: Google Cloud Transfer Service Agent Pools API
-  slug: google-cloud-transfer-service-agent-pools-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-transfer-service/openapi/google-cloud-transfer-service-agent-pools-api-openapi.yml
 consequence_counts:
   physical: 4
   read: 4
@@ -80,4 +86,5 @@ tags:
 - Migration
 - S3
 - Storage
+- Google Cloud
 ---

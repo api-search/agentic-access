@@ -99,7 +99,7 @@ source_yaml_url: https://artifacts.apis.io/profit-rhino/agentic-access/profit-rh
 summary_line: 23 operations · 1 acting
 tags:
 - Company
-- Flat Rate
+- Flat-rate
 - Contractor
 - HVAC
 - Software

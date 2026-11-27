@@ -1337,12 +1337,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-x-internal-api-openapi.yml
 consequence_counts:
-  physical: 41
+  physical: 40
   read: 3
-  safety-critical: 41
-  write: 1151
+  safety-critical: 29
+  write: 1164
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 41
+human_in_the_loop: 29
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -1413,75 +1413,75 @@ notable_actions:
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /service/batchcontrol/action/configLoaded
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /service/batchcontrol/action/getCommand
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /service/batchcontrol/action/getFullStatus
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /service/batchcontrol/action/getOrCreateScheduler
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
   path: /service/batchcontrol/action/kill
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /service/batchcontrol/action/listCommands
+  path: /service/batchcontrol/action/stopScheduler
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /service/batchcontrol/action/listSchedulers
+  path: /service/batchcontrol/action/stopWorker
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /service/batchcontrol/action/listWorkers
+  path: /service/eventnotification_eventnotificationtemplate/action/dispatch
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /service/batchcontrol/action/reportStatus
+  path: /service/household/action/resetFrequency
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /service/batchcontrol/action/setCommandResult
+  path: /service/householdpaymentgateway/action/disable
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /service/batchcontrol/action/setSchedulerConfig
+  path: /service/integration_integration/action/dispatch
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /service/batchcontrol/action/setWorkerConfig
+  path: /service/ottuser/action/resetPassword
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /service/batchcontrol/action/startWorker
+  path: /service/parentalrule/action/disable
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /service/parentalrule/action/disableDefault
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /service/poll_poll/action/resetVotes
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /service/servernode/action/disable
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /service/session/action/revoke
 operation_count: 1236
 overview: 'Kaltura exposes 1236 API operations that an AI agent could call, of which 1233 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 3 read, 1151 write, 41 physical, and 41 safety-critical.
+  By consequence: 3 read, 1164 write, 40 physical, and 29 safety-critical.
 
 
-  41 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  29 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -1491,7 +1491,7 @@ slug: kaltura-agentic-access
 source_filename: kaltura-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/kaltura-access-control-api-openapi.yml, openapi/kaltura-accesscontrolprofile-api-openapi.yml,\n  openapi/kaltura-admin-user-api-openapi.yml, openapi/kaltura-analytics-api-openapi.yml, openapi/kaltura-annotation-api-openapi.yml,\n  openapi/kaltura-announcement-api-openapi.yml, openapi/kaltura-apptoken-api-openapi.yml, openapi/kaltura-aspera-api-openapi.yml,\n  openapi/kaltura-asset-api-openapi.yml, openapi/kaltura-assetcomment-api-openapi.yml, openapi/kaltura-assetfile-api-openapi.yml,\n  openapi/kaltura-assethistory-api-openapi.yml, openapi/kaltura-assetstatistics-api-openapi.yml,\n  openapi/kaltura-assetstruct-api-openapi.yml, openapi/kaltura-attachmentasset-api-openapi.yml,\n  openapi/kaltura-attuverse-api-openapi.yml, openapi/kaltura-audit-trail-api-openapi.yml, openapi/kaltura-avn-api-openapi.yml,\n  openapi/kaltura-baseentry-api-openapi.yml, openapi/kaltura-batch-api-openapi.yml, openapi/kaltura-batchcontrol-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/kaltura-access-control-api-openapi.yml, openapi/kaltura-accesscontrolprofile-api-openapi.yml,\n  openapi/kaltura-admin-user-api-openapi.yml, openapi/kaltura-analytics-api-openapi.yml, openapi/kaltura-annotation-api-openapi.yml,\n  openapi/kaltura-announcement-api-openapi.yml, openapi/kaltura-apptoken-api-openapi.yml, openapi/kaltura-aspera-api-openapi.yml,\n  openapi/kaltura-asset-api-openapi.yml, openapi/kaltura-assetcomment-api-openapi.yml, openapi/kaltura-assetfile-api-openapi.yml,\n  openapi/kaltura-assethistory-api-openapi.yml, openapi/kaltura-assetstatistics-api-openapi.yml,\n  openapi/kaltura-assetstruct-api-openapi.yml, openapi/kaltura-attachmentasset-api-openapi.yml,\n  openapi/kaltura-attuverse-api-openapi.yml, openapi/kaltura-audit-trail-api-openapi.yml, openapi/kaltura-avn-api-openapi.yml,\n  openapi/kaltura-baseentry-api-openapi.yml, openapi/kaltura-batch-api-openapi.yml, openapi/kaltura-batchcontrol-api-openapi.yml,\n\
   \  openapi/kaltura-beacon-api-openapi.yml, openapi/kaltura-bookmark-api-openapi.yml, openapi/kaltura-bulk-api-openapi.yml,\n  openapi/kaltura-bulkupload-api-openapi.yml, openapi/kaltura-bumper-api-openapi.yml, openapi/kaltura-businessprocesscase-api-openapi.yml,\n  openapi/kaltura-businessprocessserver-api-openapi.yml, openapi/kaltura-captionasset-api-openapi.yml,\n  openapi/kaltura-captionassetitem-api-openapi.yml, openapi/kaltura-captionparams-api-openapi.yml,\n  openapi/kaltura-capturespace-api-openapi.yml, openapi/kaltura-category-api-openapi.yml, openapi/kaltura-categoryentry-api-openapi.yml,\n  openapi/kaltura-categoryuser-api-openapi.yml, openapi/kaltura-cdnadapterprofile-api-openapi.yml,\n  openapi/kaltura-cdnpartnersettings-api-openapi.yml, openapi/kaltura-cdvradapterprofile-api-openapi.yml,\n  openapi/kaltura-channel-api-openapi.yml, openapi/kaltura-collection-api-openapi.yml, openapi/kaltura-comcastmrss-api-openapi.yml,\n  openapi/kaltura-compensation-api-openapi.yml, openapi/kaltura-configurationgroup-api-openapi.yml,\n\
   \  openapi/kaltura-configurationgroupdevice-api-openapi.yml, openapi/kaltura-configurationgrouptag-api-openapi.yml,\n  openapi/kaltura-configurations-api-openapi.yml, openapi/kaltura-confmaps-api-openapi.yml,\n  openapi/kaltura-contentdistributionbatch-api-openapi.yml, openapi/kaltura-conversionprofile-api-openapi.yml,\n  openapi/kaltura-conversionprofileassetparams-api-openapi.yml, openapi/kaltura-country-api-openapi.yml,\n  openapi/kaltura-coupon-api-openapi.yml, openapi/kaltura-cuepoint-api-openapi.yml, openapi/kaltura-currency-api-openapi.yml,\n  openapi/kaltura-data-api-openapi.yml, openapi/kaltura-deliveryprofile-api-openapi.yml, openapi/kaltura-devicebrand-api-openapi.yml,\n  openapi/kaltura-devicefamily-api-openapi.yml, openapi/kaltura-distributionprofile-api-openapi.yml,\n  openapi/kaltura-distributionprovider-api-openapi.yml, openapi/kaltura-documents-api-openapi.yml,\n  openapi/kaltura-doubleclick-api-openapi.yml, openapi/kaltura-drmlicenseaccess-api-openapi.yml,\n  openapi/kaltura-drmpolicy-api-openapi.yml,\
   \ openapi/kaltura-drmprofile-api-openapi.yml, openapi/kaltura-dropfolder-api-openapi.yml,\n  openapi/kaltura-dropfolderfile-api-openapi.yml, openapi/kaltura-email-api-openapi.yml, openapi/kaltura-emailingestionprofile-api-openapi.yml,\n  openapi/kaltura-engagement-api-openapi.yml, openapi/kaltura-engagementadapter-api-openapi.yml,\n  openapi/kaltura-entitlement-api-openapi.yml, openapi/kaltura-entrydistribution-api-openapi.yml,\n  openapi/kaltura-entryservernode-api-openapi.yml, openapi/kaltura-entryvendortask-api-openapi.yml,\n  openapi/kaltura-esearch-api-openapi.yml, openapi/kaltura-eventnotificationtemplate-api-openapi.yml,\n  openapi/kaltura-export-csv-api-openapi.yml, openapi/kaltura-exporttask-api-openapi.yml, openapi/kaltura-external-media-api-openapi.yml,\n  openapi/kaltura-externalchannelprofile-api-openapi.yml, openapi/kaltura-favorite-api-openapi.yml,\n  openapi/kaltura-fileasset-api-openapi.yml, openapi/kaltura-filesync-api-openapi.yml, openapi/kaltura-filesyncimportbatch-api-openapi.yml,\n\
@@ -1501,7 +1501,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/kaltur
   \ openapi/kaltura-purchasesettings-api-openapi.yml,\n  openapi/kaltura-quiz-api-openapi.yml, openapi/kaltura-rating-api-openapi.yml, openapi/kaltura-ratio-api-openapi.yml,\n  openapi/kaltura-reachprofile-api-openapi.yml, openapi/kaltura-recommendationprofile-api-openapi.yml,\n  openapi/kaltura-recording-api-openapi.yml, openapi/kaltura-region-api-openapi.yml, openapi/kaltura-registrysettings-api-openapi.yml,\n  openapi/kaltura-reminder-api-openapi.yml, openapi/kaltura-report-api-openapi.yml, openapi/kaltura-responseprofile-api-openapi.yml,\n  openapi/kaltura-scheduledtaskprofile-api-openapi.yml, openapi/kaltura-scheduleevent-api-openapi.yml,\n  openapi/kaltura-scheduleeventresource-api-openapi.yml, openapi/kaltura-scheduleresource-api-openapi.yml,\n  openapi/kaltura-schema-api-openapi.yml, openapi/kaltura-searchhistory-api-openapi.yml, openapi/kaltura-seriesrecording-api-openapi.yml,\n  openapi/kaltura-server-node-api-openapi.yml, openapi/kaltura-session-api-openapi.yml, openapi/kaltura-sharepointextension-api-openapi.yml,\n\
   \  openapi/kaltura-short-link-api-openapi.yml, openapi/kaltura-social-api-openapi.yml, openapi/kaltura-socialaction-api-openapi.yml,\n  openapi/kaltura-socialcomment-api-openapi.yml, openapi/kaltura-socialfriendactivity-api-openapi.yml,\n  openapi/kaltura-sso-api-openapi.yml, openapi/kaltura-stats-api-openapi.yml, openapi/kaltura-storageprofile-api-openapi.yml,\n  openapi/kaltura-subscription-api-openapi.yml, openapi/kaltura-subscriptionset-api-openapi.yml,\n  openapi/kaltura-synacorhbo-api-openapi.yml, openapi/kaltura-syndicationfeed-api-openapi.yml,\n  openapi/kaltura-system-api-openapi.yml, openapi/kaltura-systempartner-api-openapi.yml, openapi/kaltura-tag-api-openapi.yml,\n  openapi/kaltura-thumbasset-api-openapi.yml, openapi/kaltura-thumbnail-api-openapi.yml, openapi/kaltura-thumbparams-api-openapi.yml,\n  openapi/kaltura-thumbparamsoutput-api-openapi.yml, openapi/kaltura-timeshiftedtvpartnersettings-api-openapi.yml,\n  openapi/kaltura-timewarner-api-openapi.yml, openapi/kaltura-topic-api-openapi.yml,\
   \ openapi/kaltura-transaction-api-openapi.yml,\n  openapi/kaltura-transaction-history-api-openapi.yml, openapi/kaltura-tvcom-api-openapi.yml,\n  openapi/kaltura-uiconf-api-openapi.yml, openapi/kaltura-unicorn-api-openapi.yml, openapi/kaltura-unifiedpayment-api-openapi.yml,\n  openapi/kaltura-upload-api-openapi.yml, openapi/kaltura-uploadtoken-api-openapi.yml, openapi/kaltura-user-api-openapi.yml,\n  openapi/kaltura-user-role-api-openapi.yml, openapi/kaltura-user-score-api-openapi.yml, openapi/kaltura-userassetrule-api-openapi.yml,\n  openapi/kaltura-userassetslistitem-api-openapi.yml, openapi/kaltura-userentry-api-openapi.yml,\n  openapi/kaltura-userinterest-api-openapi.yml, openapi/kaltura-userloginpin-api-openapi.yml,\n  openapi/kaltura-uverse-api-openapi.yml, openapi/kaltura-uverseclicktoorder-api-openapi.yml,\n  openapi/kaltura-varconsole-api-openapi.yml, openapi/kaltura-vendorcatalogitem-api-openapi.yml,\n  openapi/kaltura-vendorintegration-api-openapi.yml, openapi/kaltura-virtualevent-api-openapi.yml,\n\
-  \  openapi/kaltura-virusscanprofile-api-openapi.yml, openapi/kaltura-volatileinteractivity-api-openapi.yml,\n  openapi/kaltura-webexvendor-api-openapi.yml, openapi/kaltura-widevinedrm-api-openapi.yml,\n  openapi/kaltura-widget-api-openapi.yml, openapi/kaltura-x-internal-api-openapi.yml, openapi/kaltura-zoomvendor-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1236\n  by_action_class:\n    acting: 1233\n    connected: 3\n  by_consequence:\n    safety-critical: 41\n    write: 1151\n    physical: 41\n    read: 3\n  human_in_the_loop_required: 41\noperations:\n- path: /service/accesscontrol/action/add\n  method: post\n  operationId: accessControl.add\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject:\
+  \  openapi/kaltura-virusscanprofile-api-openapi.yml, openapi/kaltura-volatileinteractivity-api-openapi.yml,\n  openapi/kaltura-webexvendor-api-openapi.yml, openapi/kaltura-widevinedrm-api-openapi.yml,\n  openapi/kaltura-widget-api-openapi.yml, openapi/kaltura-x-internal-api-openapi.yml, openapi/kaltura-zoomvendor-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1236\n  by_action_class:\n    acting: 1233\n    connected: 3\n  by_consequence:\n    safety-critical: 29\n    write: 1164\n    physical: 40\n    read: 3\n  human_in_the_loop_required: 29\noperations:\n- path: /service/accesscontrol/action/add\n  method: post\n  operationId: accessControl.add\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject:\
   \ required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /service/accesscontrol/action/delete\n  method: post\n  operationId: accessControl.delete\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /service/accesscontrol/action/get\n  method: post\n  operationId: accessControl.get\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop:\
   \ required\n    audit: required\n- path: /service/accesscontrol/action/list\n  method: post\n  operationId: accessControl.list\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /service/accesscontrol/action/update\n  method: post\n  operationId: accessControl.update\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /service/accesscontrolprofile/action/add\n  method: post\n  operationId: accessControlProfile.add\n  x-agentic-access:\n    action-class:\
   \ acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /service/accesscontrolprofile/action/delete\n  method: post\n  operationId: accessControlProfile.delete\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /service/accesscontrolprofile/action/get\n  method: post\n  operationId: accessControlProfile.get\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required:\
@@ -1526,7 +1526,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/kaltur
   \ 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /service/assetstruct/action/delete\n  method: post\n  operationId: assetStruct.delete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /service/assetstruct/action/list\n  method: post\n  operationId: assetStruct.list\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /service/assetstruct/action/update\n  method: post\n  operationId: assetStruct.update\n  x-agentic-access:\n    action-class:\
   \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (455 KB total) ---\n# Full source: https://artifacts.apis.io/kaltura/agentic-access/kaltura-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/kaltura/agentic-access/kaltura-agentic-access.yml
-summary_line: 1236 operations · 1233 acting · 41 human-in-the-loop
+summary_line: 1236 operations · 1233 acting · 29 human-in-the-loop
 tags:
 - Video
 - Live Streaming

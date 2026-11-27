@@ -22,12 +22,6 @@ api_specs:
   slug: mailsenpai-sending-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-sending-api-openapi.yml
-- filename: mailsenpai-smtp-senpai-api-api-openapi.yml
-  format: yaml
-  label: SMTP Senpai (MailSenpai) SMTP Senpai API
-  slug: mailsenpai-smtp-senpai-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-smtp-senpai-api-api-openapi.yml
 - filename: mailsenpai-suppression-api-openapi.yml
   format: yaml
   label: SMTP Senpai (MailSenpai) Suppression API
@@ -55,7 +49,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Mailsenpai Agentic Access
+name: SMTP Senpai (MailSenpai) Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

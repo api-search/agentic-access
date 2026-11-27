@@ -42,7 +42,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Boletinclaro Es Agentic Access
+name: Boletín Claro Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 15

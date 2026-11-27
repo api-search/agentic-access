@@ -360,7 +360,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Superagnt Com Agentic Access
+name: superagnt-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 263

@@ -31,7 +31,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Foodhygienealerts Co Uk Agentic Access
+name: Food Hygiene Alerts Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -66,7 +66,7 @@ source_yaml_url: https://artifacts.apis.io/foodhygienealerts-co-uk/agentic-acces
 summary_line: 8 operations · 7 acting
 tags:
 - Food Hygiene
-- UK
+- United Kingdom
 - Public Data
 - Health
 - Compliance

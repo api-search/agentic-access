@@ -4,12 +4,30 @@ action_class_counts:
   acting: 4
   connected: 2
 api_specs:
-- filename: openapi.yaml
+- filename: safetydatasheetapi-account-api-openapi.yml
   format: yaml
-  label: SDS/MSDS Extraction REST API
-  slug: sdsmsds-extraction-rest-api
+  label: SafetyDataSheetAPI Account API
+  slug: safetydatasheetapi-account-api
   spec_type: OpenAPI
-  url: https://safetydatasheetapi.com/openapi.yaml
+  url: https://artifacts.apis.io/safetydatasheetapi/openapi/safetydatasheetapi-account-api-openapi.yml
+- filename: safetydatasheetapi-bulk-api-openapi.yml
+  format: yaml
+  label: SafetyDataSheetAPI Bulk API
+  slug: safetydatasheetapi-bulk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/safetydatasheetapi/openapi/safetydatasheetapi-bulk-api-openapi.yml
+- filename: safetydatasheetapi-extraction-api-openapi.yml
+  format: yaml
+  label: SafetyDataSheetAPI Extraction API
+  slug: safetydatasheetapi-extraction-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/safetydatasheetapi/openapi/safetydatasheetapi-extraction-api-openapi.yml
+- filename: safetydatasheetapi-website-api-openapi.yml
+  format: yaml
+  label: SafetyDataSheetAPI Website API
+  slug: safetydatasheetapi-website-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/safetydatasheetapi/openapi/safetydatasheetapi-website-api-openapi.yml
 consequence_counts:
   read: 2
   write: 4
@@ -18,18 +36,18 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Safetydatasheetapi Agentic Access
+name: SafetyDataSheetAPI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6
-overview: 'Safety Data Sheet (SDS/MSDS) Extraction API exposes 6 API operations that an AI agent could call, of which 4 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'SafetyDataSheetAPI exposes 6 API operations that an AI agent could call, of which 4 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 2 read and 4 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: Safety Data Sheet (SDS/MSDS) Extraction API
+provider_name: SafetyDataSheetAPI
 provider_slug: safetydatasheetapi
 slug: safetydatasheetapi-agentic-access
 source_filename: safetydatasheetapi-agentic-access.yml

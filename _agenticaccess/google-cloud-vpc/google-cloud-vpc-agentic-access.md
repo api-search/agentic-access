@@ -4,30 +4,30 @@ action_class_counts:
   acting: 2
   connected: 5
 api_specs:
-- filename: google-cloud-vpc-firewalls-api-openapi.yml
+- filename: google-cloud-vpc-operations-api-openapi.yml
   format: yaml
-  label: Google Cloud VPC Firewalls API
-  slug: google-cloud-vpc-firewalls-api
+  label: Google Cloud VPC Operations API
+  slug: google-cloud-vpc-operations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-vpc/openapi/google-cloud-vpc-firewalls-api-openapi.yml
-- filename: google-cloud-vpc-networks-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-vpc/openapi/google-cloud-vpc-operations-api-openapi.yml
+- filename: google-cloud-vpc-organizations-api-openapi.yml
   format: yaml
-  label: Google Cloud VPC Networks API
-  slug: google-cloud-vpc-networks-api
+  label: Google Cloud VPC Organizations API
+  slug: google-cloud-vpc-organizations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-vpc/openapi/google-cloud-vpc-networks-api-openapi.yml
-- filename: google-cloud-vpc-routes-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-vpc/openapi/google-cloud-vpc-organizations-api-openapi.yml
+- filename: google-cloud-vpc-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud VPC Routes API
-  slug: google-cloud-vpc-routes-api
+  label: Google Cloud VPC Projects API
+  slug: google-cloud-vpc-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-vpc/openapi/google-cloud-vpc-routes-api-openapi.yml
-- filename: google-cloud-vpc-subnetworks-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-vpc/openapi/google-cloud-vpc-projects-api-openapi.yml
+- filename: google-cloud-vpc-services-api-openapi.yml
   format: yaml
-  label: Google Cloud VPC Subnetworks API
-  slug: google-cloud-vpc-subnetworks-api
+  label: Google Cloud VPC Services API
+  slug: google-cloud-vpc-services-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-vpc/openapi/google-cloud-vpc-subnetworks-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-vpc/openapi/google-cloud-vpc-services-api-openapi.yml
 consequence_counts:
   read: 5
   write: 2
@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Vpc Agentic Access
+name: Google Cloud VPC Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

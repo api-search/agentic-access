@@ -11,7 +11,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fizzl Eu Agentic Access
+name: fizzl-eu Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2

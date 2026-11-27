@@ -48,7 +48,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Crea Agentic Access
+name: CREA (REALTOR.ca) Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 38

@@ -48,7 +48,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Sap S4Hana Agentic Access
+name: SAP S/4HANA Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

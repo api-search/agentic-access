@@ -68,7 +68,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Trigger Dev Agentic Access
+name: Trigger.dev Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -121,7 +121,6 @@ source_yaml: "generated: '2026-07-15'\nmethod: generated\nsource: openapi/trigge
 source_yaml_url: https://artifacts.apis.io/trigger-dev/agentic-access/trigger-dev-agentic-access.yml
 summary_line: 44 operations · 26 acting · 2 human-in-the-loop
 tags:
-- Developer-First
 - Workflow Automation
 - Background Jobs
 - Durable Execution

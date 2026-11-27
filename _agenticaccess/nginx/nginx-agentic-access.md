@@ -157,7 +157,7 @@ human_in_the_loop: 17
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Nginx Agentic Access
+name: NGINX Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

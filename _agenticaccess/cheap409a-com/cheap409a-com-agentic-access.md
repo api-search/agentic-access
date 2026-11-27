@@ -31,7 +31,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cheap409A Com Agentic Access
+name: Cheap 409A Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

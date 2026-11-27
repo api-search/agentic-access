@@ -73,7 +73,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 304Notfound Com Agentic Access
+name: 304NotModified Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

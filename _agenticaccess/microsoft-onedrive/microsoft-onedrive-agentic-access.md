@@ -4,24 +4,72 @@ action_class_counts:
   acting: 7
   connected: 11
 api_specs:
-- filename: microsoft-onedrive-drives-api-openapi.yml
+- filename: microsoft-onedrive-drives-drive-actions-api-openapi.yml
   format: yaml
-  label: Microsoft OneDrive Drives API
-  slug: microsoft-onedrive-drives-api
+  label: Microsoft OneDrive Drives.drive.Actions API
+  slug: microsoft-onedrive-drives-drive-actions-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drives-api-openapi.yml
-- filename: microsoft-onedrive-sharing-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drives-drive-actions-api-openapi.yml
+- filename: microsoft-onedrive-drives-drive-api-openapi.yml
   format: yaml
-  label: Microsoft OneDrive Sharing API
-  slug: microsoft-onedrive-sharing-api
+  label: Microsoft OneDrive Drives.drive API
+  slug: microsoft-onedrive-drives-drive-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-sharing-api-openapi.yml
-- filename: microsoft-onedrive-drive-items-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drives-drive-api-openapi.yml
+- filename: microsoft-onedrive-drives-drive-functions-api-openapi.yml
   format: yaml
-  label: Microsoft OneDrive Drive Items API
-  slug: microsoft-onedrive-drive-items-api
+  label: Microsoft OneDrive Drives.drive.Functions API
+  slug: microsoft-onedrive-drives-drive-functions-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drive-items-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drives-drive-functions-api-openapi.yml
+- filename: microsoft-onedrive-drives-driveitem-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Drives.drive Item API
+  slug: microsoft-onedrive-drives-driveitem-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drives-driveitem-api-openapi.yml
+- filename: microsoft-onedrive-drives-list-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Drives.list API
+  slug: microsoft-onedrive-drives-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drives-list-api-openapi.yml
+- filename: microsoft-onedrive-drives-user-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Drives.user API
+  slug: microsoft-onedrive-drives-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drives-user-api-openapi.yml
+- filename: microsoft-onedrive-groups-drive-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Groups.drive API
+  slug: microsoft-onedrive-groups-drive-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-groups-drive-api-openapi.yml
+- filename: microsoft-onedrive-groups-site-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Groups.site API
+  slug: microsoft-onedrive-groups-site-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-groups-site-api-openapi.yml
+- filename: microsoft-onedrive-me-drive-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Me.drive API
+  slug: microsoft-onedrive-me-drive-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-me-drive-api-openapi.yml
+- filename: microsoft-onedrive-sites-drive-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Sites.drive API
+  slug: microsoft-onedrive-sites-drive-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-sites-drive-api-openapi.yml
+- filename: microsoft-onedrive-users-drive-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Users.drive API
+  slug: microsoft-onedrive-users-drive-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-users-drive-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 11
@@ -31,7 +79,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Onedrive Agentic Access
+name: Microsoft OneDrive Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

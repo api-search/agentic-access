@@ -1,8 +1,8 @@
 ---
-acting_count: 236
+acting_count: 234
 action_class_counts:
-  acting: 236
-  connected: 152
+  acting: 234
+  connected: 154
 api_specs:
 - filename: gitpod-gitpod-v1-accountservice-api-openapi.yml
   format: yaml
@@ -191,8 +191,8 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/gitpod/openapi/gitpod-gitpod-v1-workflowservice-api-openapi.yml
 consequence_counts:
-  physical: 4
-  read: 152
+  physical: 2
+  read: 154
   safety-critical: 5
   write: 227
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -237,22 +237,12 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /gitpod.v1.GroupService/CreateMembership
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /gitpod.v1.GroupService/DeleteMembership
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /gitpod.v1.RunnerInteractionService/SendResponse
 operation_count: 388
-overview: 'Gitpod exposes 388 API operations that an AI agent could call, of which 236 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Gitpod exposes 388 API operations that an AI agent could call, of which 234 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 152 read, 227 write, 4 physical, and 5 safety-critical.
+  By consequence: 154 read, 227 write, 2 physical, and 5 safety-critical.
 
 
   5 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -265,9 +255,9 @@ slug: gitpod-agentic-access
 source_filename: gitpod-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/gitpod-gitpod-v1-accountservice-api-openapi.yml, openapi/gitpod-gitpod-v1-agentsecurityservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-agentservice-api-openapi.yml, openapi/gitpod-gitpod-v1-billingservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-editorservice-api-openapi.yml, openapi/gitpod-gitpod-v1-environmentautomationservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-environmentservice-api-openapi.yml, openapi/gitpod-gitpod-v1-errorsservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-eventservice-api-openapi.yml, openapi/gitpod-gitpod-v1-gatewayservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-groupservice-api-openapi.yml, openapi/gitpod-gitpod-v1-identityservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-insightsservice-api-openapi.yml, openapi/gitpod-gitpod-v1-integrationservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-notificationservice-api-openapi.yml, openapi/gitpod-gitpod-v1-onaintelligenceservice-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/gitpod-gitpod-v1-accountservice-api-openapi.yml, openapi/gitpod-gitpod-v1-agentsecurityservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-agentservice-api-openapi.yml, openapi/gitpod-gitpod-v1-billingservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-editorservice-api-openapi.yml, openapi/gitpod-gitpod-v1-environmentautomationservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-environmentservice-api-openapi.yml, openapi/gitpod-gitpod-v1-errorsservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-eventservice-api-openapi.yml, openapi/gitpod-gitpod-v1-gatewayservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-groupservice-api-openapi.yml, openapi/gitpod-gitpod-v1-identityservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-insightsservice-api-openapi.yml, openapi/gitpod-gitpod-v1-integrationservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-notificationservice-api-openapi.yml, openapi/gitpod-gitpod-v1-onaintelligenceservice-api-openapi.yml,\n\
   \  openapi/gitpod-gitpod-v1-organizationservice-api-openapi.yml, openapi/gitpod-gitpod-v1-prebuildservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-projectservice-api-openapi.yml, openapi/gitpod-gitpod-v1-runnerconfigurationservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-runnerinteractionservice-api-openapi.yml, openapi/gitpod-gitpod-v1-runnermanagerservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-runnerservice-api-openapi.yml, openapi/gitpod-gitpod-v1-secretservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-serviceaccountservice-api-openapi.yml, openapi/gitpod-gitpod-v1-sessionservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-teamservice-api-openapi.yml, openapi/gitpod-gitpod-v1-usageservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-userservice-api-openapi.yml, openapi/gitpod-gitpod-v1-webhookservice-api-openapi.yml,\n  openapi/gitpod-gitpod-v1-workflowservice-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n\
-  \  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 388\n  by_action_class:\n    acting: 236\n    connected: 152\n  by_consequence:\n    write: 227\n    read: 152\n    physical: 4\n    safety-critical: 5\n  human_in_the_loop_required: 5\noperations:\n- path: /gitpod.v1.AccountService/BlockAccount\n  method: post\n  operationId: gitpod.v1.AccountService.BlockAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /gitpod.v1.AccountService/CreateMagicLink\n  method: post\n  operationId: gitpod.v1.AccountService.CreateMagicLink\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
+  \  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 388\n  by_action_class:\n    acting: 234\n    connected: 154\n  by_consequence:\n    write: 227\n    read: 154\n    physical: 2\n    safety-critical: 5\n  human_in_the_loop_required: 5\noperations:\n- path: /gitpod.v1.AccountService/BlockAccount\n  method: post\n  operationId: gitpod.v1.AccountService.BlockAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /gitpod.v1.AccountService/CreateMagicLink\n  method: post\n  operationId: gitpod.v1.AccountService.CreateMagicLink\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
   \    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /gitpod.v1.AccountService/DeleteAccount\n  method: post\n  operationId: gitpod.v1.AccountService.DeleteAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /gitpod.v1.AccountService/GetAccount\n  method: post\n  operationId: gitpod.v1.AccountService.GetAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /gitpod.v1.AccountService/GetChatIdentityToken\n  method: post\n  operationId: gitpod.v1.AccountService.GetChatIdentityToken\n  x-agentic-access:\n   \
   \ action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /gitpod.v1.AccountService/GetSSOLoginURL\n  method: post\n  operationId: gitpod.v1.AccountService.GetSSOLoginURL\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /gitpod.v1.AccountService/ListJoinableOrganizations\n  method: post\n  operationId: gitpod.v1.AccountService.ListJoinableOrganizations\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /gitpod.v1.AccountService/ListLoginProviders\n  method:\
   \ post\n  operationId: gitpod.v1.AccountService.ListLoginProviders\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /gitpod.v1.AccountService/ListSSOLogins\n  method: post\n  operationId: gitpod.v1.AccountService.ListSSOLogins\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /gitpod.v1.AccountService/UnblockAccount\n  method: post\n  operationId: gitpod.v1.AccountService.UnblockAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit:\
@@ -300,7 +290,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/gitpod
   \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /gitpod.v1.EnvironmentAutomationService/ListServices\n  method: post\n  operationId: gitpod.v1.EnvironmentAutomationService.ListServices\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /gitpod.v1.EnvironmentAutomationService/ListTaskExecutions\n  method: post\n  operationId: gitpod.v1.EnvironmentAutomationService.ListTaskExecutions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /gitpod.v1.EnvironmentAutomationService/ListTasks\n  method: post\n  operationId: gitpod.v1.EnvironmentAutomationService.ListTasks\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl:\
   \ 3600\n    audit: none\n- path: /gitpod.v1.EnvironmentAutomationService/StartService\n  method: post\n  operationId: gitpod.v1.EnvironmentAutomationService.StartService\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (134 KB total) ---\n# Full source: https://artifacts.apis.io/gitpod/agentic-access/gitpod-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/gitpod/agentic-access/gitpod-agentic-access.yml
-summary_line: 388 operations · 236 acting · 5 human-in-the-loop
+summary_line: 388 operations · 234 acting · 5 human-in-the-loop
 tags:
 - Developer Tools
 - Cloud Development Environments

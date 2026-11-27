@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Ilook Agentic Access
+name: iLook AI Face Analysis (Wallic Technologies) Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1
@@ -34,5 +34,4 @@ tags:
 - Artificial Intelligence
 - FaceAnalysis
 - Image Processing
-- Biometrics
 ---

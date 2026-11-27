@@ -34,7 +34,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bestaffiliateprograms Cc Agentic Access
+name: BestAffiliatePrograms.cc Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

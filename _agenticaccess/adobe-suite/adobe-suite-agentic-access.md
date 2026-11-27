@@ -1,8 +1,8 @@
 ---
-acting_count: 1543
+acting_count: 1538
 action_class_counts:
-  acting: 1543
-  connected: 1280
+  acting: 1538
+  connected: 1285
 api_specs:
 - filename: adobe-suite-accelerated-queries-api-openapi.yml
   format: yaml
@@ -2819,12 +2819,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/adobe-suite/openapi/adobe-suite-resource-manager-api-openapi.yml
 consequence_counts:
-  physical: 61
-  read: 1280
-  safety-critical: 25
-  write: 1457
+  physical: 45
+  read: 1285
+  safety-critical: 21
+  write: 1472
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 25
+human_in_the_loop: 21
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -2909,26 +2909,6 @@ notable_actions:
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
-  method: POST
-  path: /loyalty/challenges/signup
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /loyalty/challenges/state
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /loyalty/challenges/{profileId}/withdraw
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /lrService/presets
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
   method: PUT
   path: /project/createProjectWithOverride
 - action_class: acting
@@ -2956,14 +2936,34 @@ notable_actions:
   human_in_the_loop: required
   method: PUT
   path: /user/resetRopgPassword
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /V1/carts/mine/payment-information
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /V1/carts/mine/po-payment-information
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /V1/carts/mine/set-payment-information
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /V1/giftregistry/mine/estimate-shipping-methods
 operation_count: 2823
-overview: 'Adobe Suite exposes 2823 API operations that an AI agent could call, of which 1543 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Adobe Suite exposes 2823 API operations that an AI agent could call, of which 1538 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 1280 read, 1457 write, 61 physical, and 25 safety-critical.
+  By consequence: 1285 read, 1472 write, 45 physical, and 21 safety-critical.
 
 
-  25 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  21 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -2973,7 +2973,7 @@ slug: adobe-suite-agentic-access
 source_filename: adobe-suite-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/adobe-suite-accelerated-queries-api-openapi.yml, openapi/adobe-suite-access-control-policies-api-openapi.yml,\n  openapi/adobe-suite-access-request-api-openapi.yml, openapi/adobe-suite-accesslevel-api-openapi.yml,\n  openapi/adobe-suite-accounts-api-openapi.yml, openapi/adobe-suite-acknowledgement-api-openapi.yml,\n  openapi/adobe-suite-activity-log-api-openapi.yml, openapi/adobe-suite-ad-api-openapi.yml,\n  openapi/adobe-suite-ad-break-api-openapi.yml, openapi/adobe-suite-adhocrun-api-openapi.yml,\n  openapi/adobe-suite-admin-operations-api-openapi.yml, openapi/adobe-suite-agilework-api-openapi.yml,\n  openapi/adobe-suite-albums-api-openapi.yml, openapi/adobe-suite-alert-subscriptions-api-openapi.yml,\n  openapi/adobe-suite-annotations-api-openapi.yml, openapi/adobe-suite-announcement-api-openapi.yml,\n  openapi/adobe-suite-announcementattachment-api-openapi.yml, openapi/adobe-suite-apiversionmetadata-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/adobe-suite-accelerated-queries-api-openapi.yml, openapi/adobe-suite-access-control-policies-api-openapi.yml,\n  openapi/adobe-suite-access-request-api-openapi.yml, openapi/adobe-suite-accesslevel-api-openapi.yml,\n  openapi/adobe-suite-accounts-api-openapi.yml, openapi/adobe-suite-acknowledgement-api-openapi.yml,\n  openapi/adobe-suite-activity-log-api-openapi.yml, openapi/adobe-suite-ad-api-openapi.yml,\n  openapi/adobe-suite-ad-break-api-openapi.yml, openapi/adobe-suite-adhocrun-api-openapi.yml,\n  openapi/adobe-suite-admin-operations-api-openapi.yml, openapi/adobe-suite-agilework-api-openapi.yml,\n  openapi/adobe-suite-albums-api-openapi.yml, openapi/adobe-suite-alert-subscriptions-api-openapi.yml,\n  openapi/adobe-suite-annotations-api-openapi.yml, openapi/adobe-suite-announcement-api-openapi.yml,\n  openapi/adobe-suite-announcementattachment-api-openapi.yml, openapi/adobe-suite-apiversionmetadata-api-openapi.yml,\n\
   \  openapi/adobe-suite-app-configurations-api-openapi.yml, openapi/adobe-suite-applepay-auth-api-openapi.yml,\n  openapi/adobe-suite-approval-api-openapi.yml, openapi/adobe-suite-approval-process-api-openapi.yml,\n  openapi/adobe-suite-approvalpath-api-openapi.yml, openapi/adobe-suite-assets-api-openapi.yml,\n  openapi/adobe-suite-assignment-api-openapi.yml, openapi/adobe-suite-attribute-based-access-control-policies-api-openapi.yml,\n  openapi/adobe-suite-attribute-based-access-control-products-api-openapi.yml, openapi/adobe-suite-attribute-based-access-control-roles-api-openapi.yml,\n  openapi/adobe-suite-audience-metadata-templates-api-openapi.yml, openapi/adobe-suite-audiences-api-openapi.yml,\n  openapi/adobe-suite-audit-events-api-openapi.yml, openapi/adobe-suite-audit-log-api-openapi.yml,\n  openapi/adobe-suite-auditloginassession-api-openapi.yml, openapi/adobe-suite-avatar-api-openapi.yml,\n  openapi/adobe-suite-awaitingapproval-api-openapi.yml, openapi/adobe-suite-background-job-api-openapi.yml,\n\
   \  openapi/adobe-suite-base-connections-api-openapi.yml, openapi/adobe-suite-baseline-api-openapi.yml,\n  openapi/adobe-suite-baselinetask-api-openapi.yml, openapi/adobe-suite-batch-ingestion-api-openapi.yml,\n  openapi/adobe-suite-batched-requests-api-openapi.yml, openapi/adobe-suite-batches-api-openapi.yml,\n  openapi/adobe-suite-behaviors-api-openapi.yml, openapi/adobe-suite-beta-api-openapi.yml, openapi/adobe-suite-billingrecord-api-openapi.yml,\n  openapi/adobe-suite-bitrate-api-openapi.yml, openapi/adobe-suite-branches-api-openapi.yml,\n  openapi/adobe-suite-budgetedhour-api-openapi.yml, openapi/adobe-suite-buffer-api-openapi.yml,\n  openapi/adobe-suite-builds-api-openapi.yml, openapi/adobe-suite-burndownevent-api-openapi.yml,\n  openapi/adobe-suite-calculated-metrics-api-openapi.yml, openapi/adobe-suite-calendarentry-api-openapi.yml,\n  openapi/adobe-suite-calendarentryexternalreference-api-openapi.yml, openapi/adobe-suite-calendarportalsection-api-openapi.yml,\n  openapi/adobe-suite-calendarsection-api-openapi.yml,\
   \ openapi/adobe-suite-callbacks-api-openapi.yml,\n  openapi/adobe-suite-campaign-preview-api-api-openapi.yml, openapi/adobe-suite-campaign-proof-api-api-openapi.yml,\n  openapi/adobe-suite-campaign-resource-api-openapi.yml, openapi/adobe-suite-capping-configuration-api-openapi.yml,\n  openapi/adobe-suite-carts-guest-carts-cartid-checkgiftcard-giftcardcode-api-openapi.yml, openapi/adobe-suite-carts-guest-carts-cartid-giftcards-api-openapi.yml,\n  openapi/adobe-suite-carts-guest-carts-cartid-giftcards-giftcardcode-api-openapi.yml, openapi/adobe-suite-carts-mine-api-openapi.yml,\n  openapi/adobe-suite-carts-mine-balance-apply-api-openapi.yml, openapi/adobe-suite-carts-mine-checkgiftcard-giftcardcode-api-openapi.yml,\n  openapi/adobe-suite-carts-mine-collect-totals-api-openapi.yml, openapi/adobe-suite-carts-mine-payment-information-api-openapi.yml,\n  openapi/adobe-suite-carts-mine-po-payment-information-api-openapi.yml, openapi/adobe-suite-carts-mine-set-payment-information-api-openapi.yml,\n\
@@ -2998,16 +2998,16 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/adobe-
   \ openapi/adobe-suite-stats-api-openapi.yml, openapi/adobe-suite-status-api-openapi.yml,\n  openapi/adobe-suite-streaming-ingestion-api-openapi.yml, openapi/adobe-suite-subscribe-api-openapi.yml,\n  openapi/adobe-suite-subscriptions-api-openapi.yml, openapi/adobe-suite-suppression-api-openapi.yml,\n  openapi/adobe-suite-tag-categories-api-openapi.yml, openapi/adobe-suite-tags-api-openapi.yml,\n  openapi/adobe-suite-target-connections-api-openapi.yml, openapi/adobe-suite-task-api-openapi.yml,\n  openapi/adobe-suite-team-api-openapi.yml, openapi/adobe-suite-template-api-openapi.yml, openapi/adobe-suite-templateassignment-api-openapi.yml,\n  openapi/adobe-suite-templatetask-api-openapi.yml, openapi/adobe-suite-tenants-api-openapi.yml,\n  openapi/adobe-suite-text-to-avatar-api-openapi.yml, openapi/adobe-suite-text-to-speech-api-openapi.yml,\n  openapi/adobe-suite-tfa-provider-authy-activate-api-openapi.yml, openapi/adobe-suite-tfa-provider-authy-authenticate-api-openapi.yml,\n  openapi/adobe-suite-tfa-provider-authy-authenticate-onetouch-api-openapi.yml,\
   \ openapi/adobe-suite-tfa-provider-authy-configure-api-openapi.yml,\n  openapi/adobe-suite-tfa-provider-authy-send-token-via-api-openapi.yml, openapi/adobe-suite-tfa-provider-duo-security-activate-api-openapi.yml,\n  openapi/adobe-suite-tfa-provider-duo-security-authenticate-api-openapi.yml, openapi/adobe-suite-tfa-provider-duo-security-configure-api-openapi.yml,\n  openapi/adobe-suite-tfa-provider-duo-security-get-authentication-data-api-openapi.yml, openapi/adobe-suite-tfa-provider-google-activate-api-openapi.yml,\n  openapi/adobe-suite-tfa-provider-google-authenticate-api-openapi.yml, openapi/adobe-suite-tfa-provider-google-configure-api-openapi.yml,\n  openapi/adobe-suite-tfa-provider-u2fkey-activate-api-openapi.yml, openapi/adobe-suite-tfa-provider-u2fkey-authentication-challenge-api-openapi.yml,\n  openapi/adobe-suite-tfa-provider-u2fkey-configure-api-openapi.yml, openapi/adobe-suite-tfa-provider-u2fkey-verify-api-openapi.yml,\n  openapi/adobe-suite-tfa-tfat-providers-to-activate-api-openapi.yml,\
   \ openapi/adobe-suite-tfa-tfat-user-providers-api-openapi.yml,\n  openapi/adobe-suite-throttling-configuration-api-openapi.yml, openapi/adobe-suite-timesheet-api-openapi.yml,\n  openapi/adobe-suite-timesheetprofile-api-openapi.yml, openapi/adobe-suite-transfers-api-openapi.yml,\n  openapi/adobe-suite-translate-and-lip-sync-api-openapi.yml, openapi/adobe-suite-uifilter-api-openapi.yml,\n  openapi/adobe-suite-uigroupby-api-openapi.yml, openapi/adobe-suite-uitemplate-api-openapi.yml,\n  openapi/adobe-suite-uiview-api-openapi.yml, openapi/adobe-suite-unions-api-openapi.yml, openapi/adobe-suite-update-api-openapi.yml,\n  openapi/adobe-suite-upscale-api-openapi.yml, openapi/adobe-suite-usage-logs-api-openapi.yml,\n  openapi/adobe-suite-user-api-openapi.yml, openapi/adobe-suite-user-management-api-openapi.yml,\n  openapi/adobe-suite-user-operations-api-openapi.yml, openapi/adobe-suite-userapproval-api-openapi.yml,\n  openapi/adobe-suite-useravailability-api-openapi.yml, openapi/adobe-suite-userdelegation-api-openapi.yml,\n\
-  \  openapi/adobe-suite-userhomecalendarpreference-api-openapi.yml, openapi/adobe-suite-usernote-api-openapi.yml,\n  openapi/adobe-suite-userobjectpref-api-openapi.yml, openapi/adobe-suite-userprefvalue-api-openapi.yml,\n  openapi/adobe-suite-users-api-openapi.yml, openapi/adobe-suite-v2-datasets-api-openapi.yml,\n  openapi/adobe-suite-variables-api-openapi.yml, openapi/adobe-suite-work-api-openapi.yml, openapi/adobe-suite-workflow-resource-api-openapi.yml,\n  openapi/adobe-suite-workitem-api-openapi.yml, openapi/adobe-suite-workspaces-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 2823\n  by_action_class:\n    connected: 1280\n    acting: 1543\n  by_consequence:\n    read: 1280\n    write: 1457\n    safety-critical: 25\n    physical: 61\n\
-  \  human_in_the_loop_required: 25\noperations:\n- path: /accelerated-queries\n  method: post\n  operationId: runAcceleratedQuery\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /acl/reference\n  method: get\n  operationId: listPolicyNames\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /acl/effective-policies\n  method: post\n  operationId: listEffectiveAclPolicies\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accessrequest/{id}\n  method: get\n  operationId: getAccessRequest\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accessrequest/{id}\n  method: put\n  operationId:\
+  \  openapi/adobe-suite-userhomecalendarpreference-api-openapi.yml, openapi/adobe-suite-usernote-api-openapi.yml,\n  openapi/adobe-suite-userobjectpref-api-openapi.yml, openapi/adobe-suite-userprefvalue-api-openapi.yml,\n  openapi/adobe-suite-users-api-openapi.yml, openapi/adobe-suite-v2-datasets-api-openapi.yml,\n  openapi/adobe-suite-variables-api-openapi.yml, openapi/adobe-suite-work-api-openapi.yml, openapi/adobe-suite-workflow-resource-api-openapi.yml,\n  openapi/adobe-suite-workitem-api-openapi.yml, openapi/adobe-suite-workspaces-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 2823\n  by_action_class:\n    connected: 1285\n    acting: 1538\n  by_consequence:\n    read: 1285\n    write: 1472\n    safety-critical: 21\n    physical: 45\n\
+  \  human_in_the_loop_required: 21\noperations:\n- path: /accelerated-queries\n  method: post\n  operationId: runAcceleratedQuery\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /acl/reference\n  method: get\n  operationId: listPolicyNames\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /acl/effective-policies\n  method: post\n  operationId: listEffectiveAclPolicies\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accessrequest/{id}\n  method: get\n  operationId: getAccessRequest\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accessrequest/{id}\n  method: put\n  operationId:\
   \ editAccessRequest\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest/{id}\n  method: delete\n  operationId: deleteAccessRequest\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest\n  method: get\n  operationId: getAccessRequests\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accessrequest\n  method: put\n  operationId: editAccessRequests\n  x-agentic-access:\n    action-class: acting\n \
   \   consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest\n  method: post\n  operationId: addAccessRequests\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest\n  method: delete\n  operationId: deleteAccessRequests\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest/count\n  method: get\n  operationId: countAccessRequests\n\
   \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accessrequest/search\n  method: get\n  operationId: searchAccessRequests\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accessrequest/report\n  method: get\n  operationId: reportAccessRequests\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accessrequest/grantAccess\n  method: put\n  operationId: accessRequestGrantAccess\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest/grantObjectAccess\n\
   \  method: put\n  operationId: accessRequestGrantObjectAccess\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest/ignore\n  method: put\n  operationId: accessRequestIgnore\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest/recall\n  method: put\n  operationId: accessRequestRecall\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
   \      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest/remind\n  method: put\n  operationId: accessRequestRemind\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accessrequest/myAccessRequests\n  method: get\n  operationId: getAccessRequestMyAccessRequests\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accesslevel/{id}\n  method: get\n  operationId: getAccessLevel\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accesslevel/{id}\n  method: put\n  operationId: editAccessLevel\n  x-agentic-access:\n    action-class:\
-  \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accesslevel/{id}\n  method: delete\n  operationId: deleteAccessLevel\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (835 KB total) ---\n# Full source: https://artifacts.apis.io/adobe-suite/agentic-access/adobe-suite-agentic-access.yml\n"
+  \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accesslevel/{id}\n  method: delete\n  operationId: deleteAccessLevel\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (833 KB total) ---\n# Full source: https://artifacts.apis.io/adobe-suite/agentic-access/adobe-suite-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/adobe-suite/agentic-access/adobe-suite-agentic-access.yml
-summary_line: 2823 operations · 1543 acting · 25 human-in-the-loop
+summary_line: 2823 operations · 1538 acting · 21 human-in-the-loop
 tags:
 - Artificial Intelligence
 - Analytics

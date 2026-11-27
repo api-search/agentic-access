@@ -3,36 +3,18 @@ acting_count: 0
 action_class_counts:
   connected: 5
 api_specs:
-- filename: google-adsense-accounts-api-openapi.yml
+- filename: google-adsense-adsense-accounts-api-openapi.yml
   format: yaml
-  label: Google AdSense Management Accounts API
-  slug: google-adsense-accounts-api
+  label: Google AdSense Management Adsense Adsense Accounts API
+  slug: google-adsense-adsense-accounts-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-adsense/openapi/google-adsense-accounts-api-openapi.yml
-- filename: google-adsense-adclients-api-openapi.yml
+  url: https://artifacts.apis.io/google-adsense/openapi/google-adsense-adsense-accounts-api-openapi.yml
+- filename: google-adsense-adsenseplatform-platforms-api-openapi.yml
   format: yaml
-  label: Google AdSense Management Adclients API
-  slug: google-adsense-adclients-api
+  label: Google AdSense Management Adsense Adsenseplatform Platforms API
+  slug: google-adsense-adsenseplatform-platforms-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-adsense/openapi/google-adsense-adclients-api-openapi.yml
-- filename: google-adsense-payments-api-openapi.yml
-  format: yaml
-  label: Google AdSense Management Payments API
-  slug: google-adsense-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-adsense/openapi/google-adsense-payments-api-openapi.yml
-- filename: google-adsense-reports-generate-api-openapi.yml
-  format: yaml
-  label: Google AdSense Management Reports:generate API
-  slug: google-adsense-reports-generate-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-adsense/openapi/google-adsense-reports-generate-api-openapi.yml
-- filename: google-adsense-ad-units-api-openapi.yml
-  format: yaml
-  label: Google AdSense Management Ad Units API
-  slug: google-adsense-ad-units-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-adsense/openapi/google-adsense-ad-units-api-openapi.yml
+  url: https://artifacts.apis.io/google-adsense/openapi/google-adsense-adsenseplatform-platforms-api-openapi.yml
 consequence_counts:
   read: 5
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -40,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Adsense Agentic Access
+name: Google AdSense Management Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

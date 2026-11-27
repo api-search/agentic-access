@@ -69,6 +69,12 @@ api_specs:
   slug: apibara-tech-market-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apibara-tech/openapi/apibara-tech-market-api-openapi.yml
+- filename: apibara-tech-vehicle-auction-api-openapi.yml
+  format: yaml
+  label: Apibara.tech Vehicle Auction API
+  slug: apibara-tech-vehicle-auction-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apibara-tech/openapi/apibara-tech-vehicle-auction-api-openapi.yml
 consequence_counts:
   read: 13
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -76,7 +82,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Apibara Tech Agentic Access
+name: Apibara.tech Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 13

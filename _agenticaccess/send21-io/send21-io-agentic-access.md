@@ -92,7 +92,7 @@ human_in_the_loop: 4
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Send21 Io Agentic Access
+name: send21-io Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

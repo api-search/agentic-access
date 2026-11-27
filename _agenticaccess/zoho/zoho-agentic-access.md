@@ -1,8 +1,8 @@
 ---
-acting_count: 710
+acting_count: 708
 action_class_counts:
-  acting: 710
-  connected: 560
+  acting: 708
+  connected: 562
 api_specs:
 - filename: postman.yaml
   format: yaml
@@ -1061,12 +1061,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-validation-rules-api-openapi.yml
 consequence_counts:
-  physical: 26
-  read: 560
-  safety-critical: 18
-  write: 666
+  physical: 21
+  read: 562
+  safety-critical: 7
+  write: 680
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 18
+human_in_the_loop: 7
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -1078,11 +1078,6 @@ notable_actions:
   human_in_the_loop: required
   method: DELETE
   path: /actions/watch
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/v1/agents/{agentId}/mapSkills
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -1106,56 +1101,6 @@ notable_actions:
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
-  method: PATCH
-  path: /api/v1/skillConfiguration
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/v1/skillTypes
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: DELETE
-  path: /api/v1/skillTypes/{skillTypeId}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PATCH
-  path: /api/v1/skillTypes/{skillTypeId}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/v1/skills
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/v1/skills/order
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: DELETE
-  path: /api/v1/skills/{skillId}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PATCH
-  path: /api/v1/skills/{skillId}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/v1/tickets/{ticketId}/executeSkillbasedAssignment
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/v1/tickets/{ticketId}/recalculateSkills
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
   method: POST
   path: /api/v1/tickets/{ticket_id}/revokeBlueprint
 - action_class: acting
@@ -1167,22 +1112,12 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/v1/blueprints/reorder
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/v1/contacts/inviteAsEndUser
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/v1/contacts/{contactId}/inviteAsEndUser
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /api/v1/mailReplyAddress/{mailReplyAddressId}/sendVerification
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/v1/skills/order
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -1198,14 +1133,79 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /api/v1/zohoFinance/{financeService}/invoices/markAsSent
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PATCH
+  path: /api/v1/zohoFinance/{financeService}/invoices/{id}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /restapi/v2/automl/workspaces/{workspace-id}/analysis/{analysis-id}/deployments/{deployment-id}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /restapi/v2/automl/workspaces/{workspace-id}/analysis/{analysis-id}/deployments/{deployment-id}/execute
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /restapi/v2/automl/workspaces/{workspace-id}/analysis/{analysis-id}/models/{model-id}/deployments
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /settings/custom_views/actions/change_sort
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /settings/custom_views/{id}/actions/change_sort
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /settings/layouts/{id}/actions/activate
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /settings/pipeline/actions/transfer
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /settings/portals/{portal}/user_type/{userType}/users/action/transfer
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /settings/territories/actions/transfer_and_delete
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /settings/territories/{id}/actions/transfer_and_delete
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /users/actions/transfer_and_delete
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /users/{userId}/actions/transfer
 operation_count: 1270
-overview: 'Zoho exposes 1270 API operations that an AI agent could call, of which 710 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Zoho exposes 1270 API operations that an AI agent could call, of which 708 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 560 read, 666 write, 26 physical, and 18 safety-critical.
+  By consequence: 562 read, 680 write, 21 physical, and 7 safety-critical.
 
 
-  18 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  7 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -1215,16 +1215,16 @@ slug: zoho-agentic-access
 source_filename: zoho-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-10-04'\nmethod: generated\nsource: openapi/zoho-account-api-openapi.yml, openapi/zoho-accountattachment-api-openapi.yml,\n  openapi/zoho-accountcomments-api-openapi.yml, openapi/zoho-accountcontactmappinginfo-api-openapi.yml,\n  openapi/zoho-accountdeduplication-api-openapi.yml, openapi/zoho-accountfollowers-api-openapi.yml,\n  openapi/zoho-accountsla-api-openapi.yml, openapi/zoho-accounttimeentry-api-openapi.yml, openapi/zoho-actions-api-openapi.yml,\n  openapi/zoho-activity-api-openapi.yml, openapi/zoho-agent-api-openapi.yml, openapi/zoho-agentpresence-api-openapi.yml,\n  openapi/zoho-agentsignatures-api-openapi.yml, openapi/zoho-agenttimeentry-api-openapi.yml,\n  openapi/zoho-apis-api-openapi.yml, openapi/zoho-appointments-s-api-openapi.yml, openapi/zoho-article-api-openapi.yml,\n  openapi/zoho-articleattachment-api-openapi.yml, openapi/zoho-articlecomment-api-openapi.yml,\n  openapi/zoho-articlefeedback-api-openapi.yml, openapi/zoho-articletranslation-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/zoho-account-api-openapi.yml, openapi/zoho-accountattachment-api-openapi.yml,\n  openapi/zoho-accountcomments-api-openapi.yml, openapi/zoho-accountcontactmappinginfo-api-openapi.yml,\n  openapi/zoho-accountdeduplication-api-openapi.yml, openapi/zoho-accountfollowers-api-openapi.yml,\n  openapi/zoho-accountsla-api-openapi.yml, openapi/zoho-accounttimeentry-api-openapi.yml, openapi/zoho-actions-api-openapi.yml,\n  openapi/zoho-activity-api-openapi.yml, openapi/zoho-agent-api-openapi.yml, openapi/zoho-agentpresence-api-openapi.yml,\n  openapi/zoho-agentsignatures-api-openapi.yml, openapi/zoho-agenttimeentry-api-openapi.yml,\n  openapi/zoho-apis-api-openapi.yml, openapi/zoho-appointments-s-api-openapi.yml, openapi/zoho-article-api-openapi.yml,\n  openapi/zoho-articleattachment-api-openapi.yml, openapi/zoho-articlecomment-api-openapi.yml,\n  openapi/zoho-articlefeedback-api-openapi.yml, openapi/zoho-articletranslation-api-openapi.yml,\n\
   \  openapi/zoho-attachments-api-openapi.yml, openapi/zoho-automationengine-api-openapi.yml, openapi/zoho-automationfeaturecount-api-openapi.yml,\n  openapi/zoho-backup-api-openapi.yml, openapi/zoho-badge-api-openapi.yml, openapi/zoho-blueprints-api-openapi.yml,\n  openapi/zoho-blueprinttransitions-api-openapi.yml, openapi/zoho-buginteg-api-openapi.yml,\n  openapi/zoho-bulk-export-asynchronous-api-openapi.yml, openapi/zoho-bulk-export-synchronous-api-openapi.yml,\n  openapi/zoho-bulk-import-api-openapi.yml, openapi/zoho-bulk-import-asynchronous-api-openapi.yml,\n  openapi/zoho-bulk-import-batch-api-openapi.yml, openapi/zoho-bulk-import-synchronous-api-openapi.yml,\n  openapi/zoho-business-hour-api-openapi.yml, openapi/zoho-call-api-openapi.yml, openapi/zoho-callcomments-api-openapi.yml,\n  openapi/zoho-channel-api-openapi.yml, openapi/zoho-community-api-openapi.yml, openapi/zoho-communityattachment-api-openapi.yml,\n  openapi/zoho-communitycategory-api-openapi.yml, openapi/zoho-communitycomment-api-openapi.yml,\n\
   \  openapi/zoho-communitypreferences-api-openapi.yml, openapi/zoho-communitytopic-api-openapi.yml,\n  openapi/zoho-communityuser-api-openapi.yml, openapi/zoho-composite-requests-api-openapi.yml,\n  openapi/zoho-contact-api-openapi.yml, openapi/zoho-contact-roles-api-openapi.yml, openapi/zoho-contactattachment-api-openapi.yml,\n  openapi/zoho-contactcomments-api-openapi.yml, openapi/zoho-contactdeduplication-api-openapi.yml,\n  openapi/zoho-contactfollowers-api-openapi.yml, openapi/zoho-contactprofile-api-openapi.yml,\n  openapi/zoho-contacts-api-openapi.yml, openapi/zoho-contacttimeentry-api-openapi.yml, openapi/zoho-contract-api-openapi.yml,\n  openapi/zoho-coql-api-openapi.yml, openapi/zoho-countriesandlanguages-api-openapi.yml, openapi/zoho-customerhappiness-api-openapi.yml,\n  openapi/zoho-customview-api-openapi.yml, openapi/zoho-dashboardmetrics-api-openapi.yml, openapi/zoho-dashboards-api-openapi.yml,\n  openapi/zoho-data-apis-api-openapi.yml, openapi/zoho-deleted-api-openapi.yml,\
   \ openapi/zoho-department-api-openapi.yml,\n  openapi/zoho-dependencymappings-api-openapi.yml, openapi/zoho-displayentity-api-openapi.yml,\n  openapi/zoho-domainmapping-api-openapi.yml, openapi/zoho-email-drafts-api-openapi.yml, openapi/zoho-email-templates-api-openapi.yml,\n  openapi/zoho-emailfailurealert-api-openapi.yml, openapi/zoho-emails-api-openapi.yml, openapi/zoho-emails-sharing-details-api-openapi.yml,\n  openapi/zoho-embed-apis-api-openapi.yml, openapi/zoho-entityblueprints-api-openapi.yml, openapi/zoho-event-api-openapi.yml,\n  openapi/zoho-eventcomments-api-openapi.yml, openapi/zoho-events-api-openapi.yml, openapi/zoho-features-api-openapi.yml,\n  openapi/zoho-field-api-openapi.yml, openapi/zoho-files-api-openapi.yml, openapi/zoho-finance-api-openapi.yml,\n  openapi/zoho-followers-api-openapi.yml, openapi/zoho-genericaction-api-openapi.yml, openapi/zoho-global-picklists-api-openapi.yml,\n  openapi/zoho-help-center-api-openapi.yml, openapi/zoho-helpcentergroups-api-openapi.yml,\
   \ openapi/zoho-holiday-list-api-openapi.yml,\n  openapi/zoho-holidays-api-openapi.yml, openapi/zoho-im-channel-api-openapi.yml, openapi/zoho-im-message-api-openapi.yml,\n  openapi/zoho-im-metrics-api-openapi.yml, openapi/zoho-im-session-api-openapi.yml, openapi/zoho-imcannedmessage-api-openapi.yml,\n  openapi/zoho-import-api-openapi.yml, openapi/zoho-kbcategory-api-openapi.yml, openapi/zoho-kbcategorylogo-api-openapi.yml,\n  openapi/zoho-kbrootcategory-api-openapi.yml, openapi/zoho-kbsection-api-openapi.yml, openapi/zoho-label-api-openapi.yml,\n  openapi/zoho-layout-api-openapi.yml, openapi/zoho-layoutrulecriteria-api-openapi.yml, openapi/zoho-layoutrules-api-openapi.yml,\n  openapi/zoho-layouts-api-openapi.yml, openapi/zoho-leads-api-openapi.yml, openapi/zoho-license-api-openapi.yml,\n  openapi/zoho-locking-information-s-api-openapi.yml, openapi/zoho-mailreplyaddress-api-openapi.yml,\n  openapi/zoho-metadata-apis-api-openapi.yml, openapi/zoho-modeling-apis-api-openapi.yml, openapi/zoho-module-api-openapi.yml,\n\
   \  openapi/zoho-newtickethistory-api-openapi.yml, openapi/zoho-notes-api-openapi.yml, openapi/zoho-org-api-openapi.yml,\n  openapi/zoho-organization-api-openapi.yml, openapi/zoho-pendingapproval-api-openapi.yml, openapi/zoho-permalink-api-openapi.yml,\n  openapi/zoho-photo-api-openapi.yml, openapi/zoho-pinnedconversation-api-openapi.yml, openapi/zoho-product-api-openapi.yml,\n  openapi/zoho-productattachment-api-openapi.yml, openapi/zoho-profile-api-openapi.yml, openapi/zoho-read-api-openapi.yml,\n  openapi/zoho-records-api-openapi.yml, openapi/zoho-recycle-bin-api-openapi.yml, openapi/zoho-reports-api-openapi.yml,\n  openapi/zoho-role-api-openapi.yml, openapi/zoho-routingpreference-api-openapi.yml, openapi/zoho-rulegroup-api-openapi.yml,\n  openapi/zoho-search-api-openapi.yml, openapi/zoho-services-s-api-openapi.yml, openapi/zoho-settings-api-openapi.yml,\n  openapi/zoho-sharing-collaboration-apis-api-openapi.yml, openapi/zoho-sharingrule-api-openapi.yml,\n  openapi/zoho-skill-api-openapi.yml,\
   \ openapi/zoho-skillconfiguration-api-openapi.yml, openapi/zoho-skilltype-api-openapi.yml,\n  openapi/zoho-subjectaccessrequest-api-openapi.yml, openapi/zoho-supportemaildomain-api-openapi.yml,\n  openapi/zoho-supportplan-api-openapi.yml, openapi/zoho-task-api-openapi.yml, openapi/zoho-task-comments-api-openapi.yml,\n  openapi/zoho-taskattachment-api-openapi.yml, openapi/zoho-tasktimeentry-api-openapi.yml, openapi/zoho-tasktimer-api-openapi.yml,\n  openapi/zoho-team-api-openapi.yml, openapi/zoho-template-folders-api-openapi.yml, openapi/zoho-thread-api-openapi.yml,\n  openapi/zoho-ticket-api-openapi.yml, openapi/zoho-ticketapprovals-api-openapi.yml, openapi/zoho-ticketattachment-api-openapi.yml,\n  openapi/zoho-ticketcomment-api-openapi.yml, openapi/zoho-ticketcount-api-openapi.yml, openapi/zoho-ticketfollowers-api-openapi.yml,\n  openapi/zoho-tickettag-api-openapi.yml, openapi/zoho-tickettemplate-api-openapi.yml, openapi/zoho-tickettimeentry-api-openapi.yml,\n  openapi/zoho-tickettimer-api-openapi.yml,\
-  \ openapi/zoho-time-tracking-api-openapi.yml, openapi/zoho-timeline-api-openapi.yml,\n  openapi/zoho-upload-api-openapi.yml, openapi/zoho-upsert-api-openapi.yml, openapi/zoho-user-api-openapi.yml,\n  openapi/zoho-user-management-apis-api-openapi.yml, openapi/zoho-users-api-openapi.yml, openapi/zoho-validation-rules-api-openapi.yml,\n  openapi/zoho-validationrulecriteria-api-openapi.yml, openapi/zoho-webhook-api-openapi.yml,\n  openapi/zoho-widget-api-openapi.yml, openapi/zoho-workflow-configurations-api-openapi.yml,\n  openapi/zoho-write-api-openapi.yml, openapi/zoho-zia-org-enrichment-api-openapi.yml, openapi/zoho-zoho-crm-related-records-api-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1270\n  by_action_class:\n    acting: 710\n   \
-  \ connected: 560\n  by_consequence:\n    write: 666\n    read: 560\n    physical: 26\n    safety-critical: 18\n  human_in_the_loop_required: 18\noperations:\n- path: /api/v1/accounts/{accountId}/associateProducts\n  method: post\n  operationId: associateProductsWithAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - Desk.contacts.UPDATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/accounts/{accountId}/merge\n  method: post\n  operationId: mergeAccounts\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - Desk.contacts.UPDATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
-  - path: /api/v1/contacts/{contactId}/accounts\n  method: get\n  operationId: getAccountsByContact\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.contacts.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts/{accountId}/statistics\n  method: get\n  operationId: getAccountStatistics\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.contacts.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts/{accountId}/tickets\n  method: get\n  operationId: getTicketsByAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.search.READ\n    - Desk.tickets.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts\n  method: get\n  operationId: getAccounts\n  x-agentic-access:\n    action-class: connected\n    consequence:\
+  \ openapi/zoho-time-tracking-api-openapi.yml, openapi/zoho-timeline-api-openapi.yml,\n  openapi/zoho-upload-api-openapi.yml, openapi/zoho-upsert-api-openapi.yml, openapi/zoho-user-api-openapi.yml,\n  openapi/zoho-user-management-apis-api-openapi.yml, openapi/zoho-users-api-openapi.yml, openapi/zoho-validation-rules-api-openapi.yml,\n  openapi/zoho-validationrulecriteria-api-openapi.yml, openapi/zoho-webhook-api-openapi.yml,\n  openapi/zoho-widget-api-openapi.yml, openapi/zoho-workflow-configurations-api-openapi.yml,\n  openapi/zoho-write-api-openapi.yml, openapi/zoho-zia-org-enrichment-api-openapi.yml, openapi/zoho-zoho-crm-related-records-api-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1270\n  by_action_class:\n    acting: 708\n   \
+  \ connected: 562\n  by_consequence:\n    write: 680\n    read: 562\n    physical: 21\n    safety-critical: 7\n  human_in_the_loop_required: 7\noperations:\n- path: /api/v1/accounts/{accountId}/associateProducts\n  method: post\n  operationId: associateProductsWithAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - Desk.contacts.UPDATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/accounts/{accountId}/merge\n  method: post\n  operationId: mergeAccounts\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - Desk.contacts.UPDATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path:\
+  \ /api/v1/contacts/{contactId}/accounts\n  method: get\n  operationId: getAccountsByContact\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.contacts.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts/{accountId}/statistics\n  method: get\n  operationId: getAccountStatistics\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.contacts.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts/{accountId}/tickets\n  method: get\n  operationId: getTicketsByAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.search.READ\n    - Desk.tickets.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts\n  method: get\n  operationId: getAccounts\n  x-agentic-access:\n    action-class: connected\n    consequence:\
   \ read\n    subject: optional\n    scope:\n    - Desk.contacts.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts\n  method: post\n  operationId: createAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - Desk.contacts.CREATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/accounts/{accountId}/contracts\n  method: get\n  operationId: getContractsByAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.settings.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts/{accountId}\n  method: get\n  operationId: getAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.contacts.READ\n\
   \    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts/{accountId}\n  method: patch\n  operationId: updateAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - Desk.contacts.UPDATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/accounts/{accountId}/history\n  method: get\n  operationId: getTicketHistoryByAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.contacts.READ\n    - Desk.tickets.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts/moveToTrash\n  method: post\n  operationId: deleteAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - Desk.contacts.DELETE\n    audience: null\n\
   \    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/products/{productId}/accounts\n  method: get\n  operationId: getAccountsByProduct\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - Desk.contacts.READ\n    - Desk.settings.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/accounts/updateMany\n  method: post\n  operationId: bulkUpdateAccounts\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - Desk.contacts.UPDATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/accounts/{accountId}/attachments\n  method: get\n  operationId: getAccountAttachments\n  x-agentic-access:\n\
@@ -1248,9 +1248,9 @@ source_yaml: "generated: '2026-10-04'\nmethod: generated\nsource: openapi/zoho-a
   \    audit: required\n- path: /actions/watch\n  method: put\n  operationId: updateNotificationDetails\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - ZohoCRM.notifications.ALL\n    - ZohoCRM.notifications.UPDATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /actions/watch\n  method: patch\n  operationId: updateNotificationInfo\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - ZohoCRM.notifications.ALL\n    - ZohoCRM.notifications.UPDATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /actions/watch\n  method: delete\n  operationId: disableNotifications\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: safety-critical\n    subject: required\n    scope:\n    - ZohoCRM.notifications.ALL\n    - ZohoCRM.notifications.DELETE\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /{module}/actions/portal_invite\n  method: post\n  operationId: inviteUsers\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - ZohoCRM.settings.clientportal.CREATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /{module}/actions/portal_invite\n  method: get\n  operationId: getScheduledInviteUsersInfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n\
   \    - ZohoCRM.settings.clientportal.READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /{module}/{recordId}/actions/portal_invite\n  method: post\n  operationId: singleInviteUser\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - ZohoCRM.settings.clientportal.CREATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /{module}/{recordID}/actions/clone\n  method: post\n  operationId: cloneRecord\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - ZohoCRM.modules.Accounts.CREATE\n    - ZohoCRM.modules.Activities.CREATE\n    - ZohoCRM.modules.Attachments.CREATE\n    - ZohoCRM.modules.CREATE\n    - ZohoCRM.modules.Calls.CREATE\n    - ZohoCRM.modules.Campaigns.CREATE\n    - ZohoCRM.modules.Cases.CREATE\n    - ZohoCRM.modules.Contacts.CREATE\n\
-  \    - ZohoCRM.modules.Deals.CREATE\n    - ZohoCRM.modules.Events.CREATE\n    - ZohoCRM.modules.Forecasts.CREATE\n    - ZohoCRM.modules.Invoices.CREATE\n    - ZohoCRM.modules.Leads.CREATE\n    - ZohoCRM.modules.Notes.CREATE\n    - ZohoCRM.modules.Products.CREATE\n    - ZohoCRM.modules.Quotes.CREATE\n    - ZohoCRM.modules.Solutions.CREATE\n    - ZohoCRM.modules.Tasks.CREATE\n    - ZohoCRM.modules.Vendors.CREATE\n    - ZohoCRM.modules.custom.CREATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (468 KB total) ---\n# Full source: https://artifacts.apis.io/zoho/agentic-access/zoho-agentic-access.yml\n"
+  \    - ZohoCRM.modules.Deals.CREATE\n    - ZohoCRM.modules.Events.CREATE\n    - ZohoCRM.modules.Forecasts.CREATE\n    - ZohoCRM.modules.Invoices.CREATE\n    - ZohoCRM.modules.Leads.CREATE\n    - ZohoCRM.modules.Notes.CREATE\n    - ZohoCRM.modules.Products.CREATE\n    - ZohoCRM.modules.Quotes.CREATE\n    - ZohoCRM.modules.Solutions.CREATE\n    - ZohoCRM.modules.Tasks.CREATE\n    - ZohoCRM.modules.Vendors.CREATE\n    - ZohoCRM.modules.custom.CREATE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (467 KB total) ---\n# Full source: https://artifacts.apis.io/zoho/agentic-access/zoho-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/zoho/agentic-access/zoho-agentic-access.yml
-summary_line: 1270 operations · 710 acting · 18 human-in-the-loop
+summary_line: 1270 operations · 708 acting · 7 human-in-the-loop
 tags:
 - Analytics
 - Collaboration

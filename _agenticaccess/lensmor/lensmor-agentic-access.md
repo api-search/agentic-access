@@ -84,7 +84,7 @@ source_yaml: "generated: '2026-11-02'\nmethod: generated\nsource: openapi/lensmo
 source_yaml_url: https://artifacts.apis.io/lensmor/agentic-access/lensmor-agentic-access.yml
 summary_line: 31 operations · 11 acting
 tags:
-- Event-Intelligence
+- Event Intelligence
 - B2B
 - Software-as-a-Service
 - Lead Generation

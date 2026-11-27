@@ -9,18 +9,18 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Farmneural Com Agentic Access
+name: farmneural-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3
-overview: 'FarmNeural exposes 3 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'farmneural-com exposes 3 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 3 read.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: FarmNeural
+provider_name: farmneural-com
 provider_slug: farmneural-com
 slug: farmneural-com-agentic-access
 source_filename: farmneural-com-agentic-access.yml
@@ -32,9 +32,4 @@ source_yaml_url: https://artifacts.apis.io/farmneural-com/agentic-access/farmneu
 summary_line: 3 operations
 tags:
 - Company
-- Agriculture
-- Irrigation
-- SaaS
-- Water-Management
-- Precision-Farming
 ---

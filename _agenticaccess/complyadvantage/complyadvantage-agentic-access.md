@@ -163,14 +163,14 @@ api_specs:
 consequence_counts:
   physical: 4
   read: 91
-  safety-critical: 2
-  write: 87
+  safety-critical: 1
+  write: 88
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 2
+human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Complyadvantage Agentic Access
+name: ComplyAdvantage Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -178,11 +178,6 @@ notable_actions:
   human_in_the_loop: required
   method: PATCH
   path: /v2/customers/{customer_identifier}/scores
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PUT
-  path: /v3/transactions/{identifier}/risk_types
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -207,10 +202,10 @@ operation_count: 184
 overview: 'ComplyAdvantage exposes 184 API operations that an AI agent could call, of which 93 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 91 read, 87 write, 4 physical, and 2 safety-critical.
+  By consequence: 91 read, 88 write, 4 physical, and 1 safety-critical.
 
 
-  2 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -220,8 +215,8 @@ slug: complyadvantage-agentic-access
 source_filename: complyadvantage-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-16'\nmethod: generated\nsource: openapi/complyadvantage-accounts-api-openapi.yml, openapi/complyadvantage-alerts-risks-api-openapi.yml,\n  openapi/complyadvantage-audit-api-openapi.yml, openapi/complyadvantage-authentication-api-openapi.yml,\n  openapi/complyadvantage-batch-processing-api-openapi.yml, openapi/complyadvantage-case-management-api-openapi.yml,\n  openapi/complyadvantage-case-workflows-api-openapi.yml, openapi/complyadvantage-cases-api-openapi.yml,\n  openapi/complyadvantage-clients-api-openapi.yml, openapi/complyadvantage-custom-fields-api-openapi.yml,\n  openapi/complyadvantage-custom-lists-api-openapi.yml, openapi/complyadvantage-customers-api-openapi.yml,\n  openapi/complyadvantage-email-configurations-api-openapi.yml, openapi/complyadvantage-enrichment-api-openapi.yml,\n  openapi/complyadvantage-exports-api-openapi.yml, openapi/complyadvantage-iam-api-openapi.yml,\n  openapi/complyadvantage-labels-api-openapi.yml, openapi/complyadvantage-monitored-searches-api-openapi.yml,\n\
-  \  openapi/complyadvantage-onboarding-api-openapi.yml, openapi/complyadvantage-payment-screening-api-openapi.yml,\n  openapi/complyadvantage-regulatory-reporting-api-openapi.yml, openapi/complyadvantage-screening-configurations-api-openapi.yml,\n  openapi/complyadvantage-searches-api-openapi.yml, openapi/complyadvantage-transactions-api-openapi.yml,\n  openapi/complyadvantage-users-api-openapi.yml, openapi/complyadvantage-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 184\n  by_action_class:\n    connected: 91\n    acting: 93\n  by_consequence:\n    read: 91\n    write: 87\n    safety-critical: 2\n    physical: 4\n  human_in_the_loop_required: 2\noperations:\n- path: /v2/accounts/me\n  method: get\n  operationId: identity_v2_accounts_me_getMyAccount\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/complyadvantage-accounts-api-openapi.yml, openapi/complyadvantage-alerts-risks-api-openapi.yml,\n  openapi/complyadvantage-audit-api-openapi.yml, openapi/complyadvantage-authentication-api-openapi.yml,\n  openapi/complyadvantage-batch-processing-api-openapi.yml, openapi/complyadvantage-case-management-api-openapi.yml,\n  openapi/complyadvantage-case-workflows-api-openapi.yml, openapi/complyadvantage-cases-api-openapi.yml,\n  openapi/complyadvantage-clients-api-openapi.yml, openapi/complyadvantage-custom-fields-api-openapi.yml,\n  openapi/complyadvantage-custom-lists-api-openapi.yml, openapi/complyadvantage-customers-api-openapi.yml,\n  openapi/complyadvantage-email-configurations-api-openapi.yml, openapi/complyadvantage-enrichment-api-openapi.yml,\n  openapi/complyadvantage-exports-api-openapi.yml, openapi/complyadvantage-iam-api-openapi.yml,\n  openapi/complyadvantage-labels-api-openapi.yml, openapi/complyadvantage-monitored-searches-api-openapi.yml,\n\
+  \  openapi/complyadvantage-onboarding-api-openapi.yml, openapi/complyadvantage-payment-screening-api-openapi.yml,\n  openapi/complyadvantage-regulatory-reporting-api-openapi.yml, openapi/complyadvantage-screening-configurations-api-openapi.yml,\n  openapi/complyadvantage-searches-api-openapi.yml, openapi/complyadvantage-transactions-api-openapi.yml,\n  openapi/complyadvantage-users-api-openapi.yml, openapi/complyadvantage-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 184\n  by_action_class:\n    connected: 91\n    acting: 93\n  by_consequence:\n    read: 91\n    write: 88\n    safety-critical: 1\n    physical: 4\n  human_in_the_loop_required: 1\noperations:\n- path: /v2/accounts/me\n  method: get\n  operationId: identity_v2_accounts_me_getMyAccount\n\
   \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/accounts/me\n  method: put\n  operationId: identity_v2_accounts_me_updateUserAccountMetadata\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/accounts/me/users\n  method: get\n  operationId: identity_v2_accounts_me_users_getMyAccountsUsers\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/alerts/mutes\n  method: get\n  operationId: alertServiceGetAlertMutes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n\
   \    audit: none\n- path: /v2/alerts/mutes\n  method: post\n  operationId: alertServiceCreateAlertMute\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/alerts/mutes/{alert_mute_key}/customer/{customer_identifier}\n  method: delete\n  operationId: alertServiceDeleteAlertMute\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/alerts/{alert_identifier}/risks\n  method: get\n  operationId: alertServiceGetRisks\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n\
   \      max-ttl: 3600\n    audit: none\n- path: /v2/alerts/{alert_identifier}/risks/{risk_identifier}/decision\n  method: post\n  operationId: alertServiceChangeRiskStatus\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/alerts/{alert_identifier}/transition\n  method: post\n  operationId: alertServiceTransitionAlertState\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/entity-screening/risks/{risk_identifier}/notes\n  method: get\n  operationId: entityScreeningGetRiskNotes\n  x-agentic-access:\n    action-class: connected\n\
@@ -255,7 +250,7 @@ source_yaml: "generated: '2026-09-16'\nmethod: generated\nsource: openapi/comply
   \    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v3/enrichment/lookup-lists/{identifier}/promote-draft\n  method: post\n  operationId: meshEnrichmentServicePostPromoteDraft\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v3/enrichment/lookup-lists/{identifier}/versions\n  method: get\n  operationId: meshEnrichmentServiceListLookupListVersions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v3/enrichment/lookup-lists/{identifier}/versions\n  method: post\n  operationId: meshEnrichmentServiceCreateLookupListVersion\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v3/enrichment/lookup-lists/{identifier}/versions/{version_identifier}/download\n  method: get\n  operationId: meshEnrichmentServiceListLookupListVersionItemsDownload\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (58 KB total) ---\n# Full source: https://artifacts.apis.io/complyadvantage/agentic-access/complyadvantage-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/complyadvantage/agentic-access/complyadvantage-agentic-access.yml
-summary_line: 184 operations · 93 acting · 2 human-in-the-loop
+summary_line: 184 operations · 93 acting · 1 human-in-the-loop
 tags:
 - AML
 - Fraud Prevention

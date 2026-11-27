@@ -16,6 +16,12 @@ api_specs:
   slug: google-classroom-invitations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-classroom/openapi/google-classroom-invitations-api-openapi.yml
+- filename: google-classroom-registrations-api-openapi.yml
+  format: yaml
+  label: Google Classroom Registrations API
+  slug: google-classroom-registrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-classroom/openapi/google-classroom-registrations-api-openapi.yml
 - filename: google-classroom-user-profiles-api-openapi.yml
   format: yaml
   label: Google Classroom User Profiles API

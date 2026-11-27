@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: derived
-name: Hakuto 0209 Com Agentic Access
+name: HaneruTo Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 16

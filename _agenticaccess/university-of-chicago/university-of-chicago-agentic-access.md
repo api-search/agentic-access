@@ -1,8 +1,8 @@
 ---
-acting_count: 96
+acting_count: 95
 action_class_counts:
-  acting: 96
-  connected: 77
+  acting: 95
+  connected: 78
 api_specs:
 - filename: university-of-chicago-admin-user-api-openapi.yml
   format: yaml
@@ -239,15 +239,15 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-chicago/openapi/university-of-chicago-graph-ql-api-openapi.yml
 consequence_counts:
-  read: 77
+  read: 78
   safety-critical: 1
-  write: 95
+  write: 94
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: University Of Chicago Agentic Access
+name: University of Chicago Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -256,10 +256,10 @@ notable_actions:
   method: POST
   path: /oauth2/revoke
 operation_count: 173
-overview: 'University of Chicago exposes 173 API operations that an AI agent could call, of which 96 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'University of Chicago exposes 173 API operations that an AI agent could call, of which 95 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 77 read, 95 write, and 1 safety-critical.
+  By consequence: 78 read, 94 write, and 1 safety-critical.
 
 
   1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -272,9 +272,9 @@ slug: university-of-chicago-agentic-access
 source_filename: university-of-chicago-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/university-of-chicago-admin-user-api-openapi.yml, openapi/university-of-chicago-alias-api-openapi.yml,\n  openapi/university-of-chicago-bulk-api-openapi.yml, openapi/university-of-chicago-bundle-api-openapi.yml,\n  openapi/university-of-chicago-communities-api-openapi.yml, openapi/university-of-chicago-core-metadata-api-openapi.yml,\n  openapi/university-of-chicago-credentials-api-api-openapi.yml, openapi/university-of-chicago-credentials-api-openapi.yml,\n  openapi/university-of-chicago-credentials-cdis-api-openapi.yml, openapi/university-of-chicago-credentials-google-api-openapi.yml,\n  openapi/university-of-chicago-credentials-provider-api-openapi.yml, openapi/university-of-chicago-data-api-openapi.yml,\n  openapi/university-of-chicago-datasets-api-openapi.yml, openapi/university-of-chicago-dictionary-api-openapi.yml,\n  openapi/university-of-chicago-dos-api-openapi.yml, openapi/university-of-chicago-drs-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/university-of-chicago-admin-user-api-openapi.yml, openapi/university-of-chicago-alias-api-openapi.yml,\n  openapi/university-of-chicago-bulk-api-openapi.yml, openapi/university-of-chicago-bundle-api-openapi.yml,\n  openapi/university-of-chicago-communities-api-openapi.yml, openapi/university-of-chicago-core-metadata-api-openapi.yml,\n  openapi/university-of-chicago-credentials-api-api-openapi.yml, openapi/university-of-chicago-credentials-api-openapi.yml,\n  openapi/university-of-chicago-credentials-cdis-api-openapi.yml, openapi/university-of-chicago-credentials-google-api-openapi.yml,\n  openapi/university-of-chicago-credentials-provider-api-openapi.yml, openapi/university-of-chicago-data-api-openapi.yml,\n  openapi/university-of-chicago-datasets-api-openapi.yml, openapi/university-of-chicago-dictionary-api-openapi.yml,\n  openapi/university-of-chicago-dos-api-openapi.yml, openapi/university-of-chicago-drs-api-openapi.yml,\n\
   \  openapi/university-of-chicago-dry-run-api-openapi.yml, openapi/university-of-chicago-entity-api-openapi.yml,\n  openapi/university-of-chicago-export-api-openapi.yml, openapi/university-of-chicago-file-api-openapi.yml,\n  openapi/university-of-chicago-global-api-openapi.yml, openapi/university-of-chicago-google-api-openapi.yml,\n  openapi/university-of-chicago-graph-ql-api-openapi.yml, openapi/university-of-chicago-guid-api-openapi.yml,\n  openapi/university-of-chicago-index-api-openapi.yml, openapi/university-of-chicago-keys-api-openapi.yml,\n  openapi/university-of-chicago-link-api-openapi.yml, openapi/university-of-chicago-login-api-openapi.yml,\n  openapi/university-of-chicago-logout-api-openapi.yml, openapi/university-of-chicago-oauth2-api-openapi.yml,\n  openapi/university-of-chicago-oidc-api-openapi.yml, openapi/university-of-chicago-privacy-policy-api-openapi.yml,\n  openapi/university-of-chicago-program-api-openapi.yml, openapi/university-of-chicago-project-api-openapi.yml,\n\
-  \  openapi/university-of-chicago-query-api-openapi.yml, openapi/university-of-chicago-records-api-openapi.yml,\n  openapi/university-of-chicago-register-api-openapi.yml, openapi/university-of-chicago-system-api-openapi.yml,\n  openapi/university-of-chicago-user-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 173\n  by_action_class:\n    connected: 77\n    acting: 96\n  by_consequence:\n    read: 77\n    write: 95\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /admin/user/{username}\n  method: get\n  operationId: getUserInfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - user\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /admin/user/{username}/soft\n\
+  \  openapi/university-of-chicago-query-api-openapi.yml, openapi/university-of-chicago-records-api-openapi.yml,\n  openapi/university-of-chicago-register-api-openapi.yml, openapi/university-of-chicago-system-api-openapi.yml,\n  openapi/university-of-chicago-user-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 173\n  by_action_class:\n    connected: 78\n    acting: 95\n  by_consequence:\n    read: 78\n    write: 94\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /admin/user/{username}\n  method: get\n  operationId: getUserInfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - user\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /admin/user/{username}/soft\n\
   \  method: delete\n  operationId: softDeleteUser\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - admin\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/user/{username}/reactivate\n  method: post\n  operationId: reactivateUser\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - admin\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/user\n  method: post\n  operationId: createUser\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - admin\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n   \
   \   human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /alias/\n  method: get\n  operationId: listAlistEntries\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /alias/{ALIASSTRING}\n  method: put\n  operationId: upsertEntry\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /alias/{ALIASSTRING}\n  method: get\n  operationId: getAliasEntry\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /alias/{ALIASSTRING}\n  method: delete\n  operationId: deleteAliasEntry\n  x-agentic-access:\n   \
   \ action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /bulk/documents\n  method: post\n  operationId: getBulkIds\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /bundle\n  method: post\n  operationId: postBundle\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /bundle\n  method: get\n  operationId: ListBundles\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
@@ -307,7 +307,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/univer
   \    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v0/submission/<program>/<project>/export\n  method: post\n  operationId: postV0Submission<program><project>Export\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v0/submission/<program>/<project>/files/<file_uuid>\n  method: delete\n  operationId: deleteV0Submission<program><project>Files<fileUuid>\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v0/submission/<program>/<project>/files/<file_uuid>\n  method: get\n\
   \  operationId: getV0Submission<program><project>Files<fileUuid>\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v0/submission/<program>/<project>/files/<file_uuid>\n  method: post\n  operationId: postV0Submission<program><project>Files<fileUuid>\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (54 KB total) ---\n# Full source: https://artifacts.apis.io/university-of-chicago/agentic-access/university-of-chicago-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/university-of-chicago/agentic-access/university-of-chicago-agentic-access.yml
-summary_line: 173 operations · 96 acting · 1 human-in-the-loop
+summary_line: 173 operations · 95 acting · 1 human-in-the-loop
 tags:
 - University
 - Higher Education

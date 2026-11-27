@@ -67,7 +67,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Ordogrid Agentic Access
+name: OrdoGrid Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -175,7 +175,7 @@ source_yaml_url: https://artifacts.apis.io/ordogrid/agentic-access/ordogrid-agen
 summary_line: 79 operations · 39 acting
 tags:
 - Invoicing
-- PEPPOL
+- Peppol
 - Belgium
 - Software-as-a-Service
 - business-documents

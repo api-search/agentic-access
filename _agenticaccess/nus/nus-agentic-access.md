@@ -30,7 +30,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: derived
-name: Nus Agentic Access
+name: National University of Singapore Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 8

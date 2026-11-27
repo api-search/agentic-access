@@ -54,7 +54,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Dflow Agentic Access
+name: DFlow Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 14
@@ -88,7 +88,6 @@ tags:
 - Blockchain
 - MEV Protection
 - Prediction Markets
-- Agent Ready
 - Real-Time
 - Cryptocurrency
 ---

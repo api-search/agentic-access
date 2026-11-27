@@ -3,12 +3,12 @@ acting_count: 0
 action_class_counts:
   connected: 1
 api_specs:
-- filename: google-pagespeed-analysis-api-openapi.yml
+- filename: google-pagespeed-pagespeedapi-api-openapi.yml
   format: yaml
-  label: Google PageSpeed Analysis API
-  slug: google-pagespeed-analysis-api
+  label: Google PageSpeed Pagespeed Pagespeedapi API
+  slug: google-pagespeed-pagespeedapi-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-pagespeed/openapi/google-pagespeed-analysis-api-openapi.yml
+  url: https://artifacts.apis.io/google-pagespeed/openapi/google-pagespeed-pagespeedapi-api-openapi.yml
 consequence_counts:
   read: 1
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Pagespeed Agentic Access
+name: Google PageSpeed Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

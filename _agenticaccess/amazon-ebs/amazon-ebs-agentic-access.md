@@ -10,6 +10,12 @@ api_specs:
   slug: amazon-ebs-amazon-ebs-amazon-elastic-block-store-ebs-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amazon-ebs/openapi/amazon-ebs-amazon-ebs-amazon-elastic-block-store-ebs-api-api-openapi.yml
+- filename: amazon-ebs-blocks-api-openapi.yml
+  format: yaml
+  label: Amazon EBS Ebs Blocks API
+  slug: amazon-ebs-blocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amazon-ebs/openapi/amazon-ebs-blocks-api-openapi.yml
 consequence_counts:
   read: 2
   write: 5
@@ -18,7 +24,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Amazon Ebs Agentic Access
+name: Amazon EBS Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

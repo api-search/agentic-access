@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Canonicai Com Agentic Access
+name: CanonicAI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 9

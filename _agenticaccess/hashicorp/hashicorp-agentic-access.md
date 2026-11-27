@@ -37,7 +37,7 @@ human_in_the_loop: 17
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Hashicorp Agentic Access
+name: HashiCorp Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

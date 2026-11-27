@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Europe Pmc Agentic Access
+name: Europe PMC Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2

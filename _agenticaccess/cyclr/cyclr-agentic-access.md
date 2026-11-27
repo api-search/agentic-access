@@ -4,60 +4,102 @@ action_class_counts:
   acting: 16
   connected: 12
 api_specs:
-- filename: cyclr-cyclr-asyncapi.yml
+- filename: cyclr-account-connector-custom-categories-api-openapi.yml
+  format: yaml
+  label: Cyclr Account Connector Custom Categories API
+  slug: cyclr-account-connector-custom-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-account-connector-custom-categories-api-openapi.yml
+- filename: cyclr-account-connector-properties-api-openapi.yml
+  format: yaml
+  label: Cyclr Account Connector Properties API
+  slug: cyclr-account-connector-properties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-account-connector-properties-api-openapi.yml
+- filename: cyclr-account-connectors-api-openapi.yml
+  format: yaml
+  label: Cyclr Account Connectors API
+  slug: cyclr-account-connectors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-account-connectors-api-openapi.yml
+- filename: cyclr-account-custom-connectors-api-openapi.yml
+  format: yaml
+  label: Cyclr Account Custom Connectors API
+  slug: cyclr-account-custom-connectors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-account-custom-connectors-api-openapi.yml
+- filename: cyclr-accounts-api-openapi.yml
   format: yaml
   label: Cyclr Accounts API
   slug: cyclr-accounts-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/cyclr/asyncapi/cyclr-cyclr-asyncapi.yml
-- filename: cyclr-cyclr-asyncapi.yml
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-accounts-api-openapi.yml
+- filename: cyclr-authentication-api-openapi.yml
   format: yaml
   label: Cyclr Authentication API
   slug: cyclr-authentication-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/cyclr/asyncapi/cyclr-cyclr-asyncapi.yml
-- filename: cyclr-cyclr-asyncapi.yml
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-authentication-api-openapi.yml
+- filename: cyclr-connectors-api-openapi.yml
   format: yaml
   label: Cyclr Connectors API
   slug: cyclr-connectors-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/cyclr/asyncapi/cyclr-cyclr-asyncapi.yml
-- filename: cyclr-cyclr-asyncapi.yml
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-connectors-api-openapi.yml
+- filename: cyclr-custom-fields-api-openapi.yml
+  format: yaml
+  label: Cyclr Custom Fields API
+  slug: cyclr-custom-fields-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-custom-fields-api-openapi.yml
+- filename: cyclr-cycles-api-openapi.yml
   format: yaml
   label: Cyclr Cycles API
   slug: cyclr-cycles-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/cyclr/asyncapi/cyclr-cyclr-asyncapi.yml
-- filename: cyclr-cyclr-asyncapi.yml
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-cycles-api-openapi.yml
+- filename: cyclr-edges-api-openapi.yml
   format: yaml
-  label: Cyclr Data on Demand API
-  slug: cyclr-data-on-demand-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/cyclr/asyncapi/cyclr-cyclr-asyncapi.yml
-- filename: cyclr-cyclr-asyncapi.yml
+  label: Cyclr Edges API
+  slug: cyclr-edges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-edges-api-openapi.yml
+- filename: cyclr-mcp-servers-api-openapi.yml
   format: yaml
-  label: Cyclr LAUNCH API
-  slug: cyclr-launch-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/cyclr/asyncapi/cyclr-cyclr-asyncapi.yml
-- filename: cyclr-cyclr-asyncapi.yml
+  label: Cyclr MCP Servers API
+  slug: cyclr-mcp-servers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-mcp-servers-api-openapi.yml
+- filename: cyclr-methods-api-openapi.yml
   format: yaml
-  label: Cyclr Marketplace API
-  slug: cyclr-marketplace-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/cyclr/asyncapi/cyclr-cyclr-asyncapi.yml
-- filename: cyclr-cyclr-asyncapi.yml
+  label: Cyclr Methods API
+  slug: cyclr-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-methods-api-openapi.yml
+- filename: cyclr-steps-api-openapi.yml
   format: yaml
   label: Cyclr Steps API
   slug: cyclr-steps-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/cyclr/asyncapi/cyclr-cyclr-asyncapi.yml
-- filename: cyclr-cyclr-asyncapi.yml
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-steps-api-openapi.yml
+- filename: cyclr-templates-api-openapi.yml
   format: yaml
   label: Cyclr Templates API
   slug: cyclr-templates-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/cyclr/asyncapi/cyclr-cyclr-asyncapi.yml
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-templates-api-openapi.yml
+- filename: cyclr-transactions-api-openapi.yml
+  format: yaml
+  label: Cyclr Transactions API
+  slug: cyclr-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-transactions-api-openapi.yml
+- filename: cyclr-users-api-openapi.yml
+  format: yaml
+  label: Cyclr Users API
+  slug: cyclr-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyclr/openapi/cyclr-users-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 12
@@ -116,12 +158,11 @@ tags:
 - Integration Platform
 - Integration
 - Marketplace
-- OAuth
+- Authentication
 - REST API
 - Software-as-a-Service
 - Templates
 - Webhook
 - White Label
 - Workflows
-- Authentication
 ---

@@ -4,18 +4,12 @@ action_class_counts:
   acting: 4
   connected: 2
 api_specs:
-- filename: google-recaptcha-assessments-api-openapi.yml
+- filename: google-recaptcha-projects-api-openapi.yml
   format: yaml
-  label: Google reCAPTCHA Assessments API
-  slug: google-recaptcha-assessments-api
+  label: Google reCAPTCHA Recaptcha Projects API
+  slug: google-recaptcha-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-recaptcha/openapi/google-recaptcha-assessments-api-openapi.yml
-- filename: google-recaptcha-keys-api-openapi.yml
-  format: yaml
-  label: Google reCAPTCHA Keys API
-  slug: google-recaptcha-keys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-recaptcha/openapi/google-recaptcha-keys-api-openapi.yml
+  url: https://artifacts.apis.io/google-recaptcha/openapi/google-recaptcha-projects-api-openapi.yml
 consequence_counts:
   read: 2
   write: 4
@@ -24,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Recaptcha Agentic Access
+name: Google reCAPTCHA Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Jones Lang Lasalle Agentic Access
+name: Jones Lang LaSalle Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

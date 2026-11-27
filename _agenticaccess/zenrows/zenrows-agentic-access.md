@@ -18,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Zenrows Agentic Access
+name: ZenRows Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2

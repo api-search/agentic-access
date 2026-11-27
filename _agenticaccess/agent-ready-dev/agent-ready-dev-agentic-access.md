@@ -22,12 +22,6 @@ api_specs:
   slug: agent-ready-dev-scans-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agent-ready-dev/openapi/agent-ready-dev-scans-api-openapi.yml
-- filename: agent-ready-dev-x402-api-openapi.yml
-  format: yaml
-  label: Agent Ready X402 API
-  slug: agent-ready-dev-x402-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agent-ready-dev/openapi/agent-ready-dev-x402-api-openapi.yml
 consequence_counts:
   read: 4
   write: 4
@@ -36,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Agent Ready Dev Agentic Access
+name: Agent Ready Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 8

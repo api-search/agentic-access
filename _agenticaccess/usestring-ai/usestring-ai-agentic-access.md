@@ -67,7 +67,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Usestring Ai Agentic Access
+name: String Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

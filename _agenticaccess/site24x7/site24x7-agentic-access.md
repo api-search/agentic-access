@@ -78,7 +78,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Site24X7 Agentic Access
+name: Site24x7 Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 74

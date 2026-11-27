@@ -1,8 +1,8 @@
 ---
-acting_count: 154
+acting_count: 153
 action_class_counts:
-  acting: 154
-  connected: 131
+  acting: 153
+  connected: 132
 api_specs:
 - filename: influxdata-authorizations-api-tokens-api-openapi.yml
   format: yaml
@@ -275,21 +275,21 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/influxdata/openapi/influxdata-sign-in-api-openapi.yml
 consequence_counts:
-  read: 131
-  write: 154
+  read: 132
+  write: 153
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Influxdata Agentic Access
+name: InfluxData Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 285
-overview: 'InfluxData exposes 285 API operations that an AI agent could call, of which 154 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'InfluxData exposes 285 API operations that an AI agent could call, of which 153 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 131 read and 154 write.
+  By consequence: 132 read and 153 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -299,9 +299,9 @@ slug: influxdata-agentic-access
 source_filename: influxdata-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/influxdata-authorizations-api-tokens-api-openapi.yml, openapi/influxdata-backup-api-openapi.yml,\n  openapi/influxdata-bucket-schemas-api-openapi.yml, openapi/influxdata-buckets-api-openapi.yml,\n  openapi/influxdata-cells-api-openapi.yml, openapi/influxdata-checks-api-openapi.yml, openapi/influxdata-config-api-openapi.yml,\n  openapi/influxdata-dashboards-api-openapi.yml, openapi/influxdata-data-i-o-endpoints-api-openapi.yml,\n  openapi/influxdata-dbrps-api-openapi.yml, openapi/influxdata-debug-api-openapi.yml, openapi/influxdata-delete-api-openapi.yml,\n  openapi/influxdata-health-api-openapi.yml, openapi/influxdata-labels-api-openapi.yml, openapi/influxdata-limits-api-openapi.yml,\n  openapi/influxdata-metrics-api-openapi.yml, openapi/influxdata-notification-rules-api-openapi.yml,\n  openapi/influxdata-notificationendpoints-api-openapi.yml, openapi/influxdata-organizations-api-openapi.yml,\n  openapi/influxdata-ping-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/influxdata-authorizations-api-tokens-api-openapi.yml, openapi/influxdata-backup-api-openapi.yml,\n  openapi/influxdata-bucket-schemas-api-openapi.yml, openapi/influxdata-buckets-api-openapi.yml,\n  openapi/influxdata-cells-api-openapi.yml, openapi/influxdata-checks-api-openapi.yml, openapi/influxdata-config-api-openapi.yml,\n  openapi/influxdata-dashboards-api-openapi.yml, openapi/influxdata-data-i-o-endpoints-api-openapi.yml,\n  openapi/influxdata-dbrps-api-openapi.yml, openapi/influxdata-debug-api-openapi.yml, openapi/influxdata-delete-api-openapi.yml,\n  openapi/influxdata-health-api-openapi.yml, openapi/influxdata-labels-api-openapi.yml, openapi/influxdata-limits-api-openapi.yml,\n  openapi/influxdata-metrics-api-openapi.yml, openapi/influxdata-notification-rules-api-openapi.yml,\n  openapi/influxdata-notificationendpoints-api-openapi.yml, openapi/influxdata-organizations-api-openapi.yml,\n  openapi/influxdata-ping-api-openapi.yml,\
   \ openapi/influxdata-query-api-openapi.yml, openapi/influxdata-ready-api-openapi.yml,\n  openapi/influxdata-remote-connections-api-openapi.yml, openapi/influxdata-replications-api-openapi.yml,\n  openapi/influxdata-resources-api-openapi.yml, openapi/influxdata-restore-api-openapi.yml,\n  openapi/influxdata-routes-api-openapi.yml, openapi/influxdata-rules-api-openapi.yml, openapi/influxdata-scraper-targets-api-openapi.yml,\n  openapi/influxdata-secrets-api-openapi.yml, openapi/influxdata-security-and-access-endpoints-api-openapi.yml,\n  openapi/influxdata-setup-api-openapi.yml, openapi/influxdata-sign-in-api-openapi.yml, openapi/influxdata-signout-api-openapi.yml,\n  openapi/influxdata-sources-api-openapi.yml, openapi/influxdata-system-information-endpoints-api-openapi.yml,\n  openapi/influxdata-tasks-api-openapi.yml, openapi/influxdata-telegraf-plugins-api-openapi.yml,\n  openapi/influxdata-telegrafs-api-openapi.yml, openapi/influxdata-templates-api-openapi.yml,\n  openapi/influxdata-usage-api-openapi.yml,\
-  \ openapi/influxdata-users-api-openapi.yml, openapi/influxdata-variables-api-openapi.yml,\n  openapi/influxdata-views-api-openapi.yml, openapi/influxdata-write-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 285\n  by_action_class:\n    connected: 131\n    acting: 154\n  by_consequence:\n    read: 131\n    write: 154\n  human_in_the_loop_required: 0\noperations:\n- path: /authorizations\n  method: get\n  operationId: GetAuthorizations\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /authorizations\n  method: post\n  operationId: PostAuthorizations\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
+  \ openapi/influxdata-users-api-openapi.yml, openapi/influxdata-variables-api-openapi.yml,\n  openapi/influxdata-views-api-openapi.yml, openapi/influxdata-write-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 285\n  by_action_class:\n    connected: 132\n    acting: 153\n  by_consequence:\n    read: 132\n    write: 153\n  human_in_the_loop_required: 0\noperations:\n- path: /authorizations\n  method: get\n  operationId: GetAuthorizations\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /authorizations\n  method: post\n  operationId: PostAuthorizations\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
   \    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /authorizations/{authID}\n  method: get\n  operationId: GetAuthorizationsID\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /authorizations/{authID}\n  method: patch\n  operationId: PatchAuthorizationsID\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /authorizations/{authID}\n  method: delete\n  operationId: DeleteAuthorizationsID\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n \
   \     max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /backup/kv\n  method: get\n  operationId: GetBackupKV\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /backup/metadata\n  method: get\n  operationId: GetBackupMetadata\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /backup/shards/{shardID}\n  method: get\n  operationId: GetBackupShardId\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /buckets/{bucketID}/schema/measurements\n  method: get\n  operationId: getMeasurementSchemas\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n\
   \    token:\n      max-ttl: 3600\n    audit: none\n- path: /buckets/{bucketID}/schema/measurements\n  method: post\n  operationId: createMeasurementSchema\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /buckets/{bucketID}/schema/measurements/{measurementID}\n  method: get\n  operationId: getMeasurementSchema\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /buckets/{bucketID}/schema/measurements/{measurementID}\n  method: patch\n  operationId: updateMeasurementSchema\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
@@ -335,7 +335,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/influx
   \  operationId: GetNotificationRulesIDLabels\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /notificationRules/{ruleID}/labels\n  method: post\n  operationId: PostNotificationRuleIDLabels\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /notificationRules/{ruleID}/labels/{labelID}\n  method: delete\n  operationId: DeleteNotificationRulesIDLabelsID\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB\
   \ (81 KB total) ---\n# Full source: https://artifacts.apis.io/influxdata/agentic-access/influxdata-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/influxdata/agentic-access/influxdata-agentic-access.yml
-summary_line: 285 operations · 154 acting
+summary_line: 285 operations · 153 acting
 tags:
 - Time Series Database
 - Database

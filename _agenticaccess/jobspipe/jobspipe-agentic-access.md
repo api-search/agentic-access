@@ -28,12 +28,6 @@ api_specs:
   slug: jobspipe-jobs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jobspipe/openapi/jobspipe-jobs-api-openapi.yml
-- filename: jobspipe-jobspipe-api-api-openapi.yml
-  format: yaml
-  label: JobsPipe JobsPipe API
-  slug: jobspipe-jobspipe-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jobspipe/openapi/jobspipe-jobspipe-api-api-openapi.yml
 - filename: jobspipe-labour-market-insights-api-openapi.yml
   format: yaml
   label: JobsPipe Labour Market Insights API
@@ -91,7 +85,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Jobspipe Agentic Access
+name: JobsPipe Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

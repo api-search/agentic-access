@@ -10,15 +10,9 @@ api_specs:
   slug: google-photos-albums-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-photos/openapi/google-photos-albums-api-openapi.yml
-- filename: google-photos-mediaitems-search-api-openapi.yml
-  format: yaml
-  label: Google Photos Library MediaItems:search API
-  slug: google-photos-mediaitems-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-photos/openapi/google-photos-mediaitems-search-api-openapi.yml
 - filename: google-photos-sharedalbums-api-openapi.yml
   format: yaml
-  label: Google Photos Library SharedAlbums API
+  label: Google Photos Library Shared Albums API
   slug: google-photos-sharedalbums-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-photos/openapi/google-photos-sharedalbums-api-openapi.yml
@@ -36,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Photos Agentic Access
+name: Google Photos Library Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 8
@@ -53,9 +47,9 @@ slug: google-photos-agentic-access
 source_filename: google-photos-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/google-photos-albums-api-openapi.yml, openapi/google-photos-media-items-api-openapi.yml,\n  openapi/google-photos-mediaitems-search-api-openapi.yml, openapi/google-photos-sharedalbums-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 8\n  by_action_class:\n    connected: 6\n    acting: 2\n  by_consequence:\n    read: 6\n    write: 2\n  human_in_the_loop_required: 0\noperations:\n- path: /albums\n  method: get\n  operationId: listAlbums\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /albums\n  method: post\n  operationId: createAlbum\n  x-agentic-access:\n    action-class:\
-  \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /albums/{albumId}\n  method: get\n  operationId: getAlbum\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /mediaItems\n  method: get\n  operationId: listMediaItems\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /mediaItems\n  method: post\n  operationId: batchCreateMediaItems\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n  \
-  \  audit: required\n- path: /mediaItems/{mediaItemId}\n  method: get\n  operationId: getMediaItem\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /mediaItems:search\n  method: post\n  operationId: searchMediaItems\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /sharedAlbums\n  method: get\n  operationId: listSharedAlbums\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/google-photos-albums-api-openapi.yml, openapi/google-photos-media-items-api-openapi.yml,\n  openapi/_superseded/google-photos-mediaitems-search-api-openapi.yml, openapi/_superseded/google-photos-sharedalbums-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 8\n  by_action_class:\n    connected: 6\n    acting: 2\n  by_consequence:\n    read: 6\n    write: 2\n  human_in_the_loop_required: 0\noperations:\n- path: /albums\n  method: get\n  operationId: listAlbums\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /albums\n  method: post\n  operationId: createAlbum\n  x-agentic-access:\n\
+  \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /albums/{albumId}\n  method: get\n  operationId: getAlbum\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /mediaItems\n  method: get\n  operationId: listMediaItems\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /mediaItems\n  method: post\n  operationId: batchCreateMediaItems\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n     \
+  \ - high-value\n    audit: required\n- path: /mediaItems/{mediaItemId}\n  method: get\n  operationId: getMediaItem\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /mediaItems:search\n  method: post\n  operationId: searchMediaItems\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /sharedAlbums\n  method: get\n  operationId: listSharedAlbums\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
 source_yaml_url: https://artifacts.apis.io/google-photos/agentic-access/google-photos-agentic-access.yml
 summary_line: 8 operations · 2 acting
 tags:

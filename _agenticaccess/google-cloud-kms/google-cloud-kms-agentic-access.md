@@ -4,24 +4,24 @@ action_class_counts:
   acting: 5
   connected: 4
 api_specs:
-- filename: google-cloud-kms-crypto-keys-api-openapi.yml
+- filename: google-cloud-kms-folders-api-openapi.yml
   format: yaml
-  label: Google Cloud KMS Crypto Keys API
-  slug: google-cloud-kms-crypto-keys-api
+  label: Google Cloud KMS Folders API
+  slug: google-cloud-kms-folders-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-kms/openapi/google-cloud-kms-crypto-keys-api-openapi.yml
-- filename: google-cloud-kms-crypto-operations-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-kms/openapi/google-cloud-kms-folders-api-openapi.yml
+- filename: google-cloud-kms-organizations-api-openapi.yml
   format: yaml
-  label: Google Cloud KMS Crypto Operations API
-  slug: google-cloud-kms-crypto-operations-api
+  label: Google Cloud KMS Organizations API
+  slug: google-cloud-kms-organizations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-kms/openapi/google-cloud-kms-crypto-operations-api-openapi.yml
-- filename: google-cloud-kms-key-rings-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-kms/openapi/google-cloud-kms-organizations-api-openapi.yml
+- filename: google-cloud-kms-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud KMS Key Rings API
-  slug: google-cloud-kms-key-rings-api
+  label: Google Cloud KMS Projects API
+  slug: google-cloud-kms-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-kms/openapi/google-cloud-kms-key-rings-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-kms/openapi/google-cloud-kms-projects-api-openapi.yml
 consequence_counts:
   read: 4
   write: 5
@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Kms Agentic Access
+name: Google Cloud KMS Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 9

@@ -186,7 +186,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Rapidapi Agentic Access
+name: RapidAPI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 93

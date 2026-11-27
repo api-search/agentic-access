@@ -3,6 +3,13 @@ acting_count: 6
 action_class_counts:
   acting: 6
   connected: 9
+api_specs:
+- filename: tourscanner-ai-tourscanner-api-openapi.yml
+  format: yaml
+  label: TourScanner API
+  slug: tourscanner-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tourscanner-ai/openapi/tourscanner-ai-tourscanner-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 9
@@ -12,7 +19,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Tourscanner Ai Agentic Access
+name: TourScanner AI Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

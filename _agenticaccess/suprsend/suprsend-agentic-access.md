@@ -133,7 +133,7 @@ human_in_the_loop: 4
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Suprsend Agentic Access
+name: SuprSend Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

@@ -54,7 +54,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cspriceapi Com Agentic Access
+name: cspriceapi-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 14

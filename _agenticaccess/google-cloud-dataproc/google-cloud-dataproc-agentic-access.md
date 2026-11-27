@@ -4,24 +4,12 @@ action_class_counts:
   acting: 7
   connected: 5
 api_specs:
-- filename: google-cloud-dataproc-clusters-api-openapi.yml
+- filename: google-cloud-dataproc-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Dataproc Clusters API
-  slug: google-cloud-dataproc-clusters-api
+  label: Google Cloud Dataproc Projects API
+  slug: google-cloud-dataproc-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-dataproc/openapi/google-cloud-dataproc-clusters-api-openapi.yml
-- filename: google-cloud-dataproc-jobs-api-openapi.yml
-  format: yaml
-  label: Google Cloud Dataproc Jobs API
-  slug: google-cloud-dataproc-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-dataproc/openapi/google-cloud-dataproc-jobs-api-openapi.yml
-- filename: google-cloud-dataproc-workflow-templates-api-openapi.yml
-  format: yaml
-  label: Google Cloud Dataproc Workflow Templates API
-  slug: google-cloud-dataproc-workflow-templates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-dataproc/openapi/google-cloud-dataproc-workflow-templates-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-dataproc/openapi/google-cloud-dataproc-projects-api-openapi.yml
 consequence_counts:
   read: 5
   write: 7

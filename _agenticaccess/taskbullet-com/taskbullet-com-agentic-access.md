@@ -18,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Taskbullet Com Agentic Access
+name: taskbullet-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2
@@ -43,6 +43,6 @@ tags:
 - Company
 - Virtual Assistant
 - Software-as-a-Service
-- USBusiness
+- US Business
 - Productivity
 ---

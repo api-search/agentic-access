@@ -79,7 +79,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Augur Trade Com Agentic Access
+name: augur-trade-com Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

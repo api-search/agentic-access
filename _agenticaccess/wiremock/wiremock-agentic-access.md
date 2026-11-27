@@ -49,7 +49,7 @@ human_in_the_loop: 6
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Wiremock Agentic Access
+name: WireMock Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

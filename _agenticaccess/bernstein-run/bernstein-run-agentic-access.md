@@ -386,7 +386,7 @@ human_in_the_loop: 8
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bernstein Run Agentic Access
+name: Bernstein Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

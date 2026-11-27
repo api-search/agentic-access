@@ -93,42 +93,6 @@ api_specs:
   slug: datalikers-com-user-v2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-user-v2-api-openapi.yml
-- filename: datalikers-com-acquisitions-api-openapi.yml
-  format: yaml
-  label: datalikers-com Acquisitions API
-  slug: datalikers-com-acquisitions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-acquisitions-api-openapi.yml
-- filename: datalikers-com-companies-api-openapi.yml
-  format: yaml
-  label: datalikers-com Companies API
-  slug: datalikers-com-companies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-companies-api-openapi.yml
-- filename: datalikers-com-exec-moves-api-openapi.yml
-  format: yaml
-  label: datalikers-com Exec Moves API
-  slug: datalikers-com-exec-moves-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-exec-moves-api-openapi.yml
-- filename: datalikers-com-funding-events-api-openapi.yml
-  format: yaml
-  label: datalikers-com Funding Events API
-  slug: datalikers-com-funding-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-funding-events-api-openapi.yml
-- filename: datalikers-com-hiring-signals-api-openapi.yml
-  format: yaml
-  label: datalikers-com Hiring Signals API
-  slug: datalikers-com-hiring-signals-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-hiring-signals-api-openapi.yml
-- filename: datalikers-com-investors-api-openapi.yml
-  format: yaml
-  label: datalikers-com Investors API
-  slug: datalikers-com-investors-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datalikers-com/openapi/datalikers-com-investors-api-openapi.yml
 consequence_counts:
   read: 32
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -136,7 +100,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Datalikers Com Agentic Access
+name: datalikers-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 32

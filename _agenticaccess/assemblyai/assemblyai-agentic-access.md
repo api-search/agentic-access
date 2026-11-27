@@ -4,18 +4,6 @@ action_class_counts:
   acting: 9
   connected: 7
 api_specs:
-- filename: assemblyai-lemur-api-openapi.yml
-  format: yaml
-  label: AssemblyAI LeMUR API
-  slug: assemblyai-lemur-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/assemblyai/openapi/assemblyai-lemur-api-openapi.yml
-- filename: assemblyai-streaming-api-openapi.yml
-  format: yaml
-  label: AssemblyAI Streaming API
-  slug: assemblyai-streaming-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/assemblyai/openapi/assemblyai-streaming-api-openapi.yml
 - filename: assemblyai-transcript-api-openapi.yml
   format: yaml
   label: AssemblyAI Transcript API
@@ -30,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Assemblyai Agentic Access
+name: AssemblyAI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 16

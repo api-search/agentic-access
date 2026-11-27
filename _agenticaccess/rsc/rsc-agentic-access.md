@@ -1,8 +1,8 @@
 ---
-acting_count: 8
+acting_count: 7
 action_class_counts:
-  acting: 8
-  connected: 8
+  acting: 7
+  connected: 9
 api_specs:
 - filename: rsc-filter-api-openapi.yml
   format: yaml
@@ -29,21 +29,21 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rsc/openapi/rsc-tools-api-openapi.yml
 consequence_counts:
-  read: 8
-  write: 8
+  read: 9
+  write: 7
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Rsc Agentic Access
+name: RSC Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 16
-overview: 'RSC exposes 16 API operations that an AI agent could call, of which 8 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'RSC exposes 16 API operations that an AI agent could call, of which 7 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 8 read and 8 write.
+  By consequence: 9 read and 7 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -53,14 +53,14 @@ slug: rsc-agentic-access
 source_filename: rsc-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/rsc-filter-api-openapi.yml, openapi/rsc-lookups-api-openapi.yml, openapi/rsc-records-api-openapi.yml,\n  openapi/rsc-tools-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 16\n  by_action_class:\n    acting: 8\n    connected: 8\n  by_consequence:\n    write: 8\n    read: 8\n  human_in_the_loop_required: 0\noperations:\n- path: /filter/name\n  method: post\n  operationId: filterByName\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /filter/smiles\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/rsc-filter-api-openapi.yml, openapi/rsc-lookups-api-openapi.yml, openapi/rsc-records-api-openapi.yml,\n  openapi/rsc-tools-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 16\n  by_action_class:\n    acting: 7\n    connected: 9\n  by_consequence:\n    write: 7\n    read: 9\n  human_in_the_loop_required: 0\noperations:\n- path: /filter/name\n  method: post\n  operationId: filterByName\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /filter/smiles\n\
   \  method: post\n  operationId: filterBySmiles\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /filter/inchi\n  method: post\n  operationId: filterByInchi\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /filter/inchikey\n  method: post\n  operationId: filterByInchikey\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
   \    audit: required\n- path: /filter/formula\n  method: post\n  operationId: filterByFormula\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /filter/mass\n  method: post\n  operationId: filterByMass\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /filter/{queryId}/status\n  method: get\n  operationId: getFilterStatus\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /filter/{queryId}/results\n  method: get\n  operationId:\
   \ getFilterResults\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /lookups/datasources\n  method: get\n  operationId: getDataSources\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /records/{recordId}/details\n  method: get\n  operationId: getRecordDetails\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /records/batch\n  method: post\n  operationId: getRecordsBatch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /records/{recordId}/externalreferences\n  method: get\n  operationId: getExternalReferences\n  x-agentic-access:\n    action-class: connected\n    consequence:\
   \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /records/{recordId}/image\n  method: get\n  operationId: getRecordImage\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /records/{recordId}/mol\n  method: get\n  operationId: getRecordMol\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /tools/convert\n  method: post\n  operationId: convertChemicalFormat\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /tools/validate/inchikey\n  method: post\n  operationId: validateInchikey\n  x-agentic-access:\n    action-class:\
-  \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n"
+  \ connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
 source_yaml_url: https://artifacts.apis.io/rsc/agentic-access/rsc-agentic-access.yml
-summary_line: 16 operations · 8 acting
+summary_line: 16 operations · 7 acting
 tags:
 - Chemistry
 - Cheminformatics

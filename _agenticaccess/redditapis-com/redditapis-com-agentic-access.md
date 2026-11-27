@@ -12,7 +12,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Redditapis Com Agentic Access
+name: redditapis-com Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

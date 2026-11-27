@@ -46,7 +46,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bureau Of Reclamation Agentic Access
+name: Bureau of Reclamation Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 17

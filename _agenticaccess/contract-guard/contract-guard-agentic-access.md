@@ -12,7 +12,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Contract Guard Agentic Access
+name: Contract Guard / Autonomous Utility Factory Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

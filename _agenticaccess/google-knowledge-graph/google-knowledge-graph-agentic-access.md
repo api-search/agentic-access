@@ -3,12 +3,12 @@ acting_count: 0
 action_class_counts:
   connected: 1
 api_specs:
-- filename: google-knowledge-graph-entities-search-api-openapi.yml
+- filename: google-knowledge-graph-entities-api-openapi.yml
   format: yaml
-  label: Google Knowledge Graph Search Entities:search API
-  slug: google-knowledge-graph-entities-search-api
+  label: Google Knowledge Graph Search Knowledge Graph Entities API
+  slug: google-knowledge-graph-entities-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-knowledge-graph/openapi/google-knowledge-graph-entities-search-api-openapi.yml
+  url: https://artifacts.apis.io/google-knowledge-graph/openapi/google-knowledge-graph-entities-api-openapi.yml
 consequence_counts:
   read: 1
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Knowledge Graph Agentic Access
+name: Google Knowledge Graph Search Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

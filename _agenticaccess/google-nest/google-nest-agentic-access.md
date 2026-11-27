@@ -4,24 +4,12 @@ action_class_counts:
   acting: 1
   connected: 4
 api_specs:
-- filename: google-nest-devices-api-openapi.yml
+- filename: google-nest-enterprises-api-openapi.yml
   format: yaml
-  label: Google Nest Smart Device Management Devices API
-  slug: google-nest-devices-api
+  label: Google Nest Smart Device Management Nest Enterprises API
+  slug: google-nest-enterprises-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-nest/openapi/google-nest-devices-api-openapi.yml
-- filename: google-nest-rooms-api-openapi.yml
-  format: yaml
-  label: Google Nest Smart Device Management Rooms API
-  slug: google-nest-rooms-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-nest/openapi/google-nest-rooms-api-openapi.yml
-- filename: google-nest-structures-api-openapi.yml
-  format: yaml
-  label: Google Nest Smart Device Management Structures API
-  slug: google-nest-structures-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-nest/openapi/google-nest-structures-api-openapi.yml
+  url: https://artifacts.apis.io/google-nest/openapi/google-nest-enterprises-api-openapi.yml
 consequence_counts:
   read: 4
   write: 1
@@ -30,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Nest Agentic Access
+name: Google Nest Smart Device Management Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

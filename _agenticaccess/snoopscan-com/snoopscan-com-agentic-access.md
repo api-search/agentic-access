@@ -108,7 +108,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Snoopscan Com Agentic Access
+name: snoopscan-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 46

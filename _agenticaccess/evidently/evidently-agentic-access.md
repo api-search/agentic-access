@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Evidently Agentic Access
+name: Evidently AI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 26

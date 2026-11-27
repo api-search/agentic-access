@@ -199,7 +199,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fawtar App Agentic Access
+name: فوتّر Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -297,6 +297,6 @@ tags:
 - Company
 - Billing
 - Invoicing
-- Saudi-Arabia
+- Saudi Arabia
 - QR
 ---

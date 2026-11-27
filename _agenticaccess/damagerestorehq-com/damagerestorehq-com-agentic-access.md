@@ -37,7 +37,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Damagerestorehq Com Agentic Access
+name: damagerestorehq-com Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -74,7 +74,7 @@ source_yaml: "generated: '2026-10-30'\nmethod: generated\nsource: openapi/damage
 source_yaml_url: https://artifacts.apis.io/damagerestorehq-com/agentic-access/damagerestorehq-com-agentic-access.yml
 summary_line: 17 operations · 14 acting
 tags:
-- WaterDamage
+- Water Damage
 - Insurance
 - Restoration
 - US

@@ -455,16 +455,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mews-com/openapi/mews-com-vouchers-api-openapi.yml
 consequence_counts:
-  physical: 25
+  physical: 22
   read: 141
   safety-critical: 1
-  write: 124
+  write: 127
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Mews Com Agentic Access
+name: Mews Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -507,21 +507,6 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /api/connector/v1/creditCards/charge
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/connector/v1/loyaltyMemberships/add
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/connector/v1/loyaltyMemberships/delete
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/connector/v1/loyaltyMemberships/update
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -592,11 +577,16 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /api/distributor/v1/paymentCards/authorize
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/distributor/v1/paymentCards/getAll
 operation_count: 291
 overview: 'Mews exposes 291 API operations that an AI agent could call, of which 150 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 141 read, 124 write, 25 physical, and 1 safety-critical.
+  By consequence: 141 read, 127 write, 22 physical, and 1 safety-critical.
 
 
   1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -609,11 +599,11 @@ slug: mews-com-agentic-access
 source_filename: mews-com-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/mews-com-account-notes-api-openapi.yml, openapi/mews-com-accounting-categories-api-openapi.yml,\n  openapi/mews-com-accounting-items-api-openapi.yml, openapi/mews-com-accounts-api-openapi.yml,\n  openapi/mews-com-addresses-api-openapi.yml, openapi/mews-com-age-categories-api-openapi.yml,\n  openapi/mews-com-availability-adjustments-api-openapi.yml, openapi/mews-com-availability-blocks-api-openapi.yml,\n  openapi/mews-com-billing-automations-api-openapi.yml, openapi/mews-com-bills-api-openapi.yml,\n  openapi/mews-com-bookingengineapi-api-openapi.yml, openapi/mews-com-business-segments-api-openapi.yml,\n  openapi/mews-com-cancellation-policies-api-openapi.yml, openapi/mews-com-cashier-transactions-api-openapi.yml,\n  openapi/mews-com-cashiers-api-openapi.yml, openapi/mews-com-commands-api-openapi.yml, openapi/mews-com-companies-api-openapi.yml,\n  openapi/mews-com-companionships-api-openapi.yml, openapi/mews-com-company-contracts-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/mews-com-account-notes-api-openapi.yml, openapi/mews-com-accounting-categories-api-openapi.yml,\n  openapi/mews-com-accounting-items-api-openapi.yml, openapi/mews-com-accounts-api-openapi.yml,\n  openapi/mews-com-addresses-api-openapi.yml, openapi/mews-com-age-categories-api-openapi.yml,\n  openapi/mews-com-availability-adjustments-api-openapi.yml, openapi/mews-com-availability-blocks-api-openapi.yml,\n  openapi/mews-com-billing-automations-api-openapi.yml, openapi/mews-com-bills-api-openapi.yml,\n  openapi/mews-com-bookingengineapi-api-openapi.yml, openapi/mews-com-business-segments-api-openapi.yml,\n  openapi/mews-com-cancellation-policies-api-openapi.yml, openapi/mews-com-cashier-transactions-api-openapi.yml,\n  openapi/mews-com-cashiers-api-openapi.yml, openapi/mews-com-commands-api-openapi.yml, openapi/mews-com-companies-api-openapi.yml,\n  openapi/mews-com-companionships-api-openapi.yml, openapi/mews-com-company-contracts-api-openapi.yml,\n\
   \  openapi/mews-com-configuration-api-openapi.yml, openapi/mews-com-counters-api-openapi.yml,\n  openapi/mews-com-countries-api-openapi.yml, openapi/mews-com-credit-cards-api-openapi.yml,\n  openapi/mews-com-currencies-api-openapi.yml, openapi/mews-com-customers-api-openapi.yml, openapi/mews-com-departments-api-openapi.yml,\n  openapi/mews-com-devices-api-openapi.yml, openapi/mews-com-distributorapi-api-openapi.yml,\n  openapi/mews-com-enterprises-api-openapi.yml, openapi/mews-com-exchange-rates-api-openapi.yml,\n  openapi/mews-com-exports-api-openapi.yml, openapi/mews-com-identity-documents-api-openapi.yml,\n  openapi/mews-com-images-api-openapi.yml, openapi/mews-com-languages-api-openapi.yml, openapi/mews-com-ledger-balances-api-openapi.yml,\n  openapi/mews-com-loyalty-memberships-api-openapi.yml, openapi/mews-com-loyalty-programs-api-openapi.yml,\n  openapi/mews-com-loyalty-tiers-api-openapi.yml, openapi/mews-com-message-threads-api-openapi.yml,\n  openapi/mews-com-messages-api-openapi.yml,\
   \ openapi/mews-com-order-items-api-openapi.yml, openapi/mews-com-orders-api-openapi.yml,\n  openapi/mews-com-outlet-bills-api-openapi.yml, openapi/mews-com-outlet-items-api-openapi.yml,\n  openapi/mews-com-outlets-api-openapi.yml, openapi/mews-com-payment-method-requests-api-openapi.yml,\n  openapi/mews-com-payment-plans-api-openapi.yml, openapi/mews-com-payment-requests-api-openapi.yml,\n  openapi/mews-com-payments-api-openapi.yml, openapi/mews-com-preauthorizations-api-openapi.yml,\n  openapi/mews-com-product-categories-api-openapi.yml, openapi/mews-com-product-service-orders-api-openapi.yml,\n  openapi/mews-com-products-api-openapi.yml, openapi/mews-com-rate-groups-api-openapi.yml, openapi/mews-com-rates-api-openapi.yml,\n  openapi/mews-com-reservation-groups-api-openapi.yml, openapi/mews-com-reservations-api-openapi.yml,\n  openapi/mews-com-resource-access-tokens-api-openapi.yml, openapi/mews-com-resource-blocks-api-openapi.yml,\n  openapi/mews-com-resource-categories-api-openapi.yml,\
   \ openapi/mews-com-resource-features-api-openapi.yml,\n  openapi/mews-com-resources-api-openapi.yml, openapi/mews-com-restrictions-api-openapi.yml,\n  openapi/mews-com-routing-rules-api-openapi.yml, openapi/mews-com-rules-api-openapi.yml, openapi/mews-com-service-order-notes-api-openapi.yml,\n  openapi/mews-com-service-overbooking-limits-api-openapi.yml, openapi/mews-com-services-api-openapi.yml,\n  openapi/mews-com-source-assignments-api-openapi.yml, openapi/mews-com-sources-api-openapi.yml,\n  openapi/mews-com-tasks-api-openapi.yml, openapi/mews-com-tax-environments-api-openapi.yml,\n  openapi/mews-com-taxations-api-openapi.yml, openapi/mews-com-voucher-codes-api-openapi.yml,\n  openapi/mews-com-vouchers-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n\
-  \  operations: 291\n  by_action_class:\n    connected: 141\n    acting: 150\n  by_consequence:\n    read: 141\n    write: 124\n    physical: 25\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /api/connector/v1/accountNotes/getAll\n  method: post\n  operationId: accountNotes_getAll\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/connector/v1/accountNotes/add\n  method: post\n  operationId: accountNotes_add\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/connector/v1/accountNotes/update\n  method: post\n  operationId: accountNotes_update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
+  \  operations: 291\n  by_action_class:\n    connected: 141\n    acting: 150\n  by_consequence:\n    read: 141\n    write: 127\n    physical: 22\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /api/connector/v1/accountNotes/getAll\n  method: post\n  operationId: accountNotes_getAll\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/connector/v1/accountNotes/add\n  method: post\n  operationId: accountNotes_add\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/connector/v1/accountNotes/update\n  method: post\n  operationId: accountNotes_update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
   \    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/connector/v1/accountNotes/delete\n  method: post\n  operationId: accountNotes_delete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/connector/v1/accountingCategories/getAll\n  method: post\n  operationId: accountingCategories_getAll\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/connector/v1/accountingItems/update\n  method: post\n  operationId: accountingItems_update\n  x-agentic-access:\n    action-class: acting\n   \
   \ consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/connector/v1/accountingItems/getAll\n  method: post\n  operationId: accountingItems_getAll\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/connector/v1/accounts/update\n  method: post\n  operationId: accounts_update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/connector/v1/accounts/addFile\n  method: post\n  operationId: accounts_addFile\n  x-agentic-access:\n    action-class: acting\n    consequence:\
   \ write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/connector/v1/accounts/merge\n  method: post\n  operationId: accounts_merge\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/connector/v1/addresses/getAll\n  method: post\n  operationId: addresses_getAll\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/connector/v1/addresses/add\n  method: post\n  operationId: addresses_add\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\

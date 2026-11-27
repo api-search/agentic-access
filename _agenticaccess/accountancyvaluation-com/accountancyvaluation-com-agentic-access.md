@@ -25,7 +25,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Accountancyvaluation Com Agentic Access
+name: Accountancy Valuation Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

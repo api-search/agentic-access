@@ -1,8 +1,8 @@
 ---
-acting_count: 166
+acting_count: 164
 action_class_counts:
-  acting: 166
-  connected: 132
+  acting: 164
+  connected: 134
 api_specs:
 - filename: netter-actions-api-openapi.yml
   format: yaml
@@ -269,10 +269,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/netter/openapi/netter-workflow-architect-api-openapi.yml
 consequence_counts:
-  physical: 9
-  read: 132
+  physical: 6
+  read: 134
   safety-critical: 2
-  write: 155
+  write: 156
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 2
 kind: agentic-access
@@ -320,27 +320,12 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/v1/ontology/relationships
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PATCH
-  path: /api/v1/ontology/relationships/{relationship_id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /api/v1/ontology/relationships/{relationship_id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /api/v1/workflow-architect/chats/{chat_id}/message
 operation_count: 298
-overview: 'Netter exposes 298 API operations that an AI agent could call, of which 166 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Netter exposes 298 API operations that an AI agent could call, of which 164 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 132 read, 155 write, 9 physical, and 2 safety-critical.
+  By consequence: 134 read, 156 write, 6 physical, and 2 safety-critical.
 
 
   2 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -353,9 +338,9 @@ slug: netter-agentic-access
 source_filename: netter-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/netter-actions-api-openapi.yml, openapi/netter-api-keys-api-openapi.yml, openapi/netter-app-chat-api-openapi.yml,\n  openapi/netter-apps-api-openapi.yml, openapi/netter-apps-query-api-openapi.yml, openapi/netter-assistant-api-openapi.yml,\n  openapi/netter-attributes-api-openapi.yml, openapi/netter-automations-api-openapi.yml, openapi/netter-chats-api-openapi.yml,\n  openapi/netter-companies-api-openapi.yml, openapi/netter-dashboard-chat-api-openapi.yml, openapi/netter-dashboard-data-api-openapi.yml,\n  openapi/netter-dashboard-versions-api-openapi.yml, openapi/netter-dashboards-api-openapi.yml,\n  openapi/netter-databases-api-openapi.yml, openapi/netter-file-folders-api-openapi.yml, openapi/netter-files-api-openapi.yml,\n  openapi/netter-folders-api-openapi.yml, openapi/netter-groups-api-openapi.yml, openapi/netter-infra-api-openapi.yml,\n  openapi/netter-integrations-api-openapi.yml, openapi/netter-internal-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/netter-actions-api-openapi.yml, openapi/netter-api-keys-api-openapi.yml, openapi/netter-app-chat-api-openapi.yml,\n  openapi/netter-apps-api-openapi.yml, openapi/netter-apps-query-api-openapi.yml, openapi/netter-assistant-api-openapi.yml,\n  openapi/netter-attributes-api-openapi.yml, openapi/netter-automations-api-openapi.yml, openapi/netter-chats-api-openapi.yml,\n  openapi/netter-companies-api-openapi.yml, openapi/netter-dashboard-chat-api-openapi.yml, openapi/netter-dashboard-data-api-openapi.yml,\n  openapi/netter-dashboard-versions-api-openapi.yml, openapi/netter-dashboards-api-openapi.yml,\n  openapi/netter-databases-api-openapi.yml, openapi/netter-file-folders-api-openapi.yml, openapi/netter-files-api-openapi.yml,\n  openapi/netter-folders-api-openapi.yml, openapi/netter-groups-api-openapi.yml, openapi/netter-infra-api-openapi.yml,\n  openapi/netter-integrations-api-openapi.yml, openapi/netter-internal-api-openapi.yml,\
   \ openapi/netter-join-advisor-api-openapi.yml,\n  openapi/netter-lego-architect-api-openapi.yml, openapi/netter-me-api-openapi.yml, openapi/netter-monitoring-api-openapi.yml,\n  openapi/netter-ontology-api-openapi.yml, openapi/netter-ontology-chat-api-openapi.yml, openapi/netter-ontology-entities-api-openapi.yml,\n  openapi/netter-ontology-promotion-api-openapi.yml, openapi/netter-ontology-query-api-openapi.yml,\n  openapi/netter-ontology-records-api-openapi.yml, openapi/netter-ontology-relationships-api-openapi.yml,\n  openapi/netter-ontology-rows-api-openapi.yml, openapi/netter-ontology-traversal-api-openapi.yml,\n  openapi/netter-operators-api-openapi.yml, openapi/netter-permissions-api-openapi.yml, openapi/netter-project-steps-api-openapi.yml,\n  openapi/netter-projects-api-openapi.yml, openapi/netter-row-policies-api-openapi.yml, openapi/netter-run-history-api-openapi.yml,\n  openapi/netter-step-output-api-openapi.yml, openapi/netter-steps-api-openapi.yml, openapi/netter-workflow-architect-api-openapi.yml\n\
-  description: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 298\n  by_action_class:\n    acting: 166\n    connected: 132\n  by_consequence:\n    write: 155\n    read: 132\n    safety-critical: 2\n    physical: 9\n  human_in_the_loop_required: 2\noperations:\n- path: /api/v1/actions/{action_type}/invoke\n  method: post\n  operationId: invoke_action_api_v1_actions__action_type__invoke_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/actions\n  method: post\n  operationId: create_action_api_v1_actions_post\n  x-agentic-access:\n\
+  description: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 298\n  by_action_class:\n    acting: 164\n    connected: 134\n  by_consequence:\n    write: 156\n    read: 134\n    safety-critical: 2\n    physical: 6\n  human_in_the_loop_required: 2\noperations:\n- path: /api/v1/actions/{action_type}/invoke\n  method: post\n  operationId: invoke_action_api_v1_actions__action_type__invoke_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/actions\n  method: post\n  operationId: create_action_api_v1_actions_post\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/actions\n  method: get\n  operationId: list_actions_api_v1_actions_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/actions/runnable\n  method: get\n  operationId: list_runnable_api_v1_actions_runnable_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/actions/invocations\n  method: get\n  operationId: list_invocations_api_v1_actions_invocations_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
   \ none\n- path: /api/v1/actions/{action_id}/invoke\n  method: post\n  operationId: invoke_action_endpoint_api_v1_actions__action_id__invoke_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/actions/{action_id}\n  method: get\n  operationId: get_action_api_v1_actions__action_id__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/actions/{action_id}\n  method: patch\n  operationId: update_action_api_v1_actions__action_id__patch\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n  \
   \    triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/actions/{action_id}/archive\n  method: post\n  operationId: archive_action_api_v1_actions__action_id__archive_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/api-keys/\n  method: get\n  operationId: list_api_keys_api_v1_api_keys__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/api-keys/\n  method: post\n  operationId: create_api_key_api_v1_api_keys__post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
@@ -386,9 +371,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/netter
   \ required\n- path: /api/v1/chats/{chat_id}/context-usage\n  method: get\n  operationId: get_context_usage_api_v1_chats__chat_id__context_usage_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/chats/{chat_id}/compact\n  method: post\n  operationId: compact_chat_api_v1_chats__chat_id__compact_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/companies\n  method: get\n  operationId: list_my_companies_api_v1_companies_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/companies\n  method: post\n  operationId: create_company_api_v1_companies_post\n\
   \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/companies/accept-invitation\n  method: post\n  operationId: accept_invitation_api_v1_companies_accept_invitation_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/companies/invitations/validate\n  method: get\n  operationId: validate_invitation_api_v1_companies_invitations_validate_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/companies/{company_id}/switch\n\
   \  method: post\n  operationId: switch_default_company_api_v1_companies__company_id__switch_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/companies/{company_id}\n  method: get\n  operationId: get_company_api_v1_companies__company_id__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/companies/{company_id}\n  method: patch\n  operationId: update_company_api_v1_companies__company_id__patch\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n \
-  \     - high-value\n    audit: required\n- path: /api/v1/companies/{company_id}/invite\n  method: post\n  operationId: invite_member_api_v1_companies__company_id__invite_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (103 KB total) ---\n# Full source: https://artifacts.apis.io/netter/agentic-access/netter-agentic-access.yml\n"
+  \     - high-value\n    audit: required\n- path: /api/v1/companies/{company_id}/invite\n  method: post\n  operationId: invite_member_api_v1_companies__company_id__invite_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (102 KB total) ---\n# Full source: https://artifacts.apis.io/netter/agentic-access/netter-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/netter/agentic-access/netter-agentic-access.yml
-summary_line: 298 operations · 166 acting · 2 human-in-the-loop
+summary_line: 298 operations · 164 acting · 2 human-in-the-loop
 tags:
 - Company
 - Data

@@ -9,6 +9,54 @@ api_specs:
   slug: flyitalyadsb-live-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-live-api-openapi.yml
+- filename: flyitalyadsb-account-api-openapi.yml
+  format: yaml
+  label: FlyItalyADSB Account API
+  slug: flyitalyadsb-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-account-api-openapi.yml
+- filename: flyitalyadsb-events-api-openapi.yml
+  format: yaml
+  label: FlyItalyADSB Events API
+  slug: flyitalyadsb-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-events-api-openapi.yml
+- filename: flyitalyadsb-flights-api-openapi.yml
+  format: yaml
+  label: FlyItalyADSB Flights API
+  slug: flyitalyadsb-flights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-flights-api-openapi.yml
+- filename: flyitalyadsb-history-api-openapi.yml
+  format: yaml
+  label: FlyItalyADSB History API
+  slug: flyitalyadsb-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-history-api-openapi.yml
+- filename: flyitalyadsb-keys-api-openapi.yml
+  format: yaml
+  label: FlyItalyADSB Keys API
+  slug: flyitalyadsb-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-keys-api-openapi.yml
+- filename: flyitalyadsb-live-api-openapi.yml
+  format: yaml
+  label: FlyItalyADSB Live API
+  slug: flyitalyadsb-live-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-live-api-openapi.yml
+- filename: flyitalyadsb-watch-api-openapi.yml
+  format: yaml
+  label: FlyItalyADSB Watch API
+  slug: flyitalyadsb-watch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-watch-api-openapi.yml
+- filename: flyitalyadsb-webhooks-api-openapi.yml
+  format: yaml
+  label: FlyItalyADSB Webhooks API
+  slug: flyitalyadsb-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-webhooks-api-openapi.yml
 consequence_counts:
   read: 4
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -16,7 +64,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Flyitalyadsb Agentic Access
+name: FlyItalyADSB Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

@@ -98,7 +98,7 @@ human_in_the_loop: 6
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fillo So Agentic Access
+name: Fillo Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -182,7 +182,7 @@ tags:
 - Form Builder
 - Developer Tools
 - Embeddable Widgets
-- Webhooks
+- Webhook
 - Validation
 - File Uploads
 - SDK

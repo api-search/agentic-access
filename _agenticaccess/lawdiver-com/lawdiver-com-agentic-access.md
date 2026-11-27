@@ -3,6 +3,13 @@ acting_count: 6
 action_class_counts:
   acting: 6
   connected: 6
+api_specs:
+- filename: lawdiver-com-openapi-generated.yml
+  format: yaml
+  label: LawDiver API
+  slug: lawdiver-com-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lawdiver-com/openapi/_ae-authored/lawdiver-com-openapi-generated.yml
 consequence_counts:
   read: 6
   write: 6
@@ -11,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Lawdiver Com Agentic Access
+name: LawDiver Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 12

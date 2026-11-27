@@ -240,7 +240,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Mcp360 Agentic Access
+name: MCP360 Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 178

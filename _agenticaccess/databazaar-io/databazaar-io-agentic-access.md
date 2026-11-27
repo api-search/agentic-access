@@ -55,7 +55,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Databazaar Io Agentic Access
+name: DataBazaar Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

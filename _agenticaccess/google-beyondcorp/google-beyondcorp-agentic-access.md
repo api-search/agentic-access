@@ -4,24 +4,18 @@ action_class_counts:
   acting: 6
   connected: 5
 api_specs:
-- filename: google-beyondcorp-appconnectors-api-openapi.yml
+- filename: google-beyondcorp-organizations-api-openapi.yml
   format: yaml
-  label: Google BeyondCorp AppConnectors API
-  slug: google-beyondcorp-appconnectors-api
+  label: Google BeyondCorp Organizations API
+  slug: google-beyondcorp-organizations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-beyondcorp/openapi/google-beyondcorp-appconnectors-api-openapi.yml
-- filename: google-beyondcorp-securitygateways-api-openapi.yml
+  url: https://artifacts.apis.io/google-beyondcorp/openapi/google-beyondcorp-organizations-api-openapi.yml
+- filename: google-beyondcorp-projects-api-openapi.yml
   format: yaml
-  label: Google BeyondCorp SecurityGateways API
-  slug: google-beyondcorp-securitygateways-api
+  label: Google BeyondCorp Projects API
+  slug: google-beyondcorp-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-beyondcorp/openapi/google-beyondcorp-securitygateways-api-openapi.yml
-- filename: google-beyondcorp-app-connections-api-openapi.yml
-  format: yaml
-  label: Google BeyondCorp App Connections API
-  slug: google-beyondcorp-app-connections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-beyondcorp/openapi/google-beyondcorp-app-connections-api-openapi.yml
+  url: https://artifacts.apis.io/google-beyondcorp/openapi/google-beyondcorp-projects-api-openapi.yml
 consequence_counts:
   read: 5
   write: 6
@@ -30,7 +24,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Beyondcorp Agentic Access
+name: Google BeyondCorp Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 11

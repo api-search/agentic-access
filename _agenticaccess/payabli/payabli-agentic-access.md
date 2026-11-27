@@ -1,8 +1,8 @@
 ---
-acting_count: 110
+acting_count: 108
 action_class_counts:
-  acting: 110
-  connected: 145
+  acting: 108
+  connected: 147
 api_specs:
 - filename: payabli-bill-api-openapi.yml
   format: yaml
@@ -209,10 +209,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/payabli/openapi/payabli-payment-link-api-openapi.yml
 consequence_counts:
-  physical: 40
-  read: 145
+  physical: 39
+  read: 147
   safety-critical: 2
-  write: 68
+  write: 67
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 2
 kind: agentic-access
@@ -347,10 +347,10 @@ notable_actions:
   method: POST
   path: /PaymentMethodDomain
 operation_count: 255
-overview: 'Payabli exposes 255 API operations that an AI agent could call, of which 110 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Payabli exposes 255 API operations that an AI agent could call, of which 108 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 145 read, 68 write, 40 physical, and 2 safety-critical.
+  By consequence: 147 read, 67 write, 39 physical, and 2 safety-critical.
 
 
   2 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -363,8 +363,8 @@ slug: payabli-agentic-access
 source_filename: payabli-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/payabli-bill-api-openapi.yml, openapi/payabli-boarding-api-openapi.yml, openapi/payabli-chargebacks-api-openapi.yml,\n  openapi/payabli-checkcapture-api-openapi.yml, openapi/payabli-cloud-api-openapi.yml, openapi/payabli-customer-api-openapi.yml,\n  openapi/payabli-export-api-openapi.yml, openapi/payabli-funding-api-openapi.yml, openapi/payabli-ghostcard-api-openapi.yml,\n  openapi/payabli-hosted-payment-pages-api-openapi.yml, openapi/payabli-import-api-openapi.yml,\n  openapi/payabli-invoice-api-openapi.yml, openapi/payabli-line-item-api-openapi.yml, openapi/payabli-management-api-openapi.yml,\n  openapi/payabli-moneyin-api-openapi.yml, openapi/payabli-moneyout-api-openapi.yml, openapi/payabli-notification-api-openapi.yml,\n  openapi/payabli-notificationlogs-api-openapi.yml, openapi/payabli-ocr-api-openapi.yml, openapi/payabli-organization-api-openapi.yml,\n  openapi/payabli-payment-link-api-openapi.yml, openapi/payabli-paymentmethoddomain-api-openapi.yml,\n\
-  \  openapi/payabli-payoutsubscription-api-openapi.yml, openapi/payabli-paypoint-api-openapi.yml,\n  openapi/payabli-query-api-openapi.yml, openapi/payabli-statistic-api-openapi.yml, openapi/payabli-subscription-api-openapi.yml,\n  openapi/payabli-templates-api-openapi.yml, openapi/payabli-token-api-openapi.yml, openapi/payabli-tokenstorage-api-openapi.yml,\n  openapi/payabli-user-api-openapi.yml, openapi/payabli-vendor-api-openapi.yml, openapi/payabli-wallet-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 255\n  by_action_class:\n    acting: 110\n    connected: 145\n  by_consequence:\n    write: 68\n    read: 145\n    physical: 40\n    safety-critical: 2\n  human_in_the_loop_required: 2\noperations:\n- path: /Bill/single/{entry}\n  method:\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/payabli-bill-api-openapi.yml, openapi/payabli-boarding-api-openapi.yml, openapi/payabli-chargebacks-api-openapi.yml,\n  openapi/payabli-checkcapture-api-openapi.yml, openapi/payabli-cloud-api-openapi.yml, openapi/payabli-customer-api-openapi.yml,\n  openapi/payabli-export-api-openapi.yml, openapi/payabli-funding-api-openapi.yml, openapi/payabli-ghostcard-api-openapi.yml,\n  openapi/payabli-hosted-payment-pages-api-openapi.yml, openapi/payabli-import-api-openapi.yml,\n  openapi/payabli-invoice-api-openapi.yml, openapi/payabli-line-item-api-openapi.yml, openapi/payabli-management-api-openapi.yml,\n  openapi/payabli-moneyin-api-openapi.yml, openapi/payabli-moneyout-api-openapi.yml, openapi/payabli-notification-api-openapi.yml,\n  openapi/payabli-notificationlogs-api-openapi.yml, openapi/payabli-ocr-api-openapi.yml, openapi/payabli-organization-api-openapi.yml,\n  openapi/payabli-payment-link-api-openapi.yml, openapi/payabli-paymentmethoddomain-api-openapi.yml,\n\
+  \  openapi/payabli-payoutsubscription-api-openapi.yml, openapi/payabli-paypoint-api-openapi.yml,\n  openapi/payabli-query-api-openapi.yml, openapi/payabli-statistic-api-openapi.yml, openapi/payabli-subscription-api-openapi.yml,\n  openapi/payabli-templates-api-openapi.yml, openapi/payabli-token-api-openapi.yml, openapi/payabli-tokenstorage-api-openapi.yml,\n  openapi/payabli-user-api-openapi.yml, openapi/payabli-vendor-api-openapi.yml, openapi/payabli-wallet-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 255\n  by_action_class:\n    acting: 108\n    connected: 147\n  by_consequence:\n    write: 67\n    read: 147\n    physical: 39\n    safety-critical: 2\n  human_in_the_loop_required: 2\noperations:\n- path: /Bill/single/{entry}\n  method:\
   \ post\n  operationId: AddBill\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Bill/{idBill}\n  method: get\n  operationId: GetBill\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Bill/{idBill}\n  method: put\n  operationId: EditBill\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Bill/{idBill}\n  method: delete\n  operationId: DeleteBill\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
   \    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Query/bills/{entry}\n  method: get\n  operationId: ListBills\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Query/bills/org/{orgId}\n  method: get\n  operationId: ListBillsOrg\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Bill/attachedFileFromBill/{idBill}/{filename}\n  method: delete\n  operationId: deleteAttachedFromBill\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n  \
   \    - high-value\n    audit: required\n- path: /Bill/attachedFileFromBill/{idBill}/{filename}\n  method: get\n  operationId: getAttachedFromBill\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Bill/approval/{idBill}\n  method: post\n  operationId: SendToApprovalBill\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Bill/approval/{idBill}\n  method: put\n  operationId: ModifyApprovalBill\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
@@ -398,7 +398,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/payabl
   \  method: get\n  operationId: Capture\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /MoneyIn/void/{transId}\n  method: get\n  operationId: Void\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /MoneyIn/refund/{transId}/{amount}\n  method: get\n  operationId: Refund\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /MoneyIn/refund/{transId}\n  method: post\n  operationId: RefundWithInstructions\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      -\
   \ abnormal\n      - high-value\n    audit: required\n- path: /MoneyIn/reverse/{transId}/{amount}\n  method: get\n  operationId: Reverse\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /MoneyIn/sendreceipt/{transId}\n  method: get\n  operationId: SendReceipt2Trans\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /MoneyIn/details/{transId}\n  method: get\n  operationId: Details\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (72 KB total) ---\n# Full source: https://artifacts.apis.io/payabli/agentic-access/payabli-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/payabli/agentic-access/payabli-agentic-access.yml
-summary_line: 255 operations · 110 acting · 2 human-in-the-loop
+summary_line: 255 operations · 108 acting · 2 human-in-the-loop
 tags:
 - Company
 - Payments

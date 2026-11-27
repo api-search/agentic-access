@@ -109,7 +109,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Feedam Org Agentic Access
+name: Feed America Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -143,7 +143,7 @@ source_yaml: "generated: '2026-11-07'\nmethod: generated\nsource: openapi/feedam
 source_yaml_url: https://artifacts.apis.io/feedam-org/agentic-access/feedam-org-agentic-access.yml
 summary_line: 40 operations · 6 acting
 tags:
-- Nonprofit
+- Non-Profit
 - Food Assistance
 - Directory
 - United States

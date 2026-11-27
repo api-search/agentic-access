@@ -3,12 +3,12 @@ acting_count: 0
 action_class_counts:
   connected: 1
 api_specs:
-- filename: google-fonts-fonts-api-openapi.yml
+- filename: google-fonts-webfonts-api-openapi.yml
   format: yaml
-  label: Google Fonts Developer Fonts API
-  slug: google-fonts-fonts-api
+  label: Google Fonts Developer Fonts Webfonts API
+  slug: google-fonts-webfonts-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-fonts/openapi/google-fonts-fonts-api-openapi.yml
+  url: https://artifacts.apis.io/google-fonts/openapi/google-fonts-webfonts-api-openapi.yml
 consequence_counts:
   read: 1
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Fonts Agentic Access
+name: Google Fonts Developer Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

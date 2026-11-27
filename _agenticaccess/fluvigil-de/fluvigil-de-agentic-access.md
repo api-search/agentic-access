@@ -52,7 +52,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fluvigil De Agentic Access
+name: Fluvigil Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 25
@@ -82,6 +82,5 @@ tags:
 - Water
 - Environment
 - Data
-- API
 - Germany
 ---

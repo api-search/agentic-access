@@ -108,7 +108,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: National Archives And Records Administration Agentic Access
+name: National Archives and Records Administration Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 64

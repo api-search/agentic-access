@@ -109,7 +109,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Feedback1 Ai Agentic Access
+name: Feedback1 Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -172,8 +172,8 @@ source_yaml_url: https://artifacts.apis.io/feedback1-ai/agentic-access/feedback1
 summary_line: 148 operations · 75 acting · 1 human-in-the-loop
 tags:
 - Feedback
-- Roadmap
-- AI
-- SaaS
-- CustomerSuccess
+- Roadmaps
+- Artificial Intelligence
+- Software-as-a-Service
+- Customer Success
 ---

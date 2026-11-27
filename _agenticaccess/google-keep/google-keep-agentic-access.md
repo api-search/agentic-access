@@ -4,30 +4,18 @@ action_class_counts:
   acting: 3
   connected: 2
 api_specs:
-- filename: google-keep-google-keep-api-api-openapi.yml
-  format: yaml
-  label: Google Keep Google Keep API
-  slug: google-keep-google-keep-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-keep/openapi/google-keep-google-keep-api-api-openapi.yml
 - filename: google-keep-notes-api-openapi.yml
   format: yaml
   label: Google Keep Notes API
   slug: google-keep-notes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-keep/openapi/google-keep-notes-api-openapi.yml
-- filename: google-keep-permissions-batchcreate-api-openapi.yml
+- filename: google-keep-media-api-openapi.yml
   format: yaml
-  label: Google Keep Permissions:batchCreate API
-  slug: google-keep-permissions-batchcreate-api
+  label: Google Keep Keep Media API
+  slug: google-keep-media-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-keep/openapi/google-keep-permissions-batchcreate-api-openapi.yml
-- filename: google-keep-permissions-batchdelete-api-openapi.yml
-  format: yaml
-  label: Google Keep Permissions:batchDelete API
-  slug: google-keep-permissions-batchdelete-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-keep/openapi/google-keep-permissions-batchdelete-api-openapi.yml
+  url: https://artifacts.apis.io/google-keep/openapi/google-keep-media-api-openapi.yml
 consequence_counts:
   read: 2
   write: 3

@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Lobster World Agentic Access
+name: Lobster Data GmbH Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

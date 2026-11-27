@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Avahit Com Agentic Access
+name: Avahit Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2

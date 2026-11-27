@@ -80,7 +80,7 @@ human_in_the_loop: 7
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Aiki Wiki Agentic Access
+name: AIKI Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

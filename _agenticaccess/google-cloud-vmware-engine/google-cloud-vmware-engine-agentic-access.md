@@ -4,24 +4,12 @@ action_class_counts:
   acting: 3
   connected: 4
 api_specs:
-- filename: google-cloud-vmware-engine-clusters-api-openapi.yml
+- filename: google-cloud-vmware-engine-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud VMware Engine Clusters API
-  slug: google-cloud-vmware-engine-clusters-api
+  label: Google Cloud VMware Engine Cloud Vmware Engine Projects API
+  slug: google-cloud-vmware-engine-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-vmware-engine/openapi/google-cloud-vmware-engine-clusters-api-openapi.yml
-- filename: google-cloud-vmware-engine-privateclouds-api-openapi.yml
-  format: yaml
-  label: Google Cloud VMware Engine PrivateClouds API
-  slug: google-cloud-vmware-engine-privateclouds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-vmware-engine/openapi/google-cloud-vmware-engine-privateclouds-api-openapi.yml
-- filename: google-cloud-vmware-engine-network-policies-api-openapi.yml
-  format: yaml
-  label: Google Cloud VMware Engine Network Policies API
-  slug: google-cloud-vmware-engine-network-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-vmware-engine/openapi/google-cloud-vmware-engine-network-policies-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-vmware-engine/openapi/google-cloud-vmware-engine-projects-api-openapi.yml
 consequence_counts:
   read: 4
   write: 3
@@ -30,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Vmware Engine Agentic Access
+name: Google Cloud VMware Engine Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

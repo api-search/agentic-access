@@ -63,4 +63,10 @@ summary_line: 6 operations · 4 acting · 2 human-in-the-loop
 tags:
 - Debugging Proxy
 - Proxy
+- API Simulation
+- Testing
+- CLI
+- Microsoft
+- Open Source
+- MCP
 ---

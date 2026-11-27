@@ -57,7 +57,7 @@ api_specs:
   label: AT Protocol Relay & Firehose
   slug: relay-firehose
   spec_type: AsyncAPI
-  url: https://raw.githubusercontent.com/api-evangelist/at-protocol/refs/heads/main/asyncapi/at-protocol-asyncapi.yml
+  url: https://artifacts.apis.io/at-protocol/asyncapi/at-protocol-asyncapi.yml
 consequence_counts:
   read: 26
   write: 11
@@ -66,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Atproto Agentic Access
+name: AT Protocol Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 37

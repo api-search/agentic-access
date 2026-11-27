@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: American Gene Technologies International Agentic Access
+name: American Gene Technologies Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 68

@@ -11,7 +11,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Zyntra App Agentic Access
+name: Zyntra Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

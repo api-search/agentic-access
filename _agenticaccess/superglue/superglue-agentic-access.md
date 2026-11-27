@@ -37,7 +37,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Superglue Agentic Access
+name: Index Commerce Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bureau Of Justice Statistics Agentic Access
+name: Bureau of Justice Statistics Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

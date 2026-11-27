@@ -4,24 +4,12 @@ action_class_counts:
   acting: 6
   connected: 5
 api_specs:
-- filename: google-cloud-build-builds-api-openapi.yml
+- filename: google-cloud-build-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Build Builds API
-  slug: google-cloud-build-builds-api
+  label: Google Cloud Build Cloud Build Projects API
+  slug: google-cloud-build-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-build/openapi/google-cloud-build-builds-api-openapi.yml
-- filename: google-cloud-build-triggers-api-openapi.yml
-  format: yaml
-  label: Google Cloud Build Triggers API
-  slug: google-cloud-build-triggers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-build/openapi/google-cloud-build-triggers-api-openapi.yml
-- filename: google-cloud-build-worker-pools-api-openapi.yml
-  format: yaml
-  label: Google Cloud Build Worker Pools API
-  slug: google-cloud-build-worker-pools-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-build/openapi/google-cloud-build-worker-pools-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-build/openapi/google-cloud-build-projects-api-openapi.yml
 consequence_counts:
   read: 5
   write: 6

@@ -33,7 +33,7 @@ summary_line: 30 operations
 tags:
 - Company
 - Media
-- Link in Bio
+- Link-in-bio
 - Creator Economy
 - Social Media
 - Marketing

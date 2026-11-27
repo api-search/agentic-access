@@ -66,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Appsmax Rest Api V1 Agentic Access
+name: AppsMax Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 21

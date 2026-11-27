@@ -118,6 +118,12 @@ api_specs:
   slug: firecracker-vsock-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/firecracker/openapi/firecracker-vsock-api-openapi.yml
+- filename: firecracker-enclave-api-openapi.yml
+  format: yaml
+  label: Firecracker Enclave API
+  slug: firecracker-enclave-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecracker/openapi/firecracker-enclave-api-openapi.yml
 consequence_counts:
   read: 9
   safety-critical: 1

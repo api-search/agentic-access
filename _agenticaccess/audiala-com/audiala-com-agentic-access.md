@@ -187,7 +187,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Audiala Com Agentic Access
+name: Audiala Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

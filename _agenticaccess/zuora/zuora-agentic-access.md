@@ -1,8 +1,8 @@
 ---
-acting_count: 277
+acting_count: 273
 action_class_counts:
-  acting: 277
-  connected: 169
+  acting: 273
+  connected: 173
 api_specs:
 - filename: zuora-accounting-codes-api-openapi.yml
   format: yaml
@@ -479,10 +479,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zuora/openapi/zuora-signup-api-openapi.yml
 consequence_counts:
-  physical: 117
-  read: 169
+  physical: 107
+  read: 173
   safety-critical: 1
-  write: 159
+  write: 165
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 1
 kind: agentic-access
@@ -520,16 +520,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /notifications/callout-histories/resend
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /notifications/email-histories/resend
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /open-payment-method-types
 - action_class: acting
   consequence: physical
@@ -560,11 +550,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /v1/async/orders/preview
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /v1/creditmemos
 - action_class: acting
   consequence: physical
@@ -590,37 +575,52 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /v1/einvoice/business-regions
+  path: /v1/einvoice/templates
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: PUT
-  path: /v1/einvoice/business-regions/{key}
+  path: /v1/einvoice/templates/{key}
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: DELETE
-  path: /v1/einvoice/business-regions/{key}
+  path: /v1/einvoice/templates/{key}
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /v1/einvoice/service-providers
+  path: /v1/fulfillment-items
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: PUT
-  path: /v1/einvoice/service-providers/{key}
+  path: /v1/fulfillment-items/{id}
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: DELETE
-  path: /v1/einvoice/service-providers/{key}
+  path: /v1/fulfillment-items/{id}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /v1/fulfillments
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /v1/fulfillments/{key}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /v1/fulfillments/{key}
 operation_count: 446
-overview: 'Zuora exposes 446 API operations that an AI agent could call, of which 277 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Zuora exposes 446 API operations that an AI agent could call, of which 273 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 169 read, 159 write, 117 physical, and 1 safety-critical.
+  By consequence: 173 read, 165 write, 107 physical, and 1 safety-critical.
 
 
   1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -633,11 +633,11 @@ slug: zuora-agentic-access
 source_filename: zuora-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/zuora-accounting-codes-api-openapi.yml, openapi/zuora-accounting-periods-api-openapi.yml,\n  openapi/zuora-accounts-api-openapi.yml, openapi/zuora-actions-api-openapi.yml, openapi/zuora-aggregate-queries-api-openapi.yml,\n  openapi/zuora-api-health-api-openapi.yml, openapi/zuora-attachments-api-openapi.yml, openapi/zuora-bill-run-api-openapi.yml,\n  openapi/zuora-bill-run-health-api-openapi.yml, openapi/zuora-billing-documents-api-openapi.yml,\n  openapi/zuora-billing-preview-run-api-openapi.yml, openapi/zuora-catalog-api-openapi.yml,\n  openapi/zuora-catalog-groups-api-openapi.yml, openapi/zuora-configuration-templates-api-openapi.yml,\n  openapi/zuora-contact-snapshots-api-openapi.yml, openapi/zuora-contacts-api-openapi.yml, openapi/zuora-credit-memos-api-openapi.yml,\n  openapi/zuora-custom-event-triggers-api-openapi.yml, openapi/zuora-custom-exchange-rates-api-openapi.yml,\n  openapi/zuora-custom-object-definitions-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/zuora-accounting-codes-api-openapi.yml, openapi/zuora-accounting-periods-api-openapi.yml,\n  openapi/zuora-accounts-api-openapi.yml, openapi/zuora-actions-api-openapi.yml, openapi/zuora-aggregate-queries-api-openapi.yml,\n  openapi/zuora-api-health-api-openapi.yml, openapi/zuora-attachments-api-openapi.yml, openapi/zuora-bill-run-api-openapi.yml,\n  openapi/zuora-bill-run-health-api-openapi.yml, openapi/zuora-billing-documents-api-openapi.yml,\n  openapi/zuora-billing-preview-run-api-openapi.yml, openapi/zuora-catalog-api-openapi.yml,\n  openapi/zuora-catalog-groups-api-openapi.yml, openapi/zuora-configuration-templates-api-openapi.yml,\n  openapi/zuora-contact-snapshots-api-openapi.yml, openapi/zuora-contacts-api-openapi.yml, openapi/zuora-credit-memos-api-openapi.yml,\n  openapi/zuora-custom-event-triggers-api-openapi.yml, openapi/zuora-custom-exchange-rates-api-openapi.yml,\n  openapi/zuora-custom-object-definitions-api-openapi.yml,\
   \ openapi/zuora-custom-object-jobs-api-openapi.yml,\n  openapi/zuora-custom-object-records-api-openapi.yml, openapi/zuora-custom-payment-method-types-api-openapi.yml,\n  openapi/zuora-custom-scheduled-events-api-openapi.yml, openapi/zuora-data-labeling-api-openapi.yml,\n  openapi/zuora-data-queries-api-openapi.yml, openapi/zuora-debit-memos-api-openapi.yml, openapi/zuora-delivery-adjustments-api-openapi.yml,\n  openapi/zuora-describe-api-openapi.yml, openapi/zuora-e-invoicing-api-openapi.yml, openapi/zuora-electronic-payments-health-api-openapi.yml,\n  openapi/zuora-files-api-openapi.yml, openapi/zuora-fulfillments-api-openapi.yml, openapi/zuora-hosted-pages-api-openapi.yml,\n  openapi/zuora-imports-api-openapi.yml, openapi/zuora-invoice-schedules-api-openapi.yml, openapi/zuora-invoices-api-openapi.yml,\n  openapi/zuora-journal-runs-api-openapi.yml, openapi/zuora-mass-updater-api-openapi.yml, openapi/zuora-notifications-api-openapi.yml,\n  openapi/zuora-oauth-api-openapi.yml, openapi/zuora-offers-api-openapi.yml,\
   \ openapi/zuora-operations-api-openapi.yml,\n  openapi/zuora-order-actions-api-openapi.yml, openapi/zuora-order-line-items-api-openapi.yml,\n  openapi/zuora-orders-api-openapi.yml, openapi/zuora-payment-authorization-api-openapi.yml,\n  openapi/zuora-payment-gateway-reconciliation-api-openapi.yml, openapi/zuora-payment-gateways-api-openapi.yml,\n  openapi/zuora-payment-method-snapshots-api-openapi.yml, openapi/zuora-payment-method-transaction-logs-api-openapi.yml,\n  openapi/zuora-payment-method-updater-api-openapi.yml, openapi/zuora-payment-methods-api-openapi.yml,\n  openapi/zuora-payment-runs-api-openapi.yml, openapi/zuora-payment-schedules-api-openapi.yml,\n  openapi/zuora-payment-transaction-logs-api-openapi.yml, openapi/zuora-payments-api-openapi.yml,\n  openapi/zuora-prepaid-with-drawdown-api-openapi.yml, openapi/zuora-price-book-items-api-openapi.yml,\n  openapi/zuora-product-charge-definitions-api-openapi.yml, openapi/zuora-product-rate-plan-charge-tiers-api-openapi.yml,\n  openapi/zuora-product-rate-plan-charges-api-openapi.yml,\
   \ openapi/zuora-product-rate-plan-definitions-api-openapi.yml,\n  openapi/zuora-product-rate-plans-api-openapi.yml, openapi/zuora-products-api-openapi.yml,\n  openapi/zuora-ramps-api-openapi.yml, openapi/zuora-rate-plans-api-openapi.yml, openapi/zuora-refunds-api-openapi.yml,\n  openapi/zuora-regenerate-api-openapi.yml, openapi/zuora-rsa-signatures-api-openapi.yml, openapi/zuora-sequence-sets-api-openapi.yml,\n  openapi/zuora-settings-api-openapi.yml, openapi/zuora-signup-api-openapi.yml, openapi/zuora-subscriptions-api-openapi.yml,\n  openapi/zuora-summary-journal-entries-api-openapi.yml, openapi/zuora-taxation-items-api-openapi.yml,\n  openapi/zuora-usage-api-openapi.yml, openapi/zuora-workflows-api-openapi.yml, openapi/zuora-zuora-revenue-integration-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See\
-  \ research/curity/agentic-governance/.\nsummary:\n  operations: 446\n  by_action_class:\n    acting: 277\n    connected: 169\n  by_consequence:\n    write: 159\n    read: 169\n    physical: 117\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /v1/accounting-codes\n  method: post\n  operationId: POST_AccountingCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounting-codes\n  method: get\n  operationId: GET_AllAccountingCodes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/accounting-codes/{ac-id}/activate\n  method: put\n  operationId: PUT_ActivateAccountingCode\n  x-agentic-access:\n    action-class: acting\n\
+  \ research/curity/agentic-governance/.\nsummary:\n  operations: 446\n  by_action_class:\n    acting: 273\n    connected: 173\n  by_consequence:\n    write: 165\n    read: 173\n    physical: 107\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /v1/accounting-codes\n  method: post\n  operationId: POST_AccountingCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounting-codes\n  method: get\n  operationId: GET_AllAccountingCodes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/accounting-codes/{ac-id}/activate\n  method: put\n  operationId: PUT_ActivateAccountingCode\n  x-agentic-access:\n    action-class: acting\n\
   \    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounting-codes/{ac-id}/deactivate\n  method: put\n  operationId: PUT_DeactivateAccountingCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounting-codes/{ac-id}\n  method: delete\n  operationId: DELETE_AccountingCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounting-codes/{ac-id}\n\
   \  method: get\n  operationId: GET_AccountingCode\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/accounting-codes/{ac-id}\n  method: put\n  operationId: PUT_AccountingCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounting-periods/{ap-id}/close\n  method: put\n  operationId: PUT_CloseAccountingPeriod\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounting-periods/{ap-id}/pending-close\n  method:\
   \ put\n  operationId: PUT_PendingCloseAccountingPeriod\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounting-periods\n  method: post\n  operationId: POST_AccountingPeriod\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/accounting-periods\n  method: get\n  operationId: GET_AllAccountingPeriods\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/accounting-periods/{ap-id}\n  method: get\n  operationId:\
@@ -666,9 +666,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/zuora-
   \  method: put\n  operationId: PUT_ApplyCreditMemo\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/creditmemos/{creditMemoKey}/cancel\n  method: put\n  operationId: PUT_CancelCreditMemo\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/creditmemos/{creditMemoKey}/emails\n  method: post\n  operationId: POST_EmailCreditMemo\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n\
   \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/creditmemos/{creditMemoKey}/files\n  method: post\n  operationId: POST_UploadFileForCreditMemo\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/creditmemos/{creditMemoKey}/items\n  method: get\n  operationId: GET_CreditMemoItems\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/creditmemos/{creditMemoKey}/items/{cmitemid}\n  method: get\n  operationId: GET_CreditMemoItem\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/creditmemos/{creditMemoId}/items/{cmitemid}/taxation-items\n\
   \  method: get\n  operationId: GET_TaxationItemsOfCreditMemoItem\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/creditmemos/{creditMemoKey}/parts\n  method: get\n  operationId: GET_CreditMemoParts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/creditmemos/{creditMemoKey}/parts/{partid}\n  method: get\n  operationId: GET_CreditMemoPart\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/creditmemos/{creditMemoKey}/pdfs\n  method: post\n  operationId: POST_CreditMemoPDF\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n\
-  \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/creditmemos/{creditMemoKey}/post\n  method: put\n  operationId: PUT_PostCreditMemo\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (145 KB total) ---\n# Full source: https://artifacts.apis.io/zuora/agentic-access/zuora-agentic-access.yml\n"
+  \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/creditmemos/{creditMemoKey}/post\n  method: put\n  operationId: PUT_PostCreditMemo\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (144 KB total) ---\n# Full source: https://artifacts.apis.io/zuora/agentic-access/zuora-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/zuora/agentic-access/zuora-agentic-access.yml
-summary_line: 446 operations · 277 acting · 1 human-in-the-loop
+summary_line: 446 operations · 273 acting · 1 human-in-the-loop
 tags:
 - Billing
 - Finance

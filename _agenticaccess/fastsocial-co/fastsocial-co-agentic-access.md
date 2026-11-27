@@ -5,8 +5,8 @@ action_class_counts:
 api_specs:
 - filename: fastsocial-co-profiles-api-openapi.yml
   format: yaml
-  label: FastSocial Profiles API
-  slug: fastsocial-co-profiles-api
+  label: Instagram Data API
+  slug: instagram-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fastsocial-co/openapi/fastsocial-co-profiles-api-openapi.yml
 consequence_counts:
@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fastsocial Co Agentic Access
+name: FastSocial Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1
@@ -39,7 +39,6 @@ summary_line: 1 operation
 tags:
 - Social Media
 - Marketing
-- API
 - Instagram
-- FastSocial
+- Software-as-a-Service
 ---

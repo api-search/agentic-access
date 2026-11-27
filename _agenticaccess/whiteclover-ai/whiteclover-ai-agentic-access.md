@@ -85,7 +85,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Whiteclover Ai Agentic Access
+name: whiteclover Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

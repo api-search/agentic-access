@@ -186,7 +186,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cathedral Ai Com Agentic Access
+name: Cathedral AI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 65

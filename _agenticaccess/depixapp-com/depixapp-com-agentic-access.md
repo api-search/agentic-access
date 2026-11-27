@@ -68,7 +68,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Depixapp Com Agentic Access
+name: DePix App Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

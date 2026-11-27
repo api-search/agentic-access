@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Department Of Education Agentic Access
+name: Department of Education Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

@@ -4,12 +4,6 @@ action_class_counts:
   acting: 3
   connected: 4
 api_specs:
-- filename: microsoft-azure-automation-automation-accounts-api-openapi.yml
-  format: yaml
-  label: Azure Automation Accounts API
-  slug: microsoft-azure-automation-automation-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-automation/openapi/microsoft-azure-automation-automation-accounts-api-openapi.yml
 - filename: microsoft-azure-automation-operations-api-openapi.yml
   format: yaml
   label: Azure Automation Operations API
@@ -306,7 +300,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Automation Agentic Access
+name: Azure Automation Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

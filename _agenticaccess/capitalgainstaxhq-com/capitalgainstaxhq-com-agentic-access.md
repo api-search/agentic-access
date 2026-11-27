@@ -31,7 +31,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Capitalgainstaxhq Com Agentic Access
+name: Capital Gains Tax HQ Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

@@ -54,7 +54,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Awardclaw Com Agentic Access
+name: AwardClaw Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 10
@@ -80,7 +80,7 @@ tags:
 - Travel
 - Awards
 - Airlines
-- flight-deals
+- Flight Deals
 - Automation
 - Newsletters
 ---

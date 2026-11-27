@@ -194,7 +194,7 @@ human_in_the_loop: 9
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Hihealth Agentic Access
+name: hi.health Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

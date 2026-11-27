@@ -76,7 +76,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Nats Agentic Access
+name: NATS Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 10

@@ -10,66 +10,6 @@ api_specs:
   slug: google-admob-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-admob/openapi/google-admob-accounts-api-openapi.yml
-- filename: google-admob-adapters-api-openapi.yml
-  format: yaml
-  label: Google AdMob Adapters API
-  slug: google-admob-adapters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-adapters-api-openapi.yml
-- filename: google-admob-adsources-api-openapi.yml
-  format: yaml
-  label: Google AdMob Ad Sources API
-  slug: google-admob-adsources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-adsources-api-openapi.yml
-- filename: google-admob-adunitmappings-api-openapi.yml
-  format: yaml
-  label: Google AdMob Ad Unit Mappings API
-  slug: google-admob-adunitmappings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-adunitmappings-api-openapi.yml
-- filename: google-admob-apps-api-openapi.yml
-  format: yaml
-  label: Google AdMob Apps API
-  slug: google-admob-apps-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-apps-api-openapi.yml
-- filename: google-admob-campaignreport-api-openapi.yml
-  format: yaml
-  label: Google AdMob Campaign Report API
-  slug: google-admob-campaignreport-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-campaignreport-api-openapi.yml
-- filename: google-admob-mediationabexperiments-api-openapi.yml
-  format: yaml
-  label: Google AdMob Mediation Ab Experiments API
-  slug: google-admob-mediationabexperiments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-mediationabexperiments-api-openapi.yml
-- filename: google-admob-mediationgroups-api-openapi.yml
-  format: yaml
-  label: Google AdMob Mediation Groups API
-  slug: google-admob-mediationgroups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-mediationgroups-api-openapi.yml
-- filename: google-admob-mediationreport-api-openapi.yml
-  format: yaml
-  label: Google AdMob Mediation Report API
-  slug: google-admob-mediationreport-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-mediationreport-api-openapi.yml
-- filename: google-admob-networkreport-api-openapi.yml
-  format: yaml
-  label: Google AdMob Network Report API
-  slug: google-admob-networkreport-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-networkreport-api-openapi.yml
-- filename: google-admob-ad-units-api-openapi.yml
-  format: yaml
-  label: Google AdMob Ad Units API
-  slug: google-admob-ad-units-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-admob/openapi/google-admob-ad-units-api-openapi.yml
 consequence_counts:
   read: 12
   safety-critical: 1
@@ -79,7 +19,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Admob Agentic Access
+name: Google AdMob Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

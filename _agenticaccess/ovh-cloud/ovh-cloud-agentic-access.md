@@ -20,7 +20,7 @@ human_in_the_loop: 18
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Ovh Cloud Agentic Access
+name: OVH Cloud Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

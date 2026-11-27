@@ -34,7 +34,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Signalaf Com Agentic Access
+name: signalaf-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

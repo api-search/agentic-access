@@ -19,7 +19,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 0Sand1S Co Uk Agentic Access
+name: 0s and 1s Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

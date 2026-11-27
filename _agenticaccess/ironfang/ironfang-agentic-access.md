@@ -1,8 +1,8 @@
 ---
-acting_count: 108
+acting_count: 106
 action_class_counts:
-  acting: 108
-  connected: 122
+  acting: 106
+  connected: 124
 api_specs:
 - filename: ironfang-account-api-openapi.yml
   format: yaml
@@ -377,10 +377,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ironfang/openapi/ironfang-security-service-api-openapi.yml
 consequence_counts:
-  physical: 25
-  read: 122
+  physical: 14
+  read: 124
   safety-critical: 3
-  write: 80
+  write: 89
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 3
 kind: agentic-access
@@ -423,57 +423,7 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /v1/einvoices/deliveries/{id}/retry
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/einvoices/destinations
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /v1/einvoices/destinations/{id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /v1/einvoices/generate
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/einvoices/jobs
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/einvoices/jobs/{id}/cancel
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/einvoices/render
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/einvoices/reports
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/einvoices/reports/verify
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /v1/einvoices/results/{id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/einvoices/validate
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -514,11 +464,21 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /v2/einvoices/reports
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /v2/einvoices/reports/verify
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /v2/einvoices/results/{id}
 operation_count: 230
-overview: 'Ironfang exposes 230 API operations that an AI agent could call, of which 108 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Ironfang exposes 230 API operations that an AI agent could call, of which 106 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 122 read, 80 write, 25 physical, and 3 safety-critical.
+  By consequence: 124 read, 89 write, 14 physical, and 3 safety-critical.
 
 
   3 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -531,10 +491,10 @@ slug: ironfang-agentic-access
 source_filename: ironfang-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-10-17'\nmethod: generated\nsource: openapi/ironfang-account-api-openapi.yml, openapi/ironfang-analytics-capabilities-api-openapi.yml,\n  openapi/ironfang-analytics-heatmaps-api-openapi.yml, openapi/ironfang-analytics-keys-api-openapi.yml,\n  openapi/ironfang-analytics-origins-api-openapi.yml, openapi/ironfang-analytics-recordings-api-openapi.yml,\n  openapi/ironfang-analytics-sessions-api-openapi.yml, openapi/ironfang-analytics-sites-api-openapi.yml,\n  openapi/ironfang-analytics-usage-api-openapi.yml, openapi/ironfang-audit-artifacts-api-openapi.yml,\n  openapi/ironfang-audit-audits-api-openapi.yml, openapi/ironfang-audit-events-api-openapi.yml,\n  openapi/ironfang-audit-exportdestinations-api-openapi.yml, openapi/ironfang-audit-exports-api-openapi.yml,\n  openapi/ironfang-audit-findings-api-openapi.yml, openapi/ironfang-audit-monitors-api-openapi.yml,\n  openapi/ironfang-audit-notificationpreferences-api-openapi.yml, openapi/ironfang-audit-notifications-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/ironfang-account-api-openapi.yml, openapi/ironfang-analytics-capabilities-api-openapi.yml,\n  openapi/ironfang-analytics-heatmaps-api-openapi.yml, openapi/ironfang-analytics-keys-api-openapi.yml,\n  openapi/ironfang-analytics-origins-api-openapi.yml, openapi/ironfang-analytics-recordings-api-openapi.yml,\n  openapi/ironfang-analytics-sessions-api-openapi.yml, openapi/ironfang-analytics-sites-api-openapi.yml,\n  openapi/ironfang-analytics-usage-api-openapi.yml, openapi/ironfang-audit-artifacts-api-openapi.yml,\n  openapi/ironfang-audit-audits-api-openapi.yml, openapi/ironfang-audit-events-api-openapi.yml,\n  openapi/ironfang-audit-exportdestinations-api-openapi.yml, openapi/ironfang-audit-exports-api-openapi.yml,\n  openapi/ironfang-audit-findings-api-openapi.yml, openapi/ironfang-audit-monitors-api-openapi.yml,\n  openapi/ironfang-audit-notificationpreferences-api-openapi.yml, openapi/ironfang-audit-notifications-api-openapi.yml,\n\
   \  openapi/ironfang-audit-pageobservations-api-openapi.yml, openapi/ironfang-audit-pages-api-openapi.yml,\n  openapi/ironfang-audit-retention-api-openapi.yml, openapi/ironfang-audit-rulepacks-api-openapi.yml,\n  openapi/ironfang-audit-rules-api-openapi.yml, openapi/ironfang-audit-sites-api-openapi.yml,\n  openapi/ironfang-audit-usage-api-openapi.yml, openapi/ironfang-audit-verify-api-openapi.yml,\n  openapi/ironfang-audit-webhooks-api-openapi.yml, openapi/ironfang-batches-api-openapi.yml,\n  openapi/ironfang-destinations-api-openapi.yml, openapi/ironfang-finance-billing-api-openapi.yml,\n  openapi/ironfang-finance-deliveries-api-openapi.yml, openapi/ironfang-finance-generation-api-openapi.yml,\n  openapi/ironfang-finance-jobs-api-openapi.yml, openapi/ironfang-finance-rendering-api-openapi.yml,\n  openapi/ironfang-finance-reports-api-openapi.yml, openapi/ironfang-finance-results-api-openapi.yml,\n  openapi/ironfang-finance-rulesets-api-openapi.yml, openapi/ironfang-finance-v2-deliveries-api-openapi.yml,\n\
   \  openapi/ironfang-finance-v2-jobs-api-openapi.yml, openapi/ironfang-finance-v2-reports-api-openapi.yml,\n  openapi/ironfang-finance-v2-results-api-openapi.yml, openapi/ironfang-finance-v2-rulesets-api-openapi.yml,\n  openapi/ironfang-finance-v2-validation-api-openapi.yml, openapi/ironfang-finance-validation-api-openapi.yml,\n  openapi/ironfang-jobs-api-openapi.yml, openapi/ironfang-render-api-openapi.yml, openapi/ironfang-rig-connectors-api-openapi.yml,\n  openapi/ironfang-rig-events-api-openapi.yml, openapi/ironfang-rig-evidence-api-openapi.yml,\n  openapi/ironfang-rig-faults-api-openapi.yml, openapi/ironfang-rig-projects-api-openapi.yml,\n  openapi/ironfang-rig-resources-api-openapi.yml, openapi/ironfang-rig-runs-api-openapi.yml,\n  openapi/ironfang-rig-suites-api-openapi.yml, openapi/ironfang-rig-usage-api-openapi.yml, openapi/ironfang-security-activity-api-openapi.yml,\n  openapi/ironfang-security-domains-api-openapi.yml, openapi/ironfang-security-findings-api-openapi.yml,\n  openapi/ironfang-security-scans-api-openapi.yml,\
-  \ openapi/ironfang-security-service-api-openapi.yml,\n  openapi/ironfang-signed-urls-api-openapi.yml, openapi/ironfang-templates-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 230\n  by_action_class:\n    connected: 122\n    acting: 108\n  by_consequence:\n    read: 122\n    write: 80\n    physical: 25\n    safety-critical: 3\n  human_in_the_loop_required: 3\noperations:\n- path: /v1/capabilities\n  method: get\n  operationId: getCapabilities\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/requests\n  method: get\n  operationId: listRequests\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
+  \ openapi/ironfang-security-service-api-openapi.yml,\n  openapi/ironfang-signed-urls-api-openapi.yml, openapi/ironfang-templates-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 230\n  by_action_class:\n    connected: 124\n    acting: 106\n  by_consequence:\n    read: 124\n    write: 89\n    physical: 14\n    safety-critical: 3\n  human_in_the_loop_required: 3\noperations:\n- path: /v1/capabilities\n  method: get\n  operationId: getCapabilities\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/requests\n  method: get\n  operationId: listRequests\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
   \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/usage\n  method: get\n  operationId: getUsage\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/capabilities\n  method: get\n  operationId: getCapabilities\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/sites/{siteId}/pages\n  method: get\n  operationId: listHeatmapPages\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/sites/{siteId}/pages/changes\n  method: get\n  operationId: listLayoutChanges\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/sites/{siteId}/heatmaps\n  method: get\n\
   \  operationId: getHeatmap\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/sites/{siteId}/heatmaps/compare\n  method: get\n  operationId: compareHeatmaps\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/sites/{siteId}/keys/rotate\n  method: post\n  operationId: rotateSiteKey\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/sites/{siteId}/origins\n  method: post\n  operationId: addOrigin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n\
   \    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/sites/{siteId}/origins/{originId}\n  method: delete\n  operationId: removeOrigin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/sites/{siteId}/origins/{originId}/verify\n  method: post\n  operationId: verifyOrigin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/recordings\n  method: get\n  operationId: listRecordings\n  x-agentic-access:\n    action-class: connected\n\
@@ -564,9 +524,9 @@ source_yaml: "generated: '2026-10-17'\nmethod: generated\nsource: openapi/ironfa
   \      - high-value\n    audit: required\n- path: /v1/webhook-deliveries\n  method: get\n  operationId: listWebhookDeliveries\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/webhook-deliveries/{deliveryId}\n  method: get\n  operationId: getWebhookDelivery\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/webhooks/{endpointId}/deliveries\n  method: get\n  operationId: listWebhooksByEndpointIdDeliveries\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/webhooks/{endpointId}\n  method: patch\n  operationId: updateWebhooksByEndpointId\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n\
   \      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /v1/webhooks/{endpointId}\n  method: delete\n  operationId: deleteWebhooksByEndpointId\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/webhooks/{endpointId}/deliveries/{deliveryId}/retry\n  method: post\n  operationId: retryWebhooksByEndpointIdDeliveriesByDeliveryId\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/batches\n  method:\
   \ get\n  operationId: listBatches\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/batches\n  method: post\n  operationId: submitBatch\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/batches/{id}\n  method: get\n  operationId: getBatch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/destinations\n  method: post\n  operationId: createDestination\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n\
-  \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/destinations\n  method: get\n  operationId: listDestinations\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/destinations/{id}\n  method: get\n  operationId: getDestination\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/destinations/{id}\n  method: patch\n  operationId: updateDestination\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (67 KB total) ---\n# Full source: https://artifacts.apis.io/ironfang/agentic-access/ironfang-agentic-access.yml\n"
+  \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/destinations\n  method: get\n  operationId: listDestinations\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/destinations/{id}\n  method: get\n  operationId: getDestination\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/destinations/{id}\n  method: patch\n  operationId: updateDestination\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (66 KB total) ---\n# Full source: https://artifacts.apis.io/ironfang/agentic-access/ironfang-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/ironfang/agentic-access/ironfang-agentic-access.yml
-summary_line: 230 operations · 108 acting · 3 human-in-the-loop
+summary_line: 230 operations · 106 acting · 3 human-in-the-loop
 tags:
 - Developer Tools
 - Screenshots

@@ -4,12 +4,96 @@ action_class_counts:
   acting: 5
   connected: 7
 api_specs:
-- filename: google-business-profile-accounts-api-openapi.yml
+- filename: google-business-profile-businessprofileperformance-locations-api-openapi.yml
   format: yaml
-  label: Google Business Profile Accounts API
-  slug: google-business-profile-accounts-api
+  label: Google Business Profile Business Profile Businessprofileperformance Locations API
+  slug: google-business-profile-businessprofileperformance-locations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-accounts-api-openapi.yml
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-businessprofileperformance-locations-api-openapi.yml
+- filename: google-business-profile-mybusinessaccountmanagement-accounts-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessaccountmanagement Accounts API
+  slug: google-business-profile-mybusinessaccountmanagement-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessaccountmanagement-accounts-api-openapi.yml
+- filename: google-business-profile-mybusinessaccountmanagement-locations-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessaccountmanagement Locations API
+  slug: google-business-profile-mybusinessaccountmanagement-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessaccountmanagement-locations-api-openapi.yml
+- filename: google-business-profile-mybusinessbusinessinformation-accounts-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessbusinessinformation Accounts API
+  slug: google-business-profile-mybusinessbusinessinformation-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessbusinessinformation-accounts-api-openapi.yml
+- filename: google-business-profile-mybusinessbusinessinformation-attributes-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessbusinessinformation Attributes API
+  slug: google-business-profile-mybusinessbusinessinformation-attributes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessbusinessinformation-attributes-api-openapi.yml
+- filename: google-business-profile-mybusinessbusinessinformation-categories-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessbusinessinformation Categories API
+  slug: google-business-profile-mybusinessbusinessinformation-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessbusinessinformation-categories-api-openapi.yml
+- filename: google-business-profile-mybusinessbusinessinformation-chains-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessbusinessinformation Chains API
+  slug: google-business-profile-mybusinessbusinessinformation-chains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessbusinessinformation-chains-api-openapi.yml
+- filename: google-business-profile-mybusinessbusinessinformation-google-locations-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessbusinessinformation Google Locations API
+  slug: google-business-profile-mybusinessbusinessinformation-google-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessbusinessinformation-google-locations-api-openapi.yml
+- filename: google-business-profile-mybusinessbusinessinformation-locations-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessbusinessinformation Locations API
+  slug: google-business-profile-mybusinessbusinessinformation-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessbusinessinformation-locations-api-openapi.yml
+- filename: google-business-profile-mybusinesslodging-locations-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinesslodging Locations API
+  slug: google-business-profile-mybusinesslodging-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinesslodging-locations-api-openapi.yml
+- filename: google-business-profile-mybusinessnotifications-accounts-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessnotifications Accounts API
+  slug: google-business-profile-mybusinessnotifications-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessnotifications-accounts-api-openapi.yml
+- filename: google-business-profile-mybusinessplaceactions-locations-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessplaceactions Locations API
+  slug: google-business-profile-mybusinessplaceactions-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessplaceactions-locations-api-openapi.yml
+- filename: google-business-profile-mybusinessplaceactions-place-action-type-metadata-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessplaceactions Place Action Type Metadata API
+  slug: google-business-profile-mybusinessplaceactions-place-action-type-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessplaceactions-place-action-type-metadata-api-openapi.yml
+- filename: google-business-profile-mybusinessverifications-locations-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessverifications Locations API
+  slug: google-business-profile-mybusinessverifications-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessverifications-locations-api-openapi.yml
+- filename: google-business-profile-mybusinessverifications-verification-tokens-api-openapi.yml
+  format: yaml
+  label: Google Business Profile Business Profile Mybusinessverifications Verification Tokens API
+  slug: google-business-profile-mybusinessverifications-verification-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-business-profile/openapi/google-business-profile-mybusinessverifications-verification-tokens-api-openapi.yml
 consequence_counts:
   read: 7
   write: 5

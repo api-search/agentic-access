@@ -16,6 +16,12 @@ api_specs:
   slug: google-cloud-speech-to-text-speech-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-speech-to-text/openapi/google-cloud-speech-to-text-speech-api-openapi.yml
+- filename: google-cloud-speech-to-text-projects-api-openapi.yml
+  format: yaml
+  label: Google Cloud Speech-To-Text Cloud Speech To Text Projects API
+  slug: google-cloud-speech-to-text-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-speech-to-text/openapi/google-cloud-speech-to-text-projects-api-openapi.yml
 consequence_counts:
   read: 2
   write: 3
@@ -24,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Speech To Text Agentic Access
+name: Google Cloud Speech-To-Text Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

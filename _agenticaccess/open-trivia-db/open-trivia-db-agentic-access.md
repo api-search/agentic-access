@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Open Trivia Db Agentic Access
+name: Open Trivia DB Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

@@ -42,7 +42,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Truphone Agentic Access
+name: Truphone (1GLOBAL) Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 17

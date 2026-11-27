@@ -4,36 +4,18 @@ action_class_counts:
   acting: 4
   connected: 3
 api_specs:
-- filename: microsoft-azure-queue-storage-queues-api-openapi.yml
+- filename: microsoft-azure-queue-storage-azure-queue-storage-api-openapi.yml
   format: yaml
-  label: Azure Queue Storage Queues API
-  slug: microsoft-azure-queue-storage-queues-api
+  label: Azure Queue Storage Azure Queue Storage API
+  slug: microsoft-azure-queue-storage-azure-queue-storage-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-queues-api-openapi.yml
-- filename: microsoft-azure-queue-storage-message-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-azure-queue-storage-api-openapi.yml
+- filename: microsoft-azure-queue-storage-messages-api-openapi.yml
   format: yaml
-  label: Azure Queue Storage Message API
-  slug: microsoft-azure-queue-storage-message-api
+  label: Azure Queue Storage Messages API
+  slug: microsoft-azure-queue-storage-messages-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-message-api-openapi.yml
-- filename: microsoft-azure-queue-storage-messageid-api-openapi.yml
-  format: yaml
-  label: Azure Queue Storage Message ID API
-  slug: microsoft-azure-queue-storage-messageid-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-messageid-api-openapi.yml
-- filename: microsoft-azure-queue-storage-queue-api-openapi.yml
-  format: yaml
-  label: Azure Queue Storage Queue API
-  slug: microsoft-azure-queue-storage-queue-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-queue-api-openapi.yml
-- filename: microsoft-azure-queue-storage-service-api-openapi.yml
-  format: yaml
-  label: Azure Queue Storage Service API
-  slug: microsoft-azure-queue-storage-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-service-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-messages-api-openapi.yml
 consequence_counts:
   read: 3
   write: 4
@@ -42,7 +24,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Queue Storage Agentic Access
+name: Azure Queue Storage Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

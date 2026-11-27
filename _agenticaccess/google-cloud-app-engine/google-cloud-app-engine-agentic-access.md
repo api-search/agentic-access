@@ -4,30 +4,18 @@ action_class_counts:
   acting: 3
   connected: 5
 api_specs:
-- filename: google-cloud-app-engine-applications-api-openapi.yml
-  format: yaml
-  label: Google Cloud App Engine Applications API
-  slug: google-cloud-app-engine-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-app-engine/openapi/google-cloud-app-engine-applications-api-openapi.yml
 - filename: google-cloud-app-engine-apps-api-openapi.yml
   format: yaml
   label: Google Cloud App Engine Apps API
   slug: google-cloud-app-engine-apps-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-app-engine/openapi/google-cloud-app-engine-apps-api-openapi.yml
-- filename: google-cloud-app-engine-instances-api-openapi.yml
+- filename: google-cloud-app-engine-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud App Engine Instances API
-  slug: google-cloud-app-engine-instances-api
+  label: Google Cloud App Engine Projects API
+  slug: google-cloud-app-engine-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-app-engine/openapi/google-cloud-app-engine-instances-api-openapi.yml
-- filename: google-cloud-app-engine-versions-api-openapi.yml
-  format: yaml
-  label: Google Cloud App Engine Versions API
-  slug: google-cloud-app-engine-versions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-app-engine/openapi/google-cloud-app-engine-versions-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-app-engine/openapi/google-cloud-app-engine-projects-api-openapi.yml
 consequence_counts:
   read: 5
   write: 3

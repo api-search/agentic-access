@@ -97,7 +97,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Sadq Holding Limited Agentic Access
+name: Sadq Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -185,5 +185,4 @@ tags:
 - Saudi Arabia
 - Nafath
 - Webhook
-- Agent Ready
 ---

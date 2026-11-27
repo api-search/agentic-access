@@ -197,10 +197,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/misskey/openapi/misskey-webhooks-api-openapi.yml
 consequence_counts:
-  physical: 3
+  physical: 1
   read: 31
   safety-critical: 6
-  write: 399
+  write: 401
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 6
 kind: agentic-access
@@ -244,21 +244,11 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /admin/send-email
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /users/lists/get-memberships
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /users/lists/update-membership
 operation_count: 439
 overview: 'Misskey exposes 439 API operations that an AI agent could call, of which 408 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 31 read, 399 write, 3 physical, and 6 safety-critical.
+  By consequence: 31 read, 401 write, 1 physical, and 6 safety-critical.
 
 
   6 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -271,8 +261,8 @@ slug: misskey-agentic-access
 source_filename: misskey-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/misskey-account-api-openapi.yml, openapi/misskey-admin-api-openapi.yml, openapi/misskey-antennas-api-openapi.yml,\n  openapi/misskey-app-api-openapi.yml, openapi/misskey-auth-api-openapi.yml, openapi/misskey-bubble-game-api-openapi.yml,\n  openapi/misskey-channels-api-openapi.yml, openapi/misskey-charts-api-openapi.yml, openapi/misskey-clip-api-openapi.yml,\n  openapi/misskey-clips-api-openapi.yml, openapi/misskey-drive-api-openapi.yml, openapi/misskey-export-custom-emojis-api-openapi.yml,\n  openapi/misskey-federation-api-openapi.yml, openapi/misskey-flash-api-openapi.yml, openapi/misskey-flashs-api-openapi.yml,\n  openapi/misskey-following-api-openapi.yml, openapi/misskey-gallery-api-openapi.yml, openapi/misskey-hashtags-api-openapi.yml,\n  openapi/misskey-i-api-openapi.yml, openapi/misskey-lists-api-openapi.yml, openapi/misskey-meta-api-openapi.yml,\n  openapi/misskey-non-productive-api-openapi.yml, openapi/misskey-notes-api-openapi.yml,\
-  \ openapi/misskey-notifications-api-openapi.yml,\n  openapi/misskey-page-push-api-openapi.yml, openapi/misskey-pages-api-openapi.yml, openapi/misskey-reactions-api-openapi.yml,\n  openapi/misskey-reset-password-api-openapi.yml, openapi/misskey-reversi-api-openapi.yml, openapi/misskey-role-api-openapi.yml,\n  openapi/misskey-users-api-openapi.yml, openapi/misskey-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 439\n  by_action_class:\n    acting: 408\n    connected: 31\n  by_consequence:\n    write: 399\n    safety-critical: 6\n    physical: 3\n    read: 31\n  human_in_the_loop_required: 6\noperations:\n- path: /blocking/create\n  method: post\n  operationId: post___blocking___create\n  x-agentic-access:\n    action-class: acting\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/misskey-account-api-openapi.yml, openapi/misskey-admin-api-openapi.yml, openapi/misskey-antennas-api-openapi.yml,\n  openapi/misskey-app-api-openapi.yml, openapi/misskey-auth-api-openapi.yml, openapi/misskey-bubble-game-api-openapi.yml,\n  openapi/misskey-channels-api-openapi.yml, openapi/misskey-charts-api-openapi.yml, openapi/misskey-clip-api-openapi.yml,\n  openapi/misskey-clips-api-openapi.yml, openapi/misskey-drive-api-openapi.yml, openapi/misskey-export-custom-emojis-api-openapi.yml,\n  openapi/misskey-federation-api-openapi.yml, openapi/misskey-flash-api-openapi.yml, openapi/misskey-flashs-api-openapi.yml,\n  openapi/misskey-following-api-openapi.yml, openapi/misskey-gallery-api-openapi.yml, openapi/misskey-hashtags-api-openapi.yml,\n  openapi/misskey-i-api-openapi.yml, openapi/misskey-lists-api-openapi.yml, openapi/misskey-meta-api-openapi.yml,\n  openapi/misskey-non-productive-api-openapi.yml, openapi/misskey-notes-api-openapi.yml,\
+  \ openapi/misskey-notifications-api-openapi.yml,\n  openapi/misskey-page-push-api-openapi.yml, openapi/misskey-pages-api-openapi.yml, openapi/misskey-reactions-api-openapi.yml,\n  openapi/misskey-reset-password-api-openapi.yml, openapi/misskey-reversi-api-openapi.yml, openapi/misskey-role-api-openapi.yml,\n  openapi/misskey-users-api-openapi.yml, openapi/misskey-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 439\n  by_action_class:\n    acting: 408\n    connected: 31\n  by_consequence:\n    write: 401\n    safety-critical: 6\n    physical: 1\n    read: 31\n  human_in_the_loop_required: 6\noperations:\n- path: /blocking/create\n  method: post\n  operationId: post___blocking___create\n  x-agentic-access:\n    action-class: acting\n\
   \    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /blocking/delete\n  method: post\n  operationId: post___blocking___delete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /blocking/list\n  method: post\n  operationId: post___blocking___list\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /clips/add-note\n  method: post\n  operationId:\
   \ post___clips___add-note\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /clips/my-favorites\n  method: post\n  operationId: post___clips___my-favorites\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /clips/notes\n  method: post\n  operationId: post___clips___notes\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
   \    audit: required\n- path: /clips/remove-note\n  method: post\n  operationId: post___clips___remove-note\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /flash/my\n  method: post\n  operationId: post___flash___my\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /flash/my-likes\n  method: post\n  operationId: post___flash___my-likes\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\

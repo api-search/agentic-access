@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Lowes Agentic Access
+name: Lowe's Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

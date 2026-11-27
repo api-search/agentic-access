@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Consentvia Com Agentic Access
+name: consentvia-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

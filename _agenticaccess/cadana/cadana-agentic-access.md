@@ -1,8 +1,8 @@
 ---
-acting_count: 73
+acting_count: 71
 action_class_counts:
-  acting: 73
-  connected: 77
+  acting: 71
+  connected: 79
 api_specs:
 - filename: cadana-balances-api-openapi.yml
   format: yaml
@@ -185,9 +185,9 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cadana/openapi/cadana-virtual-accounts-api-openapi.yml
 consequence_counts:
-  physical: 11
-  read: 77
-  write: 62
+  physical: 10
+  read: 79
+  write: 61
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
@@ -211,11 +211,6 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /v1/businesses/{businessId}/deposits
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /v1/businesses/{businessId}/withdrawal/link
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -252,10 +247,10 @@ notable_actions:
   method: POST
   path: /v1/sandbox/users/{userId}/virtual-accounts/{virtualAccountId}/deposit
 operation_count: 150
-overview: 'Cadana exposes 150 API operations that an AI agent could call, of which 73 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Cadana exposes 150 API operations that an AI agent could call, of which 71 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 77 read, 62 write, and 11 physical.
+  By consequence: 79 read, 61 write, and 10 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -265,8 +260,8 @@ slug: cadana-agentic-access
 source_filename: cadana-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/cadana-balances-api-openapi.yml, openapi/cadana-beneficiaries-api-openapi.yml,\n  openapi/cadana-businesses-api-openapi.yml, openapi/cadana-contracts-api-openapi.yml, openapi/cadana-custom-auth-api-openapi.yml,\n  openapi/cadana-entities-api-openapi.yml, openapi/cadana-events-api-openapi.yml, openapi/cadana-files-api-openapi.yml,\n  openapi/cadana-filings-api-openapi.yml, openapi/cadana-fx-api-openapi.yml, openapi/cadana-instant-pay-api-openapi.yml,\n  openapi/cadana-invoices-api-openapi.yml, openapi/cadana-jurisdictions-api-openapi.yml, openapi/cadana-kyb-api-openapi.yml,\n  openapi/cadana-milestones-api-openapi.yml, openapi/cadana-payouts-api-openapi.yml, openapi/cadana-payrolls-api-openapi.yml,\n  openapi/cadana-persons-api-openapi.yml, openapi/cadana-platform-api-openapi.yml, openapi/cadana-reimbursements-api-openapi.yml,\n  openapi/cadana-remittances-api-openapi.yml, openapi/cadana-requirements-api-openapi.yml,\
-  \ openapi/cadana-resources-api-openapi.yml,\n  openapi/cadana-sandbox-api-openapi.yml, openapi/cadana-statutory-fields-api-openapi.yml, openapi/cadana-tax-calculator-api-openapi.yml,\n  openapi/cadana-transactions-api-openapi.yml, openapi/cadana-treasury-api-openapi.yml, openapi/cadana-users-api-openapi.yml,\n  openapi/cadana-virtual-accounts-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 150\n  by_action_class:\n    connected: 77\n    acting: 73\n  by_consequence:\n    read: 77\n    physical: 11\n    write: 62\n  human_in_the_loop_required: 0\noperations:\n- path: /v1/users/{userId}/wallets\n  method: get\n  operationId: getUserWallets\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n   \
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/cadana-balances-api-openapi.yml, openapi/cadana-beneficiaries-api-openapi.yml,\n  openapi/cadana-businesses-api-openapi.yml, openapi/cadana-contracts-api-openapi.yml, openapi/cadana-custom-auth-api-openapi.yml,\n  openapi/cadana-entities-api-openapi.yml, openapi/cadana-events-api-openapi.yml, openapi/cadana-files-api-openapi.yml,\n  openapi/cadana-filings-api-openapi.yml, openapi/cadana-fx-api-openapi.yml, openapi/cadana-instant-pay-api-openapi.yml,\n  openapi/cadana-invoices-api-openapi.yml, openapi/cadana-jurisdictions-api-openapi.yml, openapi/cadana-kyb-api-openapi.yml,\n  openapi/cadana-milestones-api-openapi.yml, openapi/cadana-payouts-api-openapi.yml, openapi/cadana-payrolls-api-openapi.yml,\n  openapi/cadana-persons-api-openapi.yml, openapi/cadana-platform-api-openapi.yml, openapi/cadana-reimbursements-api-openapi.yml,\n  openapi/cadana-remittances-api-openapi.yml, openapi/cadana-requirements-api-openapi.yml,\
+  \ openapi/cadana-resources-api-openapi.yml,\n  openapi/cadana-sandbox-api-openapi.yml, openapi/cadana-statutory-fields-api-openapi.yml, openapi/cadana-tax-calculator-api-openapi.yml,\n  openapi/cadana-transactions-api-openapi.yml, openapi/cadana-treasury-api-openapi.yml, openapi/cadana-users-api-openapi.yml,\n  openapi/cadana-virtual-accounts-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 150\n  by_action_class:\n    connected: 79\n    acting: 71\n  by_consequence:\n    read: 79\n    physical: 10\n    write: 61\n  human_in_the_loop_required: 0\noperations:\n- path: /v1/users/{userId}/wallets\n  method: get\n  operationId: getUserWallets\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n   \
   \ token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/businesses/{businessId}/balances\n  method: get\n  operationId: getBusinessBalances\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/businesses/{businessId}/funding-details\n  method: get\n  operationId: getFundingDetails\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/businesses/{businessId}/crypto-deposit-addresses\n  method: post\n  operationId: createCryptoDepositAddress\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path:\
   \ /v1/users/{userId}/beneficiaries\n  method: post\n  operationId: postV1UsersByUserIdBeneficiaries\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/users/{userId}/beneficiaries\n  method: get\n  operationId: getV1UsersByUserIdBeneficiaries\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/users/{userId}/beneficiaries/{beneficiaryId}\n  method: get\n  operationId: getV1UsersByUserIdBeneficiariesByBeneficiaryId\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/users/{userId}/beneficiaries/{beneficiaryId}\n  method: delete\n  operationId:\
   \ deleteV1UsersByUserIdBeneficiariesByBeneficiaryId\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/beneficiaries\n  method: post\n  operationId: postV1Beneficiaries\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/beneficiaries\n  method: get\n  operationId: getV1Beneficiaries\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/beneficiaries/{beneficiaryId}\n  method: get\n  operationId: getV1BeneficiariesByBeneficiaryId\n\
@@ -301,7 +296,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/cadana
   \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/statutory/remittances/{remittance_id}/receipt\n  method: get\n  operationId: getRemittanceReceipt\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/statutory/requirements\n  method: get\n  operationId: listRequirements\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/statutory/requirements/{requirement_id}\n  method: get\n  operationId: getRequirement\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/payment-requirements\n  method: get\n  operationId: getPaymentRequirements\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl:\
   \ 3600\n    audit: none\n\n\n# --- truncated at 32 KB (44 KB total) ---\n# Full source: https://artifacts.apis.io/cadana/agentic-access/cadana-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/cadana/agentic-access/cadana-agentic-access.yml
-summary_line: 150 operations · 73 acting
+summary_line: 150 operations · 71 acting
 tags:
 - Company
 - Payroll

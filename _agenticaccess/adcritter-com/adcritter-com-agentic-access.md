@@ -139,7 +139,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Adcritter Com Agentic Access
+name: adcritter-com Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

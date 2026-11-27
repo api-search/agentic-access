@@ -16,12 +16,6 @@ api_specs:
   slug: active-directory-applications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/active-directory/openapi/active-directory-applications-api-openapi.yml
-- filename: active-directory-groups-api-openapi.yml
-  format: yaml
-  label: Microsoft Active Directory Groups API
-  slug: active-directory-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/active-directory/openapi/active-directory-groups-api-openapi.yml
 - filename: active-directory-members-api-openapi.yml
   format: yaml
   label: Microsoft Active Directory Members API
@@ -52,6 +46,12 @@ api_specs:
   slug: microsoft-active-directory-directory-roles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/active-directory/openapi/active-directory-directory-roles-api-openapi.yml
+- filename: active-directory-groups-api-openapi.yml
+  format: yaml
+  label: Microsoft Active Directory Groups API
+  slug: active-directory-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/active-directory/openapi/active-directory-groups-api-openapi.yml
 consequence_counts:
   read: 14
   write: 11
@@ -60,7 +60,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Active Directory Agentic Access
+name: Microsoft Active Directory Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 25

@@ -66,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Apache Couchdb Agentic Access
+name: Apache CouchDB Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 21

@@ -1,8 +1,8 @@
 ---
-acting_count: 53
+acting_count: 49
 action_class_counts:
-  acting: 53
-  connected: 53
+  acting: 49
+  connected: 57
 api_specs:
 - filename: agntcy-agents-api-openapi.yml
   format: yaml
@@ -125,70 +125,30 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agntcy/openapi/agntcy-auth-service-api-openapi.yml
 consequence_counts:
-  read: 53
-  safety-critical: 9
-  write: 44
+  read: 57
+  safety-critical: 1
+  write: 48
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 9
+human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Agntcy Agentic Access
+name: AGNTCY Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /api/1.1.0/translate/domain
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/1.1.0/translate/module
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/1.1.0/translate/object/{name}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/1.1.0/translate/skill
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/1.1.0/validate/domain
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/1.1.0/validate/module
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/1.1.0/validate/object/{name}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/1.1.0/validate/skill
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
   path: /v1alpha1/vc/revoke
 operation_count: 106
-overview: 'AGNTCY exposes 106 API operations that an AI agent could call, of which 53 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'AGNTCY exposes 106 API operations that an AI agent could call, of which 49 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 53 read, 44 write, and 9 safety-critical.
+  By consequence: 57 read, 48 write, and 1 safety-critical.
 
 
-  9 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -198,8 +158,8 @@ slug: agntcy-agentic-access
 source_filename: agntcy-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/agntcy-agents-api-openapi.yml, openapi/agntcy-appservice-api-openapi.yml, openapi/agntcy-auth-service-api-openapi.yml,\n  openapi/agntcy-badgeservice-api-openapi.yml, openapi/agntcy-classes-and-objects-api-openapi.yml,\n  openapi/agntcy-deviceservice-api-openapi.yml, openapi/agntcy-idservice-api-openapi.yml, openapi/agntcy-issuerservice-api-openapi.yml,\n  openapi/agntcy-json-schema-api-openapi.yml, openapi/agntcy-policyservice-api-openapi.yml,\n  openapi/agntcy-sample-data-api-openapi.yml, openapi/agntcy-schema-api-openapi.yml, openapi/agntcy-settingsservice-api-openapi.yml,\n  openapi/agntcy-stateless-runs-api-openapi.yml, openapi/agntcy-taxonomy-api-openapi.yml, openapi/agntcy-thread-runs-api-openapi.yml,\n  openapi/agntcy-threads-api-openapi.yml, openapi/agntcy-translation-api-openapi.yml, openapi/agntcy-validation-api-openapi.yml,\n  openapi/agntcy-vcservice-api-openapi.yml\ndescription: Recommended x-agentic-access\
-  \ execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 106\n  by_action_class:\n    connected: 53\n    acting: 53\n  by_consequence:\n    read: 53\n    write: 44\n    safety-critical: 9\n  human_in_the_loop_required: 9\noperations:\n- path: /agents/search\n  method: post\n  operationId: search_agents\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/{agent_id}\n  method: get\n  operationId: get_agent_by_id\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/{agent_id}/descriptor\n  method: get\n  operationId: get_acp_descriptor_by_id\n  x-agentic-access:\n    action-class: connected\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/agntcy-agents-api-openapi.yml, openapi/agntcy-appservice-api-openapi.yml, openapi/agntcy-auth-service-api-openapi.yml,\n  openapi/agntcy-badgeservice-api-openapi.yml, openapi/agntcy-classes-and-objects-api-openapi.yml,\n  openapi/agntcy-deviceservice-api-openapi.yml, openapi/agntcy-idservice-api-openapi.yml, openapi/agntcy-issuerservice-api-openapi.yml,\n  openapi/agntcy-json-schema-api-openapi.yml, openapi/agntcy-policyservice-api-openapi.yml,\n  openapi/agntcy-sample-data-api-openapi.yml, openapi/agntcy-schema-api-openapi.yml, openapi/agntcy-settingsservice-api-openapi.yml,\n  openapi/agntcy-stateless-runs-api-openapi.yml, openapi/agntcy-taxonomy-api-openapi.yml, openapi/agntcy-thread-runs-api-openapi.yml,\n  openapi/agntcy-threads-api-openapi.yml, openapi/agntcy-translation-api-openapi.yml, openapi/agntcy-validation-api-openapi.yml,\n  openapi/agntcy-vcservice-api-openapi.yml\ndescription: Recommended x-agentic-access\
+  \ execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 106\n  by_action_class:\n    connected: 57\n    acting: 49\n  by_consequence:\n    read: 57\n    write: 48\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /agents/search\n  method: post\n  operationId: search_agents\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/{agent_id}\n  method: get\n  operationId: get_agent_by_id\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/{agent_id}/descriptor\n  method: get\n  operationId: get_acp_descriptor_by_id\n  x-agentic-access:\n    action-class: connected\n\
   \    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1alpha1/apps\n  method: get\n  operationId: AppService_ListApps\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1alpha1/apps\n  method: post\n  operationId: AppService_CreateApp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/apps/all/count\n  method: get\n  operationId: AppService_GetAppsCount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1alpha1/apps/oasf\n  method: post\n  operationId: AppService_CreateOasfApp\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/apps/{appId}\n  method: get\n  operationId: AppService_GetApp\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1alpha1/apps/{appId}\n  method: delete\n  operationId: AppService_DeleteApp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/apps/{appId}\n  method: patch\n  operationId: AppService_UpdateApp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
   \    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/apps/{appId}/api-key/refresh\n  method: get\n  operationId: AppService_RefreshAppApiKey\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1alpha1/apps/{appId}/badge\n  method: get\n  operationId: AppService_GetBadge\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1alpha1/tasks\n  method: get\n  operationId: AppService_GetTasks\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1alpha1/auth/app_info\n  method: get\n  operationId: AuthService_AppInfo\n\
@@ -227,13 +187,13 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/agntcy
   \    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /threads/{thread_id}/runs/{run_id}/stream\n  method: get\n  operationId: stream_thread_run_output\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /threads/{thread_id}/runs/{run_id}/cancel\n  method: post\n  operationId: cancel_thread_run\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /threads\n  method: post\n  operationId: create_thread\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n\
   \      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /threads/search\n  method: post\n  operationId: search_threads\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /threads/{thread_id}/history\n  method: get\n  operationId: get_thread_history\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /threads/{thread_id}/copy\n  method: post\n  operationId: copy_thread\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /threads/{thread_id}\n  method:\
   \ get\n  operationId: get_thread\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /threads/{thread_id}\n  method: delete\n  operationId: delete_thread\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /threads/{thread_id}\n  method: patch\n  operationId: patch_thread\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/1.1.0/translate/domain\n  method: post\n  operationId: SchemaWeb.SchemaController.translate_domain\n\
-  \  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /api/1.1.0/translate/module\n  method: post\n  operationId: SchemaWeb.SchemaController.translate_module\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /api/1.1.0/translate/object/{name}\n  method: post\n  operationId: SchemaWeb.SchemaController.translate_object\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n \
-  \     max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /api/1.1.0/translate/skill\n  method: post\n  operationId: SchemaWeb.SchemaController.translate_skill\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /api/1.1.0/validate/domain\n  method: post\n  operationId: SchemaWeb.SchemaController.validate_domain\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n\
-  \    audit: required\n- path: /api/1.1.0/validate/module\n  method: post\n  operationId: SchemaWeb.SchemaController.validate_module\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /api/1.1.0/validate/object/{name}\n  method: post\n  operationId: SchemaWeb.SchemaController.validate_object\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /api/1.1.0/validate/skill\n  method: post\n  operationId: SchemaWeb.SchemaController.validate_skill\n  x-agentic-access:\n\
-  \    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /v1alpha1/vc/publish\n  method: post\n  operationId: VcService_Publish\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/vc/revoke\n  method: post\n  operationId: VcService_Revoke\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop:\
-  \ required\n    audit: required\n- path: /v1alpha1/vc/search\n  method: post\n  operationId: VcService_Search\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/vc/verify\n  method: post\n  operationId: VcService_Verify\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/vc/{id}/.well-known/vcs.json\n  method: get\n  operationId: VcService_GetWellKnown\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+  \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/1.1.0/translate/module\n  method: post\n  operationId: SchemaWeb.SchemaController.translate_module\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/1.1.0/translate/object/{name}\n  method: post\n  operationId: SchemaWeb.SchemaController.translate_object\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
+  \      - abnormal\n      - high-value\n    audit: required\n- path: /api/1.1.0/translate/skill\n  method: post\n  operationId: SchemaWeb.SchemaController.translate_skill\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/1.1.0/validate/domain\n  method: post\n  operationId: SchemaWeb.SchemaController.validate_domain\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/1.1.0/validate/module\n  method: post\n  operationId: SchemaWeb.SchemaController.validate_module\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/1.1.0/validate/object/{name}\n\
+  \  method: post\n  operationId: SchemaWeb.SchemaController.validate_object\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/1.1.0/validate/skill\n  method: post\n  operationId: SchemaWeb.SchemaController.validate_skill\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1alpha1/vc/publish\n  method: post\n  operationId: VcService_Publish\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/vc/revoke\n  method: post\n  operationId: VcService_Revoke\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject:\
+  \ required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /v1alpha1/vc/search\n  method: post\n  operationId: VcService_Search\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/vc/verify\n  method: post\n  operationId: VcService_Verify\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1alpha1/vc/{id}/.well-known/vcs.json\n  method: get\n  operationId:\
+  \ VcService_GetWellKnown\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
 source_yaml_url: https://artifacts.apis.io/agntcy/agentic-access/agntcy-agentic-access.yml
-summary_line: 106 operations · 53 acting · 9 human-in-the-loop
+summary_line: 106 operations · 49 acting · 1 human-in-the-loop
 tags:
 - AI Agents
 - Interoperability

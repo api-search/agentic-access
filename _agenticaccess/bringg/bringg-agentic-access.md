@@ -185,9 +185,9 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bringg/openapi/bringg-webhooks-api-openapi.yml
 consequence_counts:
-  physical: 30
+  physical: 29
   read: 40
-  write: 81
+  write: 82
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
@@ -201,11 +201,6 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /partner/cancel-order
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /partner/check-out
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -321,11 +316,16 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /services/start_task
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /services/update_task
 operation_count: 151
 overview: 'Bringg exposes 151 API operations that an AI agent could call, of which 111 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 40 read, 81 write, and 30 physical.
+  By consequence: 40 read, 82 write, and 29 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -335,8 +335,8 @@ slug: bringg-agentic-access
 source_filename: bringg-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/bringg-administration-api-openapi.yml, openapi/bringg-analytics-api-openapi.yml,\n  openapi/bringg-authentication-api-openapi.yml, openapi/bringg-blackouts-api-openapi.yml, openapi/bringg-bulk-api-openapi.yml,\n  openapi/bringg-customers-api-openapi.yml, openapi/bringg-delivery-blocks-api-openapi.yml,\n  openapi/bringg-delivery-slots-api-openapi.yml, openapi/bringg-drivers-api-openapi.yml, openapi/bringg-floating-inventory-api-openapi.yml,\n  openapi/bringg-inventory-api-openapi.yml, openapi/bringg-notes-api-openapi.yml, openapi/bringg-operations-api-openapi.yml,\n  openapi/bringg-order-configurations-api-openapi.yml, openapi/bringg-orders-api-openapi.yml,\n  openapi/bringg-packages-api-openapi.yml, openapi/bringg-parking-spots-api-openapi.yml, openapi/bringg-planned-routes-api-openapi.yml,\n  openapi/bringg-quotes-api-openapi.yml, openapi/bringg-recurring-orders-api-openapi.yml, openapi/bringg-routes-api-openapi.yml,\n\
-  \  openapi/bringg-service-areas-api-openapi.yml, openapi/bringg-service-plans-api-openapi.yml,\n  openapi/bringg-shifts-api-openapi.yml, openapi/bringg-teams-api-openapi.yml, openapi/bringg-users-api-openapi.yml,\n  openapi/bringg-vehicle-profiles-api-openapi.yml, openapi/bringg-vehicles-api-openapi.yml,\n  openapi/bringg-waypoints-api-openapi.yml, openapi/bringg-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 151\n  by_action_class:\n    connected: 40\n    acting: 111\n  by_consequence:\n    read: 40\n    write: 81\n    physical: 30\n  human_in_the_loop_required: 0\noperations:\n- path: /services/get_companies\n  method: get\n  operationId: getCompanies\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/bringg-administration-api-openapi.yml, openapi/bringg-analytics-api-openapi.yml,\n  openapi/bringg-authentication-api-openapi.yml, openapi/bringg-blackouts-api-openapi.yml, openapi/bringg-bulk-api-openapi.yml,\n  openapi/bringg-customers-api-openapi.yml, openapi/bringg-delivery-blocks-api-openapi.yml,\n  openapi/bringg-delivery-slots-api-openapi.yml, openapi/bringg-drivers-api-openapi.yml, openapi/bringg-floating-inventory-api-openapi.yml,\n  openapi/bringg-inventory-api-openapi.yml, openapi/bringg-notes-api-openapi.yml, openapi/bringg-operations-api-openapi.yml,\n  openapi/bringg-order-configurations-api-openapi.yml, openapi/bringg-orders-api-openapi.yml,\n  openapi/bringg-packages-api-openapi.yml, openapi/bringg-parking-spots-api-openapi.yml, openapi/bringg-planned-routes-api-openapi.yml,\n  openapi/bringg-quotes-api-openapi.yml, openapi/bringg-recurring-orders-api-openapi.yml, openapi/bringg-routes-api-openapi.yml,\n\
+  \  openapi/bringg-service-areas-api-openapi.yml, openapi/bringg-service-plans-api-openapi.yml,\n  openapi/bringg-shifts-api-openapi.yml, openapi/bringg-teams-api-openapi.yml, openapi/bringg-users-api-openapi.yml,\n  openapi/bringg-vehicle-profiles-api-openapi.yml, openapi/bringg-vehicles-api-openapi.yml,\n  openapi/bringg-waypoints-api-openapi.yml, openapi/bringg-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 151\n  by_action_class:\n    connected: 40\n    acting: 111\n  by_consequence:\n    read: 40\n    write: 82\n    physical: 29\n  human_in_the_loop_required: 0\noperations:\n- path: /services/get_companies\n  method: get\n  operationId: getCompanies\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
   \    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /services/analytics_reports\n  method: get\n  operationId: analyticsReports\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /services/get_report\n  method: get\n  operationId: getReport\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /partner/get-token\n  method: post\n  operationId: getToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /partner/merchant-credentials\n  method: get\n  operationId: getMerchantCredentials\n  x-agentic-access:\n    action-class:\
   \ connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /services/create_exclusion_window\n  method: post\n  operationId: createExclusionWindow\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /services/update_exclusion_window\n  method: post\n  operationId: updateExclusionWindow\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /services/delete_exclusion_window\n  method: delete\n  operationId: deleteExclusionWindow\n  x-agentic-access:\n    action-class: acting\n\
   \    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /services/get_exclusion_windows\n  method: get\n  operationId: getExclusionWindows\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /services/prepare_resource\n  method: post\n  operationId: prepareResource\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /services/process_resource\n  method: post\n  operationId: processResource\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\

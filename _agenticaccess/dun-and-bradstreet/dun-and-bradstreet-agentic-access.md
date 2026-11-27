@@ -60,7 +60,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Dun And Bradstreet Agentic Access
+name: Dun & Bradstreet Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 14

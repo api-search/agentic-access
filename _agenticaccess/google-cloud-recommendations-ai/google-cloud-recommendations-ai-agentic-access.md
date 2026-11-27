@@ -4,6 +4,24 @@ action_class_counts:
   acting: 3
   connected: 1
 api_specs:
+- filename: google-cloud-recommendations-ai-billingaccounts-api-openapi.yml
+  format: yaml
+  label: Google Cloud Recommendations AI Billing Accounts API
+  slug: google-cloud-recommendations-ai-billingaccounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-recommendations-ai/openapi/google-cloud-recommendations-ai-billingaccounts-api-openapi.yml
+- filename: google-cloud-recommendations-ai-folders-api-openapi.yml
+  format: yaml
+  label: Google Cloud Recommendations AI Folders API
+  slug: google-cloud-recommendations-ai-folders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-recommendations-ai/openapi/google-cloud-recommendations-ai-folders-api-openapi.yml
+- filename: google-cloud-recommendations-ai-organizations-api-openapi.yml
+  format: yaml
+  label: Google Cloud Recommendations AI Organizations API
+  slug: google-cloud-recommendations-ai-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-recommendations-ai/openapi/google-cloud-recommendations-ai-organizations-api-openapi.yml
 - filename: google-cloud-recommendations-ai-projects-api-openapi.yml
   format: yaml
   label: Google Cloud Recommendations AI Projects API
@@ -18,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Recommendations Ai Agentic Access
+name: Google Cloud Recommendations AI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

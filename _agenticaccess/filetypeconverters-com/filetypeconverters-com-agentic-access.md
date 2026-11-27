@@ -54,7 +54,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Filetypeconverters Com Agentic Access
+name: FileType Converters Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 10
@@ -82,9 +82,9 @@ tags:
 - PDF
 - OCR
 - Spreadsheets
-- Images
+- Image
 - MCP
 - Developer API
 - AI Deep Read
-- File Formats
+- File Format
 ---

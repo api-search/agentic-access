@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 9Bot Com Br Agentic Access
+name: 9bot Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

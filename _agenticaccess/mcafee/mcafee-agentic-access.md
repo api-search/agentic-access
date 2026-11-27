@@ -156,7 +156,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Mcafee Agentic Access
+name: McAfee (Trellix) Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 61

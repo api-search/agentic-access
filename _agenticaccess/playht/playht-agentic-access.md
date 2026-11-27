@@ -9,13 +9,13 @@ api_specs:
   label: PlayAI Text-to-Speech API
   slug: tts-api
   spec_type: AsyncAPI
-  url: https://raw.githubusercontent.com/api-evangelist/playht/refs/heads/main/asyncapi/playht-asyncapi.yml
+  url: https://artifacts.apis.io/playht/asyncapi/playht-asyncapi.yml
 - filename: playht-asyncapi.yml
   format: yaml
   label: PlayAI Voice Agents API
   slug: agents-api
   spec_type: AsyncAPI
-  url: https://raw.githubusercontent.com/api-evangelist/playht/refs/heads/main/asyncapi/playht-asyncapi.yml
+  url: https://artifacts.apis.io/playht/asyncapi/playht-asyncapi.yml
 - filename: playht-agents-api-openapi.yml
   format: yaml
   label: PlayHT Agents API
@@ -60,7 +60,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Playht Agentic Access
+name: PlayHT Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 13

@@ -66,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Chainflip Broker Io Agentic Access
+name: Chainflip Broker as a Service Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 19

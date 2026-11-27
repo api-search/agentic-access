@@ -46,7 +46,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Star Wars Agentic Access
+name: Star Wars API Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 12

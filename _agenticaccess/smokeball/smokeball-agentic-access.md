@@ -209,9 +209,9 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/smokeball/openapi/smokeball-webhooks-api-openapi.yml
 consequence_counts:
-  physical: 12
+  physical: 8
   read: 115
-  write: 106
+  write: 110
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
@@ -225,21 +225,6 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /matters/{matterId}/portal/messages
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /matters/{matterId}/roles/{roleId}/relationships
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /matters/{matterId}/roles/{roleId}/relationships/{id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /matters/{matterId}/roles/{roleId}/relationships/{id}
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -275,16 +260,11 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /subscriptions/{subscriptionId}/usages/{usageId}/charges
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /users/{id}/invite
 operation_count: 233
 overview: 'Smokeball exposes 233 API operations that an AI agent could call, of which 118 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 115 read, 106 write, and 12 physical.
+  By consequence: 115 read, 110 write, and 8 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -294,9 +274,9 @@ slug: smokeball-agentic-access
 source_filename: smokeball-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/smokeball-activity-codes-api-openapi.yml, openapi/smokeball-authorization-api-openapi.yml,\n  openapi/smokeball-bank-accounts-api-openapi.yml, openapi/smokeball-contacts-api-openapi.yml,\n  openapi/smokeball-events-api-openapi.yml, openapi/smokeball-expenses-api-openapi.yml, openapi/smokeball-fees-api-openapi.yml,\n  openapi/smokeball-files-api-openapi.yml, openapi/smokeball-firm-api-openapi.yml, openapi/smokeball-folders-api-openapi.yml,\n  openapi/smokeball-intake-api-openapi.yml, openapi/smokeball-integrated-search-api-openapi.yml,\n  openapi/smokeball-invoices-api-openapi.yml, openapi/smokeball-layout-designs-api-openapi.yml,\n  openapi/smokeball-layout-matter-items-api-openapi.yml, openapi/smokeball-matter-items-api-openapi.yml,\n  openapi/smokeball-matter-types-api-openapi.yml, openapi/smokeball-matters-api-openapi.yml,\n  openapi/smokeball-memos-api-openapi.yml, openapi/smokeball-notifications-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/smokeball-activity-codes-api-openapi.yml, openapi/smokeball-authorization-api-openapi.yml,\n  openapi/smokeball-bank-accounts-api-openapi.yml, openapi/smokeball-contacts-api-openapi.yml,\n  openapi/smokeball-events-api-openapi.yml, openapi/smokeball-expenses-api-openapi.yml, openapi/smokeball-fees-api-openapi.yml,\n  openapi/smokeball-files-api-openapi.yml, openapi/smokeball-firm-api-openapi.yml, openapi/smokeball-folders-api-openapi.yml,\n  openapi/smokeball-intake-api-openapi.yml, openapi/smokeball-integrated-search-api-openapi.yml,\n  openapi/smokeball-invoices-api-openapi.yml, openapi/smokeball-layout-designs-api-openapi.yml,\n  openapi/smokeball-layout-matter-items-api-openapi.yml, openapi/smokeball-matter-items-api-openapi.yml,\n  openapi/smokeball-matter-types-api-openapi.yml, openapi/smokeball-matters-api-openapi.yml,\n  openapi/smokeball-memos-api-openapi.yml, openapi/smokeball-notifications-api-openapi.yml,\n\
   \  openapi/smokeball-plugins-api-openapi.yml, openapi/smokeball-portal-api-openapi.yml, openapi/smokeball-referral-types-api-openapi.yml,\n  openapi/smokeball-relationships-api-openapi.yml, openapi/smokeball-roles-api-openapi.yml,\n  openapi/smokeball-search-api-openapi.yml, openapi/smokeball-staff-api-openapi.yml, openapi/smokeball-stages-api-openapi.yml,\n  openapi/smokeball-subscription-payments-api-openapi.yml, openapi/smokeball-subscription-promotions-api-openapi.yml,\n  openapi/smokeball-subscriptions-api-openapi.yml, openapi/smokeball-tasks-api-openapi.yml,\n  openapi/smokeball-users-api-openapi.yml, openapi/smokeball-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 233\n  by_action_class:\n    connected: 115\n    acting:\
-  \ 118\n  by_consequence:\n    read: 115\n    write: 106\n    physical: 12\n  human_in_the_loop_required: 0\noperations:\n- path: /activitycodes/{id}\n  method: get\n  operationId: GetActivityCodeById\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activitycodes/{id}\n  method: put\n  operationId: UpdateActivityCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /activitycodes/{id}\n  method: delete\n  operationId: DeleteActivityCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
+  \ 118\n  by_consequence:\n    read: 115\n    write: 110\n    physical: 8\n  human_in_the_loop_required: 0\noperations:\n- path: /activitycodes/{id}\n  method: get\n  operationId: GetActivityCodeById\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activitycodes/{id}\n  method: put\n  operationId: UpdateActivityCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /activitycodes/{id}\n  method: delete\n  operationId: DeleteActivityCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
   \      - abnormal\n      - high-value\n    audit: required\n- path: /activitycodes\n  method: get\n  operationId: GetActivityCodes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activitycodes\n  method: post\n  operationId: CreateActivityCode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /groups\n  method: get\n  operationId: GetGroups\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /groups\n  method: post\n  operationId: CreateGroup\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience:\
   \ null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /groups/{id}\n  method: get\n  operationId: GetGroup\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /groups/{id}\n  method: put\n  operationId: UpdateGroup\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /groups/{id}\n  method: delete\n  operationId: DeleteGroup\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
   \      - abnormal\n      - high-value\n    audit: required\n- path: /policies/{reference}\n  method: get\n  operationId: GetPolicy\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /policies/{reference}\n  method: put\n  operationId: UpdatePolicy\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /policies\n  method: post\n  operationId: CreatePolicy\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /bankaccounts/{id}\n\

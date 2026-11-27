@@ -54,7 +54,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Textgears Agentic Access
+name: TextGears Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 20

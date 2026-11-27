@@ -66,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Ruby Agentic Access
+name: Ruby Programming Language and Popular API Gems Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 22

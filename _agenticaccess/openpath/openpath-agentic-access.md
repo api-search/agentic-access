@@ -539,10 +539,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openpath/openapi/openpath-tokens-api-openapi.yml
 consequence_counts:
-  physical: 35
+  physical: 6
   read: 251
   safety-critical: 4
-  write: 256
+  write: 285
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 4
 kind: agentic-access
@@ -601,86 +601,11 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /orgs/{orgId}/users/{userId}/verifyEmail
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessGateways
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessGateways/updateFirmwareBatch
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /orgs/{orgId}/wirelessGateways/{wirelessGatewayId}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PATCH
-  path: /orgs/{orgId}/wirelessGateways/{wirelessGatewayId}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessGateways/{wirelessGatewayId}/activate
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessGateways/{wirelessGatewayId}/syncDevices
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessGateways/{wirelessGatewayId}/updateFirmware
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessLockGateways
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessLockGateways/updateFirmwareBatch
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /orgs/{orgId}/wirelessLockGateways/{wirelessLockGatewayId}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PATCH
-  path: /orgs/{orgId}/wirelessLockGateways/{wirelessLockGatewayId}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessLockGateways/{wirelessLockGatewayId}/syncDevices
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessLockGateways/{wirelessLockGatewayId}/updateFirmware
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{orgId}/wirelessLockProviders
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /orgs/{orgId}/wirelessLockProviders/{wirelessLockProviderId}
 operation_count: 546
 overview: 'Openpath exposes 546 API operations that an AI agent could call, of which 295 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 251 read, 256 write, 35 physical, and 4 safety-critical.
+  By consequence: 251 read, 285 write, 6 physical, and 4 safety-critical.
 
 
   4 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -693,12 +618,12 @@ slug: openpath-agentic-access
 source_filename: openpath-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/openpath-auth-api-openapi.yml, openapi/openpath-billablefeatures-api-openapi.yml,\n  openapi/openpath-identities-api-openapi.yml, openapi/openpath-orgs-acumodels-api-openapi.yml,\n  openapi/openpath-orgs-acuports-api-openapi.yml, openapi/openpath-orgs-acuporttypes-api-openapi.yml,\n  openapi/openpath-orgs-acus-api-openapi.yml, openapi/openpath-orgs-alarmactions-api-openapi.yml,\n  openapi/openpath-orgs-alarmconfigurations-api-openapi.yml, openapi/openpath-orgs-alarmseverities-api-openapi.yml,\n  openapi/openpath-orgs-alarmsext-api-openapi.yml, openapi/openpath-orgs-alarmstatuses-api-openapi.yml,\n  openapi/openpath-orgs-authcerts-api-openapi.yml, openapi/openpath-orgs-badgeconfigs-api-openapi.yml,\n  openapi/openpath-orgs-cardformats-api-openapi.yml, openapi/openpath-orgs-cobalt-api-openapi.yml,\n  openapi/openpath-orgs-contactsensors-api-openapi.yml, openapi/openpath-orgs-credentialactiontypes-api-openapi.yml,\n \
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/openpath-auth-api-openapi.yml, openapi/openpath-billablefeatures-api-openapi.yml,\n  openapi/openpath-identities-api-openapi.yml, openapi/openpath-orgs-acumodels-api-openapi.yml,\n  openapi/openpath-orgs-acuports-api-openapi.yml, openapi/openpath-orgs-acuporttypes-api-openapi.yml,\n  openapi/openpath-orgs-acus-api-openapi.yml, openapi/openpath-orgs-alarmactions-api-openapi.yml,\n  openapi/openpath-orgs-alarmconfigurations-api-openapi.yml, openapi/openpath-orgs-alarmseverities-api-openapi.yml,\n  openapi/openpath-orgs-alarmsext-api-openapi.yml, openapi/openpath-orgs-alarmstatuses-api-openapi.yml,\n  openapi/openpath-orgs-authcerts-api-openapi.yml, openapi/openpath-orgs-badgeconfigs-api-openapi.yml,\n  openapi/openpath-orgs-cardformats-api-openapi.yml, openapi/openpath-orgs-cobalt-api-openapi.yml,\n  openapi/openpath-orgs-contactsensors-api-openapi.yml, openapi/openpath-orgs-credentialactiontypes-api-openapi.yml,\n \
   \ openapi/openpath-orgs-credentials-api-openapi.yml, openapi/openpath-orgs-credentialtypes-api-openapi.yml,\n  openapi/openpath-orgs-customfields-api-openapi.yml, openapi/openpath-orgs-customfieldtypes-api-openapi.yml,\n  openapi/openpath-orgs-dashboards-api-openapi.yml, openapi/openpath-orgs-effectivescopes-api-openapi.yml,\n  openapi/openpath-orgs-emailalerts-api-openapi.yml, openapi/openpath-orgs-emailalerttypes-api-openapi.yml,\n  openapi/openpath-orgs-entries-api-openapi.yml, openapi/openpath-orgs-entrystates-api-openapi.yml,\n  openapi/openpath-orgs-eolsupervisions-api-openapi.yml, openapi/openpath-orgs-features-api-openapi.yml,\n  openapi/openpath-orgs-foballegions-api-openapi.yml, openapi/openpath-orgs-genericinputs-api-openapi.yml,\n  openapi/openpath-orgs-groups-api-openapi.yml, openapi/openpath-orgs-hookactions-api-openapi.yml,\n  openapi/openpath-orgs-hookevents-api-openapi.yml, openapi/openpath-orgs-identityproviders-api-openapi.yml,\n  openapi/openpath-orgs-identityprovidertypes-api-openapi.yml,\
   \ openapi/openpath-orgs-ios-api-openapi.yml,\n  openapi/openpath-orgs-locationmeasurementsourcetypes-api-openapi.yml, openapi/openpath-orgs-lockdownplans-api-openapi.yml,\n  openapi/openpath-orgs-mailrooms-api-openapi.yml, openapi/openpath-orgs-maintenancewindow-api-openapi.yml,\n  openapi/openpath-orgs-maintenancewindowacumap-api-openapi.yml, openapi/openpath-orgs-maintenancewindowdefinition-api-openapi.yml,\n  openapi/openpath-orgs-maintenancewindowmap-api-openapi.yml, openapi/openpath-orgs-mobileappconfig-api-openapi.yml,\n  openapi/openpath-orgs-namespaces-api-openapi.yml, openapi/openpath-orgs-opvideo-devices-api-openapi.yml,\n  openapi/openpath-orgs-orgidentities-api-openapi.yml, openapi/openpath-orgs-orgpackageplans-api-openapi.yml,\n  openapi/openpath-orgs-orgpictures-api-openapi.yml, openapi/openpath-orgs-packageplans-api-openapi.yml,\n  openapi/openpath-orgs-palettes-api-openapi.yml, openapi/openpath-orgs-parcelmessagetypes-api-openapi.yml,\n  openapi/openpath-orgs-parcels-api-openapi.yml,\
   \ openapi/openpath-orgs-parcelstatuses-api-openapi.yml,\n  openapi/openpath-orgs-readers-api-openapi.yml, openapi/openpath-orgs-recentalarms-api-openapi.yml,\n  openapi/openpath-orgs-recentalarmsext-api-openapi.yml, openapi/openpath-orgs-relayhardwaretypes-api-openapi.yml,\n  openapi/openpath-orgs-relays-api-openapi.yml, openapi/openpath-orgs-reports-api-openapi.yml,\n  openapi/openpath-orgs-rexs-api-openapi.yml, openapi/openpath-orgs-roles-api-openapi.yml, openapi/openpath-orgs-schedules-api-openapi.yml,\n  openapi/openpath-orgs-scheduletypes-api-openapi.yml, openapi/openpath-orgs-scoperesources-api-openapi.yml,\n  openapi/openpath-orgs-sharedusers-api-openapi.yml, openapi/openpath-orgs-sites-api-openapi.yml,\n  openapi/openpath-orgs-subscriptions-api-openapi.yml, openapi/openpath-orgs-tasks-api-openapi.yml,\n  openapi/openpath-orgs-termsagreements-api-openapi.yml, openapi/openpath-orgs-thirdpartyreaders-api-openapi.yml,\n  openapi/openpath-orgs-thirdpartywiegands-api-openapi.yml, openapi/openpath-orgs-triggermethods-api-openapi.yml,\n\
   \  openapi/openpath-orgs-triggerpermissionschange-api-openapi.yml, openapi/openpath-orgs-unusedinputs-api-openapi.yml,\n  openapi/openpath-orgs-users-api-openapi.yml, openapi/openpath-orgs-videoprovidertypes-api-openapi.yml,\n  openapi/openpath-orgs-widgettypes-api-openapi.yml, openapi/openpath-orgs-wiegands-api-openapi.yml,\n  openapi/openpath-orgs-wirelessgateways-api-openapi.yml, openapi/openpath-orgs-wirelesslockgateways-api-openapi.yml,\n  openapi/openpath-orgs-wirelesslockproviders-api-openapi.yml, openapi/openpath-orgs-wirelesslockreaders-api-openapi.yml,\n  openapi/openpath-orgs-wirelesslocks-api-openapi.yml, openapi/openpath-orgs-wirelesslocktemplates-api-openapi.yml,\n  openapi/openpath-orgs-zones-api-openapi.yml, openapi/openpath-tokens-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\n\
-  summary:\n  operations: 546\n  by_action_class:\n    connected: 251\n    acting: 295\n  by_consequence:\n    read: 251\n    write: 256\n    safety-critical: 4\n    physical: 35\n  human_in_the_loop_required: 4\noperations:\n- path: /auth/accessTokens/{token}\n  method: get\n  operationId: describeAccessToken\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/login\n  method: post\n  operationId: login\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/loginAll\n  method: post\n  operationId: loginAll\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n\
+  summary:\n  operations: 546\n  by_action_class:\n    connected: 251\n    acting: 295\n  by_consequence:\n    read: 251\n    write: 285\n    safety-critical: 4\n    physical: 6\n  human_in_the_loop_required: 4\noperations:\n- path: /auth/accessTokens/{token}\n  method: get\n  operationId: describeAccessToken\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/login\n  method: post\n  operationId: login\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/loginAll\n  method: post\n  operationId: loginAll\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n\
   \    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/logout\n  method: post\n  operationId: logout\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/resetPassword\n  method: post\n  operationId: resetPassword\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /auth/setupMobile\n  method: post\n  operationId: setupMobile\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n\
   \    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/accessTokens/refresh\n  method: post\n  operationId: refreshLogin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/oidc/authorize\n  method: post\n  operationId: getOidcAuthUrl\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/sso/authorize\n  method: post\n  operationId: getSsoAuthUrl\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
   \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/accessTokens/{token}/validate\n  method: post\n  operationId: validateAccessToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billableFeatures\n  method: get\n  operationId: globalListBillableFeatures\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /identities/{identityId}/nicknames\n  method: get\n  operationId: listIdentityNicknames\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /identities/{identityId}/nicknames\n  method: patch\n  operationId: updateIdentityNicknames\n\
@@ -726,7 +651,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/openpa
   \      - high-value\n    audit: required\n- path: /orgs/{orgId}/badgeConfigs\n  method: get\n  operationId: listBadgeConfigs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{orgId}/badgeConfigs\n  method: post\n  operationId: createBadgeConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{orgId}/badgeConfigs/{badgeConfigId}\n  method: get\n  operationId: describeBadgeConfig\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{orgId}/badgeConfigs/{badgeConfigId}\n  method: delete\n  operationId: deleteBadgeConfig\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{orgId}/badgeConfigs/{badgeConfigId}\n  method: patch\n  operationId: updateBadgeConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{orgId}/cardFormats\n  method: get\n  operationId: listCardFormats\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{orgId}/cardFormats/{cardFormatId}\n  method: get\n  operationId: describeCardFormat\n  x-agentic-access:\n    action-class:\
   \ connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{orgId}/cobalt/v0/generateActivityLogsFilter\n  method: post\n  operationId: generateActivityLogsFilter\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{orgId}/contactSensors\n  method: get\n  operationId: listContactSensors\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{orgId}/contactSensors/{contactSensorId}\n  method: get\n  operationId: describeContactSensor\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path:\
-  \ /orgs/{orgId}/contactSensors/{contactSensorId}\n  method: patch\n  operationId: updateContactSensor\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{orgId}/credentialActionTypes\n  method: get\n  operationId: listCredentialActionTypes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (171 KB total) ---\n# Full source: https://artifacts.apis.io/openpath/agentic-access/openpath-agentic-access.yml\n"
+  \ /orgs/{orgId}/contactSensors/{contactSensorId}\n  method: patch\n  operationId: updateContactSensor\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{orgId}/credentialActionTypes\n  method: get\n  operationId: listCredentialActionTypes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (169 KB total) ---\n# Full source: https://artifacts.apis.io/openpath/agentic-access/openpath-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/openpath/agentic-access/openpath-agentic-access.yml
 summary_line: 546 operations · 295 acting · 4 human-in-the-loop
 tags:

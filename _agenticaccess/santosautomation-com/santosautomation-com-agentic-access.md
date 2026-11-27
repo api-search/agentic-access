@@ -84,7 +84,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Santosautomation Com Agentic Access
+name: santosautomation-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 17

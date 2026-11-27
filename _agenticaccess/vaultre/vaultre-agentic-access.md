@@ -1,8 +1,8 @@
 ---
-acting_count: 215
+acting_count: 214
 action_class_counts:
-  acting: 215
-  connected: 318
+  acting: 214
+  connected: 319
 api_specs:
 - filename: vaultre-advertising-api-openapi.yml
   format: yaml
@@ -305,15 +305,15 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vaultre/openapi/vaultre-user-api-openapi.yml
 consequence_counts:
-  physical: 21
-  read: 318
-  write: 194
+  physical: 14
+  read: 319
+  write: 200
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Vaultre Agentic Access
+name: VaultRE Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -370,26 +370,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: PUT
-  path: /properties/{id}/sale/{lifeid}/purchasers
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /properties/{id}/sale/{lifeid}/purchasers
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /properties/{id}/sale/{lifeid}/purchasers
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /properties/{id}/sale/{lifeid}/purchasers
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
   path: /properties/{propertyid}/lease/{lifeid}/maintenance/{jobid}/requests/{id}/complete
 - action_class: acting
   consequence: physical
@@ -406,26 +386,11 @@ notable_actions:
   human_in_the_loop: conditional
   method: PUT
   path: /properties/{propertyid}/lease/{lifeid}/maintenance/{jobid}/requests/{id}/initiateWorkOrder
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /properties/{propertyid}/sale/{lifeid}/purchasers/{id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /properties/{propertyid}/sale/{lifeid}/purchasers/{id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /withdrawn
 operation_count: 533
-overview: 'VaultRE exposes 533 API operations that an AI agent could call, of which 215 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'VaultRE exposes 533 API operations that an AI agent could call, of which 214 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 318 read, 194 write, and 21 physical.
+  By consequence: 319 read, 200 write, and 14 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -435,9 +400,9 @@ slug: vaultre-agentic-access
 source_filename: vaultre-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/vaultre-advertising-api-openapi.yml, openapi/vaultre-aml-api-openapi.yml, openapi/vaultre-buildings-api-openapi.yml,\n  openapi/vaultre-bulk-api-openapi.yml, openapi/vaultre-businessproperties-api-openapi.yml,\n  openapi/vaultre-calendar-api-openapi.yml, openapi/vaultre-campaigns-api-openapi.yml, openapi/vaultre-categories-api-openapi.yml,\n  openapi/vaultre-clearingsalesproperties-api-openapi.yml, openapi/vaultre-commercialproperties-api-openapi.yml,\n  openapi/vaultre-conjunctionals-api-openapi.yml, openapi/vaultre-contacts-api-openapi.yml,\n  openapi/vaultre-corelogic-api-openapi.yml, openapi/vaultre-deals-api-openapi.yml, openapi/vaultre-email-api-openapi.yml,\n  openapi/vaultre-enquiries-api-openapi.yml, openapi/vaultre-eventstream-api-openapi.yml, openapi/vaultre-feedback-api-openapi.yml,\n  openapi/vaultre-fmsleads-api-openapi.yml, openapi/vaultre-holidayrentalproperties-api-openapi.yml,\n  openapi/vaultre-inspections-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/vaultre-advertising-api-openapi.yml, openapi/vaultre-aml-api-openapi.yml, openapi/vaultre-buildings-api-openapi.yml,\n  openapi/vaultre-bulk-api-openapi.yml, openapi/vaultre-businessproperties-api-openapi.yml,\n  openapi/vaultre-calendar-api-openapi.yml, openapi/vaultre-campaigns-api-openapi.yml, openapi/vaultre-categories-api-openapi.yml,\n  openapi/vaultre-clearingsalesproperties-api-openapi.yml, openapi/vaultre-commercialproperties-api-openapi.yml,\n  openapi/vaultre-conjunctionals-api-openapi.yml, openapi/vaultre-contacts-api-openapi.yml,\n  openapi/vaultre-corelogic-api-openapi.yml, openapi/vaultre-deals-api-openapi.yml, openapi/vaultre-email-api-openapi.yml,\n  openapi/vaultre-enquiries-api-openapi.yml, openapi/vaultre-eventstream-api-openapi.yml, openapi/vaultre-feedback-api-openapi.yml,\n  openapi/vaultre-fmsleads-api-openapi.yml, openapi/vaultre-holidayrentalproperties-api-openapi.yml,\n  openapi/vaultre-inspections-api-openapi.yml,\
   \ openapi/vaultre-integrator-api-openapi.yml, openapi/vaultre-invoices-api-openapi.yml,\n  openapi/vaultre-keys-api-openapi.yml, openapi/vaultre-landproperties-api-openapi.yml, openapi/vaultre-lists-api-openapi.yml,\n  openapi/vaultre-livestockproperties-api-openapi.yml, openapi/vaultre-maintenance-api-openapi.yml,\n  openapi/vaultre-mergefields-api-openapi.yml, openapi/vaultre-messages-api-openapi.yml, openapi/vaultre-openhomes-api-openapi.yml,\n  openapi/vaultre-precincts-api-openapi.yml, openapi/vaultre-properties-api-openapi.yml, openapi/vaultre-propertyoffer-api-openapi.yml,\n  openapi/vaultre-propertyofferconditions-api-openapi.yml, openapi/vaultre-propertystats-api-openapi.yml,\n  openapi/vaultre-reinz-api-openapi.yml, openapi/vaultre-residentialproperties-api-openapi.yml,\n  openapi/vaultre-ruralproperties-api-openapi.yml, openapi/vaultre-search-api-openapi.yml, openapi/vaultre-sms-api-openapi.yml,\n  openapi/vaultre-staff-api-openapi.yml, openapi/vaultre-suburbs-api-openapi.yml,\
-  \ openapi/vaultre-suggest-api-openapi.yml,\n  openapi/vaultre-suppliers-api-openapi.yml, openapi/vaultre-tasks-api-openapi.yml, openapi/vaultre-templates-api-openapi.yml,\n  openapi/vaultre-tenancies-api-openapi.yml, openapi/vaultre-types-api-openapi.yml, openapi/vaultre-user-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 533\n  by_action_class:\n    connected: 318\n    acting: 215\n  by_consequence:\n    read: 318\n    write: 194\n    physical: 21\n  human_in_the_loop_required: 0\noperations:\n- path: /advertising/suppliers\n  method: get\n  operationId: getAdvertisingSuppliers\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /advertising/suppliers\n\
+  \ openapi/vaultre-suggest-api-openapi.yml,\n  openapi/vaultre-suppliers-api-openapi.yml, openapi/vaultre-tasks-api-openapi.yml, openapi/vaultre-templates-api-openapi.yml,\n  openapi/vaultre-tenancies-api-openapi.yml, openapi/vaultre-types-api-openapi.yml, openapi/vaultre-user-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 533\n  by_action_class:\n    connected: 319\n    acting: 214\n  by_consequence:\n    read: 319\n    write: 200\n    physical: 14\n  human_in_the_loop_required: 0\noperations:\n- path: /advertising/suppliers\n  method: get\n  operationId: getAdvertisingSuppliers\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /advertising/suppliers\n\
   \  method: post\n  operationId: addAdvertisingSupplier\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /advertising/suppliers/{id}\n  method: get\n  operationId: getAdvertisingSupplier\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /advertising/suppliers/{id}\n  method: put\n  operationId: updateAdvertisingSupplier\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /advertising/suppliers/{id}\n  method: delete\n  operationId:\
   \ deleteAdvertisingSupplier\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /advertising/invoices\n  method: get\n  operationId: getAdvertisingInvoices\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /advertising/invoices/{id}\n  method: get\n  operationId: getAdvertisingInvoice\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /advertising/schedules\n  method: get\n  operationId: getAdvertisingSchedules\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
   - path: /advertising/schedules/{id}\n  method: get\n  operationId: getAdvertisingSchedule\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /advertising/expenseTypes\n  method: get\n  operationId: getAdvertisingExpenseTypes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /advertising/expenseTypes/{id}\n  method: get\n  operationId: getAdvertisingExpenseType\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /properties/{propertyid}/sale/{lifeid}/advertising/schedule\n  method: get\n  operationId: getPropertyLifeAdvertisingSchedule\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
@@ -468,9 +433,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/vaultr
   \ operationId: getContactContext\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /contacts/recentlyAccessed\n  method: get\n  operationId: getRecentlyAccessedContacts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /contacts/{id}/notes\n  method: get\n  operationId: getContactNotes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /contacts/{id}/notes\n  method: post\n  operationId: addContactNote\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n-\
   \ path: /contacts/notes\n  method: post\n  operationId: addBulkContactNote\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /contacts/{contactid}/notes/{id}\n  method: get\n  operationId: getContactNote\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /contacts/{contactid}/notes/{id}\n  method: put\n  operationId: updateContactNote\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /contacts/{contactid}/notes/{id}\n  method:\
   \ delete\n  operationId: deleteContactNote\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /contacts/{id}/categories\n  method: get\n  operationId: getCategoriesContact\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /contacts/{id}/categories\n  method: put\n  operationId: updateCategoriesContact\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /contacts/{id}/categories\n  method: post\n  operationId: attachCategoryContact\n\
-  \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /contacts/{id}/custom\n  method: get\n  operationId: getContactCustomFields\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /contacts/{id}/custom\n  method: put\n  operationId: updateContactCustomFields\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (150 KB total) ---\n# Full source: https://artifacts.apis.io/vaultre/agentic-access/vaultre-agentic-access.yml\n"
+  \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /contacts/{id}/custom\n  method: get\n  operationId: getContactCustomFields\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /contacts/{id}/custom\n  method: put\n  operationId: updateContactCustomFields\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (149 KB total) ---\n# Full source: https://artifacts.apis.io/vaultre/agentic-access/vaultre-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/vaultre/agentic-access/vaultre-agentic-access.yml
-summary_line: 533 operations · 215 acting
+summary_line: 533 operations · 214 acting
 tags:
 - Real Estate
 - Australia

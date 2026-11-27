@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Dopamineshopping Com Agentic Access
+name: dopamine 💊, the store where you shop without spending Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

@@ -9,7 +9,7 @@ api_specs:
   label: ReadMe Personalized Docs Webhook
   slug: personalized-docs-webhook
   spec_type: AsyncAPI
-  url: https://raw.githubusercontent.com/api-evangelist/readme/refs/heads/main/asyncapi/readme-personalized-docs-webhook-asyncapi.yml
+  url: https://artifacts.apis.io/readme/asyncapi/readme-personalized-docs-webhook-asyncapi.yml
 - filename: readme-analytics-api-openapi.yml
   format: yaml
   label: ReadMe Analytics API
@@ -90,7 +90,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Readme Agentic Access
+name: ReadMe Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 44

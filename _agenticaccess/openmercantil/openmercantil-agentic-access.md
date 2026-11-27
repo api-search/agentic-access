@@ -155,16 +155,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openmercantil/openapi/openmercantil-stats-api-openapi.yml
 consequence_counts:
-  physical: 7
+  physical: 5
   read: 149
   safety-critical: 2
-  write: 52
+  write: 54
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Openmercantil Agentic Access
+name: OpenMercantil Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -202,21 +202,11 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /api/v1/donation
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/v1/resend-verification
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/v1/user/org/invites/{id}/resend
 operation_count: 210
 overview: 'OpenMercantil exposes 210 API operations that an AI agent could call, of which 61 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 149 read, 52 write, 7 physical, and 2 safety-critical.
+  By consequence: 149 read, 54 write, 5 physical, and 2 safety-critical.
 
 
   2 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -229,8 +219,8 @@ slug: openmercantil-agentic-access
 source_filename: openmercantil-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/openmercantil-api-credentials-api-openapi.yml, openapi/openmercantil-billing-api-openapi.yml,\n  openapi/openmercantil-borme-api-openapi.yml, openapi/openmercantil-companies-api-openapi.yml,\n  openapi/openmercantil-contracts-api-openapi.yml, openapi/openmercantil-daily-api-openapi.yml,\n  openapi/openmercantil-datasets-api-openapi.yml, openapi/openmercantil-export-api-openapi.yml,\n  openapi/openmercantil-geocode-api-openapi.yml, openapi/openmercantil-graph-api-openapi.yml,\n  openapi/openmercantil-integrations-api-openapi.yml, openapi/openmercantil-legal-api-openapi.yml,\n  openapi/openmercantil-network-api-openapi.yml, openapi/openmercantil-persons-api-openapi.yml,\n  openapi/openmercantil-public-procurement-api-openapi.yml, openapi/openmercantil-risk-signals-api-openapi.yml,\n  openapi/openmercantil-score-api-openapi.yml, openapi/openmercantil-search-api-openapi.yml,\n  openapi/openmercantil-sectors-api-openapi.yml,\
-  \ openapi/openmercantil-sources-api-openapi.yml,\n  openapi/openmercantil-stats-api-openapi.yml, openapi/openmercantil-support-api-openapi.yml,\n  openapi/openmercantil-system-api-openapi.yml, openapi/openmercantil-user-api-openapi.yml,\n  openapi/openmercantil-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 210\n  by_action_class:\n    connected: 149\n    acting: 61\n  by_consequence:\n    read: 149\n    write: 52\n    safety-critical: 2\n    physical: 7\n  human_in_the_loop_required: 2\noperations:\n- path: /api/v1/user/api-credentials\n  method: get\n  operationId: listUserApiCredentials\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/openmercantil-api-credentials-api-openapi.yml, openapi/openmercantil-billing-api-openapi.yml,\n  openapi/openmercantil-borme-api-openapi.yml, openapi/openmercantil-companies-api-openapi.yml,\n  openapi/openmercantil-contracts-api-openapi.yml, openapi/openmercantil-daily-api-openapi.yml,\n  openapi/openmercantil-datasets-api-openapi.yml, openapi/openmercantil-export-api-openapi.yml,\n  openapi/openmercantil-geocode-api-openapi.yml, openapi/openmercantil-graph-api-openapi.yml,\n  openapi/openmercantil-integrations-api-openapi.yml, openapi/openmercantil-legal-api-openapi.yml,\n  openapi/openmercantil-network-api-openapi.yml, openapi/openmercantil-persons-api-openapi.yml,\n  openapi/openmercantil-public-procurement-api-openapi.yml, openapi/openmercantil-risk-signals-api-openapi.yml,\n  openapi/openmercantil-score-api-openapi.yml, openapi/openmercantil-search-api-openapi.yml,\n  openapi/openmercantil-sectors-api-openapi.yml,\
+  \ openapi/openmercantil-sources-api-openapi.yml,\n  openapi/openmercantil-stats-api-openapi.yml, openapi/openmercantil-support-api-openapi.yml,\n  openapi/openmercantil-system-api-openapi.yml, openapi/openmercantil-user-api-openapi.yml,\n  openapi/openmercantil-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 210\n  by_action_class:\n    connected: 149\n    acting: 61\n  by_consequence:\n    read: 149\n    write: 54\n    safety-critical: 2\n    physical: 5\n  human_in_the_loop_required: 2\noperations:\n- path: /api/v1/user/api-credentials\n  method: get\n  operationId: listUserApiCredentials\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
   \ none\n- path: /api/v1/user/api-credentials\n  method: post\n  operationId: createUserApiCredential\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/user/api-credentials/{id}/rotate\n  method: post\n  operationId: rotateUserApiCredential\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/user/api-credentials/{id}\n  method: delete\n  operationId: revokeUserApiCredential\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n\
   \      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /api/v1/donation\n  method: post\n  operationId: postDonationCheckout\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/credits/checkout\n  method: post\n  operationId: postCreditsCheckout\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
   - path: /api/v1/checkout\n  method: post\n  operationId: postSubscriptionCheckout\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/billing/invoices\n  method: get\n  operationId: getBillingInvoices\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/billing/portal\n  method: get\n  operationId: getBillingPortal\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/billing/portal\n  method: post\n  operationId: postBillingPortal\n  x-agentic-access:\n    action-class: acting\n\

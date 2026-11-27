@@ -4,18 +4,30 @@ action_class_counts:
   acting: 1
   connected: 1
 api_specs:
-- filename: google-cloud-text-to-speech-text-synthesize-api-openapi.yml
-  format: yaml
-  label: Google Cloud Text-To-Speech Text:synthesize API
-  slug: google-cloud-text-to-speech-text-synthesize-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-text-to-speech/openapi/google-cloud-text-to-speech-text-synthesize-api-openapi.yml
 - filename: google-cloud-text-to-speech-voices-api-openapi.yml
   format: yaml
   label: Google Cloud Text-To-Speech Voices API
   slug: google-cloud-text-to-speech-voices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-text-to-speech/openapi/google-cloud-text-to-speech-voices-api-openapi.yml
+- filename: google-cloud-text-to-speech-operations-api-openapi.yml
+  format: yaml
+  label: Google Cloud Text-To-Speech Cloud Text To Speech Operations API
+  slug: google-cloud-text-to-speech-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-text-to-speech/openapi/google-cloud-text-to-speech-operations-api-openapi.yml
+- filename: google-cloud-text-to-speech-projects-api-openapi.yml
+  format: yaml
+  label: Google Cloud Text-To-Speech Cloud Text To Speech Projects API
+  slug: google-cloud-text-to-speech-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-text-to-speech/openapi/google-cloud-text-to-speech-projects-api-openapi.yml
+- filename: google-cloud-text-to-speech-text-api-openapi.yml
+  format: yaml
+  label: Google Cloud Text-To-Speech Cloud Text To Speech Text API
+  slug: google-cloud-text-to-speech-text-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-text-to-speech/openapi/google-cloud-text-to-speech-text-api-openapi.yml
 consequence_counts:
   read: 1
   write: 1
@@ -24,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Text To Speech Agentic Access
+name: Google Cloud Text-To-Speech Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2

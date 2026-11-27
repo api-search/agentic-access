@@ -18,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fintent Ai Agentic Access
+name: Fintent Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 15
@@ -43,7 +43,7 @@ source_yaml: "generated: '2026-11-08'\nmethod: generated\nsource: openapi/finten
 source_yaml_url: https://artifacts.apis.io/fintent-ai/agentic-access/fintent-ai-agentic-access.yml
 summary_line: 15 operations · 6 acting
 tags:
-- AI
+- Artificial Intelligence
 - M&A
 - Predictive Analytics
 - Deal Sourcing

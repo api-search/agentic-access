@@ -4,18 +4,30 @@ action_class_counts:
   acting: 3
   connected: 4
 api_specs:
-- filename: microsoft-azure-firewall-firewalls-api-openapi.yml
+- filename: microsoft-azure-firewall-firewallpolicies-api-openapi.yml
   format: yaml
-  label: Azure Firewall Firewalls API
-  slug: microsoft-azure-firewall-firewalls-api
+  label: Azure Firewall Firewall Policies API
+  slug: microsoft-azure-firewall-firewallpolicies-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-firewalls-api-openapi.yml
-- filename: microsoft-azure-firewall-operations-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-firewallpolicies-api-openapi.yml
+- filename: microsoft-azure-firewall-firewallpolicykubeselectorgroups-api-openapi.yml
   format: yaml
-  label: Azure Firewall Operations API
-  slug: microsoft-azure-firewall-operations-api
+  label: Azure Firewall Firewall Policy Kube Selector Groups API
+  slug: microsoft-azure-firewall-firewallpolicykubeselectorgroups-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-operations-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-firewallpolicykubeselectorgroups-api-openapi.yml
+- filename: microsoft-azure-firewall-firewallpolicyrulecollectiongroups-api-openapi.yml
+  format: yaml
+  label: Azure Firewall Firewall Policy Rule Collection Groups API
+  slug: microsoft-azure-firewall-firewallpolicyrulecollectiongroups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-firewallpolicyrulecollectiongroups-api-openapi.yml
+- filename: microsoft-azure-firewall-subscriptions-api-openapi.yml
+  format: yaml
+  label: Azure Firewall Subscriptions API
+  slug: microsoft-azure-firewall-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-subscriptions-api-openapi.yml
 consequence_counts:
   read: 4
   write: 3
@@ -24,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Firewall Agentic Access
+name: Azure Firewall Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

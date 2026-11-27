@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Oecd Agentic Access
+name: OECD Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

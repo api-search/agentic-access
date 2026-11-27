@@ -126,7 +126,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Edinetdb Jp Agentic Access
+name: edinetdb-jp Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 73

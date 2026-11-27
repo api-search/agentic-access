@@ -12,7 +12,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Monash Agentic Access
+name: Monash University Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

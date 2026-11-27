@@ -204,7 +204,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Eu Open Data Portal Agentic Access
+name: EU Open Data Portal Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 172

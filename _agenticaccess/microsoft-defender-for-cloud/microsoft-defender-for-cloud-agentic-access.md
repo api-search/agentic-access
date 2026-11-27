@@ -4,30 +4,12 @@ action_class_counts:
   acting: 5
   connected: 10
 api_specs:
-- filename: microsoft-defender-for-cloud-alerts-api-openapi.yml
+- filename: microsoft-defender-for-cloud-datascanners-api-openapi.yml
   format: yaml
-  label: Microsoft Defender for Cloud Alerts API
-  slug: microsoft-defender-for-cloud-alerts-api
+  label: Microsoft Defender for Cloud Data Scanners API
+  slug: microsoft-defender-for-cloud-datascanners-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-defender-for-cloud/openapi/microsoft-defender-for-cloud-alerts-api-openapi.yml
-- filename: microsoft-defender-for-cloud-assessments-api-openapi.yml
-  format: yaml
-  label: Microsoft Defender for Cloud Assessments API
-  slug: microsoft-defender-for-cloud-assessments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-defender-for-cloud/openapi/microsoft-defender-for-cloud-assessments-api-openapi.yml
-- filename: microsoft-defender-for-cloud-pricings-api-openapi.yml
-  format: yaml
-  label: Microsoft Defender for Cloud Pricings API
-  slug: microsoft-defender-for-cloud-pricings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-defender-for-cloud/openapi/microsoft-defender-for-cloud-pricings-api-openapi.yml
-- filename: microsoft-defender-for-cloud-securescores-api-openapi.yml
-  format: yaml
-  label: Microsoft Defender for Cloud SecureScores API
-  slug: microsoft-defender-for-cloud-securescores-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-defender-for-cloud/openapi/microsoft-defender-for-cloud-securescores-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-defender-for-cloud/openapi/microsoft-defender-for-cloud-datascanners-api-openapi.yml
 consequence_counts:
   read: 10
   write: 5
@@ -36,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Defender For Cloud Agentic Access
+name: Microsoft Defender for Cloud Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 15

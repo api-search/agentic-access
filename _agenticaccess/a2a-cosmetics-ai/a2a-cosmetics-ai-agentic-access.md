@@ -11,7 +11,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: A2A Cosmetics Ai Agentic Access
+name: A2A Cosmetics Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

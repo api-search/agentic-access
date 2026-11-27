@@ -4,24 +4,18 @@ action_class_counts:
   acting: 3
   connected: 8
 api_specs:
-- filename: google-meet-google-meet-api-api-openapi.yml
-  format: yaml
-  label: Google Meet Google Meet API
-  slug: google-meet-google-meet-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-meet/openapi/google-meet-google-meet-api-api-openapi.yml
 - filename: google-meet-spaces-api-openapi.yml
   format: yaml
   label: Google Meet Spaces API
   slug: google-meet-spaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-meet/openapi/google-meet-spaces-api-openapi.yml
-- filename: google-meet-conference-records-api-openapi.yml
+- filename: google-meet-conferencerecords-api-openapi.yml
   format: yaml
   label: Google Meet Conference Records API
-  slug: google-meet-conference-records-api
+  slug: google-meet-conferencerecords-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-meet/openapi/google-meet-conference-records-api-openapi.yml
+  url: https://artifacts.apis.io/google-meet/openapi/google-meet-conferencerecords-api-openapi.yml
 consequence_counts:
   read: 8
   write: 3

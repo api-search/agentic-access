@@ -102,7 +102,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Agenticsubstrate Org Agentic Access
+name: Agentic Substrate Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 15

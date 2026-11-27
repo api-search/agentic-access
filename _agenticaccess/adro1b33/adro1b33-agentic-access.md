@@ -278,7 +278,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Adro1B33 Agentic Access
+name: ADRO Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

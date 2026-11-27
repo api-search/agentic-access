@@ -46,12 +46,30 @@ api_specs:
   slug: mailfloss-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailfloss/openapi/mailfloss-verification-api-openapi.yml
+- filename: mailfloss-verification-api-openapi.yml
+  format: yaml
+  label: mailfloss API
+  slug: mailfloss-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mailfloss/openapi/mailfloss-verification-api-openapi.yml
 - filename: mailfloss-webhooks-api-openapi.yml
   format: yaml
   label: mailfloss Webhooks API
   slug: mailfloss-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailfloss/openapi/mailfloss-webhooks-api-openapi.yml
+- filename: mailfloss-batch-verify-api-openapi.yml
+  format: yaml
+  label: Mailfloss batch verify API
+  slug: mailfloss-batch-verify-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mailfloss/openapi/mailfloss-batch-verify-api-openapi.yml
+- filename: mailfloss-verify-api-openapi.yml
+  format: yaml
+  label: Mailfloss Verify API
+  slug: mailfloss-verify-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mailfloss/openapi/mailfloss-verify-api-openapi.yml
 consequence_counts:
   read: 19
   write: 14
@@ -64,14 +82,14 @@ name: Mailfloss Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 33
-overview: 'mailfloss exposes 33 API operations that an AI agent could call, of which 14 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Mailfloss exposes 33 API operations that an AI agent could call, of which 14 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 19 read and 14 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: mailfloss
+provider_name: Mailfloss
 provider_slug: mailfloss
 slug: mailfloss-agentic-access
 source_filename: mailfloss-agentic-access.yml

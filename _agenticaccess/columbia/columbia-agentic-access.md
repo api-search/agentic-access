@@ -14,7 +14,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: probed
-name: Columbia Agentic Access
+name: Columbia University Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 0

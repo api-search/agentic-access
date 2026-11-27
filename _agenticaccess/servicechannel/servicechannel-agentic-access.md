@@ -1,8 +1,8 @@
 ---
-acting_count: 337
+acting_count: 336
 action_class_counts:
-  acting: 337
-  connected: 412
+  acting: 336
+  connected: 413
 api_specs:
 - filename: servicechannel-afterhours-api-openapi.yml
   format: yaml
@@ -401,23 +401,18 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/servicechannel/openapi/servicechannel-work-requests-api-openapi.yml
 consequence_counts:
-  physical: 131
-  read: 412
-  safety-critical: 7
-  write: 199
+  physical: 108
+  read: 413
+  safety-critical: 5
+  write: 223
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 7
+human_in_the_loop: 5
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Servicechannel Agentic Access
+name: ServiceChannel Agentic Access
 name_suffix: Agentic Access
 notable_actions:
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /api/notifications/resetnotify
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -433,11 +428,6 @@ notable_actions:
   human_in_the_loop: required
   method: DELETE
   path: /doNotDispatch/removeProvider/{providerId}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /notifications/resetnotify
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -472,32 +462,7 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /ScConnector/CheckInOut
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /ScConnector/SubContractorWorkorderCreated
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /ScConnector/SubContractorWorkorderUpdated
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /ScConnector/UpdateConnectorWorkOrderStatusAfterReassign
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /ScConnector/WorkorderCreated
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /ScConnector/WorkorderUpdated
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -517,35 +482,70 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/notifications/v2/workorders/ivr/resend
+  path: /assets/BulkAddAssetToWo
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /assets/CompleteAssetTransfer
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/notifications/v2/workorders/notes/resend
+  path: /assets/GetValidationStatusesForMultipleWorkOrders
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/notifications/v2/workorders/resend
+  path: /assets/checkWOsHaveRefTRackingAssets
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/notifications/v4/workorders/sendnotify
+  path: /assets/locationAssetsTree
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/notifications/v4/workorders/status/sendnotify
+  path: /assets/workorders/removeassets
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /contractservicerates/get-rates/wo-creation
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /contractservicerates/get-rates/wo-edit
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /ctools/workorder/{workOrderId}/accept
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /ctools/workorder/{workOrderId}/assigntechnician
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /ctools/workorder/{workOrderId}/decline
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /ctools/workorder/{workOrderId}/rescindacceptance
 operation_count: 749
-overview: 'ServiceChannel exposes 749 API operations that an AI agent could call, of which 337 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'ServiceChannel exposes 749 API operations that an AI agent could call, of which 336 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 412 read, 199 write, 131 physical, and 7 safety-critical.
+  By consequence: 413 read, 223 write, 108 physical, and 5 safety-critical.
 
 
-  7 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  5 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -555,10 +555,10 @@ slug: servicechannel-agentic-access
 source_filename: servicechannel-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/servicechannel-afterhours-api-openapi.yml, openapi/servicechannel-ai-agents-api-openapi.yml,\n  openapi/servicechannel-announcements-api-openapi.yml, openapi/servicechannel-applicationaccess-api-openapi.yml,\n  openapi/servicechannel-asset-types-api-openapi.yml, openapi/servicechannel-assets-api-openapi.yml,\n  openapi/servicechannel-assettaskresponse-api-openapi.yml, openapi/servicechannel-attachments-api-openapi.yml,\n  openapi/servicechannel-batchrfp-api-openapi.yml, openapi/servicechannel-branding-api-openapi.yml,\n  openapi/servicechannel-categories-api-openapi.yml, openapi/servicechannel-checklists-api-openapi.yml,\n  openapi/servicechannel-classification-api-openapi.yml, openapi/servicechannel-client-api-openapi.yml,\n  openapi/servicechannel-compliance-api-openapi.yml, openapi/servicechannel-contracts-api-openapi.yml,\n  openapi/servicechannel-contractservicerates-api-openapi.yml, openapi/servicechannel-ctools-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/servicechannel-afterhours-api-openapi.yml, openapi/servicechannel-ai-agents-api-openapi.yml,\n  openapi/servicechannel-announcements-api-openapi.yml, openapi/servicechannel-applicationaccess-api-openapi.yml,\n  openapi/servicechannel-asset-types-api-openapi.yml, openapi/servicechannel-assets-api-openapi.yml,\n  openapi/servicechannel-assettaskresponse-api-openapi.yml, openapi/servicechannel-attachments-api-openapi.yml,\n  openapi/servicechannel-batchrfp-api-openapi.yml, openapi/servicechannel-branding-api-openapi.yml,\n  openapi/servicechannel-categories-api-openapi.yml, openapi/servicechannel-checklists-api-openapi.yml,\n  openapi/servicechannel-classification-api-openapi.yml, openapi/servicechannel-client-api-openapi.yml,\n  openapi/servicechannel-compliance-api-openapi.yml, openapi/servicechannel-contracts-api-openapi.yml,\n  openapi/servicechannel-contractservicerates-api-openapi.yml, openapi/servicechannel-ctools-api-openapi.yml,\n\
   \  openapi/servicechannel-currencies-api-openapi.yml, openapi/servicechannel-dashboardsettings-api-openapi.yml,\n  openapi/servicechannel-donotdispatch-api-openapi.yml, openapi/servicechannel-email-notifications-api-openapi.yml,\n  openapi/servicechannel-eula-api-openapi.yml, openapi/servicechannel-feedback-api-openapi.yml,\n  openapi/servicechannel-gl-codes-api-openapi.yml, openapi/servicechannel-invitation-api-openapi.yml,\n  openapi/servicechannel-invoices-api-openapi.yml, openapi/servicechannel-issuelist-api-openapi.yml,\n  openapi/servicechannel-locationnotes-api-openapi.yml, openapi/servicechannel-locations-api-openapi.yml,\n  openapi/servicechannel-locationsupply-api-openapi.yml, openapi/servicechannel-mliconfiguration-api-openapi.yml,\n  openapi/servicechannel-mobiletheme-api-openapi.yml, openapi/servicechannel-notes-api-openapi.yml,\n  openapi/servicechannel-notification-subscriptions-api-openapi.yml, openapi/servicechannel-notification-web-hooks-api-openapi.yml,\n  openapi/servicechannel-outgoingxml-api-openapi.yml,\
   \ openapi/servicechannel-parts-api-openapi.yml,\n  openapi/servicechannel-plannedmaintenance-api-openapi.yml, openapi/servicechannel-priorities-api-openapi.yml,\n  openapi/servicechannel-proposals-api-openapi.yml, openapi/servicechannel-providerassignment-api-openapi.yml,\n  openapi/servicechannel-providers-api-openapi.yml, openapi/servicechannel-push-notifications-api-openapi.yml,\n  openapi/servicechannel-refrigeranttracking-api-openapi.yml, openapi/servicechannel-resolutioncodes-api-openapi.yml,\n  openapi/servicechannel-rfps-api-openapi.yml, openapi/servicechannel-roles-api-openapi.yml,\n  openapi/servicechannel-scconnector-api-openapi.yml, openapi/servicechannel-servicerequest-api-openapi.yml,\n  openapi/servicechannel-single-sign-on-api-openapi.yml, openapi/servicechannel-site-audit-api-openapi.yml,\n  openapi/servicechannel-subscribers-api-openapi.yml, openapi/servicechannel-supplyclick-api-openapi.yml,\n  openapi/servicechannel-survey-questions-api-openapi.yml, openapi/servicechannel-templatefileshistory-api-openapi.yml,\n\
-  \  openapi/servicechannel-trades-api-openapi.yml, openapi/servicechannel-tradesmen-api-openapi.yml,\n  openapi/servicechannel-training-api-openapi.yml, openapi/servicechannel-trucks-api-openapi.yml,\n  openapi/servicechannel-users-api-openapi.yml, openapi/servicechannel-weather-api-openapi.yml,\n  openapi/servicechannel-work-orders-api-openapi.yml, openapi/servicechannel-work-requests-api-openapi.yml,\n  openapi/servicechannel-workactivities-api-openapi.yml, openapi/servicechannel-workrequestnote-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 749\n  by_action_class:\n    connected: 412\n    acting: 337\n  by_consequence:\n    read: 412\n    write: 199\n    physical: 131\n    safety-critical: 7\n  human_in_the_loop_required: 7\noperations:\n\
+  \  openapi/servicechannel-trades-api-openapi.yml, openapi/servicechannel-tradesmen-api-openapi.yml,\n  openapi/servicechannel-training-api-openapi.yml, openapi/servicechannel-trucks-api-openapi.yml,\n  openapi/servicechannel-users-api-openapi.yml, openapi/servicechannel-weather-api-openapi.yml,\n  openapi/servicechannel-work-orders-api-openapi.yml, openapi/servicechannel-work-requests-api-openapi.yml,\n  openapi/servicechannel-workactivities-api-openapi.yml, openapi/servicechannel-workrequestnote-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 749\n  by_action_class:\n    connected: 413\n    acting: 336\n  by_consequence:\n    read: 413\n    write: 223\n    physical: 108\n    safety-critical: 5\n  human_in_the_loop_required: 5\noperations:\n\
   - path: /locations/{locationId}/businesshours\n  method: get\n  operationId: GETv3_locations_{locationId}_businesshours\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /locations/{locationId}/businesshours\n  method: post\n  operationId: POSTv3_locations_{locationId}_businesshours\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /locations/{locationId}/holidays\n  method: get\n  operationId: GETv3_locations_{locationId}_holidays\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /locations/{locationId}/holidays\n  method: post\n  operationId: POSTv3_locations_{locationId}_holidays\n\
   \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /locations/{locationId}/holidays\n  method: delete\n  operationId: DELETEv3_locations_{locationId}_holidays?holidayName={holidayName}\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /aiagents/locations/{locationId}/InitConversation\n  method: get\n  operationId: GETv3_aiagents_locations_{locationId}_InitConversation?setupId={setupId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
   \ none\n- path: /aiagents/SendMessage\n  method: post\n  operationId: POSTv3_aiagents_SendMessage?threadId={threadId}&message={message}\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /aiagents/SendImage\n  method: post\n  operationId: POSTv3_aiagents_SendImage?threadId={threadId}&setupId={setupId}\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /aiagents/locations/{locationId}/ProcessMessageStream\n  method: get\n\
@@ -579,18 +579,18 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/servic
   \   audit: none\n- path: /assets/locations/{locationId}\n  method: get\n  operationId: GETv3_assets_locations_{locationId}?trade={trade}&tradeId={tradeId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/locationAssetsTree\n  method: post\n  operationId: POSTv3_assets_locationAssetsTree?locationId={locationId}&trade={trade}\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/getassetwohistory\n  method: post\n  operationId: POSTv3_assets_getassetwohistory?workOrdersCount={workOrdersCount}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n\
   \    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets\n  method: put\n  operationId: PUTv3_assets\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets\n  method: post\n  operationId: POSTv3_assets\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/UpdateAssetTypeInAsset\n  method: put\n  operationId: PUTv3_assets_UpdateAssetTypeInAsset\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n\
   \      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/AddUpdateAsset\n  method: post\n  operationId: POSTv3_assets_AddUpdateAsset\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/Activation\n  method: post\n  operationId: POSTv3_assets_Activation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workorders/{workorderId}/attach\n  method: put\n  operationId: PUTv3_assets_workorders_{workorderId}_attach\n  x-agentic-access:\n    action-class:\
-  \ acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workorders/attachassets\n  method: put\n  operationId: PUTv3_assets_workorders_attachassets\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workorders/setupassets\n  method: put\n  operationId: PUTv3_assets_workorders_setupassets\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange:\
-  \ true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workrequest/setup\n  method: put\n  operationId: PUTv3_assets_workrequest_setup\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workrequest/remove\n  method: post\n  operationId: POSTv3_assets_workrequest_remove\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workrequest/{workRequestId}\n  method: get\n  operationId: GETv3_assets_workrequest_{workRequestId}\n\
-  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/workorders/removeassets\n  method: post\n  operationId: POSTv3_assets_workorders_removeassets\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workorders/{workorderId}/detach\n  method: put\n  operationId: PUTv3_assets_workorders_{workorderId}_detach\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
-  \      - high-value\n    audit: required\n- path: /assets/{assetid}/assetwohistory\n  method: get\n  operationId: GETv3_assets_{assetid}_assetwohistory\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/{assetid}/assetTransferProvider\n  method: get\n  operationId: GETv3_assets_{assetid}_assetTransferProvider\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/TransferSettings/{subscriberId}\n  method: get\n  operationId: GETv3_assets_TransferSettings_{subscriberId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/Brands\n  method: get\n  operationId: GETv3_assets_Brands\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
-  \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/v2/Brands\n  method: get\n  operationId: GETv3_assets_v2_Brands?keyword={keyword}&startIndex={startIndex}&pageSize={pageSize}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/v3/Brands\n  method: get\n  operationId: GETv3_assets_v3_Brands?assetTypeId={assetTypeId}&keyword={keyword}&startIndex={startIndex}&pageSize={pageSize}&assetTypeBrandsOnly={assetTypeBrandsOnly}&subscriberId={subscriberId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/{brandName}/AddBrand\n  method: post\n  operationId: POSTv3_assets_{brandName}_AddBrand\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n\
-  \      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/assetrepairstatus\n  method: get\n  operationId: GETv3_assets_assetrepairstatus?assetId={assetId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/assetstatushistory\n  method: get\n  operationId: GETv3_assets_assetstatushistory?assetId={assetId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/updateassetrepairstatus\n  method: put\n  operationId: PUTv3_assets_updateassetrepairstatus\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
-  \    audit: required\n- path: /assets/RecordScannedAsset\n  method: post\n  operationId: POSTv3_assets_RecordScannedAsset\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/HasAssetBeenValidated\n  method: post\n  operationId: POSTv3_assets_HasAssetBeenValidated\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/GetAssetValidationInformation\n  method: post\n  operationId: POSTv3_assets_GetAssetValidationInformation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
-  \    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/{subscriberId}/ValidationRules\n  method: get\n  operationId: GETv3_assets_{subscriberId}_ValidationRules\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/ValidationRulesByWOId\n  method: get\n  operationId: GETv3_assets_ValidationRulesByWOId?trackingNumber={trackingNumber}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/UnableToValidateReasons\n  method: get\n  operationId: GETv3_assets_UnableToValidateReasons\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/UnableToValidateReasons\n\
-  \  method: post\n  operationId: POSTv3_assets_UnableToValidateReasons\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/UnableToScanReasons\n  method: get\n  operationId: GETv3_assets_UnableToScanReasons?subscriberId={subscriberId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/UnableToScanReasons\n  method: post\n  operationId: POSTv3_assets_UnableToScanReasons\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
-  - path: /assets/UnableToAddReasons\n  method: get\n  operationId: GETv3_assets_UnableToAddReasons\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/UnableToAddReasons\n  method: post\n  operationId: POSTv3_assets_UnableToAddReasons\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (252 KB total) ---\n# Full source: https://artifacts.apis.io/servicechannel/agentic-access/servicechannel-agentic-access.yml\n"
+  \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workorders/attachassets\n  method: put\n  operationId: PUTv3_assets_workorders_attachassets\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workorders/setupassets\n  method: put\n  operationId: PUTv3_assets_workorders_setupassets\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit:\
+  \ required\n- path: /assets/workrequest/setup\n  method: put\n  operationId: PUTv3_assets_workrequest_setup\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workrequest/remove\n  method: post\n  operationId: POSTv3_assets_workrequest_remove\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workrequest/{workRequestId}\n  method: get\n  operationId: GETv3_assets_workrequest_{workRequestId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl:\
+  \ 3600\n    audit: none\n- path: /assets/workorders/removeassets\n  method: post\n  operationId: POSTv3_assets_workorders_removeassets\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/workorders/{workorderId}/detach\n  method: put\n  operationId: PUTv3_assets_workorders_{workorderId}_detach\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/{assetid}/assetwohistory\n  method: get\n  operationId: GETv3_assets_{assetid}_assetwohistory\n  x-agentic-access:\n\
+  \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/{assetid}/assetTransferProvider\n  method: get\n  operationId: GETv3_assets_{assetid}_assetTransferProvider\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/TransferSettings/{subscriberId}\n  method: get\n  operationId: GETv3_assets_TransferSettings_{subscriberId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/Brands\n  method: get\n  operationId: GETv3_assets_Brands\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/v2/Brands\n  method: get\n  operationId: GETv3_assets_v2_Brands?keyword={keyword}&startIndex={startIndex}&pageSize={pageSize}\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/v3/Brands\n  method: get\n  operationId: GETv3_assets_v3_Brands?assetTypeId={assetTypeId}&keyword={keyword}&startIndex={startIndex}&pageSize={pageSize}&assetTypeBrandsOnly={assetTypeBrandsOnly}&subscriberId={subscriberId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/{brandName}/AddBrand\n  method: post\n  operationId: POSTv3_assets_{brandName}_AddBrand\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/assetrepairstatus\n  method: get\n  operationId: GETv3_assets_assetrepairstatus?assetId={assetId}\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/assetstatushistory\n  method: get\n  operationId: GETv3_assets_assetstatushistory?assetId={assetId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/updateassetrepairstatus\n  method: put\n  operationId: PUTv3_assets_updateassetrepairstatus\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/RecordScannedAsset\n  method: post\n  operationId: POSTv3_assets_RecordScannedAsset\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience:\
+  \ null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/HasAssetBeenValidated\n  method: post\n  operationId: POSTv3_assets_HasAssetBeenValidated\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/GetAssetValidationInformation\n  method: post\n  operationId: POSTv3_assets_GetAssetValidationInformation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/{subscriberId}/ValidationRules\n\
+  \  method: get\n  operationId: GETv3_assets_{subscriberId}_ValidationRules\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/ValidationRulesByWOId\n  method: get\n  operationId: GETv3_assets_ValidationRulesByWOId?trackingNumber={trackingNumber}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/UnableToValidateReasons\n  method: get\n  operationId: GETv3_assets_UnableToValidateReasons\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/UnableToValidateReasons\n  method: post\n  operationId: POSTv3_assets_UnableToValidateReasons\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n  \
+  \    max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/UnableToScanReasons\n  method: get\n  operationId: GETv3_assets_UnableToScanReasons?subscriberId={subscriberId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/UnableToScanReasons\n  method: post\n  operationId: POSTv3_assets_UnableToScanReasons\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/UnableToAddReasons\n  method: get\n  operationId: GETv3_assets_UnableToAddReasons\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n\
+  \    token:\n      max-ttl: 3600\n    audit: none\n- path: /assets/UnableToAddReasons\n  method: post\n  operationId: POSTv3_assets_UnableToAddReasons\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /assets/UnableToScanReasonsNotAttachedAsset\n  method: get\n  operationId: GETv3_assets_UnableToScanReasonsNotAttachedAsset\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (250 KB total) ---\n# Full source: https://artifacts.apis.io/servicechannel/agentic-access/servicechannel-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/servicechannel/agentic-access/servicechannel-agentic-access.yml
-summary_line: 749 operations · 337 acting · 7 human-in-the-loop
+summary_line: 749 operations · 336 acting · 5 human-in-the-loop
 tags:
 - Company
 - Services

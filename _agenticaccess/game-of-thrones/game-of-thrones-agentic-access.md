@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Game Of Thrones Agentic Access
+name: An API of Ice and Fire Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7
@@ -59,5 +59,4 @@ tags:
 - Fantasy
 - Entertainment
 - OpenAPI
-- Free API
 ---

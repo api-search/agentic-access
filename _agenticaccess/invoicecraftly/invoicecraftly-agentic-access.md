@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Invoicecraftly Agentic Access
+name: InvoiceCraftly Developer Document API Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -61,7 +61,6 @@ summary_line: 3 operations · 3 acting
 tags:
 - Invoicing
 - Invoice Generator
-- Free Tools
 - DocumentExport
 - Payment QR
 - CSV Import

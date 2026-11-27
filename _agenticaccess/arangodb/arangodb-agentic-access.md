@@ -145,7 +145,7 @@ human_in_the_loop: 5
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Arangodb Agentic Access
+name: ArangoDB Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

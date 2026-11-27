@@ -1,0 +1,128 @@
+---
+acting_count: 17
+action_class_counts:
+  acting: 17
+  connected: 50
+api_specs:
+- filename: fulcradynamics-com-annotations-api-openapi.yml
+  format: yaml
+  label: Fulcra Annotations API
+  slug: fulcradynamics-com-annotations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-annotations-api-openapi.yml
+- filename: fulcradynamics-com-calendars-api-openapi.yml
+  format: yaml
+  label: Fulcra Calendars API
+  slug: fulcradynamics-com-calendars-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-calendars-api-openapi.yml
+- filename: fulcradynamics-com-data-api-openapi.yml
+  format: yaml
+  label: Fulcra Data API
+  slug: fulcradynamics-com-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-data-api-openapi.yml
+- filename: fulcradynamics-com-data-types-api-openapi.yml
+  format: yaml
+  label: Fulcra Data Types API
+  slug: fulcradynamics-com-data-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-data-types-api-openapi.yml
+- filename: fulcradynamics-com-file-uploads-api-openapi.yml
+  format: yaml
+  label: Fulcra file uploads API
+  slug: fulcradynamics-com-file-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-file-uploads-api-openapi.yml
+- filename: fulcradynamics-com-files-api-openapi.yml
+  format: yaml
+  label: Fulcra Files API
+  slug: fulcradynamics-com-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-files-api-openapi.yml
+- filename: fulcradynamics-com-ingest-api-openapi.yml
+  format: yaml
+  label: Fulcra Ingest API
+  slug: fulcradynamics-com-ingest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-ingest-api-openapi.yml
+- filename: fulcradynamics-com-location-api-openapi.yml
+  format: yaml
+  label: Fulcra Location API
+  slug: fulcradynamics-com-location-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-location-api-openapi.yml
+- filename: fulcradynamics-com-sleep-api-openapi.yml
+  format: yaml
+  label: Fulcra Sleep API
+  slug: fulcradynamics-com-sleep-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-sleep-api-openapi.yml
+- filename: fulcradynamics-com-tags-api-openapi.yml
+  format: yaml
+  label: Fulcra Tags API
+  slug: fulcradynamics-com-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-tags-api-openapi.yml
+- filename: fulcradynamics-com-user-api-openapi.yml
+  format: yaml
+  label: Fulcra User API
+  slug: fulcradynamics-com-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fulcradynamics-com/openapi/fulcradynamics-com-user-api-openapi.yml
+consequence_counts:
+  read: 50
+  write: 17
+description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
+human_in_the_loop: 0
+kind: agentic-access
+layout: agentic-access
+method: generated
+name: Fulcra Agentic Access
+name_suffix: Agentic Access
+notable_actions: []
+operation_count: 67
+overview: 'Fulcra exposes 67 API operations that an AI agent could call, of which 17 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+
+
+  By consequence: 50 read and 17 write.
+
+
+  Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
+provider_name: Fulcra
+provider_slug: fulcradynamics-com
+slug: fulcradynamics-com-agentic-access
+source_filename: fulcradynamics-com-agentic-access.yml
+source_heading: Agentic Access
+source_url: ''
+source_yaml: "generated: '2026-11-09'\nmethod: generated\nsource: openapi/fulcradynamics-com-openapi.json\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 67\n  by_action_class:\n    connected: 50\n    acting: 17\n  by_consequence:\n    read: 50\n    write: 17\n  human_in_the_loop_required: 0\noperations:\n- path: /data/v0/metrics_catalog\n  method: get\n  operationId: user_get_metrics_catalog_data_v0_metrics_catalog_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/time_series_grouped\n  method: get\n  operationId: user_get_time_series_grouped_data_v0_time_series_grouped_get\n  x-agentic-access:\n    action-class: connected\n    consequence:\
+  \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/apple_location_updates\n  method: get\n  operationId: get_apple_location_updates_data_v0__fulcra_userid__apple_location_updates_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/apple_location_visits\n  method: get\n  operationId: get_apple_location_visits_data_v0__fulcra_userid__apple_location_visits_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/apple_workouts\n  method: get\n  operationId: get_apple_workouts_data_v0__fulcra_userid__apple_workouts_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/calendar_events\n\
+  \  method: get\n  operationId: get_calendar_events_data_v0__fulcra_userid__calendar_events_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/calendars\n  method: get\n  operationId: get_user_calendars_data_v0__fulcra_userid__calendars_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/gmaps_location_updates\n  method: get\n  operationId: get_gmaps_location_updates_data_v0__fulcra_userid__gmaps_location_updates_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/gmaps_location_updates/bounds\n  method: get\n  operationId: get_gmaps_location_updates_bounds_data_v0__fulcra_userid__gmaps_location_updates_bounds_get\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/location_at_time\n  method: get\n  operationId: get_closest_location_data_v0__fulcra_userid__location_at_time_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/location_time_series\n  method: get\n  operationId: get_location_time_series_data_v0__fulcra_userid__location_time_series_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/location_updates\n  method: get\n  operationId: get_location_updates_data_v0__fulcra_userid__location_updates_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n\
+  \      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/metric_samples\n  method: get\n  operationId: get_metric_samples_data_v0__fulcra_userid__metric_samples_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/metric_time_series\n  method: get\n  operationId: user_get_metric_time_series_data_v0__fulcra_userid__metric_time_series_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/sleep_agg\n  method: get\n  operationId: get_sleep_agg_data_v0__fulcra_userid__sleep_agg_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/sleep_cycles\n  method: get\n  operationId: get_sleep_cycles_data_v0__fulcra_userid__sleep_cycles_get\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/sleep_cycles_extended\n  method: get\n  operationId: get_sleep_cycles_extended_data_v0__fulcra_userid__sleep_cycles_extended_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/sleep_stage_metadata\n  method: get\n  operationId: get_sleep_stage_metadata\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v0/{fulcra_userid}/sleep_stages\n  method: get\n  operationId: get_sleep_stages_data_v0__fulcra_userid__sleep_stages_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path:\
+  \ /data/v1/catalog\n  method: get\n  operationId: catalog_data_v1_catalog_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1/catalog/{data_type}/{api_version}\n  method: get\n  operationId: catalog_get_data_type_data_v1_catalog__data_type___api_version__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1/catalog/{data_type}/{api_version}/schema\n  method: get\n  operationId: catalog_data_type_schema_data_v1_catalog__data_type___api_version__schema_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1/records\n  method: get\n  operationId: record_query_data_v1_records_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
+  \    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1/updates\n  method: get\n  operationId: get_updates_data_v1_updates_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1alpha1/data_available\n  method: get\n  operationId: list_data_available_data_v1alpha1_data_available_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1alpha1/data_sources\n  method: get\n  operationId: list_fulcra_data_sources_data_v1alpha1_data_sources_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1alpha1/event/{data_type}\n  method: get\n  operationId: user_get_records_data_v1alpha1_event__data_type__get\n  x-agentic-access:\n    action-class:\
+  \ connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1alpha1/event/{data_type}/agg/{resolution}\n  method: get\n  operationId: user_get_event_agg_data_v1alpha1_event__data_type__agg__resolution__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1alpha1/insight\n  method: get\n  operationId: get_sleep_insights_data_v1alpha1_insight_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1alpha1/metric/{data_type}\n  method: get\n  operationId: user_get_metric_data_v1alpha1_metric__data_type__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /data/v1alpha1/metric/{data_type}/agg/{resolution}\n\
+  \  method: get\n  operationId: user_get_metric_agg_data_v1alpha1_metric__data_type__agg__resolution__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /ingest/v1/record\n  method: post\n  operationId: record_single_type_ingest_v1_record_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /ingest/v1/record/{data_type}\n  method: post\n  operationId: record_type_ingest_v1_record__data_type__post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
+  \    audit: required\n- path: /input/v1/data_type\n  method: get\n  operationId: get-data-types\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /input/v1/data_type/{base_type}\n  method: post\n  operationId: create-data-type\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /input/v1/data_type/{base_type}/{data_type_id}\n  method: get\n  operationId: get-data-type\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /input/v1/data_type/{base_type}/{data_type_id}\n  method: put\n  operationId: update-data-type\n  x-agentic-access:\n    action-class:\
+  \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /input/v1/file\n  method: get\n  operationId: input-v1-file-get-file-upload-inputs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /input/v1/file\n  method: post\n  operationId: input-v1-file-create-file-upload-input\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /input/v1/file/recent_changes\n  method: get\n  operationId: input-v1-file-get-recent-file-changes\n  x-agentic-access:\n    action-class: connected\n\
+  \    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /input/v1/file/{input_id}\n  method: delete\n  operationId: input-v1-file-delete-file-upload-input\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /input/v1/file/{input_id}\n  method: get\n  operationId: input-v1-file-get-file-upload-input\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /input/v1/file/{input_id}/download\n  method: get\n  operationId: input-v1-file-download-file-upload-input\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path:\
+  \ /input/v1/file/{input_id}/restore\n  method: post\n  operationId: input-v1-file-restore-file-upload-input\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /input/v1/file_upload\n  method: get\n  operationId: input-v1-file_upload-get-file-upload-inputs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /input/v1/file_upload\n  method: post\n  operationId: input-v1-file_upload-create-file-upload-input\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
+  \    audit: required\n- path: /input/v1/file_upload/recent_changes\n  method: get\n  operationId: input-v1-file_upload-get-recent-file-changes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /input/v1/file_upload/{input_id}\n  method: delete\n  operationId: input-v1-file_upload-delete-file-upload-input\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /input/v1/file_upload/{input_id}\n  method: get\n  operationId: input-v1-file_upload-get-file-upload-input\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /input/v1/file_upload/{input_id}/download\n\
+  \  method: get\n  operationId: input-v1-file_upload-download-file-upload-input\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /input/v1/file_upload/{input_id}/restore\n  method: post\n  operationId: input-v1-file_upload-restore-file-upload-input\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1alpha1/annotation\n  method: get\n  operationId: user_get_annotations_user_v1alpha1_annotation_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /user/v1alpha1/annotation\n  method: post\n  operationId: user_create_annotation_user_v1alpha1_annotation_post\n\
+  \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1alpha1/annotation/{annotation_id}\n  method: delete\n  operationId: user_delete_annotation_user_v1alpha1_annotation__annotation_id__delete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1alpha1/annotation/{annotation_id}\n  method: get\n  operationId: user_get_annotation_user_v1alpha1_annotation__annotation_id__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
+  - path: /user/v1alpha1/annotation/{annotation_id}\n  method: put\n  operationId: user_update_annotation_user_v1alpha1_annotation__annotation_id__put\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1alpha1/annotation/{annotation_id}/cancel_deletion\n  method: post\n  operationId: user_cancel_annotation_deletion_user_v1alpha1_annotation__annotation_id__cancel_deletion_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1alpha1/info\n  method: get\n  operationId: get_user_info\n  x-agentic-access:\n    action-class:\
+  \ connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /user/v1alpha1/preferences\n  method: get\n  operationId: get_user_preferences\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /user/v1alpha1/preferences\n  method: post\n  operationId: set_user_preferences\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1alpha1/schema/annotation\n  method: get\n  operationId: user_get_annotation_schema_user_v1alpha1_schema_annotation_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /user/v1alpha1/schema/measurement\n\
+  \  method: get\n  operationId: user_get_measurement_schema_user_v1alpha1_schema_measurement_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /user/v1alpha1/tag\n  method: get\n  operationId: get_tags_user_v1alpha1_tag_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /user/v1alpha1/tag\n  method: post\n  operationId: create_tag_user_v1alpha1_tag_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1alpha1/tag/id/{tag_id}\n  method: delete\n  operationId: delete_tag_user_v1alpha1_tag_id__tag_id__delete\n  x-agentic-access:\n    action-class:\
+  \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1alpha1/tag/id/{tag_id}\n  method: get\n  operationId: get_tag_by_id_user_v1alpha1_tag_id__tag_id__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /user/v1alpha1/tag/name/{tag_name}\n  method: get\n  operationId: get_tag_by_name_user_v1alpha1_tag_name__tag_name__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml_url: https://artifacts.apis.io/fulcradynamics-com/agentic-access/fulcradynamics-com-agentic-access.yml
+summary_line: 67 operations · 17 acting
+tags:
+- Company
+- Artificial Intelligence
+- Context
+- Backend
+- Agents
+- Platform
+---

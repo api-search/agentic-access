@@ -58,12 +58,6 @@ api_specs:
   slug: dnsofmoney-com-founding-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-founding-api-openapi.yml
-- filename: dnsofmoney-com-health-api-openapi.yml
-  format: yaml
-  label: dnsofmoney-com Health API
-  slug: dnsofmoney-com-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-health-api-openapi.yml
 - filename: dnsofmoney-com-identity-api-openapi.yml
   format: yaml
   label: dnsofmoney-com Identity API
@@ -82,12 +76,6 @@ api_specs:
   slug: dnsofmoney-com-mcp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-mcp-api-openapi.yml
-- filename: dnsofmoney-com-nft-api-openapi.yml
-  format: yaml
-  label: dnsofmoney-com Nft API
-  slug: dnsofmoney-com-nft-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-nft-api-openapi.yml
 - filename: dnsofmoney-com-onramp-api-openapi.yml
   format: yaml
   label: dnsofmoney-com Onramp API
@@ -136,6 +124,18 @@ api_specs:
   slug: dnsofmoney-com-xapp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-xapp-api-openapi.yml
+- filename: dnsofmoney-com-oauth-api-openapi.yml
+  format: yaml
+  label: DNS://Money OAuth API
+  slug: dnsofmoney-com-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-oauth-api-openapi.yml
+- filename: dnsofmoney-com-system-api-openapi.yml
+  format: yaml
+  label: DNS://Money System API
+  slug: dnsofmoney-com-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-system-api-openapi.yml
 consequence_counts:
   physical: 7
   read: 42
@@ -146,7 +146,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Dnsofmoney Com Agentic Access
+name: DNS://Money Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -195,7 +195,7 @@ notable_actions:
   method: POST
   path: /api/v1/send/create-payment
 operation_count: 92
-overview: 'dnsofmoney-com exposes 92 API operations that an AI agent could call, of which 50 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'DNS://Money exposes 92 API operations that an AI agent could call, of which 50 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 42 read, 41 write, 7 physical, and 2 safety-critical.
@@ -205,7 +205,7 @@ overview: 'dnsofmoney-com exposes 92 API operations that an AI agent could call,
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: dnsofmoney-com
+provider_name: DNS://Money
 provider_slug: dnsofmoney-com
 slug: dnsofmoney-com-agentic-access
 source_filename: dnsofmoney-com-agentic-access.yml

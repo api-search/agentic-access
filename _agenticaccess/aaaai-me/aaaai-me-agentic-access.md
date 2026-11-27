@@ -109,7 +109,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Aaaai Me Agentic Access
+name: AAA AI Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

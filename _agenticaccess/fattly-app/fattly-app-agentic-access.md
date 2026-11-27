@@ -42,7 +42,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fattly App Agentic Access
+name: Fattly AI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 11
@@ -66,7 +66,7 @@ source_yaml: "generated: '2026-11-07'\nmethod: generated\nsource: openapi/fattly
 source_yaml_url: https://artifacts.apis.io/fattly-app/agentic-access/fattly-app-agentic-access.yml
 summary_line: 11 operations · 8 acting
 tags:
-- AI
+- Artificial Intelligence
 - Image Generation
 - Video Generation
 - Marketing

@@ -11,7 +11,7 @@ human_in_the_loop: 6
 kind: agentic-access
 layout: agentic-access
 method: searched
-name: Verse Me Com Agentic Access
+name: Verse (autonomous agent) Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

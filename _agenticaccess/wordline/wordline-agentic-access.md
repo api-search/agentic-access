@@ -1,8 +1,8 @@
 ---
-acting_count: 419
+acting_count: 415
 action_class_counts:
-  acting: 419
-  connected: 276
+  acting: 415
+  connected: 280
 api_specs:
 - filename: wordline-account-accountstate-api-openapi.yml
   format: yaml
@@ -431,16 +431,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wordline/openapi/wordline-health-check-api-openapi.yml
 consequence_counts:
-  physical: 76
-  read: 276
-  safety-critical: 29
-  write: 314
+  physical: 70
+  read: 280
+  safety-critical: 25
+  write: 320
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 29
+human_in_the_loop: 25
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Wordline Agentic Access
+name: Worldline Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -477,22 +477,12 @@ notable_actions:
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/post-interest-operation
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
   path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/reset-balance
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: PUT
   path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/reset-cvv2-try-counter
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/reverse-interest-operation
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -527,22 +517,12 @@ notable_actions:
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /issuers/{issuerId}/accounts/{accountReference}/post-interest-operation
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
   path: /issuers/{issuerId}/accounts/{accountReference}/reset-balance
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: PUT
   path: /issuers/{issuerId}/accounts/{accountReference}/reset-cvv2-try-counter
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /issuers/{issuerId}/accounts/{accountReference}/reverse-interest-operation
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -568,14 +548,34 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /issuers/{issuerId}/cards/external-cards/{issuerCardExternalReference}/create-emergency-card
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /issuers/{issuerId}/cards/external-cards/{issuerCardExternalReference}/reset-pin-try-counter
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /issuers/{issuerId}/cards/{cardReference}/create-emergency-card
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /issuers/{issuerId}/cards/{cardReference}/reset-pin-try-counter
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: PATCH
+  path: /issuers/{issuerId}/products/external-products/{issuerProductExternalReference}/product-extension-balancing
 operation_count: 695
-overview: 'Worldline exposes 695 API operations that an AI agent could call, of which 419 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Worldline exposes 695 API operations that an AI agent could call, of which 415 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 276 read, 314 write, 76 physical, and 29 safety-critical.
+  By consequence: 280 read, 320 write, 70 physical, and 25 safety-critical.
 
 
-  29 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  25 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -585,11 +585,11 @@ slug: wordline-agentic-access
 source_filename: wordline-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/wordline-account-accountstate-api-openapi.yml, openapi/wordline-account-api-openapi.yml,\n  openapi/wordline-account-authorization-api-openapi.yml, openapi/wordline-account-authorization-restriction-api-openapi.yml,\n  openapi/wordline-account-cvv2-try-counter-api-openapi.yml, openapi/wordline-account-future-update-api-openapi.yml,\n  openapi/wordline-account-insurance-contract-api-openapi.yml, openapi/wordline-account-offline-reservation-api-openapi.yml,\n  openapi/wordline-account-operation-api-openapi.yml, openapi/wordline-account-statement-api-openapi.yml,\n  openapi/wordline-account-temporary-credit-limit-api-openapi.yml, openapi/wordline-account-velocity-limit-api-openapi.yml,\n  openapi/wordline-api-meta-info-api-openapi.yml, openapi/wordline-authentication-resource-api-openapi.yml,\n  openapi/wordline-authorization-api-openapi.yml, openapi/wordline-bulk-payment-initiation-service-extended-service-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/wordline-account-accountstate-api-openapi.yml, openapi/wordline-account-api-openapi.yml,\n  openapi/wordline-account-authorization-api-openapi.yml, openapi/wordline-account-authorization-restriction-api-openapi.yml,\n  openapi/wordline-account-cvv2-try-counter-api-openapi.yml, openapi/wordline-account-future-update-api-openapi.yml,\n  openapi/wordline-account-insurance-contract-api-openapi.yml, openapi/wordline-account-offline-reservation-api-openapi.yml,\n  openapi/wordline-account-operation-api-openapi.yml, openapi/wordline-account-statement-api-openapi.yml,\n  openapi/wordline-account-temporary-credit-limit-api-openapi.yml, openapi/wordline-account-velocity-limit-api-openapi.yml,\n  openapi/wordline-api-meta-info-api-openapi.yml, openapi/wordline-authentication-resource-api-openapi.yml,\n  openapi/wordline-authorization-api-openapi.yml, openapi/wordline-bulk-payment-initiation-service-extended-service-api-openapi.yml,\n\
   \  openapi/wordline-card-api-openapi.yml, openapi/wordline-card-cardpinstate-api-openapi.yml,\n  openapi/wordline-card-contract-api-openapi.yml, openapi/wordline-card-cvv-api-openapi.yml,\n  openapi/wordline-card-emv-api-openapi.yml, openapi/wordline-card-letter-api-openapi.yml, openapi/wordline-card-linkedaccountstate-api-openapi.yml,\n  openapi/wordline-card-order-api-openapi.yml, openapi/wordline-card-pin-api-openapi.yml, openapi/wordline-card-pin-try-counter-api-openapi.yml,\n  openapi/wordline-company-address-api-openapi.yml, openapi/wordline-company-api-openapi.yml,\n  openapi/wordline-company-related-api-openapi.yml, openapi/wordline-contract-api-openapi.yml,\n  openapi/wordline-contract-global-search-api-openapi.yml, openapi/wordline-corporate-contract-api-openapi.yml,\n  openapi/wordline-corporate-contract-global-search-api-openapi.yml, openapi/wordline-credit-transfer-api-openapi.yml,\n  openapi/wordline-currency-conversion-extended-services-api-openapi.yml, openapi/wordline-customer-address-api-openapi.yml,\n\
   \  openapi/wordline-customer-api-openapi.yml, openapi/wordline-customer-related-api-openapi.yml,\n  openapi/wordline-debtor-preference-retrieval-api-openapi.yml, openapi/wordline-direct-debit-api-openapi.yml,\n  openapi/wordline-dispute-api-openapi.yml, openapi/wordline-event-store-api-openapi.yml, openapi/wordline-health-check-api-openapi.yml,\n  openapi/wordline-holding-api-openapi.yml, openapi/wordline-interchange-fee-api-openapi.yml,\n  openapi/wordline-issuer-api-openapi.yml, openapi/wordline-issuer-velocity-limit-api-openapi.yml,\n  openapi/wordline-merchant-api-openapi.yml, openapi/wordline-message-subscription-api-openapi.yml,\n  openapi/wordline-message-subscription-event-api-openapi.yml, openapi/wordline-message-subscription-service-api-openapi.yml,\n  openapi/wordline-mobile-payment-operations-api-openapi.yml, openapi/wordline-operation-global-search-api-openapi.yml,\n  openapi/wordline-payment-api-openapi.yml, openapi/wordline-payment-initiation-service-api-openapi.yml,\n \
   \ openapi/wordline-periodic-payment-initiation-service-extended-service-api-openapi.yml, openapi/wordline-product-override-api-openapi.yml,\n  openapi/wordline-refund-initiation-service-v3-extended-services-api-openapi.yml, openapi/wordline-registration-resource-api-openapi.yml,\n  openapi/wordline-relying-party-resource-api-openapi.yml, openapi/wordline-retrieve-transaction-totals-api-openapi.yml,\n  openapi/wordline-retrieve-transaction-totals-per-brand-api-openapi.yml, openapi/wordline-scheduled-payment-initiation-service-extended-service-api-openapi.yml,\n  openapi/wordline-site-api-openapi.yml, openapi/wordline-statement-api-openapi.yml, openapi/wordline-terminal-api-openapi.yml,\n  openapi/wordline-token-resource-api-openapi.yml, openapi/wordline-transaction-api-openapi.yml,\n  openapi/wordline-transaction-global-search-api-openapi.yml, openapi/wordline-transaction-lifecycle-api-openapi.yml,\n  openapi/wordline-user-resource-api-openapi.yml\ndescription: Recommended x-agentic-access\
-  \ execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 695\n  by_action_class:\n    connected: 276\n    acting: 419\n  by_consequence:\n    read: 276\n    write: 314\n    safety-critical: 29\n    physical: 76\n  human_in_the_loop_required: 29\noperations:\n- path: /issuers/{issuerId}/accounts/{accountReference}/account-states\n  method: get\n  operationId: getAccountStates\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}\n  method: get\n  operationId: retrieveAccountByIssuerExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
+  \ execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 695\n  by_action_class:\n    connected: 280\n    acting: 415\n  by_consequence:\n    read: 280\n    write: 320\n    safety-critical: 25\n    physical: 70\n  human_in_the_loop_required: 25\noperations:\n- path: /issuers/{issuerId}/accounts/{accountReference}/account-states\n  method: get\n  operationId: getAccountStates\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}\n  method: get\n  operationId: retrieveAccountByIssuerExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
   \ none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}\n  method: patch\n  operationId: modifyAccountByIssuerExtRef\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/account-guarantor\n  method: get\n  operationId: retrieveAccountGuarantorByIssuerExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/account-history\n  method: get\n  operationId: listAccountHistoryByIssuerExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
   \    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/account-owner\n  method: get\n  operationId: retrieveAccountOwnerByIssuerExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/balance\n  method: get\n  operationId: retrieveAccountBalanceByIssuerExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/contract\n  method: get\n  operationId: retrieveContractForAccountByIssuerExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n\
   \    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/corporate-contract\n  method: get\n  operationId: retrieveCorporateContractForAccountByIssuerExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/credit-limit\n  method: get\n  operationId: retrieveAccountCreditLimitByIssuerExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/credit-limit\n  method: put\n  operationId: modifyCreditLimitByIssuerExtRef\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n\
@@ -618,9 +618,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/wordli
   \  operationId: createAccountFutureUpdate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /issuers/{issuerId}/accounts/{accountReference}/account-future-updates/{futureChangeReference}\n  method: get\n  operationId: retrieveAccountFutureUpdateByFutureRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/{accountReference}/account-future-updates/{futureChangeReference}\n  method: patch\n  operationId: modifyAccountFutureUpdate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n\
   \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /issuers/{issuerId}/accounts/{accountReference}/account-future-updates/{futureChangeReference}/cancel\n  method: post\n  operationId: cancelAccountFutureUpdate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/account-future-updates/{futureChangeReference}/cancel\n  method: post\n  operationId: cancelAccountFutureUpdateByExtRef\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
   - path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/insurance-contracts\n  method: get\n  operationId: listInsuranceContractsByIssuerAccExtRef\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/insurance-contracts\n  method: post\n  operationId: createInsuranceContractByIssuerAccExtRef\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /issuers/{issuerId}/accounts/external-accounts/{issuerAccountExternalReference}/insurance-contracts/{insurancePackageReference}\n  method: get\n  operationId: retrieveInsuranceContractByIssuerAccExtRef\n  x-agentic-access:\n\
-  \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (258 KB total) ---\n# Full source: https://artifacts.apis.io/wordline/agentic-access/wordline-agentic-access.yml\n"
+  \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (257 KB total) ---\n# Full source: https://artifacts.apis.io/wordline/agentic-access/wordline-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/wordline/agentic-access/wordline-agentic-access.yml
-summary_line: 695 operations · 419 acting · 29 human-in-the-loop
+summary_line: 695 operations · 415 acting · 25 human-in-the-loop
 tags:
 - Payments
 - Payment Processing

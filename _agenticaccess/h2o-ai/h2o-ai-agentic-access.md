@@ -155,16 +155,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/h2o-ai/openapi/h2o-ai-tags-api-openapi.yml
 consequence_counts:
-  physical: 5
+  physical: 4
   read: 174
   safety-critical: 15
-  write: 235
+  write: 236
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 15
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: H2O Ai Agentic Access
+name: H2O.ai Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -262,16 +262,11 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /models/{model_name}/answer_question
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /showcase/reorder
 operation_count: 429
 overview: 'H2O.ai exposes 429 API operations that an AI agent could call, of which 255 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 174 read, 235 write, 5 physical, and 15 safety-critical.
+  By consequence: 174 read, 236 write, 4 physical, and 15 safety-critical.
 
 
   15 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -284,8 +279,8 @@ slug: h2o-ai-agentic-access
 source_filename: h2o-ai-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/h2o-ai-admin-sessions-api-openapi.yml, openapi/h2o-ai-agents-api-openapi.yml,\n  openapi/h2o-ai-ai-assistants-api-openapi.yml, openapi/h2o-ai-api-keys-api-openapi.yml, openapi/h2o-ai-chat-api-openapi.yml,\n  openapi/h2o-ai-collections-api-openapi.yml, openapi/h2o-ai-configurations-api-openapi.yml,\n  openapi/h2o-ai-document-ingestion-api-openapi.yml, openapi/h2o-ai-documents-api-openapi.yml,\n  openapi/h2o-ai-extractors-api-openapi.yml, openapi/h2o-ai-forums-api-openapi.yml, openapi/h2o-ai-graphrag-api-openapi.yml,\n  openapi/h2o-ai-guardrails-api-openapi.yml, openapi/h2o-ai-jobs-api-openapi.yml, openapi/h2o-ai-memory-blocks-api-openapi.yml,\n  openapi/h2o-ai-model-api-openapi.yml, openapi/h2o-ai-models-api-openapi.yml, openapi/h2o-ai-permissions-api-openapi.yml,\n  openapi/h2o-ai-prompt-templates-api-openapi.yml, openapi/h2o-ai-scheduled-tasks-api-openapi.yml,\n  openapi/h2o-ai-secrets-api-openapi.yml, openapi/h2o-ai-shared-chats-api-openapi.yml,\
-  \ openapi/h2o-ai-showcase-api-openapi.yml,\n  openapi/h2o-ai-system-api-openapi.yml, openapi/h2o-ai-tags-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 429\n  by_action_class:\n    connected: 174\n    acting: 255\n  by_consequence:\n    read: 174\n    safety-critical: 15\n    write: 235\n    physical: 5\n  human_in_the_loop_required: 15\noperations:\n- path: /admin/sessions\n  method: get\n  operationId: list_admin_sessions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /admin/sessions/stats\n  method: get\n  operationId: get_admin_sessions_stats\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/h2o-ai-admin-sessions-api-openapi.yml, openapi/h2o-ai-agents-api-openapi.yml,\n  openapi/h2o-ai-ai-assistants-api-openapi.yml, openapi/h2o-ai-api-keys-api-openapi.yml, openapi/h2o-ai-chat-api-openapi.yml,\n  openapi/h2o-ai-collections-api-openapi.yml, openapi/h2o-ai-configurations-api-openapi.yml,\n  openapi/h2o-ai-document-ingestion-api-openapi.yml, openapi/h2o-ai-documents-api-openapi.yml,\n  openapi/h2o-ai-extractors-api-openapi.yml, openapi/h2o-ai-forums-api-openapi.yml, openapi/h2o-ai-graphrag-api-openapi.yml,\n  openapi/h2o-ai-guardrails-api-openapi.yml, openapi/h2o-ai-jobs-api-openapi.yml, openapi/h2o-ai-memory-blocks-api-openapi.yml,\n  openapi/h2o-ai-model-api-openapi.yml, openapi/h2o-ai-models-api-openapi.yml, openapi/h2o-ai-permissions-api-openapi.yml,\n  openapi/h2o-ai-prompt-templates-api-openapi.yml, openapi/h2o-ai-scheduled-tasks-api-openapi.yml,\n  openapi/h2o-ai-secrets-api-openapi.yml, openapi/h2o-ai-shared-chats-api-openapi.yml,\
+  \ openapi/h2o-ai-showcase-api-openapi.yml,\n  openapi/h2o-ai-system-api-openapi.yml, openapi/h2o-ai-tags-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 429\n  by_action_class:\n    connected: 174\n    acting: 255\n  by_consequence:\n    read: 174\n    safety-critical: 15\n    write: 236\n    physical: 4\n  human_in_the_loop_required: 15\noperations:\n- path: /admin/sessions\n  method: get\n  operationId: list_admin_sessions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /admin/sessions/stats\n  method: get\n  operationId: get_admin_sessions_stats\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
   \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /admin/sessions/{session_id}\n  method: delete\n  operationId: revoke_admin_session\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /agents\n  method: get\n  operationId: get_all_agents\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/directory_stats\n  method: get\n  operationId: list_agent_directory_stats\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/tools\n  method: get\n  operationId: list_agent_tools\n  x-agentic-access:\n\
   \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/tool_preference\n  method: get\n  operationId: list_agent_tool_preference\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/tool_preference\n  method: post\n  operationId: update_agent_tool_preference\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /agents/tool_preference\n  method: delete\n  operationId: delete_agent_tool_preference\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
   \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /agents/keys\n  method: get\n  operationId: list_agent_keys\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/keys\n  method: post\n  operationId: create_agent_key\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /agents/keys/{key_id}\n  method: post\n  operationId: update_agent_key\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit:\

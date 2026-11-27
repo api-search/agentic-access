@@ -29,7 +29,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Footballtrialsdatabase Co Uk Agentic Access
+name: Football Trials Database Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

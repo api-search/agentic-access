@@ -34,7 +34,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Dog Ceo Agentic Access
+name: Dog CEO Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 10
@@ -61,7 +61,6 @@ tags:
 - Image
 - Animals
 - Open Source
-- Free API
 - Machine Learning
 - Education
 ---

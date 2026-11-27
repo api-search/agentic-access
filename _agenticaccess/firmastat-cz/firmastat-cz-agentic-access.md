@@ -54,7 +54,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Firmastat Cz Agentic Access
+name: Firmastat Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 10
@@ -78,7 +78,6 @@ source_yaml_url: https://artifacts.apis.io/firmastat-cz/agentic-access/firmastat
 summary_line: 10 operations · 1 acting
 tags:
 - Company
-- API
 - Czech
 - Business
 - Data

@@ -11,7 +11,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Findmetry Com Agentic Access
+name: Findmetry Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2
@@ -33,9 +33,9 @@ source_yaml: "generated: '2026-11-08'\nmethod: generated\nsource: openapi/findme
 source_yaml_url: https://artifacts.apis.io/findmetry-com/agentic-access/findmetry-com-agentic-access.yml
 summary_line: 2 operations · 1 acting
 tags:
-- Website
+- Websites
 - Diagnostics
 - Evidence
 - Technical
-- Service
+- Services
 ---

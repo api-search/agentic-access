@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bargo Congress Trades Api Agentic Access
+name: Bargo Congress Trades API Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6
@@ -60,6 +60,5 @@ tags:
 - financial-disclosure
 - Market Data
 - Public Data
-- Free API
 - Open Data
 ---

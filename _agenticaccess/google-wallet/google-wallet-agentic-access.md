@@ -4,36 +4,126 @@ action_class_counts:
   acting: 6
   connected: 4
 api_specs:
-- filename: google-wallet-event-tickets-api-openapi.yml
-  format: yaml
-  label: Google Wallet Event Tickets API
-  slug: google-wallet-event-tickets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-event-tickets-api-openapi.yml
-- filename: google-wallet-generic-passes-api-openapi.yml
-  format: yaml
-  label: Google Wallet Generic Passes API
-  slug: google-wallet-generic-passes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-generic-passes-api-openapi.yml
-- filename: google-wallet-issuers-api-openapi.yml
-  format: yaml
-  label: Google Wallet Issuers API
-  slug: google-wallet-issuers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-issuers-api-openapi.yml
 - filename: google-wallet-jwt-api-openapi.yml
   format: yaml
   label: Google Wallet JWT API
   slug: google-wallet-jwt-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-jwt-api-openapi.yml
-- filename: google-wallet-loyalty-cards-api-openapi.yml
+- filename: google-wallet-eventticketclass-api-openapi.yml
   format: yaml
-  label: Google Wallet Loyalty Cards API
-  slug: google-wallet-loyalty-cards-api
+  label: Google Wallet Wallet Eventticketclass API
+  slug: google-wallet-eventticketclass-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-loyalty-cards-api-openapi.yml
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-eventticketclass-api-openapi.yml
+- filename: google-wallet-eventticketobject-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Eventticketobject API
+  slug: google-wallet-eventticketobject-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-eventticketobject-api-openapi.yml
+- filename: google-wallet-flightclass-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Flightclass API
+  slug: google-wallet-flightclass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-flightclass-api-openapi.yml
+- filename: google-wallet-flightobject-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Flightobject API
+  slug: google-wallet-flightobject-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-flightobject-api-openapi.yml
+- filename: google-wallet-genericclass-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Genericclass API
+  slug: google-wallet-genericclass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-genericclass-api-openapi.yml
+- filename: google-wallet-genericobject-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Genericobject API
+  slug: google-wallet-genericobject-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-genericobject-api-openapi.yml
+- filename: google-wallet-giftcardclass-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Giftcardclass API
+  slug: google-wallet-giftcardclass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-giftcardclass-api-openapi.yml
+- filename: google-wallet-giftcardobject-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Giftcardobject API
+  slug: google-wallet-giftcardobject-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-giftcardobject-api-openapi.yml
+- filename: google-wallet-issuer-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Issuer API
+  slug: google-wallet-issuer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-issuer-api-openapi.yml
+- filename: google-wallet-loyaltyclass-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Loyaltyclass API
+  slug: google-wallet-loyaltyclass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-loyaltyclass-api-openapi.yml
+- filename: google-wallet-loyaltyobject-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Loyaltyobject API
+  slug: google-wallet-loyaltyobject-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-loyaltyobject-api-openapi.yml
+- filename: google-wallet-media-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Media API
+  slug: google-wallet-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-media-api-openapi.yml
+- filename: google-wallet-offerclass-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Offerclass API
+  slug: google-wallet-offerclass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-offerclass-api-openapi.yml
+- filename: google-wallet-offerobject-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Offerobject API
+  slug: google-wallet-offerobject-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-offerobject-api-openapi.yml
+- filename: google-wallet-permissions-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Permissions API
+  slug: google-wallet-permissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-permissions-api-openapi.yml
+- filename: google-wallet-smarttap-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Smarttap API
+  slug: google-wallet-smarttap-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-smarttap-api-openapi.yml
+- filename: google-wallet-transitclass-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Transitclass API
+  slug: google-wallet-transitclass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-transitclass-api-openapi.yml
+- filename: google-wallet-transitobject-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Transitobject API
+  slug: google-wallet-transitobject-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-transitobject-api-openapi.yml
+- filename: google-wallet-walletobjects-api-openapi.yml
+  format: yaml
+  label: Google Wallet Wallet Walletobjects API
+  slug: google-wallet-walletobjects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-wallet/openapi/google-wallet-walletobjects-api-openapi.yml
 consequence_counts:
   read: 4
   write: 6

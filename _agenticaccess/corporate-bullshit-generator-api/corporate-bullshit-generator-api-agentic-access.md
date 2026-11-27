@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Corporate Bullshit Generator Api Agentic Access
+name: Corporate Bullshit Generator API Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

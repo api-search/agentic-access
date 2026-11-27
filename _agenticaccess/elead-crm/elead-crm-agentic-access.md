@@ -37,7 +37,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Elead Crm Agentic Access
+name: Elead Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

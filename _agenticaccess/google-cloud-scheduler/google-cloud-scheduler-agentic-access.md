@@ -43,6 +43,7 @@ source_yaml_url: https://artifacts.apis.io/google-cloud-scheduler/agentic-access
 summary_line: 8 operations · 6 acting
 tags:
 - Automation
+- Cloud
 - Cron
 - Google Cloud
 - Job

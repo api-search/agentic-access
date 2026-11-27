@@ -49,7 +49,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Stonex Agentic Access
+name: StoneX Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

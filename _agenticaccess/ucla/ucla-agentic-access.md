@@ -66,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: derived
-name: Ucla Agentic Access
+name: University of California, Los Angeles Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 91

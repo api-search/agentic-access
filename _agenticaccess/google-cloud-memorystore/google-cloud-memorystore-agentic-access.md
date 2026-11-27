@@ -4,12 +4,12 @@ action_class_counts:
   acting: 5
   connected: 2
 api_specs:
-- filename: google-cloud-memorystore-instances-api-openapi.yml
+- filename: google-cloud-memorystore-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Memorystore Instances API
-  slug: google-cloud-memorystore-instances-api
+  label: Google Cloud Memorystore Projects API
+  slug: google-cloud-memorystore-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-memorystore/openapi/google-cloud-memorystore-instances-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-memorystore/openapi/google-cloud-memorystore-projects-api-openapi.yml
 consequence_counts:
   read: 2
   write: 5

@@ -217,7 +217,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bank Of Ireland Uk Agentic Access
+name: Bank of Ireland (UK) Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

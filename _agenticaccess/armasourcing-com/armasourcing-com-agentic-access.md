@@ -127,7 +127,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Armasourcing Com Agentic Access
+name: Armasourcing Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -166,6 +166,6 @@ tags:
 - Virtual Assistant
 - Outsourcing
 - FilipinoTalent
-- AIEnhanced
+- AI-enhanced
 - Contact Center
 ---

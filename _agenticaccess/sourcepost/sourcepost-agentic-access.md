@@ -16,6 +16,12 @@ api_specs:
   slug: sourcepost-listings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sourcepost/openapi/sourcepost-listings-api-openapi.yml
+- filename: sourcepost-system-api-openapi.yml
+  format: yaml
+  label: SourcePost System API
+  slug: sourcepost-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sourcepost/openapi/sourcepost-system-api-openapi.yml
 consequence_counts:
   read: 2
   write: 1
@@ -24,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Sourcepost Agentic Access
+name: SourcePost Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

@@ -18,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cybermaxtools Com Agentic Access
+name: cybermaxtools-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

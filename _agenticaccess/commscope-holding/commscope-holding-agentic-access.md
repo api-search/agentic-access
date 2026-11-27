@@ -60,7 +60,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Commscope Holding Agentic Access
+name: CommScope Holding Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 10

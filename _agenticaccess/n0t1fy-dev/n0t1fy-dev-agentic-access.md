@@ -37,7 +37,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: N0T1Fy Dev Agentic Access
+name: n0t1fy-dev Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -86,5 +86,4 @@ tags:
 - SMS
 - Georgia
 - Transactional
-- Developer-First
 ---

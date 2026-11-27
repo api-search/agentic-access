@@ -95,10 +95,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiman/openapi/apiman-users-api-openapi.yml
 consequence_counts:
-  physical: 5
+  physical: 3
   read: 130
   safety-critical: 2
-  write: 62
+  write: 64
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 2
 kind: agentic-access
@@ -120,11 +120,6 @@ notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
-  method: PUT
-  path: /organizations/{organizationId}/apis/{apiId}/versions/{version}/reorderApiPlans
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
   method: POST
   path: /organizations/{organizationId}/apis/{apiId}/versions/{version}/reorderPolicies
 - action_class: acting
@@ -137,16 +132,11 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /organizations/{organizationId}/plans/{planId}/versions/{version}/reorderPolicies
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /organizations/{organizationId}/roles
 operation_count: 199
 overview: 'Apiman exposes 199 API operations that an AI agent could call, of which 69 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 130 read, 62 write, 5 physical, and 2 safety-critical.
+  By consequence: 130 read, 64 write, 3 physical, and 2 safety-critical.
 
 
   2 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -159,8 +149,8 @@ slug: apiman-agentic-access
 source_filename: apiman-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/apiman-actions-api-openapi.yml, openapi/apiman-blobs-api-openapi.yml, openapi/apiman-developers-api-openapi.yml,\n  openapi/apiman-devportal-api-openapi.yml, openapi/apiman-downloads-api-openapi.yml, openapi/apiman-events-api-openapi.yml,\n  openapi/apiman-experimental-api-openapi.yml, openapi/apiman-gateways-api-openapi.yml, openapi/apiman-organizations-api-openapi.yml,\n  openapi/apiman-plugins-api-openapi.yml, openapi/apiman-policy-definitions-api-openapi.yml,\n  openapi/apiman-roles-api-openapi.yml, openapi/apiman-search-api-openapi.yml, openapi/apiman-system-api-openapi.yml,\n  openapi/apiman-users-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 199\n  by_action_class:\n\
-  \    acting: 69\n    connected: 130\n  by_consequence:\n    write: 62\n    read: 130\n    physical: 5\n    safety-critical: 2\n  human_in_the_loop_required: 2\noperations:\n- path: /actions/contracts\n  method: post\n  operationId: approveContract\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /actions\n  method: post\n  operationId: performAction\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /blobs/{uid}\n  method: get\n  operationId: getBlob\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/apiman-actions-api-openapi.yml, openapi/apiman-blobs-api-openapi.yml, openapi/apiman-developers-api-openapi.yml,\n  openapi/apiman-devportal-api-openapi.yml, openapi/apiman-downloads-api-openapi.yml, openapi/apiman-events-api-openapi.yml,\n  openapi/apiman-experimental-api-openapi.yml, openapi/apiman-gateways-api-openapi.yml, openapi/apiman-organizations-api-openapi.yml,\n  openapi/apiman-plugins-api-openapi.yml, openapi/apiman-policy-definitions-api-openapi.yml,\n  openapi/apiman-roles-api-openapi.yml, openapi/apiman-search-api-openapi.yml, openapi/apiman-system-api-openapi.yml,\n  openapi/apiman-users-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 199\n  by_action_class:\n\
+  \    acting: 69\n    connected: 130\n  by_consequence:\n    write: 64\n    read: 130\n    physical: 3\n    safety-critical: 2\n  human_in_the_loop_required: 2\noperations:\n- path: /actions/contracts\n  method: post\n  operationId: approveContract\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /actions\n  method: post\n  operationId: performAction\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /blobs/{uid}\n  method: get\n  operationId: getBlob\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
   \    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /blobs\n  method: post\n  operationId: uploadBlob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /developers\n  method: get\n  operationId: getDevelopers\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /developers\n  method: post\n  operationId: create\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /developers/{developerId}\n  method:\
   \ get\n  operationId: get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /developers/{developerId}\n  method: put\n  operationId: update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /developers/{developerId}\n  method: delete\n  operationId: delete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /developers/{developerId}/apis\n  method: get\n  operationId: getAllApiVersions\n  x-agentic-access:\n    action-class:\
   \ connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /developers/{developerId}/contracts\n  method: get\n  operationId: getAllClientContracts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /developers/{developerId}/clients\n  method: get\n  operationId: getAllClientVersions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /developers/apis\n  method: get\n  operationId: getAllPublicApiVersions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /developers/{developerId}/organizations/{organizationId}/apis/{apiId}/versions/{version}/definition\n  method: get\n  operationId: getApiDefinition_1\n  x-agentic-access:\n\

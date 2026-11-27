@@ -1163,16 +1163,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/adp/openapi/adp-workers-data-retrieval-api-openapi.yml
 consequence_counts:
-  physical: 13
+  physical: 1
   read: 203
   safety-critical: 3
-  write: 154
+  write: 166
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Adp Agentic Access
+name: ADP Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -1194,72 +1194,12 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /event-notifications/talent/v1/associate.ksaoc.membership.add
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /event-notifications/talent/v1/associate.ksaoc.membership.add.review
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /event-notifications/talent/v1/associate.ksaoc.membership.change
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /event-notifications/talent/v1/associate.ksaoc.membership.change.review
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /event-notifications/talent/v1/associate.ksaoc.membership.remove
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /event-notifications/talent/v1/associate.ksaoc.membership.remove.review
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /events/talent/v1/associate.ksaoc.membership.add
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /events/talent/v1/associate.ksaoc.membership.add.review
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /events/talent/v1/associate.ksaoc.membership.change
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /events/talent/v1/associate.ksaoc.membership.change.review
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /events/talent/v1/associate.ksaoc.membership.remove
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /events/talent/v1/associate.ksaoc.membership.remove.review
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /time/v1/labor-allocation-code/upload-requests
 operation_count: 373
 overview: 'ADP exposes 373 API operations that an AI agent could call, of which 170 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 203 read, 154 write, 13 physical, and 3 safety-critical.
+  By consequence: 203 read, 166 write, 1 physical, and 3 safety-critical.
 
 
   3 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -1272,7 +1212,7 @@ slug: adp-agentic-access
 source_filename: adp-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/adp-add-additional-remuneration-api-openapi.yml, openapi/adp-add-personal-contact-api-openapi.yml,\n  openapi/adp-add-schedule-day-api-openapi.yml, openapi/adp-add-work-assignment-api-openapi.yml,\n  openapi/adp-add-work-schedule-api-openapi.yml, openapi/adp-add-worker-business-email-api-openapi.yml,\n  openapi/adp-add-worker-business-fax-api-openapi.yml, openapi/adp-add-worker-business-landline-api-openapi.yml,\n  openapi/adp-add-worker-business-mobile-api-openapi.yml, openapi/adp-add-worker-business-pager-api-openapi.yml,\n  openapi/adp-add-worker-government-id-api-openapi.yml, openapi/adp-add-worker-legal-address-api-openapi.yml,\n  openapi/adp-add-worker-personal-address-api-openapi.yml, openapi/adp-add-worker-personal-email-api-openapi.yml,\n  openapi/adp-add-worker-personal-fax-api-openapi.yml, openapi/adp-add-worker-personal-landline-api-openapi.yml,\n  openapi/adp-add-worker-personal-mobile-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/adp-add-additional-remuneration-api-openapi.yml, openapi/adp-add-personal-contact-api-openapi.yml,\n  openapi/adp-add-schedule-day-api-openapi.yml, openapi/adp-add-work-assignment-api-openapi.yml,\n  openapi/adp-add-work-schedule-api-openapi.yml, openapi/adp-add-worker-business-email-api-openapi.yml,\n  openapi/adp-add-worker-business-fax-api-openapi.yml, openapi/adp-add-worker-business-landline-api-openapi.yml,\n  openapi/adp-add-worker-business-mobile-api-openapi.yml, openapi/adp-add-worker-business-pager-api-openapi.yml,\n  openapi/adp-add-worker-government-id-api-openapi.yml, openapi/adp-add-worker-legal-address-api-openapi.yml,\n  openapi/adp-add-worker-personal-address-api-openapi.yml, openapi/adp-add-worker-personal-email-api-openapi.yml,\n  openapi/adp-add-worker-personal-fax-api-openapi.yml, openapi/adp-add-worker-personal-landline-api-openapi.yml,\n  openapi/adp-add-worker-personal-mobile-api-openapi.yml,\
   \ openapi/adp-add-worker-personal-pager-api-openapi.yml,\n  openapi/adp-applicant-s-external-assessment-api-openapi.yml, openapi/adp-applicant-s-external-screening-api-openapi.yml,\n  openapi/adp-associate-preferred-gender-pronoun-api-openapi.yml, openapi/adp-associate-work-locations-api-openapi.yml,\n  openapi/adp-beneficiaries-api-openapi.yml, openapi/adp-business-units-api-openapi.yml, openapi/adp-cancel-worker-leave-api-openapi.yml,\n  openapi/adp-certification-add-api-openapi.yml, openapi/adp-certification-change-api-openapi.yml,\n  openapi/adp-certification-remove-api-openapi.yml, openapi/adp-certifications-api-openapi.yml,\n  openapi/adp-change-additional-remuneration-api-openapi.yml, openapi/adp-change-base-remuneration-api-openapi.yml,\n  openapi/adp-change-birth-date-api-openapi.yml, openapi/adp-change-birth-name-api-openapi.yml,\n  openapi/adp-change-gender-api-openapi.yml, openapi/adp-change-legal-name-api-openapi.yml,\n  openapi/adp-change-pay-distribution-api-openapi.yml,\
   \ openapi/adp-change-person-custom-amount-api-openapi.yml,\n  openapi/adp-change-person-custom-code-api-openapi.yml, openapi/adp-change-person-custom-date-api-openapi.yml,\n  openapi/adp-change-person-custom-indicator-api-openapi.yml, openapi/adp-change-person-custom-number-api-openapi.yml,\n  openapi/adp-change-person-custom-percentage-api-openapi.yml, openapi/adp-change-person-custom-string-api-openapi.yml,\n  openapi/adp-change-person-custom-telephone-api-openapi.yml, openapi/adp-change-personal-contact-api-openapi.yml,\n  openapi/adp-change-preferred-name-api-openapi.yml, openapi/adp-change-race-api-openapi.yml,\n  openapi/adp-change-schedule-day-api-openapi.yml, openapi/adp-change-schedule-entry-api-openapi.yml,\n  openapi/adp-change-standard-hours-api-openapi.yml, openapi/adp-change-work-schedule-api-openapi.yml,\n  openapi/adp-change-worker-business-email-api-openapi.yml, openapi/adp-change-worker-business-fax-api-openapi.yml,\n  openapi/adp-change-worker-business-landline-api-openapi.yml,\
   \ openapi/adp-change-worker-business-mobile-api-openapi.yml,\n  openapi/adp-change-worker-business-pager-api-openapi.yml, openapi/adp-change-worker-custom-percentage-api-openapi.yml,\n  openapi/adp-change-worker-custom-telephone-api-openapi.yml, openapi/adp-change-worker-gender-identity-api-openapi.yml,\n  openapi/adp-change-worker-government-id-api-openapi.yml, openapi/adp-change-worker-highest-education-level-api-openapi.yml,\n  openapi/adp-change-worker-leave-api-openapi.yml, openapi/adp-change-worker-legal-address-api-openapi.yml,\n  openapi/adp-change-worker-marital-status-api-openapi.yml, openapi/adp-change-worker-military-classification-api-openapi.yml,\n  openapi/adp-change-worker-military-status-api-openapi.yml, openapi/adp-change-worker-personal-address-api-openapi.yml,\n  openapi/adp-change-worker-personal-email-api-openapi.yml, openapi/adp-change-worker-personal-fax-api-openapi.yml,\n  openapi/adp-change-worker-personal-landline-api-openapi.yml, openapi/adp-change-worker-personal-mobile-api-openapi.yml,\n\
@@ -1282,9 +1222,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/adp-ad
   \  openapi/adp-payroll-group-pay-periods-api-openapi.yml, openapi/adp-payroll-output-associate-payment-allocations-api-openapi.yml,\n  openapi/adp-payroll-output-associate-payment-summaries-api-openapi.yml, openapi/adp-payroll-outputs-api-openapi.yml,\n  openapi/adp-payrollinstructions-api-openapi.yml, openapi/adp-person-custom-fields-api-openapi.yml,\n  openapi/adp-personal-contacts-api-openapi.yml, openapi/adp-position-data-management-api-openapi.yml,\n  openapi/adp-process-data-collection-entries-api-openapi.yml, openapi/adp-questionnaire-management-api-openapi.yml,\n  openapi/adp-read-worker-api-openapi.yml, openapi/adp-recognition-add-api-openapi.yml, openapi/adp-recognition-change-api-openapi.yml,\n  openapi/adp-recognition-remove-api-openapi.yml, openapi/adp-recognitions-api-openapi.yml,\n  openapi/adp-rehire-worker-api-openapi.yml, openapi/adp-remove-additional-remuneration-api-openapi.yml,\n  openapi/adp-remove-personal-contact-api-openapi.yml, openapi/adp-remove-schedule-day-api-openapi.yml,\n\
   \  openapi/adp-remove-work-schedule-api-openapi.yml, openapi/adp-remove-worker-business-email-api-openapi.yml,\n  openapi/adp-remove-worker-business-fax-api-openapi.yml, openapi/adp-remove-worker-business-landline-api-openapi.yml,\n  openapi/adp-remove-worker-business-mobile-api-openapi.yml, openapi/adp-remove-worker-business-pager-api-openapi.yml,\n  openapi/adp-remove-worker-legal-address-api-openapi.yml, openapi/adp-remove-worker-personal-address-api-openapi.yml,\n  openapi/adp-remove-worker-personal-email-api-openapi.yml, openapi/adp-remove-worker-personal-fax-api-openapi.yml,\n  openapi/adp-remove-worker-personal-landline-api-openapi.yml, openapi/adp-remove-worker-personal-mobile-api-openapi.yml,\n  openapi/adp-remove-worker-personal-pager-api-openapi.yml, openapi/adp-request-leave-of-absence-api-openapi.yml,\n  openapi/adp-request-return-from-leave-of-absence-api-openapi.yml, openapi/adp-review-add-membership-api-openapi.yml,\n  openapi/adp-review-change-membership-api-openapi.yml,\
   \ openapi/adp-review-remove-membership-api-openapi.yml,\n  openapi/adp-tax-policy-eligibility-solutions-api-openapi.yml, openapi/adp-team-time-cards-api-openapi.yml,\n  openapi/adp-terminate-work-assignment-api-openapi.yml, openapi/adp-us-federal-tax-profile-change-federal-income-tax-instruction-api-openapi.yml,\n  openapi/adp-us-local-tax-profile-add-local-income-tax-instruction-api-openapi.yml, openapi/adp-us-local-tax-profile-api-openapi.yml,\n  openapi/adp-us-local-tax-profile-change-local-income-tax-instruction-api-openapi.yml, openapi/adp-us-local-tax-profile-remove-local-income-tax-instruction-api-openapi.yml,\n  openapi/adp-us-state-tax-profile-add-state-income-tax-instruction-api-openapi.yml, openapi/adp-us-state-tax-profile-api-openapi.yml,\n  openapi/adp-us-state-tax-profile-change-state-income-tax-instruction-api-openapi.yml, openapi/adp-us-tax-profiles-api-openapi.yml,\n  openapi/adp-work-schedule-entry-uploads-api-openapi.yml, openapi/adp-work-schedules-api-openapi.yml,\n\
-  \  openapi/adp-worker-custom-fields-api-openapi.yml, openapi/adp-worker-demographics-api-openapi.yml,\n  openapi/adp-worker-images-api-openapi.yml, openapi/adp-worker-leaves-api-openapi.yml, openapi/adp-worker-management-codelists-api-openapi.yml,\n  openapi/adp-worker-payroll-instructions-api-openapi.yml, openapi/adp-worker-profile-photo-management-api-openapi.yml,\n  openapi/adp-worker-time-card-inputs-api-openapi.yml, openapi/adp-worker-time-off-requests-api-openapi.yml,\n  openapi/adp-workers-api-openapi.yml, openapi/adp-workers-data-retrieval-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 373\n  by_action_class:\n    connected: 203\n    acting: 170\n  by_consequence:\n    read: 203\n    write: 154\n    safety-critical: 3\n    physical:\
-  \ 13\n  human_in_the_loop_required: 3\noperations:\n- path: /events/hr/v1/worker.work-assignment.additional-remuneration.add/meta\n  method: get\n  operationId: 78708634-037d-4c4b-bcad-238256416f88\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /events/hr/v1/worker.work-assignment.additional-remuneration.add\n  method: post\n  operationId: 6ccb9f21-b1c3-459a-b4f0-227901812f93\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /events/hr/v1/worker.personal-contact.add/meta\n  method: get\n  operationId: 53a14843-8b28-462a-a57c-eb67dba354f7\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n  \
-  \    max-ttl: 3600\n    audit: none\n- path: /events/hr/v1/worker.personal-contact.add\n  method: post\n  operationId: 9c31c52d-47bc-44d9-8b35-7915e8ec38ea\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /events/time/v1/work-schedule-day.add/meta\n  method: get\n  operationId: db27d2fb-0e5f-4204-afb5-62437747a853\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /events/time/v1/work-schedule-day.add\n  method: post\n  operationId: c351925f-501d-494a-ad97-a3ddc980f314\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
+  \  openapi/adp-worker-custom-fields-api-openapi.yml, openapi/adp-worker-demographics-api-openapi.yml,\n  openapi/adp-worker-images-api-openapi.yml, openapi/adp-worker-leaves-api-openapi.yml, openapi/adp-worker-management-codelists-api-openapi.yml,\n  openapi/adp-worker-payroll-instructions-api-openapi.yml, openapi/adp-worker-profile-photo-management-api-openapi.yml,\n  openapi/adp-worker-time-card-inputs-api-openapi.yml, openapi/adp-worker-time-off-requests-api-openapi.yml,\n  openapi/adp-workers-api-openapi.yml, openapi/adp-workers-data-retrieval-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 373\n  by_action_class:\n    connected: 203\n    acting: 170\n  by_consequence:\n    read: 203\n    write: 166\n    safety-critical: 3\n    physical:\
+  \ 1\n  human_in_the_loop_required: 3\noperations:\n- path: /events/hr/v1/worker.work-assignment.additional-remuneration.add/meta\n  method: get\n  operationId: 78708634-037d-4c4b-bcad-238256416f88\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /events/hr/v1/worker.work-assignment.additional-remuneration.add\n  method: post\n  operationId: 6ccb9f21-b1c3-459a-b4f0-227901812f93\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /events/hr/v1/worker.personal-contact.add/meta\n  method: get\n  operationId: 53a14843-8b28-462a-a57c-eb67dba354f7\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n   \
+  \   max-ttl: 3600\n    audit: none\n- path: /events/hr/v1/worker.personal-contact.add\n  method: post\n  operationId: 9c31c52d-47bc-44d9-8b35-7915e8ec38ea\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /events/time/v1/work-schedule-day.add/meta\n  method: get\n  operationId: db27d2fb-0e5f-4204-afb5-62437747a853\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /events/time/v1/work-schedule-day.add\n  method: post\n  operationId: c351925f-501d-494a-ad97-a3ddc980f314\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
   \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /hr/v3/workers/{aoid}/work-assignments\n  method: post\n  operationId: 58e328f3-49c9-4527-a280-3a244db6f858\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /hr/v3/workers/{aoid}/work-assignments/meta\n  method: get\n  operationId: 47d98b18-3dc7-4d06-923d-f08ca1f67518\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /events/time/v1/work-schedule.add\n  method: post\n  operationId: f9ede8ae-2541-4c2a-a80a-f6419a001f43\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl:\
   \ 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /events/time/v1/work-schedule.add/meta\n  method: get\n  operationId: 66a34e47-e6ce-4068-8b01-2ebde3bbcf56\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /events/hr/v1/worker.business-communication.email.add\n  method: post\n  operationId: 3083c9f3-7814-406b-84c8-75ba79d40da8\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /events/hr/v1/worker.business-communication.fax.add\n  method: post\n  operationId: 0e61f5d5-b99e-45b1-bdb8-44b613c56fe6\n  x-agentic-access:\n    action-class: acting\n    consequence:\
   \ write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /events/hr/v1/worker.business-communication.landline.add\n  method: post\n  operationId: 4650cc32-c19e-4ec1-826b-1498059fdb2f\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /events/hr/v1/worker.business-communication.mobile.add\n  method: post\n  operationId: 7b11fc33-d8a3-4549-8ed8-d5cd52125740\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n   \

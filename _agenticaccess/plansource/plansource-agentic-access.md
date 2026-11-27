@@ -67,7 +67,7 @@ human_in_the_loop: 10
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Plansource Agentic Access
+name: PlanSource Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

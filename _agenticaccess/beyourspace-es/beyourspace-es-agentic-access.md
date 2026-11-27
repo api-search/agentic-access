@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Beyourspace Es Agentic Access
+name: beyourspace Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4
@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/beyourspace-es/agentic-access/beyours
 summary_line: 4 operations · 4 acting
 tags:
 - API Catalog
-- Pay-Per-Use
+- Pay-per-use
 - Automation
 - Discovery
 - Spanish

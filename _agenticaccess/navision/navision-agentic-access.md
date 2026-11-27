@@ -22,12 +22,6 @@ api_specs:
   slug: navision-available-applications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/navision/openapi/navision-available-applications-api-openapi.yml
-- filename: navision-companies-api-openapi.yml
-  format: yaml
-  label: Microsoft Dynamics NAV Companies API
-  slug: navision-companies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/navision/openapi/navision-companies-api-openapi.yml
 - filename: navision-configuration-packages-api-openapi.yml
   format: yaml
   label: Microsoft Dynamics NAV Configuration Packages API
@@ -232,6 +226,12 @@ api_specs:
   slug: navision-vendors-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/navision/openapi/navision-vendors-api-openapi.yml
+- filename: navision-companies-api-openapi.yml
+  format: yaml
+  label: Microsoft Dynamics NAV Companies API
+  slug: navision-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/navision/openapi/navision-companies-api-openapi.yml
 consequence_counts:
   physical: 8
   read: 60
@@ -241,7 +241,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Navision Agentic Access
+name: Microsoft Dynamics NAV Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

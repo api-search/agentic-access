@@ -7,7 +7,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: searched
-name: Makeup By Mario Agentic Access
+name: Makeup by Mario Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

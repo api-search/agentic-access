@@ -4,24 +4,12 @@ action_class_counts:
   acting: 4
   connected: 4
 api_specs:
-- filename: google-anthos-baremetalclusters-api-openapi.yml
+- filename: google-anthos-projects-api-openapi.yml
   format: yaml
-  label: Google Anthos BareMetalClusters API
-  slug: google-anthos-baremetalclusters-api
+  label: Google Anthos Anthos Projects API
+  slug: google-anthos-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-anthos/openapi/google-anthos-baremetalclusters-api-openapi.yml
-- filename: google-anthos-vmwareclusters-api-openapi.yml
-  format: yaml
-  label: Google Anthos VmwareClusters API
-  slug: google-anthos-vmwareclusters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-anthos/openapi/google-anthos-vmwareclusters-api-openapi.yml
-- filename: google-anthos-vmwarenodepools-api-openapi.yml
-  format: yaml
-  label: Google Anthos VmwareNodePools API
-  slug: google-anthos-vmwarenodepools-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-anthos/openapi/google-anthos-vmwarenodepools-api-openapi.yml
+  url: https://artifacts.apis.io/google-anthos/openapi/google-anthos-projects-api-openapi.yml
 consequence_counts:
   read: 4
   write: 4

@@ -74,7 +74,7 @@ human_in_the_loop: 6
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Scope Bid Agentic Access
+name: scope-bid Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

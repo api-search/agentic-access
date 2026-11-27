@@ -55,7 +55,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: searched
-name: Wibandwob Com Agentic Access
+name: Wib&Wob (symbients) Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 11

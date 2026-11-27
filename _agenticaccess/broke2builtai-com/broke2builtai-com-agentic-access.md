@@ -78,7 +78,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Broke2Builtai Com Agentic Access
+name: broke2built Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 13

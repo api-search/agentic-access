@@ -24,7 +24,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Comos Gateway Com Agentic Access
+name: comos-gateway-com Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

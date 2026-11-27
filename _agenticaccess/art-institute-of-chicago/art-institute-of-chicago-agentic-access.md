@@ -232,7 +232,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Art Institute Of Chicago Agentic Access
+name: Art Institute of Chicago Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 103

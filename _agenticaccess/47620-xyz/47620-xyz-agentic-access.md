@@ -106,7 +106,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 47620 Xyz Agentic Access
+name: 47620-xyz Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 390

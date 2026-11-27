@@ -4,18 +4,12 @@ action_class_counts:
   acting: 2
   connected: 4
 api_specs:
-- filename: google-cloud-batch-jobs-api-openapi.yml
+- filename: google-cloud-batch-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Batch Jobs API
-  slug: google-cloud-batch-jobs-api
+  label: Google Cloud Batch Cloud Batch Projects API
+  slug: google-cloud-batch-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-batch/openapi/google-cloud-batch-jobs-api-openapi.yml
-- filename: google-cloud-batch-tasks-api-openapi.yml
-  format: yaml
-  label: Google Cloud Batch Tasks API
-  slug: google-cloud-batch-tasks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-batch/openapi/google-cloud-batch-tasks-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-batch/openapi/google-cloud-batch-projects-api-openapi.yml
 consequence_counts:
   read: 4
   write: 2

@@ -52,7 +52,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Beevr Ai Agentic Access
+name: BeevR Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 9

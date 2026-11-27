@@ -3,42 +3,48 @@ acting_count: 4
 action_class_counts:
   acting: 4
 api_specs:
-- filename: microsoft-azure-openai-completions-api-openapi.yml
-  format: yaml
-  label: Azure OpenAI Service Completions API
-  slug: microsoft-azure-openai-completions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-completions-api-openapi.yml
-- filename: microsoft-azure-openai-embeddings-api-openapi.yml
-  format: yaml
-  label: Azure OpenAI Service Embeddings API
-  slug: microsoft-azure-openai-embeddings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-embeddings-api-openapi.yml
-- filename: microsoft-azure-openai-images-api-openapi.yml
-  format: yaml
-  label: Azure OpenAI Service Images API
-  slug: microsoft-azure-openai-images-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-images-api-openapi.yml
 - filename: azure-openai-asyncapi.yml
   format: yaml
   label: Azure OpenAI Inference REST API
   slug: inference-api
   spec_type: AsyncAPI
-  url: https://raw.githubusercontent.com/api-evangelist/azure-openai/refs/heads/main/asyncapi/azure-openai-asyncapi.yml
-- filename: microsoft-azure-openai-audio-api-openapi.yml
+  url: https://artifacts.apis.io/azure-openai/asyncapi/azure-openai-asyncapi.yml
+- filename: microsoft-azure-openai-batch-api-openapi.yml
   format: yaml
-  label: Azure OpenAI Service Audio API
-  slug: microsoft-azure-openai-audio-api
+  label: 'Azure OpenAI Service Batch: API'
+  slug: microsoft-azure-openai-batch-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-audio-api-openapi.yml
-- filename: microsoft-azure-openai-chat-completions-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-batch-api-openapi.yml
+- filename: microsoft-azure-openai-deployments-api-openapi.yml
   format: yaml
-  label: Azure OpenAI Service Chat Completions API
-  slug: microsoft-azure-openai-chat-completions-api
+  label: Azure OpenAI Service Deployments API
+  slug: microsoft-azure-openai-deployments-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-chat-completions-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-deployments-api-openapi.yml
+- filename: microsoft-azure-openai-files-api-openapi.yml
+  format: yaml
+  label: 'Azure OpenAI Service Files: API'
+  slug: microsoft-azure-openai-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-files-api-openapi.yml
+- filename: microsoft-azure-openai-fine-tuning-api-openapi.yml
+  format: yaml
+  label: 'Azure OpenAI Service Fine Tuning: API'
+  slug: microsoft-azure-openai-fine-tuning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-fine-tuning-api-openapi.yml
+- filename: microsoft-azure-openai-models-api-openapi.yml
+  format: yaml
+  label: 'Azure OpenAI Service Models: API'
+  slug: microsoft-azure-openai-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-models-api-openapi.yml
+- filename: microsoft-azure-openai-uploadfile-api-openapi.yml
+  format: yaml
+  label: 'Azure OpenAI Service Upload File: API'
+  slug: microsoft-azure-openai-uploadfile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-uploadfile-api-openapi.yml
 consequence_counts:
   physical: 4
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -46,7 +52,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Openai Agentic Access
+name: Azure OpenAI Service Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

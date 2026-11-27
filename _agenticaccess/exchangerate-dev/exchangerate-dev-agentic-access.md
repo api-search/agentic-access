@@ -104,7 +104,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Exchangerate Dev Agentic Access
+name: exchangerate-dev Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

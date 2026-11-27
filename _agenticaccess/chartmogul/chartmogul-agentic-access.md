@@ -9,7 +9,7 @@ api_specs:
   label: ChartMogul Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://raw.githubusercontent.com/api-evangelist/chartmogul/refs/heads/main/openapi/chartmogul-asyncapi.yml
+  url: https://artifacts.apis.io/chartmogul/openapi/chartmogul-asyncapi.yml
 - filename: chartmogul-account-api-openapi.yml
   format: yaml
   label: ChartMogul Account API
@@ -55,7 +55,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Chartmogul Agentic Access
+name: ChartMogul Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Media2Url Agentic Access
+name: Media2URL Direct Media Delivery API Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

@@ -58,7 +58,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bureau Of Ocean Energy Management Agentic Access
+name: Bureau of Ocean Energy Management Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 17

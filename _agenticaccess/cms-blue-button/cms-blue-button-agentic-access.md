@@ -40,7 +40,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cms Blue Button Agentic Access
+name: CMS Blue Button 2.0 Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 8

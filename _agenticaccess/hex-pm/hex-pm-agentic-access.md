@@ -85,7 +85,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Hex Pm Agentic Access
+name: Hex.pm Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

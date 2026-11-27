@@ -18,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Harmonic Ai Agentic Access
+name: Harmonic.ai Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 118

@@ -24,7 +24,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Catchmentchecker Co Uk Agentic Access
+name: Catchment Checker Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: New York Public Library Whats On The Menu Agentic Access
+name: New York Public Library What's On The Menu Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 9

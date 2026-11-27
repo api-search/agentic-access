@@ -257,16 +257,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-permission-sets-api-openapi.yml
 consequence_counts:
-  physical: 2
+  physical: 1
   read: 129
   safety-critical: 1
-  write: 164
+  write: 165
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cubesoftware Agentic Access
+name: Cube Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -277,18 +277,13 @@ notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
-  method: PUT
-  path: /company/invitations/{id}/resend
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
   method: POST
   path: /dimensions/order
 operation_count: 296
 overview: 'Cube exposes 296 API operations that an AI agent could call, of which 167 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 129 read, 164 write, 2 physical, and 1 safety-critical.
+  By consequence: 129 read, 165 write, 1 physical, and 1 safety-critical.
 
 
   1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -301,9 +296,9 @@ slug: cubesoftware-agentic-access
 source_filename: cubesoftware-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/cubesoftware-agents-api-openapi.yml, openapi/cubesoftware-attributes-api-openapi.yml,\n  openapi/cubesoftware-audit-trail-api-openapi.yml, openapi/cubesoftware-auth-api-openapi.yml,\n  openapi/cubesoftware-authentication-api-openapi.yml, openapi/cubesoftware-canvases-api-openapi.yml,\n  openapi/cubesoftware-chat-messages-api-openapi.yml, openapi/cubesoftware-chat-sessions-api-openapi.yml,\n  openapi/cubesoftware-chatsettings-api-openapi.yml, openapi/cubesoftware-comments-api-openapi.yml,\n  openapi/cubesoftware-companies-api-openapi.yml, openapi/cubesoftware-company-groups-api-openapi.yml,\n  openapi/cubesoftware-compliance-api-openapi.yml, openapi/cubesoftware-connections-api-openapi.yml,\n  openapi/cubesoftware-content-type-api-openapi.yml, openapi/cubesoftware-cube-api-openapi.yml,\n  openapi/cubesoftware-cube-data-api-openapi.yml, openapi/cubesoftware-cube-value-range-api-openapi.yml,\n  openapi/cubesoftware-currencies-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/cubesoftware-agents-api-openapi.yml, openapi/cubesoftware-attributes-api-openapi.yml,\n  openapi/cubesoftware-audit-trail-api-openapi.yml, openapi/cubesoftware-auth-api-openapi.yml,\n  openapi/cubesoftware-authentication-api-openapi.yml, openapi/cubesoftware-canvases-api-openapi.yml,\n  openapi/cubesoftware-chat-messages-api-openapi.yml, openapi/cubesoftware-chat-sessions-api-openapi.yml,\n  openapi/cubesoftware-chatsettings-api-openapi.yml, openapi/cubesoftware-comments-api-openapi.yml,\n  openapi/cubesoftware-companies-api-openapi.yml, openapi/cubesoftware-company-groups-api-openapi.yml,\n  openapi/cubesoftware-compliance-api-openapi.yml, openapi/cubesoftware-connections-api-openapi.yml,\n  openapi/cubesoftware-content-type-api-openapi.yml, openapi/cubesoftware-cube-api-openapi.yml,\n  openapi/cubesoftware-cube-data-api-openapi.yml, openapi/cubesoftware-cube-value-range-api-openapi.yml,\n  openapi/cubesoftware-currencies-api-openapi.yml,\
   \ openapi/cubesoftware-dashboard-api-openapi.yml,\n  openapi/cubesoftware-data-table-uploads-api-openapi.yml, openapi/cubesoftware-data-tables-api-openapi.yml,\n  openapi/cubesoftware-dimensions-api-openapi.yml, openapi/cubesoftware-drilldown-api-openapi.yml,\n  openapi/cubesoftware-erp-api-openapi.yml, openapi/cubesoftware-events-api-openapi.yml, openapi/cubesoftware-formulas-api-openapi.yml,\n  openapi/cubesoftware-integrations-api-openapi.yml, openapi/cubesoftware-invitations-api-openapi.yml,\n  openapi/cubesoftware-library-api-openapi.yml, openapi/cubesoftware-notifications-api-openapi.yml,\n  openapi/cubesoftware-permission-sets-api-openapi.yml, openapi/cubesoftware-permissions-api-openapi.yml,\n  openapi/cubesoftware-planmodesessions-api-openapi.yml, openapi/cubesoftware-planning-table-api-openapi.yml,\n  openapi/cubesoftware-scenarios-api-openapi.yml, openapi/cubesoftware-tags-api-openapi.yml,\n  openapi/cubesoftware-taskflow-api-openapi.yml, openapi/cubesoftware-team-api-openapi.yml,\n\
-  \  openapi/cubesoftware-user-api-openapi.yml, openapi/cubesoftware-usercompanies-api-openapi.yml,\n  openapi/cubesoftware-workflow-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 296\n  by_action_class:\n    connected: 129\n    acting: 167\n  by_consequence:\n    read: 129\n    write: 164\n    safety-critical: 1\n    physical: 2\n  human_in_the_loop_required: 1\noperations:\n- path: /agents/categories\n  method: get\n  operationId: agents_categories_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/categories/{slug}\n  method: get\n  operationId: agents_categories_retrieve\n  x-agentic-access:\n    action-class: connected\n\
+  \  openapi/cubesoftware-user-api-openapi.yml, openapi/cubesoftware-usercompanies-api-openapi.yml,\n  openapi/cubesoftware-workflow-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 296\n  by_action_class:\n    connected: 129\n    acting: 167\n  by_consequence:\n    read: 129\n    write: 165\n    safety-critical: 1\n    physical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /agents/categories\n  method: get\n  operationId: agents_categories_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/categories/{slug}\n  method: get\n  operationId: agents_categories_retrieve\n  x-agentic-access:\n    action-class: connected\n\
   \    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/credits/usage\n  method: get\n  operationId: agents_credits_usage_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/credits/usage/{id}\n  method: get\n  operationId: agents_credits_usage_retrieve\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/credits/usage/me\n  method: get\n  operationId: agents_credits_usage_me_retrieve\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/credits/usage/summary\n  method: get\n  operationId: agents_credits_usage_summary_retrieve\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
   \    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /agents/widget-builder\n  method: post\n  operationId: agents_widget_builder_create\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /attributes\n  method: get\n  operationId: attributes_retrieve\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /attributes\n  method: post\n  operationId: attributes_create\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit:\
   \ required\n- path: /governance/audit-trail\n  method: get\n  operationId: governance_audit_trail_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /governance/audit-trail/groups\n  method: get\n  operationId: governance_audit_trail_groups_retrieve\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /governance/audit-trail/types\n  method: get\n  operationId: governance_audit_trail_types_retrieve\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /governance/change/{id}\n  method: get\n  operationId: governance_change_retrieve\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path:\

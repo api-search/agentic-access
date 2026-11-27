@@ -24,7 +24,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Diagram La Agentic Access
+name: Diagram Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 11

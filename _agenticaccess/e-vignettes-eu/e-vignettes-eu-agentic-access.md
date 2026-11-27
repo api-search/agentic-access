@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: E Vignettes Eu Agentic Access
+name: Vignette ID Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

@@ -110,7 +110,7 @@ human_in_the_loop: 7
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fxapis Com Agentic Access
+name: fxapis-com Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

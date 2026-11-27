@@ -10,18 +10,6 @@ api_specs:
   slug: azure-web-pubsub-client-and-upstream-events
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/microsoft-azure-web-pubsub/asyncapi/microsoft-azure-web-pubsub-asyncapi.yml
-- filename: microsoft-azure-web-pubsub-hub-api-openapi.yml
-  format: yaml
-  label: Azure Web PubSub Hub API
-  slug: microsoft-azure-web-pubsub-hub-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-hub-api-openapi.yml
-- filename: microsoft-azure-web-pubsub-permission-api-openapi.yml
-  format: yaml
-  label: Azure Web PubSub Permission API
-  slug: microsoft-azure-web-pubsub-permission-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-permission-api-openapi.yml
 - filename: microsoft-azure-web-pubsub-general-api-openapi.yml
   format: yaml
   label: Azure Web PubSub General API
@@ -34,12 +22,6 @@ api_specs:
   slug: microsoft-azure-web-pubsub-webpubsub-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-webpubsub-api-openapi.yml
-- filename: microsoft-azure-web-pubsub-client-token-api-openapi.yml
-  format: yaml
-  label: Azure Web PubSub Client Token API
-  slug: microsoft-azure-web-pubsub-client-token-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-client-token-api-openapi.yml
 consequence_counts:
   physical: 4
   read: 4
@@ -50,7 +32,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Web Pubsub Agentic Access
+name: Azure Web PubSub Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

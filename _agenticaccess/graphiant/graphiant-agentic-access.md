@@ -402,21 +402,16 @@ api_specs:
   url: https://artifacts.apis.io/graphiant/openapi/graphiant-notification-list-api-openapi.yml
 consequence_counts:
   read: 217
-  safety-critical: 12
-  write: 296
+  safety-critical: 8
+  write: 300
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 12
+human_in_the_loop: 8
 kind: agentic-access
 layout: agentic-access
 method: generated
 name: Graphiant Agentic Access
 name_suffix: Agentic Access
 notable_actions:
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PUT
-  path: /v1/devices/{deviceId}/controller-peers
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -451,35 +446,20 @@ notable_actions:
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /v1/flows/topology
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
   path: /v2/aggregated-notification/enable-disable
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
   path: /v2/assistant/conversation-interface-enable-disable/
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v2/notification/enabledisable
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v2/rule/enabledisable
 operation_count: 525
 overview: 'Graphiant exposes 525 API operations that an AI agent could call, of which 308 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 217 read, 296 write, and 12 safety-critical.
+  By consequence: 217 read, 300 write, and 8 safety-critical.
 
 
-  12 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  8 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -489,10 +469,10 @@ slug: graphiant-agentic-access
 source_filename: graphiant-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-10-20'\nmethod: generated\nsource: openapi/graphiant-account-api-openapi.yml, openapi/graphiant-ack-api-openapi.yml, openapi/graphiant-activity-api-openapi.yml,\n  openapi/graphiant-aggregated-notification-api-openapi.yml, openapi/graphiant-allowlist-api-openapi.yml,\n  openapi/graphiant-allowlist-by-enterprise-api-openapi.yml, openapi/graphiant-apps-api-openapi.yml,\n  openapi/graphiant-assistant-api-openapi.yml, openapi/graphiant-assurance-api-openapi.yml,\n  openapi/graphiant-audit-api-openapi.yml, openapi/graphiant-auth-api-openapi.yml, openapi/graphiant-backbone-health-api-openapi.yml,\n  openapi/graphiant-bwtracker-api-openapi.yml, openapi/graphiant-childalertlist-api-openapi.yml,\n  openapi/graphiant-data-assurance-api-openapi.yml, openapi/graphiant-device-api-openapi.yml,\n  openapi/graphiant-device-status-api-openapi.yml, openapi/graphiant-devices-api-openapi.yml,\n  openapi/graphiant-devices-summary-api-openapi.yml, openapi/graphiant-diagnostic-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/graphiant-account-api-openapi.yml, openapi/graphiant-ack-api-openapi.yml, openapi/graphiant-activity-api-openapi.yml,\n  openapi/graphiant-aggregated-notification-api-openapi.yml, openapi/graphiant-allowlist-api-openapi.yml,\n  openapi/graphiant-allowlist-by-enterprise-api-openapi.yml, openapi/graphiant-apps-api-openapi.yml,\n  openapi/graphiant-assistant-api-openapi.yml, openapi/graphiant-assurance-api-openapi.yml,\n  openapi/graphiant-audit-api-openapi.yml, openapi/graphiant-auth-api-openapi.yml, openapi/graphiant-backbone-health-api-openapi.yml,\n  openapi/graphiant-bwtracker-api-openapi.yml, openapi/graphiant-childalertlist-api-openapi.yml,\n  openapi/graphiant-data-assurance-api-openapi.yml, openapi/graphiant-device-api-openapi.yml,\n  openapi/graphiant-device-status-api-openapi.yml, openapi/graphiant-devices-api-openapi.yml,\n  openapi/graphiant-devices-summary-api-openapi.yml, openapi/graphiant-diagnostic-api-openapi.yml,\n\
   \  openapi/graphiant-edges-hardware-api-openapi.yml, openapi/graphiant-edges-summary-api-openapi.yml,\n  openapi/graphiant-enterprise-api-openapi.yml, openapi/graphiant-enterprises-api-openapi.yml,\n  openapi/graphiant-extranet-api-openapi.yml, openapi/graphiant-extranet-b2b-monitoring-api-openapi.yml,\n  openapi/graphiant-extranets-api-openapi.yml, openapi/graphiant-extranets-b2b-api-openapi.yml,\n  openapi/graphiant-extranets-b2b-general-api-openapi.yml, openapi/graphiant-extranets-b2b-peering-api-openapi.yml,\n  openapi/graphiant-extranets-monitoring-api-openapi.yml, openapi/graphiant-flows-api-openapi.yml,\n  openapi/graphiant-gateways-api-openapi.yml, openapi/graphiant-global-api-openapi.yml, openapi/graphiant-groups-api-openapi.yml,\n  openapi/graphiant-integration-api-openapi.yml, openapi/graphiant-invitation-api-openapi.yml,\n  openapi/graphiant-lan-segments-api-openapi.yml, openapi/graphiant-lldp-api-openapi.yml, openapi/graphiant-logs-api-openapi.yml,\n  openapi/graphiant-monitoring-api-openapi.yml,\
   \ openapi/graphiant-msp-api-openapi.yml, openapi/graphiant-nat-api-openapi.yml,\n  openapi/graphiant-notification-api-openapi.yml, openapi/graphiant-notification-list-api-openapi.yml,\n  openapi/graphiant-notificationmutelist-api-openapi.yml, openapi/graphiant-onboarding-api-openapi.yml,\n  openapi/graphiant-parentalertlist-api-openapi.yml, openapi/graphiant-policy-api-openapi.yml,\n  openapi/graphiant-presharedkey-api-openapi.yml, openapi/graphiant-pvif-api-openapi.yml, openapi/graphiant-qos-api-openapi.yml,\n  openapi/graphiant-regions-api-openapi.yml, openapi/graphiant-rule-api-openapi.yml, openapi/graphiant-rulelist-api-openapi.yml,\n  openapi/graphiant-search-api-openapi.yml, openapi/graphiant-site-api-openapi.yml, openapi/graphiant-sites-api-openapi.yml,\n  openapi/graphiant-software-api-openapi.yml, openapi/graphiant-talkers-api-openapi.yml, openapi/graphiant-temp-api-openapi.yml,\n  openapi/graphiant-troubleshooting-api-openapi.yml, openapi/graphiant-users-api-openapi.yml,\n  openapi/graphiant-version-api-openapi.yml,\
-  \ openapi/graphiant-zones-api-openapi.yml, openapi/graphiant-ztagent-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 525\n  by_action_class:\n    acting: 308\n    connected: 217\n  by_consequence:\n    write: 296\n    read: 217\n    safety-critical: 12\n  human_in_the_loop_required: 12\noperations:\n- path: /v1/account/mfa/confirmation\n  method: post\n  operationId: postV1AccountMfaConfirmation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/account/mfa\n  method: delete\n  operationId: deleteV1AccountMfa\n\
+  \ openapi/graphiant-zones-api-openapi.yml, openapi/graphiant-ztagent-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 525\n  by_action_class:\n    acting: 308\n    connected: 217\n  by_consequence:\n    write: 300\n    read: 217\n    safety-critical: 8\n  human_in_the_loop_required: 8\noperations:\n- path: /v1/account/mfa/confirmation\n  method: post\n  operationId: postV1AccountMfaConfirmation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/account/mfa\n  method: delete\n  operationId: deleteV1AccountMfa\n\
   \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/account/mfa\n  method: get\n  operationId: getV1AccountMfa\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/account/mfa\n  method: put\n  operationId: putV1AccountMfa\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/account/email\n  method: patch\n  operationId: patchV1AccountEmail\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n   \
   \ subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/account/info\n  method: patch\n  operationId: patchV1AccountInfo\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/account/password\n  method: patch\n  operationId: patchV1AccountPassword\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/ack/createupdate\n  method: post\n  operationId: postV2AckCreateupdate\n\
   \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/activity/logs\n  method: post\n  operationId: postV1ActivityLogs\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/aggregated-notification/enable-disable\n  method: post\n  operationId: postV2AggregatedNotificationEnableDisable\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n\
@@ -524,7 +504,7 @@ source_yaml: "generated: '2026-10-20'\nmethod: generated\nsource: openapi/graphi
   \    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/auth/login/temp\n  method: post\n  operationId: postV1AuthLoginTemp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/auth/gcs\n  method: post\n  operationId: postV1AuthGcs\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/auth/refresh\n  method: get\n  operationId: getV1AuthRefresh\n  x-agentic-access:\n    action-class: connected\n    consequence:\
   \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/auth/session\n  method: get\n  operationId: getV1AuthSession\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/auth/session/root\n  method: get\n  operationId: getV1AuthSessionRoot\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (163 KB total) ---\n# Full source: https://artifacts.apis.io/graphiant/agentic-access/graphiant-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/graphiant/agentic-access/graphiant-agentic-access.yml
-summary_line: 525 operations · 308 acting · 12 human-in-the-loop
+summary_line: 525 operations · 308 acting · 8 human-in-the-loop
 tags:
 - Networking
 - Network as a Service

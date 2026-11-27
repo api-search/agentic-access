@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Calorie Ninjas Agentic Access
+name: CalorieNinjas Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

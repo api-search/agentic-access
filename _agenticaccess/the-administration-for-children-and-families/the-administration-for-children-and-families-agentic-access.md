@@ -108,7 +108,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: The Administration For Children And Families Agentic Access
+name: The Administration for Children and Families Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 48

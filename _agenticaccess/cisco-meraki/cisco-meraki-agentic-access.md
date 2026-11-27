@@ -1,8 +1,8 @@
 ---
-acting_count: 468
+acting_count: 467
 action_class_counts:
-  acting: 468
-  connected: 555
+  acting: 467
+  connected: 556
 api_specs:
 - filename: cisco-meraki-administered-api-openapi.yml
   format: yaml
@@ -125,12 +125,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-meraki/openapi/cisco-meraki-reports-api-openapi.yml
 consequence_counts:
-  physical: 86
-  read: 555
-  safety-critical: 14
-  write: 368
+  physical: 22
+  read: 556
+  safety-critical: 12
+  write: 433
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 14
+human_in_the_loop: 12
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -176,11 +176,6 @@ notable_actions:
   consequence: safety-critical
   human_in_the_loop: required
   method: PUT
-  path: /networks/{networkId}/switch/alternateManagementInterface
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PUT
   path: /networks/{networkId}/switch/stormControl
 - action_class: acting
   consequence: safety-critical
@@ -196,22 +191,12 @@ notable_actions:
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /organizations/{organizationId}/devices/controller/migrations
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
   path: /organizations/{organizationId}/devices/packetCapture/captures/{captureId}/stop
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
   path: /organizations/{organizationId}/integrations/xdr/networks/disable
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /devices/{serial}/camera/wirelessProfiles
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -225,36 +210,6 @@ notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
-  method: PUT
-  path: /devices/{serial}/sensor/relationships
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /devices/{serial}/wireless/alternateManagementInterface/ipv6
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /devices/{serial}/wireless/bluetooth/settings
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /devices/{serial}/wireless/electronicShelfLabel
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /devices/{serial}/wireless/radio/settings
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /devices/{serial}/wireless/zigbee/enrollments
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
   method: POST
   path: /networks/{networkId}/appliance/interfaces/l3
 - action_class: acting
@@ -262,14 +217,59 @@ notable_actions:
   human_in_the_loop: conditional
   method: PUT
   path: /networks/{networkId}/appliance/interfaces/l3/{interfaceId}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /networks/{networkId}/appliance/interfaces/l3/{interfaceId}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /networks/{networkId}/clients/provision
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /networks/{networkId}/firmwareUpgrades/staged/stages
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /networks/{networkId}/switch/qosRules/order
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /networks/{networkId}/webhooks/webhookTests
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /organizations/{organizationId}/brandingPolicies/priorities
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /organizations/{organizationId}/campusGateway/clusters/provision
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /organizations/{organizationId}/claim
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /organizations/{organizationId}/inventory/claim
 operation_count: 1023
-overview: 'Cisco Meraki exposes 1023 API operations that an AI agent could call, of which 468 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Cisco Meraki exposes 1023 API operations that an AI agent could call, of which 467 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 555 read, 368 write, 86 physical, and 14 safety-critical.
+  By consequence: 556 read, 433 write, 22 physical, and 12 safety-critical.
 
 
-  14 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  12 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -279,8 +279,8 @@ slug: cisco-meraki-agentic-access
 source_filename: cisco-meraki-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/cisco-meraki-administered-api-openapi.yml, openapi/cisco-meraki-appliance-api-openapi.yml,\n  openapi/cisco-meraki-camera-api-openapi.yml, openapi/cisco-meraki-campusgateway-api-openapi.yml,\n  openapi/cisco-meraki-cellulargateway-api-openapi.yml, openapi/cisco-meraki-deployments-api-openapi.yml,\n  openapi/cisco-meraki-devices-api-openapi.yml, openapi/cisco-meraki-firewall-applications-api-openapi.yml,\n  openapi/cisco-meraki-insight-api-openapi.yml, openapi/cisco-meraki-licensing-api-openapi.yml,\n  openapi/cisco-meraki-networks-api-openapi.yml, openapi/cisco-meraki-organizations-api-openapi.yml,\n  openapi/cisco-meraki-policies-api-openapi.yml, openapi/cisco-meraki-reports-api-openapi.yml,\n  openapi/cisco-meraki-sensor-api-openapi.yml, openapi/cisco-meraki-sm-api-openapi.yml, openapi/cisco-meraki-spaces-api-openapi.yml,\n  openapi/cisco-meraki-switch-api-openapi.yml, openapi/cisco-meraki-wireless-api-openapi.yml,\n\
-  \  openapi/cisco-meraki-wirelesscontroller-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1023\n  by_action_class:\n    connected: 555\n    acting: 468\n  by_consequence:\n    read: 555\n    write: 368\n    safety-critical: 14\n    physical: 86\n  human_in_the_loop_required: 14\noperations:\n- path: /administered/identities/me\n  method: get\n  operationId: getAdministeredIdentitiesMe\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /administered/identities/me/api/keys\n  method: get\n  operationId: getAdministeredIdentitiesMeApiKeys\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n  \
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/cisco-meraki-administered-api-openapi.yml, openapi/cisco-meraki-appliance-api-openapi.yml,\n  openapi/cisco-meraki-camera-api-openapi.yml, openapi/cisco-meraki-campusgateway-api-openapi.yml,\n  openapi/cisco-meraki-cellulargateway-api-openapi.yml, openapi/cisco-meraki-deployments-api-openapi.yml,\n  openapi/cisco-meraki-devices-api-openapi.yml, openapi/cisco-meraki-firewall-applications-api-openapi.yml,\n  openapi/cisco-meraki-insight-api-openapi.yml, openapi/cisco-meraki-licensing-api-openapi.yml,\n  openapi/cisco-meraki-networks-api-openapi.yml, openapi/cisco-meraki-organizations-api-openapi.yml,\n  openapi/cisco-meraki-policies-api-openapi.yml, openapi/cisco-meraki-reports-api-openapi.yml,\n  openapi/cisco-meraki-sensor-api-openapi.yml, openapi/cisco-meraki-sm-api-openapi.yml, openapi/cisco-meraki-spaces-api-openapi.yml,\n  openapi/cisco-meraki-switch-api-openapi.yml, openapi/cisco-meraki-wireless-api-openapi.yml,\n\
+  \  openapi/cisco-meraki-wirelesscontroller-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1023\n  by_action_class:\n    connected: 556\n    acting: 467\n  by_consequence:\n    read: 556\n    write: 433\n    safety-critical: 12\n    physical: 22\n  human_in_the_loop_required: 12\noperations:\n- path: /administered/identities/me\n  method: get\n  operationId: getAdministeredIdentitiesMe\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /administered/identities/me/api/keys\n  method: get\n  operationId: getAdministeredIdentitiesMeApiKeys\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n  \
   \  token:\n      max-ttl: 3600\n    audit: none\n- path: /administered/identities/me/api/keys/generate\n  method: post\n  operationId: generateAdministeredIdentitiesMeApiKeys\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /administered/identities/me/api/keys/{suffix}/revoke\n  method: post\n  operationId: revokeAdministeredIdentitiesMeApiKeys\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /devices/{serial}/appliance/dhcp/subnets\n  method: get\n  operationId: getDeviceApplianceDhcpSubnets\n\
   \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:telemetry:read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /devices/{serial}/appliance/interfaces/ports/update\n  method: post\n  operationId: createDeviceApplianceInterfacesPortsUpdate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /devices/{serial}/appliance/performance\n  method: get\n  operationId: getDeviceAppliancePerformance\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:telemetry:read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /devices/{serial}/appliance/prefixes/delegated\n  method: get\n  operationId: getDeviceAppliancePrefixesDelegated\n\
   \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:telemetry:read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /devices/{serial}/appliance/prefixes/delegated/vlanAssignments\n  method: get\n  operationId: getDeviceAppliancePrefixesDelegatedVlanAssignments\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:telemetry:read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /devices/{serial}/appliance/radio/settings\n  method: get\n  operationId: getDeviceApplianceRadioSettings\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:config:read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /devices/{serial}/appliance/radio/settings\n  method: put\n  operationId: updateDeviceApplianceRadioSettings\n  x-agentic-access:\n    action-class: acting\n    consequence:\
@@ -312,9 +312,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/cisco-
   \    - sdwan:config:write\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /networks/{networkId}/appliance/staticRoutes/{staticRouteId}\n  method: get\n  operationId: getNetworkApplianceStaticRoute\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:config:read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /networks/{networkId}/appliance/staticRoutes/{staticRouteId}\n  method: put\n  operationId: updateNetworkApplianceStaticRoute\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - sdwan:config:write\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /networks/{networkId}/appliance/staticRoutes/{staticRouteId}\n\
   \  method: delete\n  operationId: deleteNetworkApplianceStaticRoute\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - sdwan:config:write\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /networks/{networkId}/appliance/trafficShaping\n  method: get\n  operationId: getNetworkApplianceTrafficShaping\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:config:read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /networks/{networkId}/appliance/trafficShaping\n  method: put\n  operationId: updateNetworkApplianceTrafficShaping\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - sdwan:config:write\n    audience: null\n    token:\n      max-ttl: 900\n   \
   \ escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /networks/{networkId}/appliance/trafficShaping/customPerformanceClasses\n  method: get\n  operationId: getNetworkApplianceTrafficShapingCustomPerformanceClasses\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:config:read\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /networks/{networkId}/appliance/trafficShaping/customPerformanceClasses\n  method: post\n  operationId: createNetworkApplianceTrafficShapingCustomPerformanceClass\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - sdwan:config:write\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /networks/{networkId}/appliance/trafficShaping/customPerformanceClasses/{customPerformanceClassId}\n\
-  \  method: get\n  operationId: getNetworkApplianceTrafficShapingCustomPerformanceClass\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:config:read\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (367 KB total) ---\n# Full source: https://artifacts.apis.io/cisco-meraki/agentic-access/cisco-meraki-agentic-access.yml\n"
+  \  method: get\n  operationId: getNetworkApplianceTrafficShapingCustomPerformanceClass\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - sdwan:config:read\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (364 KB total) ---\n# Full source: https://artifacts.apis.io/cisco-meraki/agentic-access/cisco-meraki-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/cisco-meraki/agentic-access/cisco-meraki-agentic-access.yml
-summary_line: 1023 operations · 468 acting · 14 human-in-the-loop
+summary_line: 1023 operations · 467 acting · 12 human-in-the-loop
 tags:
 - Networking
 - Wireless

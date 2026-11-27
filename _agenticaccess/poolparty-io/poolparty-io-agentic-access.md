@@ -13,7 +13,7 @@ human_in_the_loop: 14
 kind: agentic-access
 layout: agentic-access
 method: derived
-name: Poolparty Io Agentic Access
+name: PoolParty Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

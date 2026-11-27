@@ -240,7 +240,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Aialtfinder Com Agentic Access
+name: AI Alt Finder Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 63

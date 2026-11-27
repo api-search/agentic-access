@@ -31,7 +31,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Langtrace Agentic Access
+name: Langtrace AI Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

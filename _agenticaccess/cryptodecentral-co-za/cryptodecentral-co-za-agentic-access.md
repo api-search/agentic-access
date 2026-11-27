@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cryptodecentral Co Za Agentic Access
+name: CryptoDecentral Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 14

@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Foodose Co Agentic Access
+name: foodose Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2
@@ -47,5 +47,5 @@ tags:
 - Nutrition
 - GLP-1
 - Calculator
-- MealPlans
+- Meal Plans
 ---

@@ -1,0 +1,98 @@
+---
+acting_count: 10
+action_class_counts:
+  acting: 10
+  connected: 10
+api_specs:
+- filename: listar-fr-api-keys-api-openapi.yml
+  format: yaml
+  label: Listar API Keys API
+  slug: listar-fr-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/listar-fr/openapi/listar-fr-api-keys-api-openapi.yml
+- filename: listar-fr-company-enrichment-api-openapi.yml
+  format: yaml
+  label: Listar Company Enrichment API
+  slug: listar-fr-company-enrichment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/listar-fr/openapi/listar-fr-company-enrichment-api-openapi.yml
+- filename: listar-fr-company-search-api-openapi.yml
+  format: yaml
+  label: Listar Company Search API
+  slug: listar-fr-company-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/listar-fr/openapi/listar-fr-company-search-api-openapi.yml
+- filename: listar-fr-credit-api-openapi.yml
+  format: yaml
+  label: Listar Credit API
+  slug: listar-fr-credit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/listar-fr/openapi/listar-fr-credit-api-openapi.yml
+- filename: listar-fr-people-search-api-openapi.yml
+  format: yaml
+  label: Listar People Search API
+  slug: listar-fr-people-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/listar-fr/openapi/listar-fr-people-search-api-openapi.yml
+- filename: listar-fr-person-enrichment-api-openapi.yml
+  format: yaml
+  label: Listar Person Enrichment API
+  slug: listar-fr-person-enrichment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/listar-fr/openapi/listar-fr-person-enrichment-api-openapi.yml
+- filename: listar-fr-webhooks-api-openapi.yml
+  format: yaml
+  label: Listar Webhooks API
+  slug: listar-fr-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/listar-fr/openapi/listar-fr-webhooks-api-openapi.yml
+consequence_counts:
+  read: 10
+  safety-critical: 1
+  write: 9
+description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
+human_in_the_loop: 1
+kind: agentic-access
+layout: agentic-access
+method: generated
+name: Listar Agentic Access
+name_suffix: Agentic Access
+notable_actions:
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: DELETE
+  path: /api-keys/{id}
+operation_count: 20
+overview: 'Listar exposes 20 API operations that an AI agent could call, of which 10 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+
+
+  By consequence: 10 read, 9 write, and 1 safety-critical.
+
+
+  1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
+
+
+  Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
+provider_name: Listar
+provider_slug: listar-fr
+slug: listar-fr-agentic-access
+source_filename: listar-fr-agentic-access.yml
+source_heading: Agentic Access
+source_url: ''
+source_yaml: "generated: '2026-11-17'\nmethod: generated\nsource: openapi/listar-fr-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 20\n  by_action_class:\n    connected: 10\n    acting: 10\n  by_consequence:\n    read: 10\n    write: 9\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /search/unified\n  method: post\n  operationId: searchUnified\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/bulk\n  method: post\n  operationId: searchBulk\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/results/{id}\n\
+  \  method: get\n  operationId: getSearchResults\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/pay-with-credit\n  method: post\n  operationId: payWithCredit\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /search/feedback\n  method: post\n  operationId: reportResult\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /search/verify-emails\n  method: post\n  operationId: verifyEmails\n  x-agentic-access:\n   \
+  \ action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /search/verify-whatsapp\n  method: post\n  operationId: verifyWhatsapp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /search/verify-phone-ownership\n  method: post\n  operationId: verifyPhoneOwnership\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /history/searches.csv\n\
+  \  method: get\n  operationId: exportSearchesCsv\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /credit/balance\n  method: get\n  operationId: getCreditBalance\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /credit/transactions\n  method: get\n  operationId: getCreditTransactions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api-keys\n  method: get\n  operationId: listApiKeys\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api-keys\n  method: post\n  operationId: createApiKey\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject:\
+  \ required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api-keys/{id}\n  method: delete\n  operationId: revokeApiKey\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /company-search\n  method: post\n  operationId: launchCompanyListSearch\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /company-search/{id}\n  method: get\n  operationId: getCompanyListSearch\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /people-search\n  method: post\n  operationId: launchPeopleSearch\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /people-search/{id}\n  method: get\n  operationId: getPeopleSearch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /company-enrichment/search\n  method: post\n  operationId: companySearch\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n\
+  \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /company-enrichment/search/{id}\n  method: get\n  operationId: getCompanySearch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml_url: https://artifacts.apis.io/listar-fr/agentic-access/listar-fr-agentic-access.yml
+summary_line: 20 operations · 10 acting · 1 human-in-the-loop
+tags:
+- B2B
+- Data Enrichment
+- Sales
+- Marketing
+- Data
+---

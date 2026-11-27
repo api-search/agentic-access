@@ -66,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Polystrike Xyz Agentic Access
+name: polystrike-xyz Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 32
@@ -98,6 +98,6 @@ tags:
 - Company
 - Finance
 - Data
-- Prediction Market
+- Prediction-Market
 - Cryptocurrency
 ---

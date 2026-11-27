@@ -96,7 +96,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Hopin Agentic Access
+name: RingCentral Events Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 31

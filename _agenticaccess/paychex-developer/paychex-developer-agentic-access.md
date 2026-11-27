@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Paychex Developer Agentic Access
+name: Paychex Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

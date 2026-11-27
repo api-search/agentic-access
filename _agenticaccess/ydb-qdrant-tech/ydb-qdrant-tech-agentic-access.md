@@ -72,7 +72,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Ydb Qdrant Tech Agentic Access
+name: ydb-qdrant-tech Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 83

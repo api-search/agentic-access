@@ -2,6 +2,103 @@
 acting_count: 0
 action_class_counts:
   connected: 28
+api_specs:
+- filename: companies-house-charges-api-openapi.yml
+  format: yaml
+  label: Companies House Charges API
+  slug: companies-house-charges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-charges-api-openapi.yml
+- filename: companies-house-companyprofile-api-openapi.yml
+  format: yaml
+  label: Companies House Company Profile API
+  slug: companies-house-companyprofile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-companyprofile-api-openapi.yml
+- filename: companies-house-documentlocation-api-openapi.yml
+  format: yaml
+  label: Companies House Document Location API
+  slug: companies-house-documentlocation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-documentlocation-api-openapi.yml
+- filename: companies-house-documentmetadata-api-openapi.yml
+  format: yaml
+  label: Companies House Document Metadata API
+  slug: companies-house-documentmetadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-documentmetadata-api-openapi.yml
+- filename: companies-house-exemptions-api-openapi.yml
+  format: yaml
+  label: Companies House Exemptions API
+  slug: companies-house-exemptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-exemptions-api-openapi.yml
+- filename: companies-house-filinghistory-api-openapi.yml
+  format: yaml
+  label: Companies House Filing History API
+  slug: companies-house-filinghistory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-filinghistory-api-openapi.yml
+- filename: companies-house-insolvency-api-openapi.yml
+  format: yaml
+  label: Companies House Insolvency API
+  slug: companies-house-insolvency-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-insolvency-api-openapi.yml
+- filename: companies-house-officerappointments-api-openapi.yml
+  format: yaml
+  label: Companies House Officer Appointments API
+  slug: companies-house-officerappointments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-officerappointments-api-openapi.yml
+- filename: companies-house-officerdisqualifications-api-openapi.yml
+  format: yaml
+  label: Companies House Officer Disqualifications API
+  slug: companies-house-officerdisqualifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-officerdisqualifications-api-openapi.yml
+- filename: companies-house-officers-api-openapi.yml
+  format: yaml
+  label: Companies House Officers API
+  slug: companies-house-officers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-officers-api-openapi.yml
+- filename: companies-house-personswithsignificantcontrol-api-openapi.yml
+  format: yaml
+  label: Companies House Persons With Significant Control API
+  slug: companies-house-personswithsignificantcontrol-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-personswithsignificantcontrol-api-openapi.yml
+- filename: companies-house-personswithsignificantcontrolnotifications-api-openapi.yml
+  format: yaml
+  label: Companies House Persons With Significant Control Notifications API
+  slug: companies-house-personswithsignificantcontrolnotifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-personswithsignificantcontrolnotifications-api-openapi.yml
+- filename: companies-house-registeredofficeaddress-api-openapi.yml
+  format: yaml
+  label: Companies House Registered Office Address API
+  slug: companies-house-registeredofficeaddress-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-registeredofficeaddress-api-openapi.yml
+- filename: companies-house-registers-api-openapi.yml
+  format: yaml
+  label: Companies House Registers API
+  slug: companies-house-registers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-registers-api-openapi.yml
+- filename: companies-house-search-api-openapi.yml
+  format: yaml
+  label: Companies House Search API
+  slug: companies-house-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-search-api-openapi.yml
+- filename: companies-house-ukestablishments-api-openapi.yml
+  format: yaml
+  label: Companies House UK Establishments API
+  slug: companies-house-ukestablishments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companies-house/openapi/companies-house-ukestablishments-api-openapi.yml
 consequence_counts:
   read: 28
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

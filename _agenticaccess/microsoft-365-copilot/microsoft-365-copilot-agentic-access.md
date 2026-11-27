@@ -28,6 +28,42 @@ api_specs:
   slug: microsoft-365-copilot-user-content-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-365-copilot/openapi/microsoft-365-copilot-user-content-api-openapi.yml
+- filename: microsoft-365-copilot-copilot-aiinteractionhistory-api-openapi.yml
+  format: yaml
+  label: Microsoft 365 Copilot Copilot.ai Interaction History API
+  slug: microsoft-365-copilot-copilot-aiinteractionhistory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-365-copilot/openapi/microsoft-365-copilot-copilot-aiinteractionhistory-api-openapi.yml
+- filename: microsoft-365-copilot-copilot-aiuser-api-openapi.yml
+  format: yaml
+  label: Microsoft 365 Copilot Copilot.ai User API
+  slug: microsoft-365-copilot-copilot-aiuser-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-365-copilot/openapi/microsoft-365-copilot-copilot-aiuser-api-openapi.yml
+- filename: microsoft-365-copilot-copilot-copilotadmin-api-openapi.yml
+  format: yaml
+  label: Microsoft 365 Copilot Copilot.copilot Admin API
+  slug: microsoft-365-copilot-copilot-copilotadmin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-365-copilot/openapi/microsoft-365-copilot-copilot-copilotadmin-api-openapi.yml
+- filename: microsoft-365-copilot-copilot-copilotreportroot-api-openapi.yml
+  format: yaml
+  label: Microsoft 365 Copilot Copilot.copilot Report Root API
+  slug: microsoft-365-copilot-copilot-copilotreportroot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-365-copilot/openapi/microsoft-365-copilot-copilot-copilotreportroot-api-openapi.yml
+- filename: microsoft-365-copilot-copilot-copilotroot-actions-api-openapi.yml
+  format: yaml
+  label: Microsoft 365 Copilot Copilot.copilot Root.Actions API
+  slug: microsoft-365-copilot-copilot-copilotroot-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-365-copilot/openapi/microsoft-365-copilot-copilot-copilotroot-actions-api-openapi.yml
+- filename: microsoft-365-copilot-copilot-copilotroot-api-openapi.yml
+  format: yaml
+  label: Microsoft 365 Copilot Copilot.copilot Root API
+  slug: microsoft-365-copilot-copilot-copilotroot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-365-copilot/openapi/microsoft-365-copilot-copilot-copilotroot-api-openapi.yml
 consequence_counts:
   read: 7
   write: 6

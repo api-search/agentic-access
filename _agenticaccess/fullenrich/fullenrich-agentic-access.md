@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fullenrich Agentic Access
+name: FullEnrich Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 10
@@ -69,7 +69,6 @@ tags:
 - People Search
 - Company Search
 - Reverse Email Lookup
-- Agent Ready
 - A2A
 - Data Enrichment
 ---

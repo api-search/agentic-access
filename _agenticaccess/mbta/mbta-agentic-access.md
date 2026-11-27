@@ -82,7 +82,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Mbta Agentic Access
+name: MBTA Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 22

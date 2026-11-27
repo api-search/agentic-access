@@ -185,10 +185,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubist/openapi/cubist-oauth2-api-openapi.yml
 consequence_counts:
-  physical: 2
+  physical: 1
   read: 51
   safety-critical: 13
-  write: 107
+  write: 108
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 13
 kind: agentic-access
@@ -265,18 +265,13 @@ notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
-  method: PATCH
-  path: /v0/org/{org_id}/users/{user_id}/membership
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
   method: POST
   path: /v1/org/{org_id}/eth2/stake
 operation_count: 173
 overview: 'Cubist exposes 173 API operations that an AI agent could call, of which 122 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 51 read, 107 write, 2 physical, and 13 safety-critical.
+  By consequence: 51 read, 108 write, 1 physical, and 13 safety-critical.
 
 
   13 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -289,8 +284,8 @@ slug: cubist-agentic-access
 source_filename: cubist-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/cubist-account-api-openapi.yml, openapi/cubist-accounts-api-openapi.yml, openapi/cubist-audit-api-openapi.yml,\n  openapi/cubist-authmigration-api-openapi.yml, openapi/cubist-babylon-api-openapi.yml, openapi/cubist-contact-api-openapi.yml,\n  openapi/cubist-cube3signer-api-openapi.yml, openapi/cubist-identity-api-openapi.yml, openapi/cubist-internal-api-openapi.yml,\n  openapi/cubist-keys-api-openapi.yml, openapi/cubist-keys-in-role-api-openapi.yml, openapi/cubist-login-api-openapi.yml,\n  openapi/cubist-metrics-api-openapi.yml, openapi/cubist-mfa-api-openapi.yml, openapi/cubist-misc-api-openapi.yml,\n  openapi/cubist-mmi-api-openapi.yml, openapi/cubist-oauth2-api-openapi.yml, openapi/cubist-org-api-openapi.yml,\n  openapi/cubist-orgs-api-openapi.yml, openapi/cubist-policies-api-openapi.yml, openapi/cubist-role-access-tokens-api-openapi.yml,\n  openapi/cubist-roles-api-openapi.yml, openapi/cubist-rpc-api-openapi.yml,\
-  \ openapi/cubist-sessions-api-openapi.yml,\n  openapi/cubist-signersession-api-openapi.yml, openapi/cubist-signing-api-openapi.yml, openapi/cubist-user-api-openapi.yml,\n  openapi/cubist-user-export-api-openapi.yml, openapi/cubist-users-in-org-api-openapi.yml, openapi/cubist-users-in-role-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 173\n  by_action_class:\n    acting: 122\n    connected: 51\n  by_consequence:\n    safety-critical: 13\n    write: 107\n    read: 51\n    physical: 2\n  human_in_the_loop_required: 13\noperations:\n- path: /v0/org/{org_id}/idp/password_reset\n  method: post\n  operationId: idpPasswordResetRequest\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience:\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/cubist-account-api-openapi.yml, openapi/cubist-accounts-api-openapi.yml, openapi/cubist-audit-api-openapi.yml,\n  openapi/cubist-authmigration-api-openapi.yml, openapi/cubist-babylon-api-openapi.yml, openapi/cubist-contact-api-openapi.yml,\n  openapi/cubist-cube3signer-api-openapi.yml, openapi/cubist-identity-api-openapi.yml, openapi/cubist-internal-api-openapi.yml,\n  openapi/cubist-keys-api-openapi.yml, openapi/cubist-keys-in-role-api-openapi.yml, openapi/cubist-login-api-openapi.yml,\n  openapi/cubist-metrics-api-openapi.yml, openapi/cubist-mfa-api-openapi.yml, openapi/cubist-misc-api-openapi.yml,\n  openapi/cubist-mmi-api-openapi.yml, openapi/cubist-oauth2-api-openapi.yml, openapi/cubist-org-api-openapi.yml,\n  openapi/cubist-orgs-api-openapi.yml, openapi/cubist-policies-api-openapi.yml, openapi/cubist-role-access-tokens-api-openapi.yml,\n  openapi/cubist-roles-api-openapi.yml, openapi/cubist-rpc-api-openapi.yml,\
+  \ openapi/cubist-sessions-api-openapi.yml,\n  openapi/cubist-signersession-api-openapi.yml, openapi/cubist-signing-api-openapi.yml, openapi/cubist-user-api-openapi.yml,\n  openapi/cubist-user-export-api-openapi.yml, openapi/cubist-users-in-org-api-openapi.yml, openapi/cubist-users-in-role-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 173\n  by_action_class:\n    acting: 122\n    connected: 51\n  by_consequence:\n    safety-critical: 13\n    write: 108\n    read: 51\n    physical: 1\n  human_in_the_loop_required: 13\noperations:\n- path: /v0/org/{org_id}/idp/password_reset\n  method: post\n  operationId: idpPasswordResetRequest\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience:\
   \ null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /v0/org/{org_id}/idp/password_reset\n  method: patch\n  operationId: idpPasswordResetConfirm\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /v0/org/{org_id}/invitation/accept\n  method: post\n  operationId: invitationAccept\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v0/org/{org_id}/audit\n\
   \  method: post\n  operationId: queryAuditLog\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - manage:org:audit:query\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v0/org/{org_id}/auth_migration/add_identity\n  method: post\n  operationId: authMigrationIdentityAdd\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - manage:authMigration:identity:add\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v0/org/{org_id}/auth_migration/remove_identity\n  method: post\n  operationId: authMigrationIdentityRemove\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - manage:authMigration:identity:remove\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n\
   \      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v0/org/{org_id}/auth_migration/update_users\n  method: post\n  operationId: authMigrationUserUpdate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - manage:authMigration:user:update\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v0/org/{org_id}/babylon/eots/nonces/{pubkey}\n  method: post\n  operationId: createEotsNonces\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - sign:babylon:eots:nonces\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v0/org/{org_id}/babylon/eots/sign/{pubkey}\n\

@@ -40,7 +40,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cefradar Com Agentic Access
+name: CEF Radar Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 14
@@ -67,6 +67,6 @@ tags:
 - Closed‑end funds
 - SEC Filings
 - Investor alerts
-- Fund activity
+- Fund Activity
 - Buybacks
 ---

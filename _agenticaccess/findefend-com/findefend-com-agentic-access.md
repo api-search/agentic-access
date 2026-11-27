@@ -42,7 +42,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Findefend Com Agentic Access
+name: FinDefend Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7
@@ -65,9 +65,9 @@ source_yaml: "generated: '2026-11-08'\nmethod: generated\nsource: openapi/findef
 source_yaml_url: https://artifacts.apis.io/findefend-com/agentic-access/findefend-com-agentic-access.yml
 summary_line: 7 operations · 2 acting
 tags:
-- FinTech
-- SaaS
-- SubscriptionManagement
-- ExpenseTracking
+- Fintech
+- Software-as-a-Service
+- Subscription Management
+- Expense Tracking
 - Automation
 ---

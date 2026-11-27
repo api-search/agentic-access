@@ -13,7 +13,7 @@ human_in_the_loop: 18
 kind: agentic-access
 layout: agentic-access
 method: searched
-name: Namewhisper Ai Agentic Access
+name: NameWhisper Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

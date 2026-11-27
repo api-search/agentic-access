@@ -389,10 +389,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picker/openapi/picker-service-provider-api-openapi.yml
 consequence_counts:
-  physical: 58
+  physical: 48
   read: 201
   safety-critical: 2
-  write: 229
+  write: 239
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 2
 kind: agentic-access
@@ -484,53 +484,53 @@ notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
+  method: POST
+  path: /api/pushShopifyOrder
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/pushShopifyOrder
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/pushSpoonityOrder
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/pushSpoonityOrder
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/pushVtexOrder
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/pushVtexOrder
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/sendChatbotBookingRate
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/sendChatbotBookingRate
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
   method: PUT
-  path: /api/addCard
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/pushShopifyOrder
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/pushShopifyOrder
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/pushSpoonityOrder
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/pushSpoonityOrder
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/pushVtexOrder
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/pushVtexOrder
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/sendChatbotBookingRate
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/sendChatbotBookingRate
+  path: /billing/sendBillToDatil
 operation_count: 490
 overview: 'Picker exposes 490 API operations that an AI agent could call, of which 289 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 201 read, 229 write, 58 physical, and 2 safety-critical.
+  By consequence: 201 read, 239 write, 48 physical, and 2 safety-critical.
 
 
   2 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -543,10 +543,10 @@ slug: picker-agentic-access
 source_filename: picker-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/picker-accounting-api-openapi.yml, openapi/picker-admin-api-openapi.yml, openapi/picker-anti-fraud-api-openapi.yml,\n  openapi/picker-appversion-api-openapi.yml, openapi/picker-banner-api-openapi.yml, openapi/picker-bill-api-openapi.yml,\n  openapi/picker-booking-api-openapi.yml, openapi/picker-bookingassignment-api-openapi.yml,\n  openapi/picker-bookingissue-api-openapi.yml, openapi/picker-bookingissues-api-openapi.yml,\n  openapi/picker-bookings-api-openapi.yml, openapi/picker-business-api-openapi.yml, openapi/picker-businesses-api-openapi.yml,\n  openapi/picker-busy-api-openapi.yml, openapi/picker-cancel-api-openapi.yml, openapi/picker-cancelreason-api-openapi.yml,\n  openapi/picker-card-api-openapi.yml, openapi/picker-cards-api-openapi.yml, openapi/picker-chat-api-openapi.yml,\n  openapi/picker-chatbot-api-openapi.yml, openapi/picker-cron-jobs-api-openapi.yml, openapi/picker-customer-api-openapi.yml,\n  openapi/picker-dashboard-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/picker-accounting-api-openapi.yml, openapi/picker-admin-api-openapi.yml, openapi/picker-anti-fraud-api-openapi.yml,\n  openapi/picker-appversion-api-openapi.yml, openapi/picker-banner-api-openapi.yml, openapi/picker-bill-api-openapi.yml,\n  openapi/picker-booking-api-openapi.yml, openapi/picker-bookingassignment-api-openapi.yml,\n  openapi/picker-bookingissue-api-openapi.yml, openapi/picker-bookingissues-api-openapi.yml,\n  openapi/picker-bookings-api-openapi.yml, openapi/picker-business-api-openapi.yml, openapi/picker-businesses-api-openapi.yml,\n  openapi/picker-busy-api-openapi.yml, openapi/picker-cancel-api-openapi.yml, openapi/picker-cancelreason-api-openapi.yml,\n  openapi/picker-card-api-openapi.yml, openapi/picker-cards-api-openapi.yml, openapi/picker-chat-api-openapi.yml,\n  openapi/picker-chatbot-api-openapi.yml, openapi/picker-cron-jobs-api-openapi.yml, openapi/picker-customer-api-openapi.yml,\n  openapi/picker-dashboard-api-openapi.yml,\
   \ openapi/picker-datil-api-openapi.yml, openapi/picker-deliverypartner-api-openapi.yml,\n  openapi/picker-deliverypartnermarketingdata-api-openapi.yml, openapi/picker-driver-api-openapi.yml,\n  openapi/picker-drivertag-api-openapi.yml, openapi/picker-duty-api-openapi.yml, openapi/picker-fares-api-openapi.yml,\n  openapi/picker-favorite-api-openapi.yml, openapi/picker-health-check-api-openapi.yml, openapi/picker-integrations-api-openapi.yml,\n  openapi/picker-list-api-openapi.yml, openapi/picker-location-api-openapi.yml, openapi/picker-mass-delivery-api-openapi.yml,\n  openapi/picker-notification-api-openapi.yml, openapi/picker-pause-api-openapi.yml, openapi/picker-paymentez-api-openapi.yml,\n  openapi/picker-play-api-openapi.yml, openapi/picker-product-api-openapi.yml, openapi/picker-products-api-openapi.yml,\n  openapi/picker-promo-api-openapi.yml, openapi/picker-public-api-openapi.yml, openapi/picker-referral-api-openapi.yml,\n  openapi/picker-region-api-openapi.yml, openapi/picker-reports-api-openapi.yml,\
   \ openapi/picker-review-api-openapi.yml,\n  openapi/picker-service-api-openapi.yml, openapi/picker-service-provider-api-openapi.yml, openapi/picker-share-my-ride-api-openapi.yml,\n  openapi/picker-shopify-api-openapi.yml, openapi/picker-social-api-openapi.yml, openapi/picker-spoonity-api-openapi.yml,\n  openapi/picker-stripepay-api-openapi.yml, openapi/picker-support-api-openapi.yml, openapi/picker-ticket-api-openapi.yml,\n  openapi/picker-tracking-api-openapi.yml, openapi/picker-update-api-openapi.yml, openapi/picker-user-api-openapi.yml,\n  openapi/picker-usermarketingdata-api-openapi.yml, openapi/picker-users-api-openapi.yml, openapi/picker-vehicles-api-openapi.yml,\n  openapi/picker-vtex-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations:\
-  \ 490\n  by_action_class:\n    acting: 289\n    connected: 201\n  by_consequence:\n    physical: 58\n    read: 201\n    write: 229\n    safety-critical: 2\n  human_in_the_loop_required: 2\noperations:\n- path: /accounting/refundBalanceTransactions\n  method: put\n  operationId: putAccountingRefundbalancetransactions\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/sendEmailTo\n  method: post\n  operationId: postAdminSendemailto\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
+  \ 490\n  by_action_class:\n    acting: 289\n    connected: 201\n  by_consequence:\n    physical: 48\n    read: 201\n    write: 239\n    safety-critical: 2\n  human_in_the_loop_required: 2\noperations:\n- path: /accounting/refundBalanceTransactions\n  method: put\n  operationId: putAccountingRefundbalancetransactions\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/sendEmailTo\n  method: post\n  operationId: postAdminSendemailto\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
   \      - abnormal\n      - high-value\n    audit: required\n- path: /admin/sendInvoiceEmail\n  method: post\n  operationId: postAdminSendinvoiceemail\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accounting/getAPICharges\n  method: get\n  operationId: getAccountingGetapicharges\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounting/getAllBusinessesBalanceTransactionDetails\n  method: get\n  operationId: getAccountingGetallbusinessesbalancetransactiondetails\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n\
   \    audit: none\n- path: /accounting/getAllBusinessesTransactions\n  method: get\n  operationId: getAccountingGetallbusinessestransactions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounting/getAllBusinessesTransactionsSummary\n  method: get\n  operationId: getAccountingGetallbusinessestransactionssummary\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounting/getAllDriversBonusTransactions\n  method: get\n  operationId: getAccountingGetalldriversbonustransactions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounting/getAllDriversDeliveryTransactions\n  method: get\n  operationId: getAccountingGetalldriversdeliverytransactions\n  x-agentic-access:\n  \
   \  action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounting/getAllDriversDeliveryTransactionsSummary\n  method: get\n  operationId: getAccountingGetalldriversdeliverytransactionssummary\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounting/getCompanyTransactions\n  method: get\n  operationId: getAccountingGetcompanytransactions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounting/getDriverDeliveryTransactionsDetails\n  method: get\n  operationId: getAccountingGetdriverdeliverytransactionsdetails\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounting/getPickerBonusTransactionsDetails\n\
@@ -576,7 +576,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/picker
   \      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accounting/generateWeeklyDriverPayment\n  method: post\n  operationId: postAccountingGenerateweeklydriverpayment\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addBalanceTransaction\n  method: post\n  operationId: postAdminAddbalancetransaction\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addBonusToBooking\n  method: post\n \
   \ operationId: postAdminAddbonustobooking\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addBusinessesTransactions\n  method: post\n  operationId: postAdminAddbusinessestransactions\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addCustomer\n  method: post\n  operationId: postAdminAddcustomer\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
   \      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addDangerPoint\n  method: post\n  operationId: postAdminAdddangerpoint\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addDriver\n  method: post\n  operationId: postAdminAdddriver\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addDriverTag\n  method: post\n  operationId: postAdminAdddrivertag\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl:\
-  \ 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addPromoToCustomer\n  method: post\n  operationId: postAdminAddpromotocustomer\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addServiceProvider\n  method: post\n  operationId: postAdminAddserviceprovider\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (152 KB total) ---\n# Full source: https://artifacts.apis.io/picker/agentic-access/picker-agentic-access.yml\n"
+  \ 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addPromoToCustomer\n  method: post\n  operationId: postAdminAddpromotocustomer\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/addServiceProvider\n  method: post\n  operationId: postAdminAddserviceprovider\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (151 KB total) ---\n# Full source: https://artifacts.apis.io/picker/agentic-access/picker-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/picker/agentic-access/picker-agentic-access.yml
 summary_line: 490 operations · 289 acting · 2 human-in-the-loop
 tags:

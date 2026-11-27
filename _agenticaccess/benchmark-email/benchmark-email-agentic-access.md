@@ -215,10 +215,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/benchmark-email/openapi/benchmark-email-lists-api-openapi.yml
 consequence_counts:
-  physical: 6
+  physical: 5
   read: 190
   safety-critical: 3
-  write: 137
+  write: 138
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 3
 kind: agentic-access
@@ -256,11 +256,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /Contact/{ListID}/ResendEmails
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /Emails/{ID}/Schedule
 - action_class: acting
   consequence: physical
@@ -276,7 +271,7 @@ operation_count: 336
 overview: 'Benchmark Email exposes 336 API operations that an AI agent could call, of which 146 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 190 read, 137 write, 6 physical, and 3 safety-critical.
+  By consequence: 190 read, 138 write, 5 physical, and 3 safety-critical.
 
 
   3 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -289,9 +284,9 @@ slug: benchmark-email-agentic-access
 source_filename: benchmark-email-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/benchmark-email-abtest-creation-api-openapi.yml, openapi/benchmark-email-account-settings-api-openapi.yml,\n  openapi/benchmark-email-add-contacts-api-openapi.yml, openapi/benchmark-email-agency-account-api-openapi.yml,\n  openapi/benchmark-email-archive-api-openapi.yml, openapi/benchmark-email-automation-creation-api-openapi.yml,\n  openapi/benchmark-email-contact-api-openapi.yml, openapi/benchmark-email-contact-configurations-searches-api-openapi.yml,\n  openapi/benchmark-email-contact-reports-metrics-api-openapi.yml, openapi/benchmark-email-contact-structure-api-openapi.yml,\n  openapi/benchmark-email-email-campaign-api-openapi.yml, openapi/benchmark-email-email-domain-api-openapi.yml,\n  openapi/benchmark-email-email-editor-api-openapi.yml, openapi/benchmark-email-email-email-rss-creation-api-openapi.yml,\n  openapi/benchmark-email-email-template-api-openapi.yml, openapi/benchmark-email-engagement-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/benchmark-email-abtest-creation-api-openapi.yml, openapi/benchmark-email-account-settings-api-openapi.yml,\n  openapi/benchmark-email-add-contacts-api-openapi.yml, openapi/benchmark-email-agency-account-api-openapi.yml,\n  openapi/benchmark-email-archive-api-openapi.yml, openapi/benchmark-email-automation-creation-api-openapi.yml,\n  openapi/benchmark-email-contact-api-openapi.yml, openapi/benchmark-email-contact-configurations-searches-api-openapi.yml,\n  openapi/benchmark-email-contact-reports-metrics-api-openapi.yml, openapi/benchmark-email-contact-structure-api-openapi.yml,\n  openapi/benchmark-email-email-campaign-api-openapi.yml, openapi/benchmark-email-email-domain-api-openapi.yml,\n  openapi/benchmark-email-email-editor-api-openapi.yml, openapi/benchmark-email-email-email-rss-creation-api-openapi.yml,\n  openapi/benchmark-email-email-template-api-openapi.yml, openapi/benchmark-email-engagement-api-openapi.yml,\n\
   \  openapi/benchmark-email-general-api-openapi.yml, openapi/benchmark-email-help-api-openapi.yml,\n  openapi/benchmark-email-image-gallery-api-openapi.yml, openapi/benchmark-email-inbox-checker-api-openapi.yml,\n  openapi/benchmark-email-list-configurations-searches-api-openapi.yml, openapi/benchmark-email-list-reporting-or-metrics-api-openapi.yml,\n  openapi/benchmark-email-lists-api-openapi.yml, openapi/benchmark-email-partner-api-openapi.yml,\n  openapi/benchmark-email-poll-creation-api-openapi.yml, openapi/benchmark-email-reports-api-openapi.yml,\n  openapi/benchmark-email-security-api-openapi.yml, openapi/benchmark-email-segments-api-openapi.yml,\n  openapi/benchmark-email-signup-form-api-openapi.yml, openapi/benchmark-email-sub-account-api-openapi.yml,\n  openapi/benchmark-email-survey-api-openapi.yml, openapi/benchmark-email-survey-creation-api-openapi.yml,\n  openapi/benchmark-email-third-party-signup-forms-api-openapi.yml, openapi/benchmark-email-video-gallery-api-openapi.yml,\n\
-  \  openapi/benchmark-email-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 336\n  by_action_class:\n    acting: 146\n    connected: 190\n  by_consequence:\n    write: 137\n    read: 190\n    safety-critical: 3\n    physical: 6\n  human_in_the_loop_required: 3\noperations:\n- path: /ABSplit/\n  method: post\n  operationId: post__absplit\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /ABSplit/{ID}\n  method: get\n  operationId: get__absplit__id\n  x-agentic-access:\n    action-class: connected\n\
+  \  openapi/benchmark-email-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 336\n  by_action_class:\n    acting: 146\n    connected: 190\n  by_consequence:\n    write: 138\n    read: 190\n    safety-critical: 3\n    physical: 5\n  human_in_the_loop_required: 3\noperations:\n- path: /ABSplit/\n  method: post\n  operationId: post__absplit\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /ABSplit/{ID}\n  method: get\n  operationId: get__absplit__id\n  x-agentic-access:\n    action-class: connected\n\
   \    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /ABSplit/{ID}\n  method: patch\n  operationId: patch__absplit__id\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Client/Setting\n  method: patch\n  operationId: patch__client_setting\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Client/Password\n  method: patch\n  operationId: patch__client_password\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n\
   \    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Client/Email/ResetLink\n  method: patch\n  operationId: patch__client_email_resetlink\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /Client/ConfirmedEmail/All\n  method: get\n  operationId: get__client_confirmedemail_all\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Client/ConfirmedEmail/Email\n  method: post\n  operationId: post__client_confirmedemail_email\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n   \
   \ subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /Client/ConfirmedEmail\n  method: get\n  operationId: get__client_confirmedemail\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Client/Email/Reset\n  method: get\n  operationId: get__client_email_reset\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /Client/Email/Reset\n  method: patch\n  operationId: patch__client_email_reset\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required:\
@@ -339,6 +334,5 @@ tags:
 - Sending Domains
 - Email Templates
 - Webhook
-- Agent Ready
 - A2A
 ---

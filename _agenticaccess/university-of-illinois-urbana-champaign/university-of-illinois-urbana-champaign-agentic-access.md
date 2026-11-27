@@ -17,16 +17,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-client-api-openapi.yml
 consequence_counts:
-  physical: 2
+  physical: 1
   read: 82
   safety-critical: 3
-  write: 109
+  write: 110
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: University Of Illinois Urbana Champaign Agentic Access
+name: University of Illinois Urbana-Champaign Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -47,18 +47,13 @@ notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
-  method: DELETE
-  path: /services/account/follow/{id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
   method: POST
   path: /services/auth/credential/send-verify
 operation_count: 196
 overview: 'University of Illinois Urbana-Champaign exposes 196 API operations that an AI agent could call, of which 114 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 82 read, 109 write, 2 physical, and 3 safety-critical.
+  By consequence: 82 read, 110 write, 1 physical, and 3 safety-critical.
 
 
   3 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -71,8 +66,8 @@ slug: university-of-illinois-urbana-champaign-agentic-access
 source_filename: university-of-illinois-urbana-champaign-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/university-of-illinois-urbana-champaign-admin-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-bbs-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-client-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-default-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-enc-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-services-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-system-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-third-party-services-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-tps-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-ui-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-version-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-well-known-api-openapi.yml\ndescription: Recommended x-agentic-access execution\
-  \ contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 196\n  by_action_class:\n    acting: 114\n    connected: 82\n  by_consequence:\n    write: 109\n    read: 82\n    physical: 2\n    safety-critical: 3\n  human_in_the_loop_required: 3\noperations:\n- path: /admin/auth/login\n  method: post\n  operationId: postAdminAuthLogin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/auth/mfa\n  method: post\n  operationId: postAdminAuthMfa\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl:\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/university-of-illinois-urbana-champaign-admin-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-bbs-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-client-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-default-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-enc-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-services-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-system-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-third-party-services-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-tps-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-ui-api-openapi.yml,\n  openapi/university-of-illinois-urbana-champaign-version-api-openapi.yml, openapi/university-of-illinois-urbana-champaign-well-known-api-openapi.yml\ndescription: Recommended x-agentic-access execution\
+  \ contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 196\n  by_action_class:\n    acting: 114\n    connected: 82\n  by_consequence:\n    write: 110\n    read: 82\n    physical: 1\n    safety-critical: 3\n  human_in_the_loop_required: 3\noperations:\n- path: /admin/auth/login\n  method: post\n  operationId: postAdminAuthLogin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/auth/mfa\n  method: post\n  operationId: postAdminAuthMfa\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl:\
   \ 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/auth/refresh\n  method: post\n  operationId: postAdminAuthRefresh\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/auth/login-url\n  method: post\n  operationId: postAdminAuthLoginUrl\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/auth/verify-mfa\n  method: post\n  operationId: postAdminAuthVerifyMfa\n  x-agentic-access:\n    action-class: acting\n    consequence:\
   \ write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/auth/app-token\n  method: get\n  operationId: getAdminAuthAppToken\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /admin/account\n  method: get\n  operationId: getAdminAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /admin/account/mfa\n  method: get\n  operationId: getAdminAccountMfa\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /admin/account/mfa\n  method: post\n  operationId: postAdminAccountMfa\n  x-agentic-access:\n    action-class:\
   \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/account/mfa\n  method: delete\n  operationId: deleteAdminAccountMfa\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/account/username\n  method: put\n  operationId: putAdminAccountUsername\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /admin/app-configs\n  method:\

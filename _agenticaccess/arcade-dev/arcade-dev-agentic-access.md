@@ -60,7 +60,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Arcade Dev Agentic Access
+name: Arcade.dev Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 56

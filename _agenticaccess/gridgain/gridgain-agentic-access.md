@@ -164,7 +164,7 @@ human_in_the_loop: 16
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Gridgain Agentic Access
+name: GridGain Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

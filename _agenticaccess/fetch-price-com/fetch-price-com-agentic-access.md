@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: searched
-name: Fetch Price Com Agentic Access
+name: POLICYANDPLAY LTD Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

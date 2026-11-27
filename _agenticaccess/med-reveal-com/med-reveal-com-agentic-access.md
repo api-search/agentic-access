@@ -60,7 +60,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Med Reveal Com Agentic Access
+name: MedReveal Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 16

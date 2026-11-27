@@ -1,8 +1,8 @@
 ---
-acting_count: 186
+acting_count: 185
 action_class_counts:
-  acting: 186
-  connected: 158
+  acting: 185
+  connected: 159
 api_specs:
 - filename: emory-annotation-api-openapi.yml
   format: yaml
@@ -138,15 +138,15 @@ api_specs:
   url: https://artifacts.apis.io/emory/openapi/emory-worker-api-openapi.yml
 consequence_counts:
   physical: 1
-  read: 158
+  read: 159
   safety-critical: 4
-  write: 181
+  write: 180
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 4
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Emory Agentic Access
+name: Emory University Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -175,10 +175,10 @@ notable_actions:
   method: POST
   path: /user/verification
 operation_count: 344
-overview: 'Emory University exposes 344 API operations that an AI agent could call, of which 186 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Emory University exposes 344 API operations that an AI agent could call, of which 185 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 158 read, 181 write, 1 physical, and 4 safety-critical.
+  By consequence: 159 read, 180 write, 1 physical, and 4 safety-critical.
 
 
   4 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -191,8 +191,8 @@ slug: emory-agentic-access
 source_filename: emory-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/emory-annotation-api-openapi.yml, openapi/emory-api-key-api-openapi.yml, openapi/emory-assetstore-api-openapi.yml,\n  openapi/emory-collection-api-openapi.yml, openapi/emory-dicomweb-assetstore-api-openapi.yml,\n  openapi/emory-file-api-openapi.yml, openapi/emory-files-api-openapi.yml, openapi/emory-folder-api-openapi.yml,\n  openapi/emory-group-api-openapi.yml, openapi/emory-histomicsui-api-openapi.yml, openapi/emory-homepage-api-openapi.yml,\n  openapi/emory-item-api-openapi.yml, openapi/emory-job-api-openapi.yml, openapi/emory-large-image-api-openapi.yml,\n  openapi/emory-notification-api-openapi.yml, openapi/emory-resource-api-openapi.yml, openapi/emory-slicer-cli-web-api-openapi.yml,\n  openapi/emory-system-api-openapi.yml, openapi/emory-tcga-api-openapi.yml, openapi/emory-token-api-openapi.yml,\n  openapi/emory-user-api-openapi.yml, openapi/emory-worker-api-openapi.yml\ndescription: Recommended x-agentic-access\
-  \ execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 344\n  by_action_class:\n    connected: 158\n    acting: 186\n  by_consequence:\n    read: 158\n    write: 181\n    safety-critical: 4\n    physical: 1\n  human_in_the_loop_required: 4\noperations:\n- path: /annotation\n  method: get\n  operationId: annotation_find_annotation\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /annotation\n  method: post\n  operationId: annotation_createAnnotation_post_annotation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/emory-annotation-api-openapi.yml, openapi/emory-api-key-api-openapi.yml, openapi/emory-assetstore-api-openapi.yml,\n  openapi/emory-collection-api-openapi.yml, openapi/emory-dicomweb-assetstore-api-openapi.yml,\n  openapi/emory-file-api-openapi.yml, openapi/emory-files-api-openapi.yml, openapi/emory-folder-api-openapi.yml,\n  openapi/emory-group-api-openapi.yml, openapi/emory-histomicsui-api-openapi.yml, openapi/emory-homepage-api-openapi.yml,\n  openapi/emory-item-api-openapi.yml, openapi/emory-job-api-openapi.yml, openapi/emory-large-image-api-openapi.yml,\n  openapi/emory-notification-api-openapi.yml, openapi/emory-resource-api-openapi.yml, openapi/emory-slicer-cli-web-api-openapi.yml,\n  openapi/emory-system-api-openapi.yml, openapi/emory-tcga-api-openapi.yml, openapi/emory-token-api-openapi.yml,\n  openapi/emory-user-api-openapi.yml, openapi/emory-worker-api-openapi.yml\ndescription: Recommended x-agentic-access\
+  \ execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 344\n  by_action_class:\n    connected: 159\n    acting: 185\n  by_consequence:\n    read: 159\n    write: 180\n    safety-critical: 4\n    physical: 1\n  human_in_the_loop_required: 4\noperations:\n- path: /annotation\n  method: get\n  operationId: annotation_find_annotation\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /annotation\n  method: post\n  operationId: annotation_createAnnotation_post_annotation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
   \      - high-value\n    audit: required\n- path: /annotation/counts\n  method: get\n  operationId: annotation_getItemListAnnotationCounts_counts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /annotation/folder/{id}\n  method: delete\n  operationId: annotation_deleteFolderAnnotations_delete_folder_id\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /annotation/folder/{id}\n  method: get\n  operationId: annotation_returnFolderAnnotations_folder_id\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /annotation/folder/{id}/access\n  method: put\n\
   \  operationId: annotation_setFolderAnnotationAccess_put_folder_id_access\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /annotation/folder/{id}/create\n  method: get\n  operationId: annotation_canCreateFolderAnnotations_folder_id_create\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /annotation/folder/{id}/present\n  method: get\n  operationId: annotation_existFolderAnnotations_folder_id_present\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /annotation/images\n  method: get\n  operationId: annotation_findAnnotatedImages_images\n  x-agentic-access:\n\
   \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /annotation/item/{id}\n  method: delete\n  operationId: annotation_deleteItemAnnotations_delete_item_id\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /annotation/item/{id}\n  method: get\n  operationId: annotation_getItemAnnotations_item_id\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /annotation/item/{id}\n  method: post\n  operationId: annotation_createItemAnnotations_post_item_id\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n  \
@@ -226,7 +226,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/emory-
   \ audit: required\n- path: /folder/{id}/position\n  method: get\n  operationId: folder_findPosition_id_position\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /folder/{id}/rootpath\n  method: get\n  operationId: folder_rootpath_id_rootpath\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /folder/{id}/yaml_config/{name}\n  method: get\n  operationId: folder_getYAMLConfigFile_id_yaml_config_name\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /folder/{id}/yaml_config/{name}\n  method: put\n  operationId: folder_putYAMLConfigFile_put_id_yaml_config_name\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n\
   \      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /group\n  method: get\n  operationId: group_find_group\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /group\n  method: post\n  operationId: group_createGroup_post_group\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (105 KB total) ---\n# Full source: https://artifacts.apis.io/emory/agentic-access/emory-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/emory/agentic-access/emory-agentic-access.yml
-summary_line: 344 operations · 186 acting · 4 human-in-the-loop
+summary_line: 344 operations · 185 acting · 4 human-in-the-loop
 tags:
 - University
 - Higher Education

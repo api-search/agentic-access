@@ -4,258 +4,60 @@ action_class_counts:
   acting: 143
   connected: 102
 api_specs:
-- filename: vng-realisatie-applicaties-api-openapi.yml
+- filename: vng-realisatie-autorisaties-openapi.yml
   format: yaml
-  label: VNG Realisatie Applicaties API
-  slug: vng-realisatie-applicaties-api
+  label: VNG Realisatie Autorisaties API
+  slug: vng-realisatie-autorisaties-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-applicaties-api-openapi.yml
-- filename: vng-realisatie-besluiten-api-openapi.yml
+  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-autorisaties-openapi.yml
+- filename: vng-realisatie-besluiten-openapi.yml
   format: yaml
   label: VNG Realisatie Besluiten API
   slug: vng-realisatie-besluiten-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-besluiten-api-openapi.yml
-- filename: vng-realisatie-besluitinformatieobjecten-api-openapi.yml
+  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-besluiten-openapi.yml
+- filename: vng-realisatie-catalogi-openapi.yml
   format: yaml
-  label: VNG Realisatie Besluitinformatieobjecten API
-  slug: vng-realisatie-besluitinformatieobjecten-api
+  label: VNG Realisatie Catalogi API
+  slug: vng-realisatie-catalogi-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-besluitinformatieobjecten-api-openapi.yml
-- filename: vng-realisatie-besluittypen-api-openapi.yml
+  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-catalogi-openapi.yml
+- filename: vng-realisatie-documenten-openapi.yml
   format: yaml
-  label: VNG Realisatie Besluittypen API
-  slug: vng-realisatie-besluittypen-api
+  label: VNG Realisatie Documenten API
+  slug: vng-realisatie-documenten-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-besluittypen-api-openapi.yml
-- filename: vng-realisatie-bestandsdelen-api-openapi.yml
+  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-documenten-openapi.yml
+- filename: vng-realisatie-klantinteracties-openapi.yml
   format: yaml
-  label: VNG Realisatie Bestandsdelen API
-  slug: vng-realisatie-bestandsdelen-api
+  label: VNG Realisatie Klantinteracties
+  slug: vng-realisatie-klantinteracties-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-bestandsdelen-api-openapi.yml
-- filename: vng-realisatie-catalogussen-api-openapi.yml
+  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-klantinteracties-openapi.yml
+- filename: vng-realisatie-notificaties-openapi.yml
   format: yaml
-  label: VNG Realisatie Catalogussen API
-  slug: vng-realisatie-catalogussen-api
+  label: VNG Realisatie Notification API
+  slug: vng-realisatie-notificaties-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-catalogussen-api-openapi.yml
-- filename: vng-realisatie-digitale-adressen-api-openapi.yml
+  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-notificaties-openapi.yml
+- filename: vng-realisatie-referentielijsten-openapi.yml
   format: yaml
-  label: VNG Realisatie Digitale adressen API
-  slug: vng-realisatie-digitale-adressen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-digitale-adressen-api-openapi.yml
-- filename: vng-realisatie-domains-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Domains API
-  slug: vng-realisatie-domains-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-domains-api-openapi.yml
-- filename: vng-realisatie-eigenschappen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Eigenschappen API
-  slug: vng-realisatie-eigenschappen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-eigenschappen-api-openapi.yml
-- filename: vng-realisatie-enkelvoudiginformatieobjecten-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Enkelvoudiginformatieobjecten API
-  slug: vng-realisatie-enkelvoudiginformatieobjecten-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-enkelvoudiginformatieobjecten-api-openapi.yml
-- filename: vng-realisatie-events-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Events API
-  slug: vng-realisatie-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-events-api-openapi.yml
-- filename: vng-realisatie-geautomatiseerde-actoren-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Geautomatiseerde actoren API
-  slug: vng-realisatie-geautomatiseerde-actoren-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-geautomatiseerde-actoren-api-openapi.yml
-- filename: vng-realisatie-gebruiksrechten-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Gebruiksrechten API
-  slug: vng-realisatie-gebruiksrechten-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-gebruiksrechten-api-openapi.yml
-- filename: vng-realisatie-health-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Health API
-  slug: vng-realisatie-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-health-api-openapi.yml
-- filename: vng-realisatie-informatieobjecttypen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Informatieobjecttypen API
-  slug: vng-realisatie-informatieobjecttypen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-informatieobjecttypen-api-openapi.yml
-- filename: vng-realisatie-interne-taken-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Interne taken API
-  slug: vng-realisatie-interne-taken-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-interne-taken-api-openapi.yml
-- filename: vng-realisatie-klantcontacten-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Klantcontacten API
-  slug: vng-realisatie-klantcontacten-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-klantcontacten-api-openapi.yml
-- filename: vng-realisatie-medewerkers-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Medewerkers API
-  slug: vng-realisatie-medewerkers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-medewerkers-api-openapi.yml
-- filename: vng-realisatie-objectinformatieobjecten-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Objectinformatieobjecten API
-  slug: vng-realisatie-objectinformatieobjecten-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-objectinformatieobjecten-api-openapi.yml
-- filename: vng-realisatie-organisaties-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Organisaties API
-  slug: vng-realisatie-organisaties-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-organisaties-api-openapi.yml
-- filename: vng-realisatie-organisatorische-eenheden-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Organisatorische eenheden API
-  slug: vng-realisatie-organisatorische-eenheden-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-organisatorische-eenheden-api-openapi.yml
-- filename: vng-realisatie-personen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Personen API
-  slug: vng-realisatie-personen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-personen-api-openapi.yml
-- filename: vng-realisatie-procestypen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Procestypen API
-  slug: vng-realisatie-procestypen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-procestypen-api-openapi.yml
-- filename: vng-realisatie-referentielijsten-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Referentielijsten API
+  label: VNG Realisatie Referentielijsten & Selectielijst API
   slug: vng-realisatie-referentielijsten-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-referentielijsten-api-openapi.yml
-- filename: vng-realisatie-resultaattypen-api-openapi.yml
+  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-referentielijsten-openapi.yml
+- filename: vng-realisatie-woz-bevragen-openapi.yml
   format: yaml
-  label: VNG Realisatie Resultaattypen API
-  slug: vng-realisatie-resultaattypen-api
+  label: VNG Realisatie BG IMWOZ WOZ
+  slug: vng-realisatie-woz-bevragen-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-resultaattypen-api-openapi.yml
-- filename: vng-realisatie-resultaattypeomschrijvingen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Resultaattypeomschrijvingen API
-  slug: vng-realisatie-resultaattypeomschrijvingen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-resultaattypeomschrijvingen-api-openapi.yml
-- filename: vng-realisatie-resultaten-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Resultaten API
-  slug: vng-realisatie-resultaten-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-resultaten-api-openapi.yml
-- filename: vng-realisatie-rollen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Rollen API
-  slug: vng-realisatie-rollen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-rollen-api-openapi.yml
-- filename: vng-realisatie-roltypen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Roltypen API
-  slug: vng-realisatie-roltypen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-roltypen-api-openapi.yml
-- filename: vng-realisatie-statussen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Statussen API
-  slug: vng-realisatie-statussen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-statussen-api-openapi.yml
-- filename: vng-realisatie-statustypen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Statustypen API
-  slug: vng-realisatie-statustypen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-statustypen-api-openapi.yml
-- filename: vng-realisatie-subscriptions-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Subscriptions API
-  slug: vng-realisatie-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-subscriptions-api-openapi.yml
-- filename: vng-realisatie-verzendingen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Verzendingen API
-  slug: vng-realisatie-verzendingen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-verzendingen-api-openapi.yml
-- filename: vng-realisatie-wozobject-woz-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Wozobject (WOZ) API
-  slug: vng-realisatie-wozobject-woz-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-wozobject-woz-api-openapi.yml
-- filename: vng-realisatie-zaakcontactmomenten-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Zaakcontactmomenten API
-  slug: vng-realisatie-zaakcontactmomenten-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-zaakcontactmomenten-api-openapi.yml
-- filename: vng-realisatie-zaakinformatieobjecten-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Zaakinformatieobjecten API
-  slug: vng-realisatie-zaakinformatieobjecten-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-zaakinformatieobjecten-api-openapi.yml
-- filename: vng-realisatie-zaakobjecten-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Zaakobjecten API
-  slug: vng-realisatie-zaakobjecten-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-zaakobjecten-api-openapi.yml
-- filename: vng-realisatie-zaakobjecttypen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Zaakobjecttypen API
-  slug: vng-realisatie-zaakobjecttypen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-zaakobjecttypen-api-openapi.yml
-- filename: vng-realisatie-zaaktype-informatieobjecttypen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Zaaktype Informatieobjecttypen API
-  slug: vng-realisatie-zaaktype-informatieobjecttypen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-zaaktype-informatieobjecttypen-api-openapi.yml
-- filename: vng-realisatie-zaaktypen-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Zaaktypen API
-  slug: vng-realisatie-zaaktypen-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-zaaktypen-api-openapi.yml
-- filename: vng-realisatie-zaakverzoeken-api-openapi.yml
-  format: yaml
-  label: VNG Realisatie Zaakverzoeken API
-  slug: vng-realisatie-zaakverzoeken-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-zaakverzoeken-api-openapi.yml
-- filename: vng-realisatie-zaken-api-openapi.yml
+  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-woz-bevragen-openapi.yml
+- filename: vng-realisatie-zaken-openapi.yml
   format: yaml
   label: VNG Realisatie Zaken API
   slug: vng-realisatie-zaken-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-zaken-api-openapi.yml
+  url: https://artifacts.apis.io/vng-realisatie/openapi/vng-realisatie-zaken-openapi.yml
 consequence_counts:
   read: 102
   write: 143
@@ -264,7 +66,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Vng Realisatie Agentic Access
+name: VNG Realisatie Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 245
@@ -281,7 +83,7 @@ slug: vng-realisatie-agentic-access
 source_filename: vng-realisatie-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-10-09'\nmethod: generated\nsource: openapi/vng-realisatie-autorisaties-openapi.yml, openapi/vng-realisatie-besluiten-openapi.yml,\n  openapi/vng-realisatie-catalogi-openapi.yml, openapi/vng-realisatie-documenten-openapi.yml,\n  openapi/vng-realisatie-klantinteracties-openapi.yml, openapi/vng-realisatie-notificaties-openapi.yml,\n  openapi/vng-realisatie-referentielijsten-openapi.yml, openapi/vng-realisatie-woz-bevragen-openapi.yml,\n  openapi/vng-realisatie-zaken-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 245\n  by_action_class:\n    connected: 102\n    acting: 143\n  by_consequence:\n    read: 102\n    write: 143\n  human_in_the_loop_required: 0\noperations:\n- path: /applicaties\n  method: get\n  operationId:\
+source_yaml: "generated: '2026-11-11'\nmethod: generated\nsource: openapi/vng-realisatie-autorisaties-openapi.yml, openapi/vng-realisatie-besluiten-openapi.yml,\n  openapi/vng-realisatie-catalogi-openapi.yml, openapi/vng-realisatie-documenten-openapi.yml,\n  openapi/vng-realisatie-klantinteracties-openapi.yml, openapi/vng-realisatie-notificaties-openapi.yml,\n  openapi/vng-realisatie-referentielijsten-openapi.yml, openapi/vng-realisatie-woz-bevragen-openapi.yml,\n  openapi/vng-realisatie-zaken-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 245\n  by_action_class:\n    connected: 102\n    acting: 143\n  by_consequence:\n    read: 102\n    write: 143\n  human_in_the_loop_required: 0\noperations:\n- path: /applicaties\n  method: get\n  operationId:\
   \ applicatie_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - autorisaties.lezen\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /applicaties\n  method: post\n  operationId: applicatie_create\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - autorisaties.bijwerken\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /applicaties/consumer\n  method: get\n  operationId: applicatie_consumer\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - autorisaties.lezen\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /applicaties/{uuid}\n  method: get\n  operationId: applicatie_read\n  x-agentic-access:\n    action-class: connected\n    consequence:\
   \ read\n    subject: optional\n    scope:\n    - autorisaties.lezen\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /applicaties/{uuid}\n  method: put\n  operationId: applicatie_update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - autorisaties.bijwerken\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /applicaties/{uuid}\n  method: patch\n  operationId: applicatie_partial_update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - autorisaties.bijwerken\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /applicaties/{uuid}\n  method: delete\n  operationId: applicatie_delete\n\
   \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - autorisaties.bijwerken\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /besluiten\n  method: get\n  operationId: besluit_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - besluiten.lezen\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /besluiten\n  method: post\n  operationId: besluit_create\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - besluiten.aanmaken\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /besluiten/{besluit_uuid}/audittrail\n  method:\

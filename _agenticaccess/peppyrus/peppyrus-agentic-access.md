@@ -36,7 +36,7 @@ source_yaml_url: https://artifacts.apis.io/peppyrus/agentic-access/peppyrus-agen
 summary_line: 12 operations · 3 acting
 tags:
 - Company
-- PEPPOL
+- Peppol
 - E-Invoicing
 - Free
 ---

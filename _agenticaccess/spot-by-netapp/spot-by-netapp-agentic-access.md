@@ -72,7 +72,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Spot By Netapp Agentic Access
+name: Spot by NetApp Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 36

@@ -1,8 +1,8 @@
 ---
-acting_count: 844
+acting_count: 836
 action_class_counts:
-  acting: 844
-  connected: 635
+  acting: 836
+  connected: 643
 api_specs:
 - filename: openmetadata-agent-executions-api-openapi.yml
   format: yaml
@@ -533,16 +533,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openmetadata/openapi/openmetadata-search-index-api-openapi.yml
 consequence_counts:
-  physical: 6
-  read: 635
-  safety-critical: 12
-  write: 826
+  physical: 5
+  read: 643
+  safety-critical: 10
+  write: 821
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 12
+human_in_the_loop: 10
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Openmetadata Agentic Access
+name: OpenMetadata Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -565,16 +565,6 @@ notable_actions:
   human_in_the_loop: required
   method: PUT
   path: /v1/notificationTemplates/{id}/reset
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v1/openlineage/lineage
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v1/openlineage/lineage/batch
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -630,19 +620,14 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /v1/services/ingestionPipelines/deploy/{id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /v1/users/resendRegistrationToken
 operation_count: 1479
-overview: 'OpenMetadata exposes 1479 API operations that an AI agent could call, of which 844 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'OpenMetadata exposes 1479 API operations that an AI agent could call, of which 836 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 635 read, 826 write, 6 physical, and 12 safety-critical.
+  By consequence: 643 read, 821 write, 5 physical, and 10 safety-critical.
 
 
-  12 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  10 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -652,12 +637,12 @@ slug: openmetadata-agentic-access
 source_filename: openmetadata-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/openmetadata-agent-executions-api-openapi.yml, openapi/openmetadata-ai-applications-api-openapi.yml,\n  openapi/openmetadata-ai-governance-policies-api-openapi.yml, openapi/openmetadata-api-collections-api-openapi.yml,\n  openapi/openmetadata-api-endpoint-api-openapi.yml, openapi/openmetadata-api-services-api-openapi.yml,\n  openapi/openmetadata-apps-api-openapi.yml, openapi/openmetadata-audit-logs-api-openapi.yml,\n  openapi/openmetadata-bots-api-openapi.yml, openapi/openmetadata-changesummary-api-openapi.yml,\n  openapi/openmetadata-charts-api-openapi.yml, openapi/openmetadata-classifications-api-openapi.yml,\n  openapi/openmetadata-columns-api-openapi.yml, openapi/openmetadata-containers-api-openapi.yml,\n  openapi/openmetadata-dashboard-data-models-api-openapi.yml, openapi/openmetadata-dashboard-services-api-openapi.yml,\n  openapi/openmetadata-dashboards-api-openapi.yml, openapi/openmetadata-data-contracts-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/openmetadata-agent-executions-api-openapi.yml, openapi/openmetadata-ai-applications-api-openapi.yml,\n  openapi/openmetadata-ai-governance-policies-api-openapi.yml, openapi/openmetadata-api-collections-api-openapi.yml,\n  openapi/openmetadata-api-endpoint-api-openapi.yml, openapi/openmetadata-api-services-api-openapi.yml,\n  openapi/openmetadata-apps-api-openapi.yml, openapi/openmetadata-audit-logs-api-openapi.yml,\n  openapi/openmetadata-bots-api-openapi.yml, openapi/openmetadata-changesummary-api-openapi.yml,\n  openapi/openmetadata-charts-api-openapi.yml, openapi/openmetadata-classifications-api-openapi.yml,\n  openapi/openmetadata-columns-api-openapi.yml, openapi/openmetadata-containers-api-openapi.yml,\n  openapi/openmetadata-dashboard-data-models-api-openapi.yml, openapi/openmetadata-dashboard-services-api-openapi.yml,\n  openapi/openmetadata-dashboards-api-openapi.yml, openapi/openmetadata-data-contracts-api-openapi.yml,\n\
   \  openapi/openmetadata-data-quality-api-openapi.yml, openapi/openmetadata-database-schemas-api-openapi.yml,\n  openapi/openmetadata-database-services-api-openapi.yml, openapi/openmetadata-databases-api-openapi.yml,\n  openapi/openmetadata-directories-api-openapi.yml, openapi/openmetadata-document-store-api-openapi.yml,\n  openapi/openmetadata-domains-api-openapi.yml, openapi/openmetadata-drive-services-api-openapi.yml,\n  openapi/openmetadata-events-api-openapi.yml, openapi/openmetadata-feeds-api-openapi.yml, openapi/openmetadata-files-api-openapi.yml,\n  openapi/openmetadata-glossaries-api-openapi.yml, openapi/openmetadata-ingestion-pipelines-api-openapi.yml,\n  openapi/openmetadata-learning-resources-api-openapi.yml, openapi/openmetadata-lineage-api-openapi.yml,\n  openapi/openmetadata-llm-models-api-openapi.yml, openapi/openmetadata-llm-services-api-openapi.yml,\n  openapi/openmetadata-mcp-executions-api-openapi.yml, openapi/openmetadata-mcp-servers-api-openapi.yml,\n  openapi/openmetadata-mcp-services-api-openapi.yml,\
   \ openapi/openmetadata-mcp-usage-api-openapi.yml,\n  openapi/openmetadata-messaging-services-api-openapi.yml, openapi/openmetadata-metadata-api-openapi.yml,\n  openapi/openmetadata-metadata-services-api-openapi.yml, openapi/openmetadata-metrics-api-openapi.yml,\n  openapi/openmetadata-ml-model-services-api-openapi.yml, openapi/openmetadata-ml-models-api-openapi.yml,\n  openapi/openmetadata-notification-templates-api-openapi.yml, openapi/openmetadata-object-store-services-api-openapi.yml,\n  openapi/openmetadata-openlineage-api-openapi.yml, openapi/openmetadata-openmetadata-apis-api-openapi.yml,\n  openapi/openmetadata-permissions-api-openapi.yml, openapi/openmetadata-personas-api-openapi.yml,\n  openapi/openmetadata-pipeline-services-api-openapi.yml, openapi/openmetadata-pipelines-api-openapi.yml,\n  openapi/openmetadata-policies-api-openapi.yml, openapi/openmetadata-prompt-templates-api-openapi.yml,\n  openapi/openmetadata-queries-api-openapi.yml, openapi/openmetadata-query-cost-record-manager-api-openapi.yml,\n\
   \  openapi/openmetadata-rdf-api-openapi.yml, openapi/openmetadata-rdf-sql-api-openapi.yml, openapi/openmetadata-reports-beta-api-openapi.yml,\n  openapi/openmetadata-roles-api-openapi.yml, openapi/openmetadata-scim-api-openapi.yml, openapi/openmetadata-search-api-openapi.yml,\n  openapi/openmetadata-search-index-api-openapi.yml, openapi/openmetadata-search-reindex-api-openapi.yml,\n  openapi/openmetadata-search-services-api-openapi.yml, openapi/openmetadata-security-services-api-openapi.yml,\n  openapi/openmetadata-spreadsheets-api-openapi.yml, openapi/openmetadata-stored-procedures-api-openapi.yml,\n  openapi/openmetadata-suggestions-api-openapi.yml, openapi/openmetadata-swagger-json-api-openapi.yml,\n  openapi/openmetadata-swagger-yaml-api-openapi.yml, openapi/openmetadata-system-api-openapi.yml,\n  openapi/openmetadata-tables-api-openapi.yml, openapi/openmetadata-teams-api-openapi.yml, openapi/openmetadata-test-case-incident-manager-api-openapi.yml,\n  openapi/openmetadata-test-case-results-api-openapi.yml,\
-  \ openapi/openmetadata-test-cases-api-openapi.yml,\n  openapi/openmetadata-test-definitions-api-openapi.yml, openapi/openmetadata-test-suites-api-openapi.yml,\n  openapi/openmetadata-topics-api-openapi.yml, openapi/openmetadata-usage-api-openapi.yml, openapi/openmetadata-users-api-openapi.yml,\n  openapi/openmetadata-vector-search-api-openapi.yml, openapi/openmetadata-workflow-definitions-api-openapi.yml,\n  openapi/openmetadata-workflow-instance-states-api-openapi.yml, openapi/openmetadata-workflow-instances-api-openapi.yml,\n  openapi/openmetadata-worksheets-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1479\n  by_action_class:\n    connected: 635\n    acting: 844\n  by_consequence:\n    read: 635\n    write: 826\n    physical: 6\n \
-  \   safety-critical: 12\n  human_in_the_loop_required: 12\noperations:\n- path: /v1/agentExecutions\n  method: get\n  operationId: listAgentExecutions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/agentExecutions\n  method: post\n  operationId: createAgentExecution\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/agentExecutions/{id}\n  method: get\n  operationId: getAgentExecutionByID\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/agentExecutions/{id}\n  method: delete\n  operationId: deleteAgentExecution\n  x-agentic-access:\n\
+  \ openapi/openmetadata-test-cases-api-openapi.yml,\n  openapi/openmetadata-test-definitions-api-openapi.yml, openapi/openmetadata-test-suites-api-openapi.yml,\n  openapi/openmetadata-topics-api-openapi.yml, openapi/openmetadata-usage-api-openapi.yml, openapi/openmetadata-users-api-openapi.yml,\n  openapi/openmetadata-vector-search-api-openapi.yml, openapi/openmetadata-workflow-definitions-api-openapi.yml,\n  openapi/openmetadata-workflow-instance-states-api-openapi.yml, openapi/openmetadata-workflow-instances-api-openapi.yml,\n  openapi/openmetadata-worksheets-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1479\n  by_action_class:\n    connected: 643\n    acting: 836\n  by_consequence:\n    read: 643\n    write: 821\n    physical: 5\n \
+  \   safety-critical: 10\n  human_in_the_loop_required: 10\noperations:\n- path: /v1/agentExecutions\n  method: get\n  operationId: listAgentExecutions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/agentExecutions\n  method: post\n  operationId: createAgentExecution\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/agentExecutions/{id}\n  method: get\n  operationId: getAgentExecutionByID\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/agentExecutions/{id}\n  method: delete\n  operationId: deleteAgentExecution\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/agentExecutions/{agentId}/{timestamp}\n  method: delete\n  operationId: deleteAgentExecutionData\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/aiApplications/{id}/followers\n  method: put\n  operationId: addFollower\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
   - path: /v1/aiApplications\n  method: get\n  operationId: listAIApplications\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/aiApplications\n  method: put\n  operationId: createOrUpdateAIApplication\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/aiApplications\n  method: post\n  operationId: createAIApplication\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/aiApplications/{id}\n  method: get\n  operationId:\
   \ getAIApplicationByID\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/aiApplications/{id}\n  method: delete\n  operationId: deleteAIApplication\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/aiApplications/{id}\n  method: patch\n  operationId: patchAIApplication_1\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/aiApplications/name/{fqn}\n  method: get\n  operationId: getAIApplicationByFQN\n  x-agentic-access:\n\
@@ -685,9 +670,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/openme
   \ patchAPIService\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/services/apiServices/{id}\n  method: get\n  operationId: getAPIServiceByID\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/services/apiServices/{id}\n  method: delete\n  operationId: deleteAPIService\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/services/apiServices/{id}\n  method: patch\n  operationId: patchAPIService_1\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/services/apiServices/async/{id}\n  method: delete\n  operationId: deleteAPIServiceAsync\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/services/apiServices/{id}/followers/{userId}\n  method: delete\n  operationId: deleteFollower_15\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
   \    audit: required\n- path: /v1/services/apiServices/name/{name}\n  method: get\n  operationId: getAPIServiceByFQN\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/services/apiServices/{id}/versions/{version}\n  method: get\n  operationId: getSpecificAPIServiceVersion\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/services/apiServices/history\n  method: get\n  operationId: listAllEntityVersionsByTimestamp_40\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/services/apiServices/{id}/versions\n  method: get\n  operationId: listAllAPIServiceVersion\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n    \
-  \  max-ttl: 3600\n    audit: none\n- path: /v1/services/apiServices/restore\n  method: put\n  operationId: restore_30\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/apps/marketplace\n  method: get\n  operationId: listApplications\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (439 KB total) ---\n# Full source: https://artifacts.apis.io/openmetadata/agentic-access/openmetadata-agentic-access.yml\n"
+  \  max-ttl: 3600\n    audit: none\n- path: /v1/services/apiServices/restore\n  method: put\n  operationId: restore_30\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/apps/marketplace\n  method: get\n  operationId: listApplications\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (438 KB total) ---\n# Full source: https://artifacts.apis.io/openmetadata/agentic-access/openmetadata-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/openmetadata/agentic-access/openmetadata-agentic-access.yml
-summary_line: 1479 operations · 844 acting · 12 human-in-the-loop
+summary_line: 1479 operations · 836 acting · 10 human-in-the-loop
 tags:
 - Data Catalog
 - Metadata

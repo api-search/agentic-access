@@ -50,7 +50,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Streem Com Agentic Access
+name: Greply Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

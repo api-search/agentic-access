@@ -3,18 +3,96 @@ acting_count: 0
 action_class_counts:
   connected: 4
 api_specs:
-- filename: microsoft-azure-maps-geocoding-api-openapi.yml
-  format: yaml
-  label: Azure Maps Geocoding API
-  slug: microsoft-azure-maps-geocoding-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-geocoding-api-openapi.yml
 - filename: microsoft-azure-maps-search-api-openapi.yml
   format: yaml
   label: Azure Maps Search API
   slug: microsoft-azure-maps-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-search-api-openapi.yml
+- filename: microsoft-azure-maps-geocode-api-openapi.yml
+  format: yaml
+  label: Azure Maps Geocode API
+  slug: microsoft-azure-maps-geocode-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-geocode-api-openapi.yml
+- filename: microsoft-azure-maps-geocode-autocomplete-api-openapi.yml
+  format: yaml
+  label: Azure Maps Geocode:autocomplete API
+  slug: microsoft-azure-maps-geocode-autocomplete-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-geocode-autocomplete-api-openapi.yml
+- filename: microsoft-azure-maps-geocode-batch-api-openapi.yml
+  format: yaml
+  label: Azure Maps Geocode:batch API
+  slug: microsoft-azure-maps-geocode-batch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-geocode-batch-api-openapi.yml
+- filename: microsoft-azure-maps-geolocation-api-openapi.yml
+  format: yaml
+  label: Azure Maps Geolocation API
+  slug: microsoft-azure-maps-geolocation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-geolocation-api-openapi.yml
+- filename: microsoft-azure-maps-map-api-openapi.yml
+  format: yaml
+  label: Azure Maps Map API
+  slug: microsoft-azure-maps-map-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-map-api-openapi.yml
+- filename: microsoft-azure-maps-reversegeocode-api-openapi.yml
+  format: yaml
+  label: Azure Maps Reverse Geocode API
+  slug: microsoft-azure-maps-reversegeocode-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-reversegeocode-api-openapi.yml
+- filename: microsoft-azure-maps-reversegeocode-batch-api-openapi.yml
+  format: yaml
+  label: Azure Maps Reverse Geocode:batch API
+  slug: microsoft-azure-maps-reversegeocode-batch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-reversegeocode-batch-api-openapi.yml
+- filename: microsoft-azure-maps-route-api-openapi.yml
+  format: yaml
+  label: Azure Maps Route API
+  slug: microsoft-azure-maps-route-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-route-api-openapi.yml
+- filename: microsoft-azure-maps-timezone-api-openapi.yml
+  format: yaml
+  label: Azure Maps Timezone API
+  slug: microsoft-azure-maps-timezone-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-timezone-api-openapi.yml
+- filename: microsoft-azure-maps-traffic-api-openapi.yml
+  format: yaml
+  label: Azure Maps Traffic API
+  slug: microsoft-azure-maps-traffic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-traffic-api-openapi.yml
+- filename: microsoft-azure-maps-weather-api-openapi.yml
+  format: yaml
+  label: Azure Maps Weather API
+  slug: microsoft-azure-maps-weather-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-weather-api-openapi.yml
+- filename: microsoft-azure-maps-accounts-api-openapi.yml
+  format: yaml
+  label: Azure Maps Accounts API
+  slug: microsoft-azure-maps-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-accounts-api-openapi.yml
+- filename: microsoft-azure-maps-creators-api-openapi.yml
+  format: yaml
+  label: Azure Maps Creators API
+  slug: microsoft-azure-maps-creators-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-creators-api-openapi.yml
+- filename: microsoft-azure-maps-operations-api-openapi.yml
+  format: yaml
+  label: Azure Maps Operations API
+  slug: microsoft-azure-maps-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-operations-api-openapi.yml
 consequence_counts:
   read: 4
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -22,7 +100,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Maps Agentic Access
+name: Azure Maps Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

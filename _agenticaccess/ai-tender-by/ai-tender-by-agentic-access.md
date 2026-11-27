@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Ai Tender By Agentic Access
+name: AI-TENDER Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4
@@ -48,5 +48,5 @@ tags:
 - Tender
 - Government Procurement
 - Belarus
-- Invitation-only
+- Invitation-Only
 ---

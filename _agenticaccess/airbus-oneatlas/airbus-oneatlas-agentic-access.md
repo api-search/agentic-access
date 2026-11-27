@@ -308,7 +308,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Airbus Oneatlas Agentic Access
+name: Airbus OneAtlas Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

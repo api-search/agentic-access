@@ -1,8 +1,8 @@
 ---
-acting_count: 133
+acting_count: 132
 action_class_counts:
-  acting: 133
-  connected: 130
+  acting: 132
+  connected: 131
 api_specs:
 - filename: bigeye-agentservice-api-openapi.yml
   format: yaml
@@ -269,10 +269,9 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bigeye/openapi/bigeye-search-service-api-openapi.yml
 consequence_counts:
-  physical: 5
-  read: 130
+  read: 131
   safety-critical: 5
-  write: 123
+  write: 127
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 5
 kind: agentic-access
@@ -306,36 +305,11 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /api/v1/sds/scan-job/{id}/terminate
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /api/v1/lineage/nodes/{dataNodeId}/relationships
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/v1/lineage/relationships
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /api/v1/lineage/relationships/{lineageRelationshipId}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/v1/metric-observed-column
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/v1/metric-observed-column/delete
 operation_count: 263
-overview: 'Bigeye exposes 263 API operations that an AI agent could call, of which 133 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Bigeye exposes 263 API operations that an AI agent could call, of which 132 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 130 read, 123 write, 5 physical, and 5 safety-critical.
+  By consequence: 131 read, 127 write, and 5 safety-critical.
 
 
   5 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -348,9 +322,9 @@ slug: bigeye-agentic-access
 source_filename: bigeye-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/bigeye-agentservice-api-openapi.yml, openapi/bigeye-api-key-service-api-openapi.yml,\n  openapi/bigeye-catalogrebuildsservice-api-openapi.yml, openapi/bigeye-classifierservice-api-openapi.yml,\n  openapi/bigeye-collectionservice-api-openapi.yml, openapi/bigeye-collectionv2service-api-openapi.yml,\n  openapi/bigeye-columnservice-api-openapi.yml, openapi/bigeye-companyservice-api-openapi.yml,\n  openapi/bigeye-comparisontableservice-api-openapi.yml, openapi/bigeye-configservice-api-openapi.yml,\n  openapi/bigeye-customruleservice-api-openapi.yml, openapi/bigeye-dashboardservice-api-openapi.yml,\n  openapi/bigeye-dataclasscategoryservice-api-openapi.yml, openapi/bigeye-dataclassservice-api-openapi.yml,\n  openapi/bigeye-deltaservice-api-openapi.yml, openapi/bigeye-dimensionservice-api-openapi.yml,\n  openapi/bigeye-favoriteservice-api-openapi.yml, openapi/bigeye-groupservice-api-openapi.yml,\n  openapi/bigeye-integrationservice-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/bigeye-agentservice-api-openapi.yml, openapi/bigeye-api-key-service-api-openapi.yml,\n  openapi/bigeye-catalogrebuildsservice-api-openapi.yml, openapi/bigeye-classifierservice-api-openapi.yml,\n  openapi/bigeye-collectionservice-api-openapi.yml, openapi/bigeye-collectionv2service-api-openapi.yml,\n  openapi/bigeye-columnservice-api-openapi.yml, openapi/bigeye-companyservice-api-openapi.yml,\n  openapi/bigeye-comparisontableservice-api-openapi.yml, openapi/bigeye-configservice-api-openapi.yml,\n  openapi/bigeye-customruleservice-api-openapi.yml, openapi/bigeye-dashboardservice-api-openapi.yml,\n  openapi/bigeye-dataclasscategoryservice-api-openapi.yml, openapi/bigeye-dataclassservice-api-openapi.yml,\n  openapi/bigeye-deltaservice-api-openapi.yml, openapi/bigeye-dimensionservice-api-openapi.yml,\n  openapi/bigeye-favoriteservice-api-openapi.yml, openapi/bigeye-groupservice-api-openapi.yml,\n  openapi/bigeye-integrationservice-api-openapi.yml,\
   \ openapi/bigeye-issueservice-api-openapi.yml,\n  openapi/bigeye-joinservice-api-openapi.yml, openapi/bigeye-lineageservice-api-openapi.yml,\n  openapi/bigeye-lineagev2service-api-openapi.yml, openapi/bigeye-metricobservedcolumnservice-api-openapi.yml,\n  openapi/bigeye-metricservice-api-openapi.yml, openapi/bigeye-metrictemplateservice-api-openapi.yml,\n  openapi/bigeye-namedscheduleservice-api-openapi.yml, openapi/bigeye-objectownerservice-api-openapi.yml,\n  openapi/bigeye-query-service-api-openapi.yml, openapi/bigeye-roleservice-api-openapi.yml,\n  openapi/bigeye-scanjobservice-api-openapi.yml, openapi/bigeye-scanrunservice-api-openapi.yml,\n  openapi/bigeye-schemachangeservice-api-openapi.yml, openapi/bigeye-schemaservice-api-openapi.yml,\n  openapi/bigeye-search-service-api-openapi.yml, openapi/bigeye-serviceaccountapikeyservice-api-openapi.yml,\n  openapi/bigeye-sourceservice-api-openapi.yml, openapi/bigeye-tableservice-api-openapi.yml,\n  openapi/bigeye-tagservice-api-openapi.yml,\
-  \ openapi/bigeye-userservice-api-openapi.yml, openapi/bigeye-virtualtableservice-api-openapi.yml,\n  openapi/bigeye-workflowservice-api-openapi.yml, openapi/bigeye-workflowv2service-api-openapi.yml,\n  openapi/bigeye-workspaceservice-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 263\n  by_action_class:\n    connected: 130\n    acting: 133\n  by_consequence:\n    read: 130\n    write: 123\n    safety-critical: 5\n    physical: 5\n  human_in_the_loop_required: 5\noperations:\n- path: /api/v1/agent/public-key/bigeye\n  method: get\n  operationId: AgentService_GetBigeyePublicKey\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/agent/public-key\n\
+  \ openapi/bigeye-userservice-api-openapi.yml, openapi/bigeye-virtualtableservice-api-openapi.yml,\n  openapi/bigeye-workflowservice-api-openapi.yml, openapi/bigeye-workflowv2service-api-openapi.yml,\n  openapi/bigeye-workspaceservice-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 263\n  by_action_class:\n    connected: 131\n    acting: 132\n  by_consequence:\n    read: 131\n    write: 127\n    safety-critical: 5\n  human_in_the_loop_required: 5\noperations:\n- path: /api/v1/agent/public-key/bigeye\n  method: get\n  operationId: AgentService_GetBigeyePublicKey\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/agent/public-key\n\
   \  method: get\n  operationId: AgentService_GetCompanyPublicKey\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/agent/public-key\n  method: put\n  operationId: AgentService_SetCompanyPublicKey\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/agent/health/ping\n  method: get\n  operationId: AgentService_PingAgents\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/agent/health\n  method: get\n  operationId: AgentService_RetrieveAgentHealth\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
   \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/agent/validate/source/{sourceId}\n  method: get\n  operationId: AgentService_ValidateAgentForSource\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/agent-api-keys/{apiKeyId}\n  method: delete\n  operationId: ApiKeyService_DeleteAgentApiKey\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/personal-api-keys/{apiKeyId}\n  method: delete\n  operationId: ApiKeyService_DeletePersonalApiKey\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
   \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/agent-api-keys\n  method: get\n  operationId: ApiKeyService_GetAllAgentApiKeys\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/agent-api-keys\n  method: post\n  operationId: ApiKeyService_CreateAgentApiKey\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/personal-api-keys\n  method: get\n  operationId: ApiKeyService_GetAllPersonalApiKeys\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/agent-api-keys/verify\n  method:\
@@ -383,7 +357,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/bigeye
   \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/integrations/dbt/jobs/runs/{dbtJobRunId}\n  method: get\n  operationId: IntegrationService_GetDbtJobRunResponse\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/integrations/dbt/projects/{dbtProjectId}/jobs\n  method: get\n  operationId: IntegrationService_GetDbtJobsForProject\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/integrations/dbt/projects/{dbtProjectId}\n  method: get\n  operationId: IntegrationService_GetDbtProject\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/integrations/{integrationId}/entities\n  method: get\n  operationId: IntegrationService_GetEntitiesForIntegration\n\
   \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/integrations/{integrationId}\n  method: delete\n  operationId: IntegrationService_DeleteIntegration\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/integrations/{integrationId}\n  method: get\n  operationId: IntegrationService_GetIntegration\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (81 KB total) ---\n# Full source: https://artifacts.apis.io/bigeye/agentic-access/bigeye-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/bigeye/agentic-access/bigeye-agentic-access.yml
-summary_line: 263 operations · 133 acting · 5 human-in-the-loop
+summary_line: 263 operations · 132 acting · 5 human-in-the-loop
 tags:
 - Company
 - Data Observability

@@ -1277,10 +1277,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mist/openapi/mist-mist-api-api-openapi.yml
 consequence_counts:
-  physical: 31
+  physical: 16
   read: 526
   safety-critical: 15
-  write: 478
+  write: 493
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 15
 kind: agentic-access
@@ -1373,11 +1373,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/v1/orgs/{org_id}/clients/{client_mac}/coa
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /api/v1/orgs/{org_id}/nac_clients/{client_mac}/coa
 - action_class: acting
   consequence: physical
@@ -1392,33 +1387,38 @@ notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
-  method: DELETE
-  path: /api/v1/orgs/{org_id}/setting/blacklist
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /api/v1/orgs/{org_id}/setting/blacklist
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
   method: POST
   path: /api/v1/orgs/{org_id}/wired_clients/{client_mac}/coa
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/v1/sites/{site_id}/clients/{client_mac}/coa
+  path: /api/v1/sites/{site_id}/devices/send_ble_beacon
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /api/v1/sites/{site_id}/devices/{device_id}/local_port_config
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /api/v1/sites/{site_id}/devices/{device_id}/local_port_config
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/v1/sites/{site_id}/clients/{client_mac}/disconnect
+  path: /api/v1/sites/{site_id}/devices/{device_id}/set_vc_port_mode
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /api/v1/sites/{site_id}/devices/{device_id}/vc
 operation_count: 1050
 overview: 'Mist exposes 1050 API operations that an AI agent could call, of which 524 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 526 read, 478 write, 31 physical, and 15 safety-critical.
+  By consequence: 526 read, 493 write, 16 physical, and 15 safety-critical.
 
 
   15 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -1431,7 +1431,7 @@ slug: mist-agentic-access
 source_filename: mist-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/mist-admins-api-openapi.yml, openapi/mist-admins-login-api-openapi.yml, openapi/mist-admins-login-oauth2-api-openapi.yml,\n  openapi/mist-admins-logout-api-openapi.yml, openapi/mist-admins-lookup-api-openapi.yml, openapi/mist-admins-recover-password-api-openapi.yml,\n  openapi/mist-constants-definitions-api-openapi.yml, openapi/mist-constants-events-api-openapi.yml,\n  openapi/mist-constants-models-api-openapi.yml, openapi/mist-installer-api-openapi.yml, openapi/mist-msps-admins-api-openapi.yml,\n  openapi/mist-msps-api-openapi.yml, openapi/mist-msps-inventory-api-openapi.yml, openapi/mist-msps-licenses-api-openapi.yml,\n  openapi/mist-msps-logo-api-openapi.yml, openapi/mist-msps-logs-api-openapi.yml, openapi/mist-msps-marvis-api-openapi.yml,\n  openapi/mist-msps-org-groups-api-openapi.yml, openapi/mist-msps-orgs-api-openapi.yml, openapi/mist-msps-sles-api-openapi.yml,\n  openapi/mist-msps-sso-api-openapi.yml, openapi/mist-msps-sso-roles-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/mist-admins-api-openapi.yml, openapi/mist-admins-login-api-openapi.yml, openapi/mist-admins-login-oauth2-api-openapi.yml,\n  openapi/mist-admins-logout-api-openapi.yml, openapi/mist-admins-lookup-api-openapi.yml, openapi/mist-admins-recover-password-api-openapi.yml,\n  openapi/mist-constants-definitions-api-openapi.yml, openapi/mist-constants-events-api-openapi.yml,\n  openapi/mist-constants-models-api-openapi.yml, openapi/mist-installer-api-openapi.yml, openapi/mist-msps-admins-api-openapi.yml,\n  openapi/mist-msps-api-openapi.yml, openapi/mist-msps-inventory-api-openapi.yml, openapi/mist-msps-licenses-api-openapi.yml,\n  openapi/mist-msps-logo-api-openapi.yml, openapi/mist-msps-logs-api-openapi.yml, openapi/mist-msps-marvis-api-openapi.yml,\n  openapi/mist-msps-org-groups-api-openapi.yml, openapi/mist-msps-orgs-api-openapi.yml, openapi/mist-msps-sles-api-openapi.yml,\n  openapi/mist-msps-sso-api-openapi.yml, openapi/mist-msps-sso-roles-api-openapi.yml,\
   \ openapi/mist-msps-tickets-api-openapi.yml,\n  openapi/mist-orgs-admins-api-openapi.yml, openapi/mist-orgs-advanced-anti-malware-profiles-api-openapi.yml,\n  openapi/mist-orgs-alarm-templates-api-openapi.yml, openapi/mist-orgs-alarms-api-openapi.yml,\n  openapi/mist-orgs-antivirus-profiles-api-openapi.yml, openapi/mist-orgs-ap-templates-api-openapi.yml,\n  openapi/mist-orgs-api-openapi.yml, openapi/mist-orgs-api-tokens-api-openapi.yml, openapi/mist-orgs-asset-filters-api-openapi.yml,\n  openapi/mist-orgs-assets-api-openapi.yml, openapi/mist-orgs-cert-api-openapi.yml, openapi/mist-orgs-clients-marvis-api-openapi.yml,\n  openapi/mist-orgs-clients-nac-api-openapi.yml, openapi/mist-orgs-clients-sdk-api-openapi.yml,\n  openapi/mist-orgs-clients-wan-api-openapi.yml, openapi/mist-orgs-clients-wired-api-openapi.yml,\n  openapi/mist-orgs-clients-wireless-api-openapi.yml, openapi/mist-orgs-crl-api-openapi.yml,\n  openapi/mist-orgs-device-profiles-api-openapi.yml, openapi/mist-orgs-devices-aos-api-openapi.yml,\n\
   \  openapi/mist-orgs-devices-api-openapi.yml, openapi/mist-orgs-devices-others-api-openapi.yml,\n  openapi/mist-orgs-devices-ssr-api-openapi.yml, openapi/mist-orgs-events-api-openapi.yml, openapi/mist-orgs-evpn-topologies-api-openapi.yml,\n  openapi/mist-orgs-gateway-templates-api-openapi.yml, openapi/mist-orgs-guests-api-openapi.yml,\n  openapi/mist-orgs-idp-profiles-api-openapi.yml, openapi/mist-orgs-integration-cradlepoint-api-openapi.yml,\n  openapi/mist-orgs-integration-jse-api-openapi.yml, openapi/mist-orgs-integration-juniper-api-openapi.yml,\n  openapi/mist-orgs-integration-skyatp-api-openapi.yml, openapi/mist-orgs-integration-zscaler-api-openapi.yml,\n  openapi/mist-orgs-inventory-api-openapi.yml, openapi/mist-orgs-jsi-api-openapi.yml, openapi/mist-orgs-licenses-api-openapi.yml,\n  openapi/mist-orgs-linked-applications-api-openapi.yml, openapi/mist-orgs-logs-api-openapi.yml,\n  openapi/mist-orgs-maps-api-openapi.yml, openapi/mist-orgs-marvis-api-openapi.yml, openapi/mist-orgs-marvis-invites-api-openapi.yml,\n\
   \  openapi/mist-orgs-mxclusters-api-openapi.yml, openapi/mist-orgs-mxedges-api-openapi.yml, openapi/mist-orgs-mxtunnels-api-openapi.yml,\n  openapi/mist-orgs-nac-crl-api-openapi.yml, openapi/mist-orgs-nac-idp-api-openapi.yml, openapi/mist-orgs-nac-portals-api-openapi.yml,\n  openapi/mist-orgs-nac-rules-api-openapi.yml, openapi/mist-orgs-nac-tags-api-openapi.yml, openapi/mist-orgs-network-templates-api-openapi.yml,\n  openapi/mist-orgs-networks-api-openapi.yml, openapi/mist-orgs-premium-analytics-api-openapi.yml,\n  openapi/mist-orgs-psk-portals-api-openapi.yml, openapi/mist-orgs-psks-api-openapi.yml, openapi/mist-orgs-reports-api-openapi.yml,\n  openapi/mist-orgs-rf-templates-api-openapi.yml, openapi/mist-orgs-scep-api-openapi.yml, openapi/mist-orgs-sdk-invites-api-openapi.yml,\n  openapi/mist-orgs-sdk-templates-api-openapi.yml, openapi/mist-orgs-secintel-profiles-api-openapi.yml,\n  openapi/mist-orgs-security-policies-api-openapi.yml, openapi/mist-orgs-service-policies-api-openapi.yml,\n\
@@ -1441,7 +1441,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/mist-a
   \ openapi/mist-sites-idp-profiles-api-openapi.yml,\n  openapi/mist-sites-insights-api-openapi.yml, openapi/mist-sites-jse-api-openapi.yml, openapi/mist-sites-licenses-api-openapi.yml,\n  openapi/mist-sites-location-api-openapi.yml, openapi/mist-sites-map-stacks-api-openapi.yml,\n  openapi/mist-sites-maps-api-openapi.yml, openapi/mist-sites-maps-auto-placement-api-openapi.yml,\n  openapi/mist-sites-maps-auto-zone-api-openapi.yml, openapi/mist-sites-marvis-configs-api-openapi.yml,\n  openapi/mist-sites-mxedges-api-openapi.yml, openapi/mist-sites-nac-fingerprints-api-openapi.yml,\n  openapi/mist-sites-network-templates-api-openapi.yml, openapi/mist-sites-networks-api-openapi.yml,\n  openapi/mist-sites-psks-api-openapi.yml, openapi/mist-sites-rf-templates-api-openapi.yml,\n  openapi/mist-sites-rfdiags-api-openapi.yml, openapi/mist-sites-rogues-api-openapi.yml, openapi/mist-sites-rrm-api-openapi.yml,\n  openapi/mist-sites-rssi-zones-api-openapi.yml, openapi/mist-sites-secintel-profiles-api-openapi.yml,\n\
   \  openapi/mist-sites-service-policies-api-openapi.yml, openapi/mist-sites-services-api-openapi.yml,\n  openapi/mist-sites-setting-api-openapi.yml, openapi/mist-sites-site-templates-api-openapi.yml,\n  openapi/mist-sites-skyatp-api-openapi.yml, openapi/mist-sites-sles-api-openapi.yml, openapi/mist-sites-spectrum-analysis-api-openapi.yml,\n  openapi/mist-sites-stats-api-openapi.yml, openapi/mist-sites-stats-apps-api-openapi.yml, openapi/mist-sites-stats-assets-api-openapi.yml,\n  openapi/mist-sites-stats-beacons-api-openapi.yml, openapi/mist-sites-stats-bgp-peers-api-openapi.yml,\n  openapi/mist-sites-stats-calls-api-openapi.yml, openapi/mist-sites-stats-clients-sdk-api-openapi.yml,\n  openapi/mist-sites-stats-clients-wireless-api-openapi.yml, openapi/mist-sites-stats-devices-api-openapi.yml,\n  openapi/mist-sites-stats-discovered-switches-api-openapi.yml, openapi/mist-sites-stats-iot-endpoints-api-openapi.yml,\n  openapi/mist-sites-stats-mxedges-api-openapi.yml, openapi/mist-sites-stats-ospf-api-openapi.yml,\n\
   \  openapi/mist-sites-stats-ports-api-openapi.yml, openapi/mist-sites-stats-wxrules-api-openapi.yml,\n  openapi/mist-sites-stats-zones-api-openapi.yml, openapi/mist-sites-synthetic-tests-api-openapi.yml,\n  openapi/mist-sites-ui-settings-api-openapi.yml, openapi/mist-sites-vbeacons-api-openapi.yml,\n  openapi/mist-sites-vpns-api-openapi.yml, openapi/mist-sites-wan-usages-api-openapi.yml, openapi/mist-sites-webhooks-api-openapi.yml,\n  openapi/mist-sites-wlans-api-openapi.yml, openapi/mist-sites-wxrules-api-openapi.yml, openapi/mist-sites-wxtags-api-openapi.yml,\n  openapi/mist-sites-wxtunnels-api-openapi.yml, openapi/mist-sites-zones-api-openapi.yml, openapi/mist-utilities-common-api-openapi.yml,\n  openapi/mist-utilities-lan-api-openapi.yml, openapi/mist-utilities-location-api-openapi.yml,\n  openapi/mist-utilities-mxedge-api-openapi.yml, openapi/mist-utilities-pcaps-api-openapi.yml,\n  openapi/mist-utilities-upgrade-api-openapi.yml, openapi/mist-utilities-wan-api-openapi.yml,\n  openapi/mist-utilities-wi-fi-api-openapi.yml\n\
-  description: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1050\n  by_action_class:\n    acting: 524\n    connected: 526\n  by_consequence:\n    write: 478\n    read: 526\n    physical: 31\n    safety-critical: 15\n  human_in_the_loop_required: 15\noperations:\n- path: /api/v1/invite/verify/{token}\n  method: post\n  operationId: verifyAdminInvite\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/register\n  method: post\n  operationId: registerNewAdmin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
+  description: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1050\n  by_action_class:\n    acting: 524\n    connected: 526\n  by_consequence:\n    write: 493\n    read: 526\n    physical: 16\n    safety-critical: 15\n  human_in_the_loop_required: 15\noperations:\n- path: /api/v1/invite/verify/{token}\n  method: post\n  operationId: verifyAdminInvite\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/register\n  method: post\n  operationId: registerNewAdmin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
   \    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/register/recaptcha\n  method: get\n  operationId: getAdminRegistrationInfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/register/verify/{token}\n  method: post\n  operationId: verifyRegistration\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/login\n  method: post\n  operationId: login\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n\
   \      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/login/two_factor\n  method: post\n  operationId: twoFactor\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/login/oauth/{provider}\n  method: delete\n  operationId: unlinkOauth2Provider\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/login/oauth/{provider}\n  method: get\n  operationId: getOauth2AuthorizationUrlForLogin\n  x-agentic-access:\n\
   \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/login/oauth/{provider}\n  method: post\n  operationId: loginOauth2\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/logout\n  method: post\n  operationId: logout\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/login/lookup\n  method: post\n  operationId: lookup\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n\
@@ -1464,7 +1464,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/mist-a
   \ updateMspAdmin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/msps/{msp_id}/invites\n  method: post\n  operationId: inviteMspAdmin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/msps/{msp_id}/invites/{invite_id}\n  method: delete\n  operationId: uninviteMspAdmin\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n   \
   \   - high-value\n    audit: required\n- path: /api/v1/msps/{msp_id}/invites/{invite_id}\n  method: put\n  operationId: updateMspAdminInvite\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/msps\n  method: post\n  operationId: createMsp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/msps/{msp_id}\n  method: delete\n  operationId: deleteMsp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n \
   \     human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/msps/{msp_id}\n  method: get\n  operationId: getMspDetails\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/msps/{msp_id}\n  method: put\n  operationId: updateMsp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/msps/{msp_id}/search\n  method: get\n  operationId: searchMspOrgGroup\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/msps/{msp_id}/inventory/{device_mac}\n  method: get\n  operationId:\
-  \ getMspInventoryByMac\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (324 KB total) ---\n# Full source: https://artifacts.apis.io/mist/agentic-access/mist-agentic-access.yml\n"
+  \ getMspInventoryByMac\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (323 KB total) ---\n# Full source: https://artifacts.apis.io/mist/agentic-access/mist-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/mist/agentic-access/mist-agentic-access.yml
 summary_line: 1050 operations · 524 acting · 15 human-in-the-loop
 tags:

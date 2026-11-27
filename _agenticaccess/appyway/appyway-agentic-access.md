@@ -193,7 +193,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Appyway Agentic Access
+name: AppyWay Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

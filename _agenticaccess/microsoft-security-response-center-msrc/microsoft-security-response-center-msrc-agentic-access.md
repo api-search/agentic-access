@@ -45,12 +45,6 @@ api_specs:
   slug: microsoft-security-response-center-msrc-headercontent-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-security-response-center-msrc/openapi/microsoft-security-response-center-msrc-headercontent-api-openapi.yml
-- filename: microsoft-security-response-center-msrc-metadata-api-openapi.yml
-  format: yaml
-  label: Microsoft Security Response Center (MSRC) Metadata API
-  slug: microsoft-security-response-center-msrc-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-security-response-center-msrc/openapi/microsoft-security-response-center-msrc-metadata-api-openapi.yml
 - filename: microsoft-security-response-center-msrc-releasenote-api-openapi.yml
   format: yaml
   label: Microsoft Security Response Center (MSRC) Release Note API
@@ -75,6 +69,12 @@ api_specs:
   slug: microsoft-security-response-center-msrc-vulnerability-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-security-response-center-msrc/openapi/microsoft-security-response-center-msrc-vulnerability-api-openapi.yml
+- filename: microsoft-security-response-center-msrc-metadata-api-openapi.yml
+  format: yaml
+  label: Microsoft Security Response Center (MSRC) Metadata API
+  slug: microsoft-security-response-center-msrc-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-security-response-center-msrc/openapi/microsoft-security-response-center-msrc-metadata-api-openapi.yml
 consequence_counts:
   read: 52
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -82,7 +82,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Security Response Center Msrc Agentic Access
+name: Microsoft Security Response Center (MSRC) Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 52

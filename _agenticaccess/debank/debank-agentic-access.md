@@ -73,7 +73,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Debank Agentic Access
+name: DeBank Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -121,7 +121,7 @@ tags:
 - Portfolio Tracking
 - On-Chain Data
 - Wallets
-- token-data
+- Token Data
 - NFT
 - Ethereum
 - OAuth

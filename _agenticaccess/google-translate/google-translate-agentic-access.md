@@ -4,24 +4,12 @@ action_class_counts:
   acting: 2
   connected: 1
 api_specs:
-- filename: google-translate-detections-api-openapi.yml
+- filename: google-translate-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Translation API Detections API
-  slug: google-translate-detections-api
+  label: Google Cloud Translation API Translate Projects API
+  slug: google-translate-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-translate/openapi/google-translate-detections-api-openapi.yml
-- filename: google-translate-languages-api-openapi.yml
-  format: yaml
-  label: Google Cloud Translation API Languages API
-  slug: google-translate-languages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-translate/openapi/google-translate-languages-api-openapi.yml
-- filename: google-translate-translations-api-openapi.yml
-  format: yaml
-  label: Google Cloud Translation API Translations API
-  slug: google-translate-translations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-translate/openapi/google-translate-translations-api-openapi.yml
+  url: https://artifacts.apis.io/google-translate/openapi/google-translate-projects-api-openapi.yml
 consequence_counts:
   read: 1
   write: 2
@@ -30,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Translate Agentic Access
+name: Google Cloud Translation API Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

@@ -4,24 +4,6 @@ action_class_counts:
   acting: 16
   connected: 12
 api_specs:
-- filename: adobe-premiere-elements-api-openapi.yml
-  format: yaml
-  label: Adobe Premiere Pro Elements API
-  slug: adobe-premiere-elements-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe-premiere/openapi/adobe-premiere-elements-api-openapi.yml
-- filename: adobe-premiere-libraries-api-openapi.yml
-  format: yaml
-  label: Adobe Premiere Pro Libraries API
-  slug: adobe-premiere-libraries-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe-premiere/openapi/adobe-premiere-libraries-api-openapi.yml
-- filename: adobe-premiere-representations-api-openapi.yml
-  format: yaml
-  label: Adobe Premiere Pro Representations API
-  slug: adobe-premiere-representations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe-premiere/openapi/adobe-premiere-representations-api-openapi.yml
 - filename: adobe-premiere-library-service-api-openapi.yml
   format: yaml
   label: Adobe Premiere Pro Library Service API
@@ -48,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Adobe Premiere Agentic Access
+name: Adobe Premiere Pro Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 28

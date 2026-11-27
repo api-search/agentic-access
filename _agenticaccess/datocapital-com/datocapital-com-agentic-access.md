@@ -52,7 +52,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Datocapital Com Agentic Access
+name: Dato Capital Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 12

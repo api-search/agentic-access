@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Alma Food Agentic Access
+name: Alma Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7
@@ -42,7 +42,7 @@ tags:
 - Nutrition
 - Artificial Intelligence
 - Health
-- Food Tracking
+- FoodTracking
 - Personalization
 - Company
 ---

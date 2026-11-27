@@ -10,12 +10,6 @@ api_specs:
   slug: google-apps-script-processes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-apps-script/openapi/google-apps-script-processes-api-openapi.yml
-- filename: google-apps-script-processes-listscriptprocesses-api-openapi.yml
-  format: yaml
-  label: Google Apps Script processes:listScriptProcesses API
-  slug: google-apps-script-processes-listscriptprocesses-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-apps-script/openapi/google-apps-script-processes-listscriptprocesses-api-openapi.yml
 - filename: google-apps-script-projects-api-openapi.yml
   format: yaml
   label: Google Apps Script Projects API

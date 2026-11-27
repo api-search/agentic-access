@@ -4,24 +4,12 @@ action_class_counts:
   acting: 8
   connected: 6
 api_specs:
-- filename: google-cloud-run-jobs-api-openapi.yml
-  format: yaml
-  label: Google Cloud Run Jobs API
-  slug: google-cloud-run-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-run/openapi/google-cloud-run-jobs-api-openapi.yml
 - filename: google-cloud-run-projects-api-openapi.yml
   format: yaml
   label: Google Cloud Run Projects API
   slug: google-cloud-run-projects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-run/openapi/google-cloud-run-projects-api-openapi.yml
-- filename: google-cloud-run-revisions-api-openapi.yml
-  format: yaml
-  label: Google Cloud Run Revisions API
-  slug: google-cloud-run-revisions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-run/openapi/google-cloud-run-revisions-api-openapi.yml
 consequence_counts:
   read: 6
   write: 8
@@ -60,4 +48,5 @@ tags:
 - Containers
 - Google Cloud
 - Serverless
+- Platform-as-a-Service
 ---

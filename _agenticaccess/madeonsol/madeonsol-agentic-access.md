@@ -125,16 +125,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/madeonsol/openapi/madeonsol-x402-solana-api-openapi.yml
 consequence_counts:
-  physical: 10
+  physical: 8
   read: 187
   safety-critical: 1
-  write: 35
+  write: 37
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Madeonsol Agentic Access
+name: MadeOnSol Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -176,16 +176,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /sniper/watchlist
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /sniper/watchlist/{wallet}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /wallet/batch/trades
 - action_class: acting
   consequence: physical
@@ -196,7 +186,7 @@ operation_count: 233
 overview: 'MadeOnSol exposes 233 API operations that an AI agent could call, of which 46 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 187 read, 35 write, 10 physical, and 1 safety-critical.
+  By consequence: 187 read, 37 write, 8 physical, and 1 safety-critical.
 
 
   1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -209,8 +199,8 @@ slug: madeonsol-agentic-access
 source_filename: madeonsol-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-10-17'\nmethod: generated\nsource: openapi/madeonsol-account-api-openapi.yml, openapi/madeonsol-alpha-api-openapi.yml,\n  openapi/madeonsol-copy-trade-api-openapi.yml, openapi/madeonsol-deployer-hunter-api-openapi.yml,\n  openapi/madeonsol-exports-api-openapi.yml, openapi/madeonsol-kol-api-openapi.yml, openapi/madeonsol-meta-api-openapi.yml,\n  openapi/madeonsol-price-alerts-api-openapi.yml, openapi/madeonsol-robinhood-chain-api-openapi.yml,\n  openapi/madeonsol-sniper-api-openapi.yml, openapi/madeonsol-status-api-openapi.yml, openapi/madeonsol-streaming-api-openapi.yml,\n  openapi/madeonsol-tokens-api-openapi.yml, openapi/madeonsol-tools-api-openapi.yml, openapi/madeonsol-wallet-api-openapi.yml,\n  openapi/madeonsol-wallet-tracker-api-openapi.yml, openapi/madeonsol-webhooks-api-openapi.yml,\n  openapi/madeonsol-x402-robinhood-chain-api-openapi.yml, openapi/madeonsol-x402-solana-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts,\
-  \ classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 233\n  by_action_class:\n    connected: 187\n    acting: 46\n  by_consequence:\n    read: 187\n    physical: 10\n    write: 35\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /me\n  method: get\n  operationId: getMe\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /alpha/leaderboard\n  method: get\n  operationId: getAlphaLeaderboard\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /alpha/{wallet}\n  method: get\n  operationId: getAlphaByWallet\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/madeonsol-account-api-openapi.yml, openapi/madeonsol-alpha-api-openapi.yml,\n  openapi/madeonsol-copy-trade-api-openapi.yml, openapi/madeonsol-deployer-hunter-api-openapi.yml,\n  openapi/madeonsol-exports-api-openapi.yml, openapi/madeonsol-kol-api-openapi.yml, openapi/madeonsol-meta-api-openapi.yml,\n  openapi/madeonsol-price-alerts-api-openapi.yml, openapi/madeonsol-robinhood-chain-api-openapi.yml,\n  openapi/madeonsol-sniper-api-openapi.yml, openapi/madeonsol-status-api-openapi.yml, openapi/madeonsol-streaming-api-openapi.yml,\n  openapi/madeonsol-tokens-api-openapi.yml, openapi/madeonsol-tools-api-openapi.yml, openapi/madeonsol-wallet-api-openapi.yml,\n  openapi/madeonsol-wallet-tracker-api-openapi.yml, openapi/madeonsol-webhooks-api-openapi.yml,\n  openapi/madeonsol-x402-robinhood-chain-api-openapi.yml, openapi/madeonsol-x402-solana-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts,\
+  \ classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 233\n  by_action_class:\n    connected: 187\n    acting: 46\n  by_consequence:\n    read: 187\n    physical: 8\n    write: 37\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /me\n  method: get\n  operationId: getMe\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /alpha/leaderboard\n  method: get\n  operationId: getAlphaLeaderboard\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /alpha/{wallet}\n  method: get\n  operationId: getAlphaByWallet\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
   \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /alpha/{wallet}/linked\n  method: get\n  operationId: getAlphaByWalletLinked\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /signals\n  method: get\n  operationId: getSignals\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /signals/{name}/performance\n  method: get\n  operationId: getSignalsByNamePerformance\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /copytrade/subscriptions\n  method: post\n  operationId: postCopytradeSubscriptions\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange:\
   \ true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /copytrade/subscriptions\n  method: get\n  operationId: getCopytradeSubscriptions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /copytrade/signals\n  method: get\n  operationId: getCopytradeSignals\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /copytrade/subscriptions/{id}\n  method: get\n  operationId: getCopytradeSubscriptionsById\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /copytrade/subscriptions/{id}\n  method: patch\n  operationId: patchCopytradeSubscriptionsById\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /copytrade/subscriptions/{id}\n  method: delete\n  operationId: deleteCopytradeSubscriptionsById\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /deployer-hunter/alerts\n  method: get\n  operationId: getDeployerHunterAlerts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /deployer-hunter/{wallet}\n\

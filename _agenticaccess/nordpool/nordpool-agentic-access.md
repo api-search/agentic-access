@@ -64,7 +64,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Nordpool Agentic Access
+name: Nord Pool Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 59

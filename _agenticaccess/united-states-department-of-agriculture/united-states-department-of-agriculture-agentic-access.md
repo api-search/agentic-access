@@ -58,7 +58,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: United States Department Of Agriculture Agentic Access
+name: United States Department of Agriculture Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 15

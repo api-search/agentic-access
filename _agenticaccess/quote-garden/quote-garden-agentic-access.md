@@ -52,7 +52,6 @@ summary_line: 4 operations
 tags:
 - Quotes
 - Open Source
-- Free API
 - Node.js
 - MongoDB
 - Express

@@ -613,7 +613,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Assetlab Ca Agentic Access
+name: AssetLab Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

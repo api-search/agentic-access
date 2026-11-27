@@ -90,7 +90,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Brightspace Agentic Access
+name: D2L Brightspace Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 55

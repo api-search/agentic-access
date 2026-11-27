@@ -42,7 +42,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Gov Uk Pay Agentic Access
+name: GOV.UK Pay Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

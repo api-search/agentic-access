@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Iisc Agentic Access
+name: Indian Institute of Science Bangalore Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 8

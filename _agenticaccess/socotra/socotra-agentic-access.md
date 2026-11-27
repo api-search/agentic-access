@@ -1,8 +1,8 @@
 ---
-acting_count: 408
+acting_count: 406
 action_class_counts:
-  acting: 408
-  connected: 314
+  acting: 406
+  connected: 316
 api_specs:
 - filename: socotra-auth-api-openapi.yml
   format: yaml
@@ -113,12 +113,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/socotra/openapi/socotra-work-management-api-openapi.yml
 consequence_counts:
-  physical: 39
-  read: 314
-  safety-critical: 12
-  write: 357
+  physical: 37
+  read: 316
+  safety-critical: 11
+  write: 358
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 12
+human_in_the_loop: 11
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -175,11 +175,6 @@ notable_actions:
   human_in_the_loop: required
   method: PATCH
   path: /policy/{tenantLocator}/quotes/{locator}/reset
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PUT
-  path: /policy/{tenantLocator}/transactions/{locator}/elements
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -250,14 +245,19 @@ notable_actions:
   human_in_the_loop: conditional
   method: PUT
   path: /billing/{tenantLocator}/payments/{locator}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PATCH
+  path: /billing/{tenantLocator}/payments/{locator}
 operation_count: 722
-overview: 'Socotra exposes 722 API operations that an AI agent could call, of which 408 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Socotra exposes 722 API operations that an AI agent could call, of which 406 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 314 read, 357 write, 39 physical, and 12 safety-critical.
+  By consequence: 316 read, 358 write, 37 physical, and 11 safety-critical.
 
 
-  12 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  11 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -267,8 +267,8 @@ slug: socotra-agentic-access
 source_filename: socotra-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/socotra-auth-api-openapi.yml, openapi/socotra-auxdata-api-openapi.yml, openapi/socotra-billing-api-openapi.yml,\n  openapi/socotra-business-stats-api-openapi.yml, openapi/socotra-claim-api-openapi.yml, openapi/socotra-compliance-api-openapi.yml,\n  openapi/socotra-config-api-openapi.yml, openapi/socotra-contact-api-openapi.yml, openapi/socotra-document-api-openapi.yml,\n  openapi/socotra-event-api-openapi.yml, openapi/socotra-migration-api-openapi.yml, openapi/socotra-payment-execution-api-openapi.yml,\n  openapi/socotra-plugin-api-openapi.yml, openapi/socotra-policy-api-openapi.yml, openapi/socotra-producers-api-openapi.yml,\n  openapi/socotra-resource-api-openapi.yml, openapi/socotra-search-api-openapi.yml, openapi/socotra-work-management-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to\
-  \ AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 722\n  by_action_class:\n    connected: 314\n    acting: 408\n  by_consequence:\n    read: 314\n    write: 357\n    safety-critical: 12\n    physical: 39\n  human_in_the_loop_required: 12\noperations:\n- path: /auth/identity/passwordPolicy\n  method: get\n  operationId: fetchPasswordPolicy\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/identity/passwordPolicy\n  method: put\n  operationId: updatePasswordPolicy\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/users\n  method: post\n  operationId: createUser\n  x-agentic-access:\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/socotra-auth-api-openapi.yml, openapi/socotra-auxdata-api-openapi.yml, openapi/socotra-billing-api-openapi.yml,\n  openapi/socotra-business-stats-api-openapi.yml, openapi/socotra-claim-api-openapi.yml, openapi/socotra-compliance-api-openapi.yml,\n  openapi/socotra-config-api-openapi.yml, openapi/socotra-contact-api-openapi.yml, openapi/socotra-document-api-openapi.yml,\n  openapi/socotra-event-api-openapi.yml, openapi/socotra-migration-api-openapi.yml, openapi/socotra-payment-execution-api-openapi.yml,\n  openapi/socotra-plugin-api-openapi.yml, openapi/socotra-policy-api-openapi.yml, openapi/socotra-producers-api-openapi.yml,\n  openapi/socotra-resource-api-openapi.yml, openapi/socotra-search-api-openapi.yml, openapi/socotra-work-management-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to\
+  \ AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 722\n  by_action_class:\n    connected: 316\n    acting: 406\n  by_consequence:\n    read: 316\n    write: 358\n    safety-critical: 11\n    physical: 37\n  human_in_the_loop_required: 11\noperations:\n- path: /auth/identity/passwordPolicy\n  method: get\n  operationId: fetchPasswordPolicy\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/identity/passwordPolicy\n  method: put\n  operationId: updatePasswordPolicy\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/users\n  method: post\n  operationId: createUser\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/users/{locator}/tokens\n  method: get\n  operationId: fetchAuthTokensForUser\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/users/{locator}/tokens\n  method: post\n  operationId: createServiceAccountAuthToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/users/{locator}/revoke\n  method: post\n  operationId: revokeUserOauthTokens\n  x-agentic-access:\n    action-class:\
   \ acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /auth/users/tokens\n  method: get\n  operationId: fetchAuthTokens\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/users/tokens\n  method: post\n  operationId: createAuthToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/users/tokens/permissions\n  method: post\n  operationId: getGroupedTokenPermissions\n  x-agentic-access:\n    action-class: acting\n  \
   \  consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/roles\n  method: post\n  operationId: createRole\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/roles/tenant/{tenantLocator}/{roleLocator}\n  method: get\n  operationId: getTenantRole\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/roles/tenant/{tenantLocator}/{roleLocator}\n  method: post\n  operationId: createTenantRole\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n  \
@@ -300,9 +300,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/socotr
   \    max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billing/{tenantLocator}/payments/{locator}/number/set\n  method: post\n  operationId: setPaymentNumber\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billing/{tenantLocator}/payments/{locator}/number/generate\n  method: post\n  operationId: generatePaymentNumber\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop:\
   \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billing/{tenantLocator}/jobs/delinquencies/moratoriums\n  method: post\n  operationId: runDelinquencyMoratoriumsWorkflow\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billing/{tenantLocator}/invoices\n  method: post\n  operationId: createAggregatedInvoice\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billing/{tenantLocator}/invoices/{locator}/transfer\n  method:\
   \ post\n  operationId: transferInvoicesBetweenAggregatedInvoices\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billing/{tenantLocator}/invoices/{locator}/settle\n  method: post\n  operationId: settleNegativeOrZeroInvoice\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billing/{tenantLocator}/invoices/{locator}/number/set\n  method: post\n  operationId: setInvoiceNumber\n  x-agentic-access:\n    action-class:\
-  \ acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billing/{tenantLocator}/invoices/{locator}/number/generate\n  method: post\n  operationId: generateInvoiceNumber\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (232 KB total) ---\n# Full source: https://artifacts.apis.io/socotra/agentic-access/socotra-agentic-access.yml\n"
+  \ acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /billing/{tenantLocator}/invoices/{locator}/number/generate\n  method: post\n  operationId: generateInvoiceNumber\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (231 KB total) ---\n# Full source: https://artifacts.apis.io/socotra/agentic-access/socotra-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/socotra/agentic-access/socotra-agentic-access.yml
-summary_line: 722 operations · 408 acting · 12 human-in-the-loop
+summary_line: 722 operations · 406 acting · 11 human-in-the-loop
 tags:
 - Company
 - Insurtech

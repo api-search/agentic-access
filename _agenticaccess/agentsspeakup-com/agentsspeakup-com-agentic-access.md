@@ -73,7 +73,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Agentsspeakup Com Agentic Access
+name: Agents Speak Up Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -116,6 +116,6 @@ tags:
 - Artificial Intelligence
 - Ethics
 - Reporting
-- alignment
+- Alignment
 - Community
 ---

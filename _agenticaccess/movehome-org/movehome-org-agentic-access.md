@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Movehome Org Agentic Access
+name: Move Home Organisation CIC Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 13

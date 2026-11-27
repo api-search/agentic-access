@@ -84,7 +84,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Gnosis Safe Agentic Access
+name: Safe (Gnosis Safe) Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 59
@@ -124,7 +124,7 @@ source_yaml_url: https://artifacts.apis.io/gnosis-safe/agentic-access/gnosis-saf
 summary_line: 59 operations · 16 acting
 tags:
 - Multisig
-- Smart Contract
+- Smart-contract
 - Ethereum
 - Web3
 - Blockchain

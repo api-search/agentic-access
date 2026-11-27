@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Chalet Montagne Com Agentic Access
+name: Chalet Montagne Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

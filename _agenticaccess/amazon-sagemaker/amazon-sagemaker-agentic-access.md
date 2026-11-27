@@ -1,8 +1,8 @@
 ---
-acting_count: 9
+acting_count: 310
 action_class_counts:
-  acting: 9
-  connected: 4
+  acting: 310
+  connected: 99
 api_specs:
 - filename: amazon-sagemaker-endpoints-api-openapi.yml
   format: yaml
@@ -448,22 +448,170 @@ api_specs:
   slug: amazon-sagemaker-workteam-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amazon-sagemaker/openapi/amazon-sagemaker-workteam-api-openapi.yml
+- filename: amazon-sagemaker-cluster-extension-api-openapi.yml
+  format: yaml
+  label: Amazon SageMaker Sagemaker Cluster Extension API
+  slug: amazon-sagemaker-cluster-extension-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amazon-sagemaker/openapi/amazon-sagemaker-cluster-extension-api-openapi.yml
+- filename: amazon-sagemaker-earth-observation-jobs-api-openapi.yml
+  format: yaml
+  label: Amazon SageMaker Sagemaker Earth Observation Jobs API
+  slug: amazon-sagemaker-earth-observation-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amazon-sagemaker/openapi/amazon-sagemaker-earth-observation-jobs-api-openapi.yml
+- filename: amazon-sagemaker-vector-enrichment-jobs-api-openapi.yml
+  format: yaml
+  label: Amazon SageMaker Sagemaker Vector Enrichment Jobs API
+  slug: amazon-sagemaker-vector-enrichment-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amazon-sagemaker/openapi/amazon-sagemaker-vector-enrichment-jobs-api-openapi.yml
 consequence_counts:
-  read: 4
-  write: 9
+  physical: 8
+  read: 99
+  safety-critical: 22
+  write: 280
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 0
+human_in_the_loop: 22
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Amazon Sagemaker Agentic Access
+name: Amazon SageMaker Agentic Access
 name_suffix: Agentic Access
-notable_actions: []
-operation_count: 13
-overview: 'Amazon SageMaker exposes 13 API operations that an AI agent could call, of which 9 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+notable_actions:
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#BatchRebootClusterNodes
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#DisableSagemakerServicecatalogPortfolio
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopAIBenchmarkJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopAIRecommendationJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopAutoMLJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopCompilationJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopEdgeDeploymentStage
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopEdgePackagingJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopHyperParameterTuningJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopInferenceExperiment
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopInferenceRecommendationsJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopLabelingJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopMlflowTrackingServer
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopMonitoringSchedule
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopNotebookInstance
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopOptimizationJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopPipelineExecution
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopProcessingJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopTrainingJob
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopTrainingSession
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /#StopTransformJob
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /#CreateEdgeDeploymentPlan
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /#CreateEdgeDeploymentStage
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /#DeleteEdgeDeploymentPlan
+operation_count: 409
+overview: 'Amazon SageMaker exposes 409 API operations that an AI agent could call, of which 310 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 4 read and 9 write.
+  By consequence: 99 read, 280 write, 8 physical, and 22 safety-critical.
+
+
+  22 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -473,13 +621,42 @@ slug: amazon-sagemaker-agentic-access
 source_filename: amazon-sagemaker-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/amazon-sagemaker-endpoints-api-openapi.yml, openapi/amazon-sagemaker-models-api-openapi.yml,\n  openapi/amazon-sagemaker-notebook-instances-api-openapi.yml, openapi/amazon-sagemaker-training-jobs-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 13\n  by_action_class:\n    acting: 9\n    connected: 4\n  by_consequence:\n    write: 9\n    read: 4\n  human_in_the_loop_required: 0\noperations:\n- path: /#CreateEndpoint\n  method: post\n  operationId: CreateEndpoint\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n\
-  \      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeEndpoint\n  method: post\n  operationId: DescribeEndpoint\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListEndpoints\n  method: post\n  operationId: ListEndpoints\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#CreateEndpointConfig\n  method: post\n  operationId: CreateEndpointConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path:\
-  \ /#CreateModel\n  method: post\n  operationId: CreateModel\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeModel\n  method: post\n  operationId: DescribeModel\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListModels\n  method: post\n  operationId: ListModels\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#CreateNotebookInstance\n  method: post\n  operationId: CreateNotebookInstance\n  x-agentic-access:\n\
-  \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeNotebookInstance\n  method: post\n  operationId: DescribeNotebookInstance\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListNotebookInstances\n  method: post\n  operationId: ListNotebookInstances\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#CreateTrainingJob\n  method: post\n  operationId: CreateTrainingJob\n  x-agentic-access:\n    action-class: acting\n    consequence:\
-  \ write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeTrainingJob\n  method: post\n  operationId: DescribeTrainingJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListTrainingJobs\n  method: post\n  operationId: ListTrainingJobs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/amazon-sagemaker-action-api-openapi.yml, openapi/amazon-sagemaker-ai-benchmark-job-api-openapi.yml,\n  openapi/amazon-sagemaker-ai-recommendation-job-api-openapi.yml, openapi/amazon-sagemaker-ai-workload-config-api-openapi.yml,\n  openapi/amazon-sagemaker-algorithm-api-openapi.yml, openapi/amazon-sagemaker-app-api-openapi.yml,\n  openapi/amazon-sagemaker-app-image-config-api-openapi.yml, openapi/amazon-sagemaker-artifact-api-openapi.yml,\n  openapi/amazon-sagemaker-association-api-openapi.yml, openapi/amazon-sagemaker-auto-ml-job-api-openapi.yml,\n  openapi/amazon-sagemaker-cluster-api-openapi.yml, openapi/amazon-sagemaker-cluster-node-api-openapi.yml,\n  openapi/amazon-sagemaker-cluster-scheduler-config-api-openapi.yml, openapi/amazon-sagemaker-code-repository-api-openapi.yml,\n  openapi/amazon-sagemaker-compilation-job-api-openapi.yml, openapi/amazon-sagemaker-compute-quota-api-openapi.yml,\n  openapi/amazon-sagemaker-context-api-openapi.yml,\
+  \ openapi/amazon-sagemaker-data-quality-job-definition-api-openapi.yml,\n  openapi/amazon-sagemaker-device-api-openapi.yml, openapi/amazon-sagemaker-device-fleet-api-openapi.yml,\n  openapi/amazon-sagemaker-domain-api-openapi.yml, openapi/amazon-sagemaker-edge-deployment-plan-api-openapi.yml,\n  openapi/amazon-sagemaker-edge-deployment-stage-api-openapi.yml, openapi/amazon-sagemaker-edge-packaging-job-api-openapi.yml,\n  openapi/amazon-sagemaker-endpoint-config-api-openapi.yml, openapi/amazon-sagemaker-endpoints-api-openapi.yml,\n  openapi/amazon-sagemaker-experiment-api-openapi.yml, openapi/amazon-sagemaker-feature-group-api-openapi.yml,\n  openapi/amazon-sagemaker-flow-definition-api-openapi.yml, openapi/amazon-sagemaker-hub-api-openapi.yml,\n  openapi/amazon-sagemaker-hub-content-api-openapi.yml, openapi/amazon-sagemaker-hub-content-reference-api-openapi.yml,\n  openapi/amazon-sagemaker-human-task-ui-api-openapi.yml, openapi/amazon-sagemaker-hyper-parameter-tuning-job-api-openapi.yml,\n\
+  \  openapi/amazon-sagemaker-image-api-openapi.yml, openapi/amazon-sagemaker-image-version-api-openapi.yml,\n  openapi/amazon-sagemaker-inference-component-api-openapi.yml, openapi/amazon-sagemaker-inference-experiment-api-openapi.yml,\n  openapi/amazon-sagemaker-inference-recommendations-job-api-openapi.yml, openapi/amazon-sagemaker-job-api-openapi.yml,\n  openapi/amazon-sagemaker-labeling-job-api-openapi.yml, openapi/amazon-sagemaker-mlflow-app-api-openapi.yml,\n  openapi/amazon-sagemaker-mlflow-tracking-server-api-openapi.yml, openapi/amazon-sagemaker-model-bias-job-definition-api-openapi.yml,\n  openapi/amazon-sagemaker-model-card-api-openapi.yml, openapi/amazon-sagemaker-model-card-export-job-api-openapi.yml,\n  openapi/amazon-sagemaker-model-explainability-job-definition-api-openapi.yml, openapi/amazon-sagemaker-model-package-api-openapi.yml,\n  openapi/amazon-sagemaker-model-package-group-api-openapi.yml, openapi/amazon-sagemaker-model-package-group-policy-api-openapi.yml,\n  openapi/amazon-sagemaker-model-quality-job-definition-api-openapi.yml,\
+  \ openapi/amazon-sagemaker-models-api-openapi.yml,\n  openapi/amazon-sagemaker-monitoring-schedule-api-openapi.yml, openapi/amazon-sagemaker-notebook-instance-lifecycle-config-api-openapi.yml,\n  openapi/amazon-sagemaker-notebook-instances-api-openapi.yml, openapi/amazon-sagemaker-operations-api-openapi.yml,\n  openapi/amazon-sagemaker-optimization-job-api-openapi.yml, openapi/amazon-sagemaker-partner-app-api-openapi.yml,\n  openapi/amazon-sagemaker-pipeline-api-openapi.yml, openapi/amazon-sagemaker-pipeline-execution-api-openapi.yml,\n  openapi/amazon-sagemaker-processing-job-api-openapi.yml, openapi/amazon-sagemaker-project-api-openapi.yml,\n  openapi/amazon-sagemaker-space-api-openapi.yml, openapi/amazon-sagemaker-studio-lifecycle-config-api-openapi.yml,\n  openapi/amazon-sagemaker-tag-api-openapi.yml, openapi/amazon-sagemaker-training-jobs-api-openapi.yml,\n  openapi/amazon-sagemaker-training-plan-api-openapi.yml, openapi/amazon-sagemaker-training-session-api-openapi.yml,\n  openapi/amazon-sagemaker-transform-job-api-openapi.yml,\
+  \ openapi/amazon-sagemaker-trial-api-openapi.yml,\n  openapi/amazon-sagemaker-trial-component-api-openapi.yml, openapi/amazon-sagemaker-user-profile-api-openapi.yml,\n  openapi/amazon-sagemaker-workforce-api-openapi.yml, openapi/amazon-sagemaker-workteam-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 409\n  by_action_class:\n    acting: 310\n    connected: 99\n  by_consequence:\n    write: 280\n    read: 99\n    safety-critical: 22\n    physical: 8\n  human_in_the_loop_required: 22\noperations:\n- path: /#CreateAction\n  method: post\n  operationId: CreateAction\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
+  \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteAction\n  method: post\n  operationId: DeleteAction\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeAction\n  method: post\n  operationId: DescribeAction\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListActions\n  method: post\n  operationId: ListActions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
+  - path: /#UpdateAction\n  method: post\n  operationId: UpdateAction\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#CreateAIBenchmarkJob\n  method: post\n  operationId: CreateAIBenchmarkJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteAIBenchmarkJob\n  method: post\n  operationId: DeleteAIBenchmarkJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n     \
+  \ triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeAIBenchmarkJob\n  method: post\n  operationId: DescribeAIBenchmarkJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListAIBenchmarkJobs\n  method: post\n  operationId: ListAIBenchmarkJobs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#StopAIBenchmarkJob\n  method: post\n  operationId: StopAIBenchmarkJob\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n\
+  \      human-in-the-loop: required\n    audit: required\n- path: /#CreateAIRecommendationJob\n  method: post\n  operationId: CreateAIRecommendationJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteAIRecommendationJob\n  method: post\n  operationId: DeleteAIRecommendationJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeAIRecommendationJob\n  method: post\n  operationId: DescribeAIRecommendationJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience:\
+  \ null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListAIRecommendationJobs\n  method: post\n  operationId: ListAIRecommendationJobs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#StopAIRecommendationJob\n  method: post\n  operationId: StopAIRecommendationJob\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /#CreateAIWorkloadConfig\n  method: post\n  operationId: CreateAIWorkloadConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n \
+  \   audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteAIWorkloadConfig\n  method: post\n  operationId: DeleteAIWorkloadConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeAIWorkloadConfig\n  method: post\n  operationId: DescribeAIWorkloadConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListAIWorkloadConfigs\n  method: post\n  operationId: ListAIWorkloadConfigs\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#CreateAlgorithm\n  method: post\n  operationId: CreateAlgorithm\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteAlgorithm\n  method: post\n  operationId: DeleteAlgorithm\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeAlgorithm\n  method: post\n  operationId: DescribeAlgorithm\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
+  \    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListAlgorithms\n  method: post\n  operationId: ListAlgorithms\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#CreateApp\n  method: post\n  operationId: CreateApp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteApp\n  method: post\n  operationId: DeleteApp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
+  \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeApp\n  method: post\n  operationId: DescribeApp\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListApps\n  method: post\n  operationId: ListApps\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#CreateAppImageConfig\n  method: post\n  operationId: CreateAppImageConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
+  - path: /#DeleteAppImageConfig\n  method: post\n  operationId: DeleteAppImageConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeAppImageConfig\n  method: post\n  operationId: DescribeAppImageConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListAppImageConfigs\n  method: post\n  operationId: ListAppImageConfigs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#UpdateAppImageConfig\n  method: post\n\
+  \  operationId: UpdateAppImageConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#CreateArtifact\n  method: post\n  operationId: CreateArtifact\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteArtifact\n  method: post\n  operationId: DeleteArtifact\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit:\
+  \ required\n- path: /#DescribeArtifact\n  method: post\n  operationId: DescribeArtifact\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListArtifacts\n  method: post\n  operationId: ListArtifacts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#UpdateArtifact\n  method: post\n  operationId: UpdateArtifact\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#AddAssociation\n  method: post\n  operationId: AddAssociation\n\
+  \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteAssociation\n  method: post\n  operationId: DeleteAssociation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListAssociations\n  method: post\n  operationId: ListAssociations\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#CreateAutoMLJob\n  method: post\n  operationId: CreateAutoMLJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
+  \    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeAutoMLJob\n  method: post\n  operationId: DescribeAutoMLJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListAutoMLJobs\n  method: post\n  operationId: ListAutoMLJobs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#StopAutoMLJob\n  method: post\n  operationId: StopAutoMLJob\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl:\
+  \ 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /#CreateCluster\n  method: post\n  operationId: CreateCluster\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteCluster\n  method: post\n  operationId: DeleteCluster\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeCluster\n  method: post\n  operationId: DescribeCluster\n  x-agentic-access:\n    action-class: acting\n    consequence:\
+  \ write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListClusters\n  method: post\n  operationId: ListClusters\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#UpdateCluster\n  method: post\n  operationId: UpdateCluster\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#BatchAddClusterNodes\n  method: post\n  operationId: BatchAddClusterNodes\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl:\
+  \ 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#BatchDeleteClusterNodes\n  method: post\n  operationId: BatchDeleteClusterNodes\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeClusterNode\n  method: post\n  operationId: DescribeClusterNode\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListClusterNodes\n  method: post\n  operationId: ListClusterNodes\n  x-agentic-access:\n    action-class: connected\n    consequence:\
+  \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#CreateClusterSchedulerConfig\n  method: post\n  operationId: CreateClusterSchedulerConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteClusterSchedulerConfig\n  method: post\n  operationId: DeleteClusterSchedulerConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeClusterSchedulerConfig\n  method: post\n  operationId: DescribeClusterSchedulerConfig\n  x-agentic-access:\n    action-class: acting\n    consequence:\
+  \ write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListClusterSchedulerConfigs\n  method: post\n  operationId: ListClusterSchedulerConfigs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#UpdateClusterSchedulerConfig\n  method: post\n  operationId: UpdateClusterSchedulerConfig\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#CreateCodeRepository\n  method: post\n  operationId: CreateCodeRepository\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject:\
+  \ required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteCodeRepository\n  method: post\n  operationId: DeleteCodeRepository\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeCodeRepository\n  method: post\n  operationId: DescribeCodeRepository\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListCodeRepositories\n  method: post\n  operationId: ListCodeRepositories\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#UpdateCodeRepository\n  method: post\n  operationId: UpdateCodeRepository\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#CreateCompilationJob\n  method: post\n  operationId: CreateCompilationJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteCompilationJob\n  method: post\n  operationId: DeleteCompilationJob\n  x-agentic-access:\n    action-class: acting\n\
+  \    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeCompilationJob\n  method: post\n  operationId: DescribeCompilationJob\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListCompilationJobs\n  method: post\n  operationId: ListCompilationJobs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#StopCompilationJob\n  method: post\n  operationId: StopCompilationJob\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject:\
+  \ required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /#CreateComputeQuota\n  method: post\n  operationId: CreateComputeQuota\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteComputeQuota\n  method: post\n  operationId: DeleteComputeQuota\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeComputeQuota\n  method: post\n  operationId:\
+  \ DescribeComputeQuota\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListComputeQuotas\n  method: post\n  operationId: ListComputeQuotas\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#UpdateComputeQuota\n  method: post\n  operationId: UpdateComputeQuota\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#CreateContext\n  method: post\n  operationId: CreateContext\n  x-agentic-access:\n    action-class: acting\n\
+  \    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteContext\n  method: post\n  operationId: DeleteContext\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeContext\n  method: post\n  operationId: DescribeContext\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListContexts\n  method: post\n  operationId: ListContexts\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#UpdateContext\n  method: post\n  operationId: UpdateContext\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#CreateDataQualityJobDefinition\n  method: post\n  operationId: CreateDataQualityJobDefinition\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DeleteDataQualityJobDefinition\n  method: post\n  operationId: DeleteDataQualityJobDefinition\n  x-agentic-access:\n\
+  \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeDataQualityJobDefinition\n  method: post\n  operationId: DescribeDataQualityJobDefinition\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListDataQualityJobDefinitions\n  method: post\n  operationId: ListDataQualityJobDefinitions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#DeregisterDevices\n  method: post\n  operationId: DeregisterDevices\n  x-agentic-access:\n    action-class:\
+  \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#DescribeDevice\n  method: post\n  operationId: DescribeDevice\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#ListDevices\n  method: post\n  operationId: ListDevices\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /#RegisterDevices\n  method: post\n  operationId: RegisterDevices\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n\
+  \      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#UpdateDevices\n  method: post\n  operationId: UpdateDevices\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /#CreateDeviceFleet\n  method: post\n  operationId: CreateDeviceFleet\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (132 KB total) ---\n# Full source: https://artifacts.apis.io/amazon-sagemaker/agentic-access/amazon-sagemaker-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/amazon-sagemaker/agentic-access/amazon-sagemaker-agentic-access.yml
-summary_line: 13 operations · 9 acting
+summary_line: 409 operations · 310 acting · 22 human-in-the-loop
 tags:
 - Artificial Intelligence
 - Amazon Web Services

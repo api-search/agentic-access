@@ -1,8 +1,8 @@
 ---
-acting_count: 170
+acting_count: 168
 action_class_counts:
-  acting: 170
-  connected: 135
+  acting: 168
+  connected: 137
 api_specs:
 - filename: square-bookingcustomattributes-api-openapi.yml
   format: yaml
@@ -257,10 +257,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/square/openapi/square-webhook-subscriptions-api-openapi.yml
 consequence_counts:
-  physical: 39
-  read: 135
+  physical: 38
+  read: 137
   safety-critical: 3
-  write: 128
+  write: 127
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 3
 kind: agentic-access
@@ -368,11 +368,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /v2/orders/calculate
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /v2/orders/clone
 - action_class: acting
   consequence: physical
@@ -394,11 +389,16 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /v2/orders/custom-attributes/bulk-delete
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /v2/orders/custom-attributes/bulk-upsert
 operation_count: 305
-overview: 'Square exposes 305 API operations that an AI agent could call, of which 170 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Square exposes 305 API operations that an AI agent could call, of which 168 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 135 read, 128 write, 39 physical, and 3 safety-critical.
+  By consequence: 137 read, 127 write, 38 physical, and 3 safety-critical.
 
 
   3 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -411,9 +411,9 @@ slug: square-agentic-access
 source_filename: square-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/square-apple-pay-api-openapi.yml, openapi/square-bank-accounts-api-openapi.yml,\n  openapi/square-bookingcustomattributes-api-openapi.yml, openapi/square-bookings-api-openapi.yml,\n  openapi/square-cards-api-openapi.yml, openapi/square-cash-drawers-api-openapi.yml, openapi/square-catalog-api-openapi.yml,\n  openapi/square-checkout-api-openapi.yml, openapi/square-customer-groups-api-openapi.yml, openapi/square-customer-segments-api-openapi.yml,\n  openapi/square-customercustomattributes-api-openapi.yml, openapi/square-customers-api-openapi.yml,\n  openapi/square-devices-api-openapi.yml, openapi/square-disputes-api-openapi.yml, openapi/square-employees-api-openapi.yml,\n  openapi/square-events-api-openapi.yml, openapi/square-gift-cards-api-openapi.yml, openapi/square-giftcardactivities-api-openapi.yml,\n  openapi/square-inventory-api-openapi.yml, openapi/square-invoices-api-openapi.yml, openapi/square-labor-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/square-apple-pay-api-openapi.yml, openapi/square-bank-accounts-api-openapi.yml,\n  openapi/square-bookingcustomattributes-api-openapi.yml, openapi/square-bookings-api-openapi.yml,\n  openapi/square-cards-api-openapi.yml, openapi/square-cash-drawers-api-openapi.yml, openapi/square-catalog-api-openapi.yml,\n  openapi/square-checkout-api-openapi.yml, openapi/square-customer-groups-api-openapi.yml, openapi/square-customer-segments-api-openapi.yml,\n  openapi/square-customercustomattributes-api-openapi.yml, openapi/square-customers-api-openapi.yml,\n  openapi/square-devices-api-openapi.yml, openapi/square-disputes-api-openapi.yml, openapi/square-employees-api-openapi.yml,\n  openapi/square-events-api-openapi.yml, openapi/square-gift-cards-api-openapi.yml, openapi/square-giftcardactivities-api-openapi.yml,\n  openapi/square-inventory-api-openapi.yml, openapi/square-invoices-api-openapi.yml, openapi/square-labor-api-openapi.yml,\n\
   \  openapi/square-locationcustomattributes-api-openapi.yml, openapi/square-locations-api-openapi.yml,\n  openapi/square-loyalty-api-openapi.yml, openapi/square-merchantcustomattributes-api-openapi.yml,\n  openapi/square-merchants-api-openapi.yml, openapi/square-mobileauthorization-api-openapi.yml,\n  openapi/square-oauth-api-openapi.yml, openapi/square-ordercustomattributes-api-openapi.yml,\n  openapi/square-orders-api-openapi.yml, openapi/square-payments-api-openapi.yml, openapi/square-payouts-api-openapi.yml,\n  openapi/square-refunds-api-openapi.yml, openapi/square-sites-api-openapi.yml, openapi/square-snippets-api-openapi.yml,\n  openapi/square-subscriptions-api-openapi.yml, openapi/square-team-api-openapi.yml, openapi/square-terminal-api-openapi.yml,\n  openapi/square-transactions-api-openapi.yml, openapi/square-v1transactions-api-openapi.yml,\n  openapi/square-vendors-api-openapi.yml, openapi/square-webhook-subscriptions-api-openapi.yml\ndescription: Recommended x-agentic-access\
-  \ execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 305\n  by_action_class:\n    acting: 170\n    connected: 135\n  by_consequence:\n    write: 128\n    read: 135\n    safety-critical: 3\n    physical: 39\n  human_in_the_loop_required: 3\noperations:\n- path: /v2/apple-pay/domains\n  method: post\n  operationId: RegisterDomain\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/bank-accounts\n  method: get\n  operationId: ListBankAccounts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - BANK_ACCOUNTS_READ\n\
+  \ execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 305\n  by_action_class:\n    acting: 168\n    connected: 137\n  by_consequence:\n    write: 127\n    read: 137\n    safety-critical: 3\n    physical: 38\n  human_in_the_loop_required: 3\noperations:\n- path: /v2/apple-pay/domains\n  method: post\n  operationId: RegisterDomain\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/bank-accounts\n  method: get\n  operationId: ListBankAccounts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - BANK_ACCOUNTS_READ\n\
   \    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/bank-accounts/by-v1-id/{v1_bank_account_id}\n  method: get\n  operationId: GetBankAccountByV1Id\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - BANK_ACCOUNTS_READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/bank-accounts/{bank_account_id}\n  method: get\n  operationId: GetBankAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - BANK_ACCOUNTS_READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/bookings/custom-attribute-definitions\n  method: get\n  operationId: ListBookingCustomAttributeDefinitions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - APPOINTMENTS_READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/bookings/custom-attribute-definitions\n  method: post\n  operationId:\
   \ CreateBookingCustomAttributeDefinition\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - APPOINTMENTS_WRITE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/bookings/custom-attribute-definitions/{key}\n  method: delete\n  operationId: DeleteBookingCustomAttributeDefinition\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - APPOINTMENTS_WRITE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/bookings/custom-attribute-definitions/{key}\n  method: get\n  operationId: RetrieveBookingCustomAttributeDefinition\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
   \    subject: optional\n    scope:\n    - APPOINTMENTS_READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/bookings/custom-attribute-definitions/{key}\n  method: put\n  operationId: UpdateBookingCustomAttributeDefinition\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - APPOINTMENTS_WRITE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/bookings/custom-attributes/bulk-delete\n  method: post\n  operationId: BulkDeleteBookingCustomAttributes\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - APPOINTMENTS_WRITE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/bookings/custom-attributes/bulk-upsert\n\
@@ -446,7 +446,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/square
   \  operationId: DeleteCustomer\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - CUSTOMERS_WRITE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/customers/{customer_id}\n  method: get\n  operationId: RetrieveCustomer\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    scope:\n    - CUSTOMERS_READ\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/customers/{customer_id}\n  method: put\n  operationId: UpdateCustomer\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - CUSTOMERS_WRITE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
   - path: /v2/customers/{customer_id}/cards\n  method: post\n  operationId: CreateCustomerCard\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - CUSTOMERS_WRITE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/customers/{customer_id}/cards/{card_id}\n  method: delete\n  operationId: DeleteCustomerCard\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - CUSTOMERS_WRITE\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (104 KB total) ---\n# Full source: https://artifacts.apis.io/square/agentic-access/square-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/square/agentic-access/square-agentic-access.yml
-summary_line: 305 operations · 170 acting · 3 human-in-the-loop
+summary_line: 305 operations · 168 acting · 3 human-in-the-loop
 tags:
 - Booking
 - Location

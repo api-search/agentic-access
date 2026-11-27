@@ -13,7 +13,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: View Com Au Agentic Access
+name: View.com.au Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

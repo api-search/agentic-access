@@ -1,8 +1,8 @@
 ---
-acting_count: 770
+acting_count: 767
 action_class_counts:
-  acting: 770
-  connected: 539
+  acting: 767
+  connected: 542
 api_specs:
 - filename: oracle-cloud-alarms-api-openapi.yml
   format: yaml
@@ -173,16 +173,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-cloud/openapi/oracle-cloud-object-storage-api-openapi.yml
 consequence_counts:
-  physical: 6
-  read: 539
-  safety-critical: 45
-  write: 719
+  physical: 2
+  read: 542
+  safety-critical: 43
+  write: 722
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 45
+human_in_the_loop: 43
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Oracle Cloud Agentic Access
+name: Oracle Cloud Infrastructure Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -294,30 +294,30 @@ notable_actions:
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /instancePools/{instancePoolId}/actions/softreset
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /instancePools/{instancePoolId}/actions/softstop
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
   path: /instancePools/{instancePoolId}/actions/stop
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
   method: DELETE
   path: /instances/{instanceId}
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: DELETE
+  path: /instances/{instanceId}
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /n/{namespaceName}/b/{bucketName}/actions/makeBucketWritable
 operation_count: 1309
-overview: 'Oracle Cloud Infrastructure exposes 1309 API operations that an AI agent could call, of which 770 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Oracle Cloud Infrastructure exposes 1309 API operations that an AI agent could call, of which 767 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 539 read, 719 write, 6 physical, and 45 safety-critical.
+  By consequence: 542 read, 722 write, 2 physical, and 43 safety-critical.
 
 
-  45 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  43 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -327,8 +327,8 @@ slug: oracle-cloud-agentic-access
 source_filename: oracle-cloud-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/oracle-cloud-alarms-api-openapi.yml, openapi/oracle-cloud-blockstorage-api-openapi.yml,\n  openapi/oracle-cloud-buckets-api-openapi.yml, openapi/oracle-cloud-compartments-api-openapi.yml,\n  openapi/oracle-cloud-compute-api-openapi.yml, openapi/oracle-cloud-computemanagement-api-openapi.yml,\n  openapi/oracle-cloud-containerengine-api-openapi.yml, openapi/oracle-cloud-database-api-openapi.yml,\n  openapi/oracle-cloud-events-api-openapi.yml, openapi/oracle-cloud-functionsinvoke-api-openapi.yml,\n  openapi/oracle-cloud-functionsmanagement-api-openapi.yml, openapi/oracle-cloud-groups-api-openapi.yml,\n  openapi/oracle-cloud-identity-api-openapi.yml, openapi/oracle-cloud-images-api-openapi.yml,\n  openapi/oracle-cloud-instances-api-openapi.yml, openapi/oracle-cloud-metrics-api-openapi.yml,\n  openapi/oracle-cloud-monitoring-api-openapi.yml, openapi/oracle-cloud-namespaces-api-openapi.yml,\n  openapi/oracle-cloud-notificationcontrolplane-api-openapi.yml,\
-  \ openapi/oracle-cloud-notificationdataplane-api-openapi.yml,\n  openapi/oracle-cloud-object-storage-api-openapi.yml, openapi/oracle-cloud-objects-api-openapi.yml,\n  openapi/oracle-cloud-policies-api-openapi.yml, openapi/oracle-cloud-preauthenticated-requests-api-openapi.yml,\n  openapi/oracle-cloud-shapes-api-openapi.yml, openapi/oracle-cloud-users-api-openapi.yml, openapi/oracle-cloud-virtualnetwork-api-openapi.yml,\n  openapi/oracle-cloud-volume-attachments-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1309\n  by_action_class:\n    connected: 539\n    acting: 770\n  by_consequence:\n    read: 539\n    write: 719\n    safety-critical: 45\n    physical: 6\n  human_in_the_loop_required: 45\noperations:\n- path: /alarms\n  method: get\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/oracle-cloud-alarms-api-openapi.yml, openapi/oracle-cloud-blockstorage-api-openapi.yml,\n  openapi/oracle-cloud-buckets-api-openapi.yml, openapi/oracle-cloud-compartments-api-openapi.yml,\n  openapi/oracle-cloud-compute-api-openapi.yml, openapi/oracle-cloud-computemanagement-api-openapi.yml,\n  openapi/oracle-cloud-containerengine-api-openapi.yml, openapi/oracle-cloud-database-api-openapi.yml,\n  openapi/oracle-cloud-events-api-openapi.yml, openapi/oracle-cloud-functionsinvoke-api-openapi.yml,\n  openapi/oracle-cloud-functionsmanagement-api-openapi.yml, openapi/oracle-cloud-groups-api-openapi.yml,\n  openapi/oracle-cloud-identity-api-openapi.yml, openapi/oracle-cloud-images-api-openapi.yml,\n  openapi/oracle-cloud-instances-api-openapi.yml, openapi/oracle-cloud-metrics-api-openapi.yml,\n  openapi/oracle-cloud-monitoring-api-openapi.yml, openapi/oracle-cloud-namespaces-api-openapi.yml,\n  openapi/oracle-cloud-notificationcontrolplane-api-openapi.yml,\
+  \ openapi/oracle-cloud-notificationdataplane-api-openapi.yml,\n  openapi/oracle-cloud-object-storage-api-openapi.yml, openapi/oracle-cloud-objects-api-openapi.yml,\n  openapi/oracle-cloud-policies-api-openapi.yml, openapi/oracle-cloud-preauthenticated-requests-api-openapi.yml,\n  openapi/oracle-cloud-shapes-api-openapi.yml, openapi/oracle-cloud-users-api-openapi.yml, openapi/oracle-cloud-virtualnetwork-api-openapi.yml,\n  openapi/oracle-cloud-volume-attachments-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1309\n  by_action_class:\n    connected: 542\n    acting: 767\n  by_consequence:\n    read: 542\n    write: 722\n    safety-critical: 43\n    physical: 2\n  human_in_the_loop_required: 43\noperations:\n- path: /alarms\n  method: get\n\
   \  operationId: listAlarms\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /alarms\n  method: post\n  operationId: createAlarm\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /alarms/{alarmId}\n  method: get\n  operationId: getAlarm\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /alarms/{alarmId}\n  method: put\n  operationId: updateAlarm\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n   \
   \   triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /alarms/{alarmId}\n  method: delete\n  operationId: deleteAlarm\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /blockVolumeReplicas\n  method: get\n  operationId: ListBlockVolumeReplicas\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /blockVolumeReplicas/{blockVolumeReplicaId}\n  method: get\n  operationId: GetBlockVolumeReplica\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /bootVolumeBackups\n  method: get\n  operationId: ListBootVolumeBackups\n  x-agentic-access:\n\
   \    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /bootVolumeBackups\n  method: post\n  operationId: CreateBootVolumeBackup\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /bootVolumeBackups/{bootVolumeBackupId}\n  method: delete\n  operationId: DeleteBootVolumeBackup\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /bootVolumeBackups/{bootVolumeBackupId}\n  method: get\n  operationId: GetBootVolumeBackup\n  x-agentic-access:\n    action-class:\
@@ -360,9 +360,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/oracle
   \ audit: required\n- path: /computeCapacityReservations/{capacityReservationId}/actions/changeCompartment\n  method: post\n  operationId: ChangeComputeCapacityReservationCompartment\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /computeCapacityReservations/{capacityReservationId}/instances\n  method: get\n  operationId: ListComputeCapacityReservationInstances\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /computeCapacityTopologies\n  method: get\n  operationId: ListComputeCapacityTopologies\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path:\
   \ /computeCapacityTopologies\n  method: post\n  operationId: CreateComputeCapacityTopology\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /computeCapacityTopologies/{computeCapacityTopologyId}\n  method: delete\n  operationId: DeleteComputeCapacityTopology\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /computeCapacityTopologies/{computeCapacityTopologyId}\n  method: get\n  operationId: GetComputeCapacityTopology\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n\
   \      max-ttl: 3600\n    audit: none\n- path: /computeCapacityTopologies/{computeCapacityTopologyId}\n  method: put\n  operationId: UpdateComputeCapacityTopology\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /computeCapacityTopologies/{computeCapacityTopologyId}/actions/changeCompartment\n  method: post\n  operationId: ChangeComputeCapacityTopologyCompartment\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /computeCapacityTopologies/{computeCapacityTopologyId}/computeBareMetalHosts\n  method: get\n  operationId: ListComputeCapacityTopologyComputeBareMetalHosts\n\
-  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /computeCapacityTopologies/{computeCapacityTopologyId}/computeHpcIslands\n  method: get\n  operationId: ListComputeCapacityTopologyComputeHpcIslands\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /computeCapacityTopologies/{computeCapacityTopologyId}/computeNetworkBlocks\n  method: get\n  operationId: ListComputeCapacityTopologyComputeNetworkBlocks\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (406 KB total) ---\n# Full source: https://artifacts.apis.io/oracle-cloud/agentic-access/oracle-cloud-agentic-access.yml\n"
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /computeCapacityTopologies/{computeCapacityTopologyId}/computeHpcIslands\n  method: get\n  operationId: ListComputeCapacityTopologyComputeHpcIslands\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /computeCapacityTopologies/{computeCapacityTopologyId}/computeNetworkBlocks\n  method: get\n  operationId: ListComputeCapacityTopologyComputeNetworkBlocks\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (405 KB total) ---\n# Full source: https://artifacts.apis.io/oracle-cloud/agentic-access/oracle-cloud-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/oracle-cloud/agentic-access/oracle-cloud-agentic-access.yml
-summary_line: 1309 operations · 770 acting · 45 human-in-the-loop
+summary_line: 1309 operations · 767 acting · 43 human-in-the-loop
 tags:
 - Cloud Computing
 - Enterprise Cloud

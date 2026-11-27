@@ -42,7 +42,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Fin Discovery Com Agentic Access
+name: Fintel Discovery Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

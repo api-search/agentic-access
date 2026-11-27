@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Assay Systems Com Agentic Access
+name: Assay Systems Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

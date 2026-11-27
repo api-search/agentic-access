@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Meal Planner Online Agentic Access
+name: meal-planner-online Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Unulu Ai Agentic Access
+name: unulu-ai Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 9
@@ -56,6 +56,6 @@ summary_line: 9 operations · 6 acting
 tags:
 - Company
 - Artificial Intelligence
-- Link in Bio
+- Link-in-bio
 - MCP
 ---

@@ -74,7 +74,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cogdepot Com Agentic Access
+name: cogDepot Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

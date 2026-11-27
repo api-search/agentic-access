@@ -272,7 +272,7 @@ human_in_the_loop: 10
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Integration App Agentic Access
+name: Integration.app (Membrane) Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

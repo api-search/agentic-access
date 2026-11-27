@@ -4,12 +4,12 @@ action_class_counts:
   acting: 3
   connected: 3
 api_specs:
-- filename: google-cloud-error-reporting-v1beta1-api-openapi.yml
+- filename: google-cloud-error-reporting-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Error Reporting V1beta1 API
-  slug: google-cloud-error-reporting-v1beta1-api
+  label: Google Cloud Error Reporting Cloud Error Reporting Projects API
+  slug: google-cloud-error-reporting-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-error-reporting/openapi/google-cloud-error-reporting-v1beta1-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-error-reporting/openapi/google-cloud-error-reporting-projects-api-openapi.yml
 consequence_counts:
   read: 3
   write: 3

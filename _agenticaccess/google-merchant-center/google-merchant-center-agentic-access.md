@@ -10,30 +10,18 @@ api_specs:
   slug: google-merchant-center-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-merchant-center/openapi/google-merchant-center-accounts-api-openapi.yml
-- filename: google-merchant-center-inventories-api-openapi.yml
+- filename: google-merchant-center-issueresolution-api-openapi.yml
   format: yaml
-  label: Google Merchant Center Inventories API
-  slug: google-merchant-center-inventories-api
+  label: Google Merchant Center Issueresolution API
+  slug: google-merchant-center-issueresolution-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-merchant-center/openapi/google-merchant-center-inventories-api-openapi.yml
-- filename: google-merchant-center-products-api-openapi.yml
+  url: https://artifacts.apis.io/google-merchant-center/openapi/google-merchant-center-issueresolution-api-openapi.yml
+- filename: google-merchant-center-termsofservice-api-openapi.yml
   format: yaml
-  label: Google Merchant Center Products API
-  slug: google-merchant-center-products-api
+  label: Google Merchant Center Terms Of Service API
+  slug: google-merchant-center-termsofservice-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-merchant-center/openapi/google-merchant-center-products-api-openapi.yml
-- filename: google-merchant-center-promotions-api-openapi.yml
-  format: yaml
-  label: Google Merchant Center Promotions API
-  slug: google-merchant-center-promotions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-merchant-center/openapi/google-merchant-center-promotions-api-openapi.yml
-- filename: google-merchant-center-reports-api-openapi.yml
-  format: yaml
-  label: Google Merchant Center Reports API
-  slug: google-merchant-center-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-merchant-center/openapi/google-merchant-center-reports-api-openapi.yml
+  url: https://artifacts.apis.io/google-merchant-center/openapi/google-merchant-center-termsofservice-api-openapi.yml
 consequence_counts:
   read: 4
   write: 3
@@ -59,10 +47,10 @@ slug: google-merchant-center-agentic-access
 source_filename: google-merchant-center-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/google-merchant-center-accounts-api-openapi.yml, openapi/google-merchant-center-inventories-api-openapi.yml,\n  openapi/google-merchant-center-products-api-openapi.yml, openapi/google-merchant-center-promotions-api-openapi.yml,\n  openapi/google-merchant-center-reports-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 7\n  by_action_class:\n    connected: 4\n    acting: 3\n  by_consequence:\n    read: 4\n    write: 3\n  human_in_the_loop_required: 0\noperations:\n- path: /accounts/v1/{parent}/accounts\n  method: get\n  operationId: listAccounts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n\
-  \    audit: none\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /inventories/v1/{parent}/localInventories\n  method: post\n  operationId: insertLocalInventory\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /products/v1/{parent}/productInputs\n  method: post\n  operationId: insertProductInput\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /products/v1/{name}\n  method: get\n  operationId:\
-  \ getProduct\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /promotions/v1/{parent}/promotions\n  method: get\n  operationId: listPromotions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /promotions/v1/{parent}/promotions\n  method: post\n  operationId: createPromotion\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /reports/v1/{parent}/reports:search\n  method: post\n\
-  \  operationId: searchReports\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n    scope:\n    - https://www.googleapis.com/auth/content\n"
+source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/_superseded/google-merchant-center-accounts-api-openapi.yml, openapi/_superseded/google-merchant-center-inventories-api-openapi.yml,\n  openapi/_superseded/google-merchant-center-products-api-openapi.yml, openapi/_superseded/google-merchant-center-promotions-api-openapi.yml,\n  openapi/_superseded/google-merchant-center-reports-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 7\n  by_action_class:\n    connected: 4\n    acting: 3\n  by_consequence:\n    read: 4\n    write: 3\n  human_in_the_loop_required: 0\noperations:\n- path: /accounts/v1/{parent}/accounts\n  method: get\n  operationId: listAccounts\n  x-agentic-access:\n    action-class: connected\n    consequence:\
+  \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /inventories/v1/{parent}/localInventories\n  method: post\n  operationId: insertLocalInventory\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /products/v1/{parent}/productInputs\n  method: post\n  operationId: insertProductInput\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n    scope:\n    - https://www.googleapis.com/auth/content\n\
+  - path: /products/v1/{name}\n  method: get\n  operationId: getProduct\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /promotions/v1/{parent}/promotions\n  method: get\n  operationId: listPromotions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n    scope:\n    - https://www.googleapis.com/auth/content\n- path: /promotions/v1/{parent}/promotions\n  method: post\n  operationId: createPromotion\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n    scope:\n    - https://www.googleapis.com/auth/content\n\
+  - path: /reports/v1/{parent}/reports:search\n  method: post\n  operationId: searchReports\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n    scope:\n    - https://www.googleapis.com/auth/content\n"
 source_yaml_url: https://artifacts.apis.io/google-merchant-center/agentic-access/google-merchant-center-agentic-access.yml
 summary_line: 7 operations · 3 acting
 tags:

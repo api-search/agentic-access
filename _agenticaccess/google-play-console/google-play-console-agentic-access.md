@@ -3,12 +3,24 @@ acting_count: 0
 action_class_counts:
   connected: 4
 api_specs:
-- filename: google-play-console-v1alpha1-api-openapi.yml
+- filename: google-play-console-anomalies-api-openapi.yml
   format: yaml
-  label: Google Play Console Developer Reporting V1alpha1 API
-  slug: google-play-console-v1alpha1-api
+  label: Google Play Console Developer Reporting Play Console Anomalies API
+  slug: google-play-console-anomalies-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-play-console/openapi/google-play-console-v1alpha1-api-openapi.yml
+  url: https://artifacts.apis.io/google-play-console/openapi/google-play-console-anomalies-api-openapi.yml
+- filename: google-play-console-apps-api-openapi.yml
+  format: yaml
+  label: Google Play Console Developer Reporting Play Console Apps API
+  slug: google-play-console-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-play-console/openapi/google-play-console-apps-api-openapi.yml
+- filename: google-play-console-vitals-api-openapi.yml
+  format: yaml
+  label: Google Play Console Developer Reporting Play Console Vitals API
+  slug: google-play-console-vitals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-play-console/openapi/google-play-console-vitals-api-openapi.yml
 consequence_counts:
   read: 4
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -16,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Play Console Agentic Access
+name: Google Play Console Developer Reporting Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

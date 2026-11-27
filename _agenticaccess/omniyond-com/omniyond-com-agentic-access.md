@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Omniyond Com Agentic Access
+name: omniyond-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 30
@@ -61,7 +61,7 @@ source_yaml_url: https://artifacts.apis.io/omniyond-com/agentic-access/omniyond-
 summary_line: 30 operations · 20 acting
 tags:
 - Artificial Intelligence
-- Pay-Per-Use
+- Pay-per-use
 - Scheduling
 - Automation
 ---

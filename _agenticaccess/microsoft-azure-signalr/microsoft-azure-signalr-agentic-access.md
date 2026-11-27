@@ -4,6 +4,12 @@ action_class_counts:
   acting: 3
   connected: 4
 api_specs:
+- filename: microsoft-azure-signalr-general-api-openapi.yml
+  format: yaml
+  label: Azure SignalR Service General API
+  slug: microsoft-azure-signalr-general-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-signalr/openapi/microsoft-azure-signalr-general-api-openapi.yml
 - filename: microsoft-azure-signalr-operations-api-openapi.yml
   format: yaml
   label: Azure SignalR Service Operations API
@@ -12,16 +18,10 @@ api_specs:
   url: https://artifacts.apis.io/microsoft-azure-signalr/openapi/microsoft-azure-signalr-operations-api-openapi.yml
 - filename: microsoft-azure-signalr-signalr-api-openapi.yml
   format: yaml
-  label: Azure SignalR Service SignalR API
+  label: Azure SignalR Service Signal R API
   slug: microsoft-azure-signalr-signalr-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-signalr/openapi/microsoft-azure-signalr-signalr-api-openapi.yml
-- filename: microsoft-azure-signalr-general-api-openapi.yml
-  format: yaml
-  label: Azure SignalR Service General API
-  slug: microsoft-azure-signalr-general-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-signalr/openapi/microsoft-azure-signalr-general-api-openapi.yml
 consequence_counts:
   read: 4
   write: 3
@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Microsoft Azure Signalr Agentic Access
+name: Azure SignalR Service Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

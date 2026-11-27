@@ -1,8 +1,8 @@
 ---
-acting_count: 2628
+acting_count: 2606
 action_class_counts:
-  acting: 2628
-  connected: 2626
+  acting: 2606
+  connected: 2648
 api_specs:
 - filename: cloudflare-workers-ai-clef-openapi.yml
   format: yaml
@@ -3773,12 +3773,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-organization-members-api-openapi.yml
 consequence_counts:
-  physical: 110
-  read: 2626
-  safety-critical: 106
-  write: 2412
+  physical: 65
+  read: 2648
+  safety-critical: 93
+  write: 2448
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 106
+human_in_the_loop: 93
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -3844,36 +3844,6 @@ notable_actions:
   consequence: safety-critical
   human_in_the_loop: required
   method: POST
-  path: /accounts/{account_id}/cloudforce-one/v2/threat-signals/articles/{article_id}/skills/{skill_id}/run
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PUT
-  path: /accounts/{account_id}/cloudforce-one/v2/threat-signals/feeds/{feed_id}/skills
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /accounts/{account_id}/cloudforce-one/v2/threat-signals/skills
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: DELETE
-  path: /accounts/{account_id}/cloudforce-one/v2/threat-signals/skills/{skill_id}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PATCH
-  path: /accounts/{account_id}/cloudforce-one/v2/threat-signals/skills/{skill_id}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PUT
-  path: /accounts/{account_id}/cloudforce-one/v2/threat-signals/skills/{skill_id}/tag-categories
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
   path: /accounts/{account_id}/data-security/posture/findings/{finding_id}/reset_finding_severity
 - action_class: acting
   consequence: safety-critical
@@ -3910,14 +3880,44 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /accounts/{account_id}/devices/registrations/revoke
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /accounts/{account_id}/devices/resilience/disconnect
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /accounts/{account_id}/devices/revoke
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /accounts/{account_id}/devices/revoke
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: DELETE
+  path: /accounts/{account_id}/devices/settings
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: DELETE
+  path: /accounts/{account_id}/dlp/settings
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: POST
+  path: /accounts/{account_id}/gateway/rules/{rule_id}/reset_expiration
 operation_count: 5254
-overview: 'Cloudflare exposes 5254 API operations that an AI agent could call, of which 2628 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Cloudflare exposes 5254 API operations that an AI agent could call, of which 2606 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 2626 read, 2412 write, 110 physical, and 106 safety-critical.
+  By consequence: 2648 read, 2448 write, 65 physical, and 93 safety-critical.
 
 
-  106 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  93 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -3927,7 +3927,7 @@ slug: cloudflare-agentic-access
 source_filename: cloudflare-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-10-17'\nmethod: generated\nsource: openapi/cloudflare-access-application-scoped-policies-api-openapi.yml, openapi/cloudflare-access-applications-api-openapi.yml,\n  openapi/cloudflare-access-authentication-logs-api-openapi.yml, openapi/cloudflare-access-authenticator-device-aaguids-api-openapi.yml,\n  openapi/cloudflare-access-bookmark-applications-deprecated-api-openapi.yml, openapi/cloudflare-access-custom-pages-api-openapi.yml,\n  openapi/cloudflare-access-groups-api-openapi.yml, openapi/cloudflare-access-identity-providers-api-openapi.yml,\n  openapi/cloudflare-access-idp-federation-grants-api-openapi.yml, openapi/cloudflare-access-jit-request-logs-api-openapi.yml,\n  openapi/cloudflare-access-key-configuration-api-openapi.yml, openapi/cloudflare-access-mtls-authentication-api-openapi.yml,\n  openapi/cloudflare-access-policy-tester-api-openapi.yml, openapi/cloudflare-access-reusable-policies-api-openapi.yml,\n  openapi/cloudflare-access-saml-encryption-certificates-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/cloudflare-access-application-scoped-policies-api-openapi.yml, openapi/cloudflare-access-applications-api-openapi.yml,\n  openapi/cloudflare-access-authentication-logs-api-openapi.yml, openapi/cloudflare-access-authenticator-device-aaguids-api-openapi.yml,\n  openapi/cloudflare-access-bookmark-applications-deprecated-api-openapi.yml, openapi/cloudflare-access-custom-pages-api-openapi.yml,\n  openapi/cloudflare-access-groups-api-openapi.yml, openapi/cloudflare-access-identity-providers-api-openapi.yml,\n  openapi/cloudflare-access-idp-federation-grants-api-openapi.yml, openapi/cloudflare-access-jit-request-logs-api-openapi.yml,\n  openapi/cloudflare-access-key-configuration-api-openapi.yml, openapi/cloudflare-access-mtls-authentication-api-openapi.yml,\n  openapi/cloudflare-access-policy-tester-api-openapi.yml, openapi/cloudflare-access-reusable-policies-api-openapi.yml,\n  openapi/cloudflare-access-saml-encryption-certificates-api-openapi.yml,\
   \ openapi/cloudflare-access-scim-update-logs-api-openapi.yml,\n  openapi/cloudflare-access-service-tokens-api-openapi.yml, openapi/cloudflare-access-short-lived-certificate-cas-api-openapi.yml,\n  openapi/cloudflare-access-tags-api-openapi.yml, openapi/cloudflare-access-user-populations-api-openapi.yml,\n  openapi/cloudflare-account-api-openapi.yml, openapi/cloudflare-account-billing-api-openapi.yml,\n  openapi/cloudflare-account-billing-history-api-openapi.yml, openapi/cloudflare-account-billing-profile-api-openapi.yml,\n  openapi/cloudflare-account-entitlements-api-openapi.yml, openapi/cloudflare-account-level-custom-nameservers-api-openapi.yml,\n  openapi/cloudflare-account-level-custom-nameservers-usage-for-a-zone-api-openapi.yml, openapi/cloudflare-account-load-balancer-monitor-groups-api-openapi.yml,\n  openapi/cloudflare-account-load-balancer-monitors-api-openapi.yml, openapi/cloudflare-account-load-balancer-pools-api-openapi.yml,\n  openapi/cloudflare-account-load-balancer-search-api-openapi.yml,\
   \ openapi/cloudflare-account-load-balancers-api-openapi.yml,\n  openapi/cloudflare-account-members-api-openapi.yml, openapi/cloudflare-account-owned-api-tokens-api-openapi.yml,\n  openapi/cloudflare-account-payment-methods-api-openapi.yml, openapi/cloudflare-account-permission-groups-api-openapi.yml,\n  openapi/cloudflare-account-request-tracer-api-openapi.yml, openapi/cloudflare-account-resource-groups-api-openapi.yml,\n  openapi/cloudflare-account-roles-api-openapi.yml, openapi/cloudflare-account-rulesets-api-openapi.yml,\n  openapi/cloudflare-account-settings-api-openapi.yml, openapi/cloudflare-account-subscriptions-api-openapi.yml,\n  openapi/cloudflare-account-user-group-members-api-openapi.yml, openapi/cloudflare-account-user-groups-api-openapi.yml,\n  openapi/cloudflare-accounts-api-openapi.yml, openapi/cloudflare-active-session-api-openapi.yml,\n  openapi/cloudflare-ai-audit-api-openapi.yml, openapi/cloudflare-ai-gateway-api-openapi.yml,\n  openapi/cloudflare-ai-gateway-custom-domains-api-openapi.yml,\
   \ openapi/cloudflare-ai-gateway-custom-provider-costs-api-openapi.yml,\n  openapi/cloudflare-ai-gateway-custom-providers-api-openapi.yml, openapi/cloudflare-ai-gateway-datasets-api-openapi.yml,\n  openapi/cloudflare-ai-gateway-dynamic-routes-api-openapi.yml, openapi/cloudflare-ai-gateway-evaluations-api-openapi.yml,\n  openapi/cloudflare-ai-gateway-gateways-api-openapi.yml, openapi/cloudflare-ai-gateway-logs-api-openapi.yml,\n  openapi/cloudflare-ai-gateway-provider-configs-api-openapi.yml, openapi/cloudflare-ai-inference-api-openapi.yml,\n  openapi/cloudflare-ai-search-account-search-api-openapi.yml, openapi/cloudflare-ai-search-instances-api-openapi.yml,\n  openapi/cloudflare-ai-search-instances-items-api-openapi.yml, openapi/cloudflare-ai-search-instances-jobs-api-openapi.yml,\n  openapi/cloudflare-ai-search-namespaces-api-openapi.yml, openapi/cloudflare-ai-search-tokens-api-openapi.yml,\n  openapi/cloudflare-ai-security-for-apps-api-openapi.yml, openapi/cloudflare-analytics-api-openapi.yml,\n\
@@ -3959,9 +3959,9 @@ source_yaml: "generated: '2026-10-17'\nmethod: generated\nsource: openapi/cloudf
   \ openapi/cloudflare-user-billing-history-api-openapi.yml,\n  openapi/cloudflare-user-billing-profile-api-openapi.yml, openapi/cloudflare-user-s-account-memberships-api-openapi.yml,\n  openapi/cloudflare-user-s-invites-api-openapi.yml, openapi/cloudflare-user-s-organizations-api-openapi.yml,\n  openapi/cloudflare-user-subscription-api-openapi.yml, openapi/cloudflare-values-api-openapi.yml,\n  openapi/cloudflare-variants-api-openapi.yml, openapi/cloudflare-vectorize-api-openapi.yml,\n  openapi/cloudflare-vectorize-beta-deprecated-api-openapi.yml, openapi/cloudflare-vectors-api-openapi.yml,\n  openapi/cloudflare-verification-api-openapi.yml, openapi/cloudflare-versions-api-openapi.yml,\n  openapi/cloudflare-videos-api-openapi.yml, openapi/cloudflare-vulnerability-discovery-api-openapi.yml,\n  openapi/cloudflare-waf-overrides-api-openapi.yml, openapi/cloudflare-waf-packages-api-openapi.yml,\n  openapi/cloudflare-waf-rule-groups-api-openapi.yml, openapi/cloudflare-waf-rules-api-openapi.yml,\n\
   \  openapi/cloudflare-waiting-room-api-openapi.yml, openapi/cloudflare-warp-change-events-api-openapi.yml,\n  openapi/cloudflare-warp-teams-device-api-other-api-openapi.yml, openapi/cloudflare-web-analytics-api-openapi.yml,\n  openapi/cloudflare-web3-hostname-api-openapi.yml, openapi/cloudflare-webhooks-api-openapi.yml,\n  openapi/cloudflare-whois-record-api-openapi.yml, openapi/cloudflare-widgets-api-openapi.yml,\n  openapi/cloudflare-worker-cron-trigger-api-openapi.yml, openapi/cloudflare-worker-deployments-api-openapi.yml,\n  openapi/cloudflare-worker-environment-api-openapi.yml, openapi/cloudflare-worker-routes-api-openapi.yml,\n  openapi/cloudflare-worker-script-api-openapi.yml, openapi/cloudflare-worker-subdomain-api-openapi.yml,\n  openapi/cloudflare-worker-tail-logs-api-openapi.yml, openapi/cloudflare-worker-versions-api-openapi.yml,\n  openapi/cloudflare-workers-account-settings-api-openapi.yml, openapi/cloudflare-workers-ai-api-openapi.yml,\n  openapi/cloudflare-workers-ai-finetune-api-openapi.yml,\
   \ openapi/cloudflare-workers-api-openapi.yml,\n  openapi/cloudflare-workers-for-platforms-api-openapi.yml, openapi/cloudflare-workers-k2-other-api-openapi.yml,\n  openapi/cloudflare-workers-kv-namespace-api-openapi.yml, openapi/cloudflare-workers-pipelines-other-api-openapi.yml,\n  openapi/cloudflare-workers-smart-placement-api-openapi.yml, openapi/cloudflare-workflows-api-openapi.yml,\n  openapi/cloudflare-zaraz-api-openapi.yml, openapi/cloudflare-zero-trust-accounts-api-openapi.yml,\n  openapi/cloudflare-zero-trust-applications-review-status-api-openapi.yml, openapi/cloudflare-zero-trust-certificates-api-openapi.yml,\n  openapi/cloudflare-zero-trust-connectivity-settings-api-openapi.yml, openapi/cloudflare-zero-trust-gateway-application-and-application-type-mappings-api-openapi.yml,\n  openapi/cloudflare-zero-trust-gateway-categories-api-openapi.yml, openapi/cloudflare-zero-trust-gateway-dns-destination-ipv4-address-pairs-api-openapi.yml,\n  openapi/cloudflare-zero-trust-gateway-locations-api-openapi.yml,\
-  \ openapi/cloudflare-zero-trust-gateway-operations-api-openapi.yml,\n  openapi/cloudflare-zero-trust-gateway-pac-files-api-openapi.yml, openapi/cloudflare-zero-trust-gateway-proxy-endpoints-api-openapi.yml,\n  openapi/cloudflare-zero-trust-gateway-rules-api-openapi.yml, openapi/cloudflare-zero-trust-hostname-route-api-openapi.\n\n# --- truncated at 32 KB (1732 KB total) ---\n# Full source: https://artifacts.apis.io/cloudflare/agentic-access/cloudflare-agentic-access.yml\n"
+  \ openapi/cloudflare-zero-trust-gateway-operations-api-openapi.yml,\n  openapi/cloudflare-zero-trust-gateway-pac-files-api-openapi.yml, openapi/cloudflare-zero-trust-gateway-proxy-endpoints-api-openapi.yml,\n  openapi/cloudflare-zero-trust-gateway-rules-api-openapi.yml, openapi/cloudflare-zero-trust-hostname-route-api-openapi.\n\n# --- truncated at 32 KB (1726 KB total) ---\n# Full source: https://artifacts.apis.io/cloudflare/agentic-access/cloudflare-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/cloudflare/agentic-access/cloudflare-agentic-access.yml
-summary_line: 5254 operations · 2628 acting · 106 human-in-the-loop
+summary_line: 5254 operations · 2606 acting · 93 human-in-the-loop
 tags:
 - AI Gateway
 - API Gateway

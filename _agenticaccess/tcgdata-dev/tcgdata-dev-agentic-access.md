@@ -18,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Tcgdata Dev Agentic Access
+name: tcgdata-dev Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 17

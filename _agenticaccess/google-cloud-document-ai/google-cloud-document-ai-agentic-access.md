@@ -10,6 +10,12 @@ api_specs:
   slug: google-cloud-document-ai-projects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-document-ai/openapi/google-cloud-document-ai-projects-api-openapi.yml
+- filename: google-cloud-document-ai-operations-api-openapi.yml
+  format: yaml
+  label: Google Cloud Document AI Cloud Document Ai Operations API
+  slug: google-cloud-document-ai-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-document-ai/openapi/google-cloud-document-ai-operations-api-openapi.yml
 consequence_counts:
   read: 2
   write: 3
@@ -18,7 +24,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Google Cloud Document Ai Agentic Access
+name: Google Cloud Document AI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 5

@@ -1,8 +1,8 @@
 ---
-acting_count: 43
+acting_count: 42
 action_class_counts:
-  acting: 43
-  connected: 2
+  acting: 42
+  connected: 3
 api_specs:
 - filename: bolt-eu-genericclient-api-openapi.yml
   format: yaml
@@ -42,14 +42,14 @@ api_specs:
   url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-bolt-stores-api-api-openapi.yml
 consequence_counts:
   physical: 11
-  read: 2
-  write: 32
+  read: 3
+  write: 31
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bolt Eu Agentic Access
+name: Bolt Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -108,10 +108,10 @@ notable_actions:
   method: POST
   path: /genericClient/waiter/finalizeOrder
 operation_count: 45
-overview: 'Bolt exposes 45 API operations that an AI agent could call, of which 43 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Bolt exposes 45 API operations that an AI agent could call, of which 42 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 2 read, 32 write, and 11 physical.
+  By consequence: 3 read, 31 write, and 11 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -121,7 +121,7 @@ slug: bolt-eu-agentic-access
 source_filename: bolt-eu-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/bolt-eu-genericclient-api-openapi.yml, openapi/bolt-eu-pim-api-openapi.yml,\n  openapi/bolt-eu-validateloyaltycard-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 45\n  by_action_class:\n    acting: 43\n    connected: 2\n  by_consequence:\n    write: 32\n    read: 2\n    physical: 11\n  human_in_the_loop_required: 0\noperations:\n- path: /genericClient/pushMenu\n  method: post\n  operationId: genericClient-pushMenu\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/bolt-eu-genericclient-api-openapi.yml, openapi/bolt-eu-pim-api-openapi.yml,\n  openapi/bolt-eu-validateloyaltycard-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 45\n  by_action_class:\n    acting: 42\n    connected: 3\n  by_consequence:\n    write: 31\n    read: 3\n    physical: 11\n  human_in_the_loop_required: 0\noperations:\n- path: /genericClient/pushMenu\n  method: post\n  operationId: genericClient-pushMenu\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
   \    audit: required\n- path: /genericClient/getMenu\n  method: post\n  operationId: genericClient-getMenu\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /genericClient/updateMenuItemAvailability\n  method: post\n  operationId: genericClient-updateMenuItemAvailability\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /genericClient/acceptOrder\n  method: post\n  operationId: genericClient-acceptOrder\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n\
   \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /genericClient/rejectOrder\n  method: post\n  operationId: genericClient-rejectOrder\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /genericClient/markOrderAsReadyForPickup\n  method: post\n  operationId: genericClient-markOrderAsReadyForPickup\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /genericClient/markOrderAsPickedUp\n\
   \  method: post\n  operationId: genericClient-markOrderAsPickedUp\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /genericClient/markOrderAsDelivered\n  method: post\n  operationId: genericClient-markOrderAsDelivered\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /genericClient/waiter/createOrder\n  method: post\n  operationId: genericClient-waiter-createOrder\n  x-agentic-access:\n    action-class: acting\n \
@@ -138,9 +138,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/bolt-e
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /pim/v1/categoryTree/set\n  method: post\n  operationId: pim-v1-categoryTree-set\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /pim/v1/category/rearrange\n  method: post\n  operationId: pim-v1-category-rearrange\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path:\
   \ /pim/v1/category/products/set\n  method: post\n  operationId: pim-v1-category-products-set\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /pim/v1/option/upsert\n  method: post\n  operationId: pim-v1-option-upsert\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /pim/v1/option/list\n  method: post\n  operationId: pim-v1-option-list\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
   \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /pim/v1/optionGroup/upsert\n  method: post\n  operationId: pim-v1-optionGroup-upsert\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /pim/v1/optionGroup/list\n  method: post\n  operationId: pim-v1-optionGroup-list\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /pim/v1/fee/list\n  method: post\n  operationId: pim-v1-fee-list\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n  \
-  \  audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /pim/v1/fee/update\n  method: post\n  operationId: pim-v1-fee-update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /validateLoyaltyCard\n  method: post\n  operationId: validateLoyaltyCard\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n"
+  \  audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /pim/v1/fee/update\n  method: post\n  operationId: pim-v1-fee-update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /validateLoyaltyCard\n  method: post\n  operationId: validateLoyaltyCard\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
 source_yaml_url: https://artifacts.apis.io/bolt-eu/agentic-access/bolt-eu-agentic-access.yml
-summary_line: 45 operations · 43 acting
+summary_line: 45 operations · 42 acting
 tags:
 - Ride Booking
 - Ride Hailing

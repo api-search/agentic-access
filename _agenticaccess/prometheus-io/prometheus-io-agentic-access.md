@@ -120,7 +120,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Prometheus Io Agentic Access
+name: Prometheus Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 57

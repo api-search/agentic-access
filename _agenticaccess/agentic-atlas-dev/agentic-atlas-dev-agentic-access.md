@@ -84,7 +84,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Agentic Atlas Dev Agentic Access
+name: Agentic Atlas Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 19

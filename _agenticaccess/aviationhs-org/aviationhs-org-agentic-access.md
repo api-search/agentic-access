@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Aviationhs Org Agentic Access
+name: AviationHS Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3
@@ -53,6 +53,6 @@ tags:
 - Private-Jet
 - Charter
 - Aviation
-- quote-engine
+- QuoteEngine
 - MCP
 ---

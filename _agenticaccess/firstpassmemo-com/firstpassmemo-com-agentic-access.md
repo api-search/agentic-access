@@ -9,7 +9,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Firstpassmemo Com Agentic Access
+name: firstpassmemo-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1
@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/firstpassmemo-com/agentic-access/firs
 summary_line: 1 operation · 1 acting
 tags:
 - Red‑flag checker
-- Business‑for‑sale
+- Business For Sale
 - Deal screening
 - Buyer tools
 ---

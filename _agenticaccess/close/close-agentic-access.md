@@ -389,9 +389,9 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/close/openapi/close-webhooks-api-openapi.yml
 consequence_counts:
-  physical: 9
+  physical: 4
   read: 140
-  write: 151
+  write: 156
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
@@ -400,31 +400,6 @@ method: generated
 name: Close Agentic Access
 name_suffix: Agentic Access
 notable_actions:
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /membership/
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /membership/
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /membership/{id}/
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /membership/{id}/
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PUT
-  path: /membership/{id}/pinned_views/
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -449,7 +424,7 @@ operation_count: 300
 overview: 'Close exposes 300 API operations that an AI agent could call, of which 160 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 140 read, 151 write, and 9 physical.
+  By consequence: 140 read, 156 write, and 4 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -459,10 +434,10 @@ slug: close-agentic-access
 source_filename: close-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/close-activities-api-openapi.yml, openapi/close-activities-calls-api-openapi.yml,\n  openapi/close-activities-creations-api-openapi.yml, openapi/close-activities-custom-activities-api-openapi.yml,\n  openapi/close-activities-email-threads-api-openapi.yml, openapi/close-activities-emails-api-openapi.yml,\n  openapi/close-activities-form-submissions-api-openapi.yml, openapi/close-activities-import-updates-api-openapi.yml,\n  openapi/close-activities-lead-merges-api-openapi.yml, openapi/close-activities-lead-status-changes-api-openapi.yml,\n  openapi/close-activities-meetings-api-openapi.yml, openapi/close-activities-notes-api-openapi.yml,\n  openapi/close-activities-opportunity-status-changes-api-openapi.yml, openapi/close-activities-sms-api-openapi.yml,\n  openapi/close-activities-task-completions-api-openapi.yml, openapi/close-activities-whatsapp-messages-api-openapi.yml,\n  openapi/close-blocked-phone-numbers-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/close-activities-api-openapi.yml, openapi/close-activities-calls-api-openapi.yml,\n  openapi/close-activities-creations-api-openapi.yml, openapi/close-activities-custom-activities-api-openapi.yml,\n  openapi/close-activities-email-threads-api-openapi.yml, openapi/close-activities-emails-api-openapi.yml,\n  openapi/close-activities-form-submissions-api-openapi.yml, openapi/close-activities-import-updates-api-openapi.yml,\n  openapi/close-activities-lead-merges-api-openapi.yml, openapi/close-activities-lead-status-changes-api-openapi.yml,\n  openapi/close-activities-meetings-api-openapi.yml, openapi/close-activities-notes-api-openapi.yml,\n  openapi/close-activities-opportunity-status-changes-api-openapi.yml, openapi/close-activities-sms-api-openapi.yml,\n  openapi/close-activities-task-completions-api-openapi.yml, openapi/close-activities-whatsapp-messages-api-openapi.yml,\n  openapi/close-blocked-phone-numbers-api-openapi.yml,\
   \ openapi/close-bulk-actions-delete-api-openapi.yml,\n  openapi/close-bulk-actions-edit-api-openapi.yml, openapi/close-bulk-actions-email-api-openapi.yml,\n  openapi/close-bulk-actions-sequence-subscriptions-api-openapi.yml, openapi/close-comments-api-openapi.yml,\n  openapi/close-connected-accounts-api-openapi.yml, openapi/close-contacts-api-openapi.yml,\n  openapi/close-custom-activity-types-api-openapi.yml, openapi/close-custom-field-schemas-api-openapi.yml,\n  openapi/close-custom-fields-activity-api-openapi.yml, openapi/close-custom-fields-contact-api-openapi.yml,\n  openapi/close-custom-fields-custom-object-api-openapi.yml, openapi/close-custom-fields-lead-api-openapi.yml,\n  openapi/close-custom-fields-opportunity-api-openapi.yml, openapi/close-custom-fields-shared-api-openapi.yml,\n  openapi/close-custom-object-types-api-openapi.yml, openapi/close-custom-objects-api-openapi.yml,\n  openapi/close-dialers-api-openapi.yml, openapi/close-email-templates-api-openapi.yml, openapi/close-events-api-openapi.yml,\n\
   \  openapi/close-exports-api-openapi.yml, openapi/close-field-enrichment-api-openapi.yml, openapi/close-files-api-openapi.yml,\n  openapi/close-forms-api-openapi.yml, openapi/close-groups-api-openapi.yml, openapi/close-integration-links-api-openapi.yml,\n  openapi/close-lead-statuses-api-openapi.yml, openapi/close-leads-api-openapi.yml, openapi/close-memberships-api-openapi.yml,\n  openapi/close-opportunities-api-openapi.yml, openapi/close-opportunity-statuses-api-openapi.yml,\n  openapi/close-organizations-api-openapi.yml, openapi/close-outcomes-api-openapi.yml, openapi/close-phone-numbers-api-openapi.yml,\n  openapi/close-pipelines-api-openapi.yml, openapi/close-playbooks-api-openapi.yml, openapi/close-reporting-api-openapi.yml,\n  openapi/close-roles-api-openapi.yml, openapi/close-scheduling-links-api-openapi.yml, openapi/close-send-as-api-openapi.yml,\n  openapi/close-sequences-api-openapi.yml, openapi/close-smart-views-api-openapi.yml, openapi/close-sms-templates-api-openapi.yml,\n\
-  \  openapi/close-tasks-api-openapi.yml, openapi/close-unsubscribed-emails-api-openapi.yml, openapi/close-users-api-openapi.yml,\n  openapi/close-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 300\n  by_action_class:\n    connected: 140\n    acting: 160\n  by_consequence:\n    read: 140\n    write: 151\n    physical: 9\n  human_in_the_loop_required: 0\noperations:\n- path: /activity/\n  method: get\n  operationId: activities_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activity/call/\n  method: get\n  operationId: activities.calls_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
+  \  openapi/close-tasks-api-openapi.yml, openapi/close-unsubscribed-emails-api-openapi.yml, openapi/close-users-api-openapi.yml,\n  openapi/close-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 300\n  by_action_class:\n    connected: 140\n    acting: 160\n  by_consequence:\n    read: 140\n    write: 156\n    physical: 4\n  human_in_the_loop_required: 0\noperations:\n- path: /activity/\n  method: get\n  operationId: activities_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activity/call/\n  method: get\n  operationId: activities.calls_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
   \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activity/call/\n  method: post\n  operationId: activities.calls_create\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /activity/call/{id}/\n  method: get\n  operationId: activities.calls_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activity/call/{id}/\n  method: put\n  operationId: activities.calls_update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit:\
   \ required\n- path: /activity/call/{id}/\n  method: delete\n  operationId: activities.calls_delete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /activity/created/\n  method: get\n  operationId: activities.creations_list\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activity/created/{id}/\n  method: get\n  operationId: activities.creations_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activity/custom/\n  method: get\n  operationId: activities.custom_activities_list\n  x-agentic-access:\n    action-class: connected\n    consequence:\
   \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activity/custom/\n  method: post\n  operationId: activities.custom_activities_create\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /activity/custom/{id}/\n  method: get\n  operationId: activities.custom_activities_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /activity/custom/{id}/\n  method: put\n  operationId: activities.custom_activities_update\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n    \

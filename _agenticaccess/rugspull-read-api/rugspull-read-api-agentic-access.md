@@ -40,7 +40,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Rugspull Read Api Agentic Access
+name: Rugspull Read API Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 9
@@ -68,7 +68,7 @@ tags:
 - wbnb
 - Read Only
 - OpenAPI
-- high-risk
+- High Risk
 - discovery-cache
 - DeFi
 - Web3

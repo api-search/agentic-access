@@ -31,7 +31,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Billingengine Agentic Access
+name: BillingEngine Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

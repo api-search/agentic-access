@@ -7,7 +7,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Xgs Energy Agentic Access
+name: XGS Energy Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 17

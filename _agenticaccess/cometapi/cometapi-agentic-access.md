@@ -4,42 +4,12 @@ action_class_counts:
   acting: 6
   connected: 1
 api_specs:
-- filename: cometapi-audio-api-openapi.yml
-  format: yaml
-  label: CometAPI Audio API
-  slug: cometapi-audio-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cometapi/openapi/cometapi-audio-api-openapi.yml
-- filename: cometapi-embeddings-api-openapi.yml
-  format: yaml
-  label: CometAPI Embeddings API
-  slug: cometapi-embeddings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cometapi/openapi/cometapi-embeddings-api-openapi.yml
-- filename: cometapi-images-api-openapi.yml
-  format: yaml
-  label: CometAPI Images API
-  slug: cometapi-images-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cometapi/openapi/cometapi-images-api-openapi.yml
 - filename: cometapi-models-api-openapi.yml
   format: yaml
   label: CometAPI Models API
   slug: cometapi-models-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cometapi/openapi/cometapi-models-api-openapi.yml
-- filename: cometapi-video-api-openapi.yml
-  format: yaml
-  label: CometAPI Video API
-  slug: cometapi-video-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cometapi/openapi/cometapi-video-api-openapi.yml
-- filename: cometapi-chat-completions-api-openapi.yml
-  format: yaml
-  label: CometAPI Chat Completions API
-  slug: cometapi-chat-completions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cometapi/openapi/cometapi-chat-completions-api-openapi.yml
 consequence_counts:
   read: 1
   write: 6
@@ -48,7 +18,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cometapi Agentic Access
+name: CometAPI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7

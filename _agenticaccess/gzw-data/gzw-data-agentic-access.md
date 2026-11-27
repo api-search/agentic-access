@@ -580,7 +580,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Gzw Data Agentic Access
+name: GZW Data API Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 362
@@ -648,6 +648,5 @@ tags:
 - Public APIs
 - No Auth
 - Read Only
-- Free API
 - Community
 ---

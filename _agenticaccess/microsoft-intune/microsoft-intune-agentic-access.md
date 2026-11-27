@@ -4,24 +4,6 @@ action_class_counts:
   acting: 16
   connected: 6
 api_specs:
-- filename: microsoft-intune-device-compliance-policies-api-openapi.yml
-  format: yaml
-  label: Microsoft Intune Device Compliance Policies API
-  slug: microsoft-intune-device-compliance-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-device-compliance-policies-api-openapi.yml
-- filename: microsoft-intune-device-configurations-api-openapi.yml
-  format: yaml
-  label: Microsoft Intune Device Configurations API
-  slug: microsoft-intune-device-configurations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-device-configurations-api-openapi.yml
-- filename: microsoft-intune-managed-devices-api-openapi.yml
-  format: yaml
-  label: Microsoft Intune Managed Devices API
-  slug: microsoft-intune-managed-devices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-managed-devices-api-openapi.yml
 - filename: microsoft-intune-deviceappmanagement-androidmanagedappprotection-api-openapi.yml
   format: yaml
   label: Microsoft Intune Device App Management.android Managed App Protection API
@@ -472,12 +454,18 @@ api_specs:
   slug: microsoft-intune-devicemanagement-windowsmalwareinformation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-devicemanagement-windowsmalwareinformation-api-openapi.yml
-- filename: microsoft-intune-remote-actions-api-openapi.yml
+- filename: microsoft-intune-me-devicemanagementtroubleshootingevent-api-openapi.yml
   format: yaml
-  label: Microsoft Intune Remote Actions API
-  slug: microsoft-intune-remote-actions-api
+  label: Microsoft Intune Me.device Management Troubleshooting Event API
+  slug: microsoft-intune-me-devicemanagementtroubleshootingevent-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-remote-actions-api-openapi.yml
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-me-devicemanagementtroubleshootingevent-api-openapi.yml
+- filename: microsoft-intune-users-devicemanagementtroubleshootingevent-api-openapi.yml
+  format: yaml
+  label: Microsoft Intune Users.device Management Troubleshooting Event API
+  slug: microsoft-intune-users-devicemanagementtroubleshootingevent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-users-devicemanagementtroubleshootingevent-api-openapi.yml
 consequence_counts:
   read: 6
   safety-critical: 2

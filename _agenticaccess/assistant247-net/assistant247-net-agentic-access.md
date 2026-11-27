@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Assistant247 Net Agentic Access
+name: AssistAnt 24/7 Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

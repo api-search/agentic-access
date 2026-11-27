@@ -4,42 +4,24 @@ action_class_counts:
   acting: 8
   connected: 6
 api_specs:
-- filename: google-chat-google-chat-api-api-openapi.yml
-  format: yaml
-  label: Google Chat Google Chat API
-  slug: google-chat-google-chat-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-chat/openapi/google-chat-google-chat-api-api-openapi.yml
-- filename: google-chat-members-api-openapi.yml
-  format: yaml
-  label: Google Chat Members API
-  slug: google-chat-members-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-chat/openapi/google-chat-members-api-openapi.yml
-- filename: google-chat-messages-api-openapi.yml
-  format: yaml
-  label: Google Chat Messages API
-  slug: google-chat-messages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-chat/openapi/google-chat-messages-api-openapi.yml
-- filename: google-chat-reactions-api-openapi.yml
-  format: yaml
-  label: Google Chat Reactions API
-  slug: google-chat-reactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-chat/openapi/google-chat-reactions-api-openapi.yml
 - filename: google-chat-spaces-api-openapi.yml
   format: yaml
   label: Google Chat Spaces API
   slug: google-chat-spaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-chat/openapi/google-chat-spaces-api-openapi.yml
-- filename: google-chat-spaces-setup-api-openapi.yml
+- filename: google-chat-media-api-openapi.yml
   format: yaml
-  label: Google Chat Spaces:setup API
-  slug: google-chat-spaces-setup-api
+  label: Google Chat Chat Media API
+  slug: google-chat-media-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-chat/openapi/google-chat-spaces-setup-api-openapi.yml
+  url: https://artifacts.apis.io/google-chat/openapi/google-chat-media-api-openapi.yml
+- filename: google-chat-users-api-openapi.yml
+  format: yaml
+  label: Google Chat Chat Users API
+  slug: google-chat-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-chat/openapi/google-chat-users-api-openapi.yml
 - filename: google-chat-custom-emojis-api-openapi.yml
   format: yaml
   label: Google Chat Custom Emojis API

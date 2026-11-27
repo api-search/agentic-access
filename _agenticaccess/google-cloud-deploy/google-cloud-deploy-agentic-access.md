@@ -4,30 +4,12 @@ action_class_counts:
   acting: 7
   connected: 5
 api_specs:
-- filename: google-cloud-deploy-deliverypipelines-api-openapi.yml
+- filename: google-cloud-deploy-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Deploy DeliveryPipelines API
-  slug: google-cloud-deploy-deliverypipelines-api
+  label: Google Cloud Deploy Cloud Deploy Projects API
+  slug: google-cloud-deploy-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-deploy/openapi/google-cloud-deploy-deliverypipelines-api-openapi.yml
-- filename: google-cloud-deploy-releases-api-openapi.yml
-  format: yaml
-  label: Google Cloud Deploy Releases API
-  slug: google-cloud-deploy-releases-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-deploy/openapi/google-cloud-deploy-releases-api-openapi.yml
-- filename: google-cloud-deploy-rollouts-api-openapi.yml
-  format: yaml
-  label: Google Cloud Deploy Rollouts API
-  slug: google-cloud-deploy-rollouts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-deploy/openapi/google-cloud-deploy-rollouts-api-openapi.yml
-- filename: google-cloud-deploy-targets-api-openapi.yml
-  format: yaml
-  label: Google Cloud Deploy Targets API
-  slug: google-cloud-deploy-targets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-deploy/openapi/google-cloud-deploy-targets-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-deploy/openapi/google-cloud-deploy-projects-api-openapi.yml
 consequence_counts:
   physical: 7
   read: 5

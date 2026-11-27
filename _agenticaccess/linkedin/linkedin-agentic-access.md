@@ -28,12 +28,6 @@ api_specs:
   slug: linkedin-ad-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/linkedin/openapi/linkedin-ad-accounts-api-openapi.yml
-- filename: linkedin-ad-targeting-entities-api-openapi.yml
-  format: yaml
-  label: LinkedIn Ad Targeting Entities API
-  slug: linkedin-ad-targeting-entities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/linkedin/openapi/linkedin-ad-targeting-entities-api-openapi.yml
 - filename: linkedin-advertiser-transparency-api-openapi.yml
   format: yaml
   label: LinkedIn Advertiser Transparency API
@@ -418,6 +412,12 @@ api_specs:
   slug: linkedin-ad-creatives-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/linkedin/openapi/linkedin-ad-creatives-api-openapi.yml
+- filename: linkedin-ad-targeting-entities-api-openapi.yml
+  format: yaml
+  label: LinkedIn Ad Targeting Entities API
+  slug: linkedin-ad-targeting-entities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linkedin/openapi/linkedin-ad-targeting-entities-api-openapi.yml
 consequence_counts:
   physical: 3
   read: 94
@@ -428,7 +428,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Linkedin Agentic Access
+name: LinkedIn Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

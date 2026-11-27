@@ -54,7 +54,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Ipgeolocation Agentic Access
+name: IPGeolocation.io Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 13
@@ -79,7 +79,6 @@ source_yaml: "generated: '2026-07-15'\nmethod: generated\nsource: openapi/ipgeol
 source_yaml_url: https://artifacts.apis.io/ipgeolocation/agentic-access/ipgeolocation-agentic-access.yml
 summary_line: 13 operations · 4 acting
 tags:
-- Geocoding
 - IP Geolocation
 - IP Intelligence
 - IP Security

@@ -28,7 +28,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Administrative Office Of The U S Courts Agentic Access
+name: Administrative Office of the U.S. Courts Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 4

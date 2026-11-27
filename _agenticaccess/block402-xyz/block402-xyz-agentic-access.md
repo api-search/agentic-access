@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Block402 Xyz Agentic Access
+name: block402-xyz Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1
@@ -41,7 +41,7 @@ tags:
 - AI Agents
 - Ethereum
 - Bitcoin
-- Pay‑per‑request
+- Pay-per-request
 - USDC
 - x402
 ---

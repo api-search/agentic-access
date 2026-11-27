@@ -182,7 +182,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Xguardgate Com Agentic Access
+name: XGuard Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

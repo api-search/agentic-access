@@ -1,8 +1,8 @@
 ---
-acting_count: 376
+acting_count: 372
 action_class_counts:
-  acting: 376
-  connected: 447
+  acting: 372
+  connected: 451
 api_specs:
 - filename: cloudguard-access-lease-api-openapi.yml
   format: yaml
@@ -1218,15 +1218,15 @@ api_specs:
   url: https://artifacts.apis.io/cloudguard/openapi/cloudguard-sbomexport-api-openapi.yml
 consequence_counts:
   physical: 1
-  read: 447
-  safety-critical: 43
-  write: 332
+  read: 451
+  safety-critical: 23
+  write: 348
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 43
+human_in_the_loop: 23
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Cloudguard Agentic Access
+name: CloudGuard Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -1264,31 +1264,6 @@ notable_actions:
   human_in_the_loop: required
   method: PUT
   path: /v2/cloudaccounts/{id}/MissingPermissions/Reset
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v2/findings-policies
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PUT
-  path: /v2/findings-policies/{id}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: DELETE
-  path: /v2/findings-policies/{id}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v2/findings/group
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v2/findings/group-adv
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -1352,16 +1327,36 @@ notable_actions:
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
+  method: PUT
+  path: /v2/oci-cloud-account/{id}/missing-permissions/reset
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
   method: POST
-  path: /v2/kubernetes/admissionControl/validation/validateAssessment
+  path: /v2/view/magellan/disable-magellan-for-cloud-account
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: DELETE
+  path: /v2/workload/agentless/aws/accounts/{id}
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: DELETE
+  path: /v2/workload/agentless/azure/accounts/{id}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /v2/AssessmentHistoryV2/ExecutiveReport/email/{vendor}/{rulesetId}
 operation_count: 823
-overview: 'CloudGuard exposes 823 API operations that an AI agent could call, of which 376 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'CloudGuard exposes 823 API operations that an AI agent could call, of which 372 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 447 read, 332 write, 1 physical, and 43 safety-critical.
+  By consequence: 451 read, 348 write, 1 physical, and 23 safety-critical.
 
 
-  43 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  23 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -1371,7 +1366,7 @@ slug: cloudguard-agentic-access
 source_filename: cloudguard-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/cloudguard-access-lease-api-openapi.yml, openapi/cloudguard-access-lease-invitation-api-openapi.yml,\n  openapi/cloudguard-account-trust-api-openapi.yml, openapi/cloudguard-agentless-api-openapi.yml,\n  openapi/cloudguard-alibaba-cloud-account-api-openapi.yml, openapi/cloudguard-assessment-api-openapi.yml,\n  openapi/cloudguard-assessment-history-v2-api-openapi.yml, openapi/cloudguard-audit-api-openapi.yml,\n  openapi/cloudguard-automated-actions-api-openapi.yml, openapi/cloudguard-aws-app-sync-api-openapi.yml,\n  openapi/cloudguard-aws-backup-vault-api-openapi.yml, openapi/cloudguard-aws-cloud-account-api-openapi.yml,\n  openapi/cloudguard-aws-config-settings-api-openapi.yml, openapi/cloudguard-aws-customer-gateway-api-openapi.yml,\n  openapi/cloudguard-aws-ecs-task-api-openapi.yml, openapi/cloudguard-aws-eks-api-openapi.yml,\n  openapi/cloudguard-aws-elastic-ip-api-openapi.yml, openapi/cloudguard-aws-elasticsearch-domain-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/cloudguard-access-lease-api-openapi.yml, openapi/cloudguard-access-lease-invitation-api-openapi.yml,\n  openapi/cloudguard-account-trust-api-openapi.yml, openapi/cloudguard-agentless-api-openapi.yml,\n  openapi/cloudguard-alibaba-cloud-account-api-openapi.yml, openapi/cloudguard-assessment-api-openapi.yml,\n  openapi/cloudguard-assessment-history-v2-api-openapi.yml, openapi/cloudguard-audit-api-openapi.yml,\n  openapi/cloudguard-automated-actions-api-openapi.yml, openapi/cloudguard-aws-app-sync-api-openapi.yml,\n  openapi/cloudguard-aws-backup-vault-api-openapi.yml, openapi/cloudguard-aws-cloud-account-api-openapi.yml,\n  openapi/cloudguard-aws-config-settings-api-openapi.yml, openapi/cloudguard-aws-customer-gateway-api-openapi.yml,\n  openapi/cloudguard-aws-ecs-task-api-openapi.yml, openapi/cloudguard-aws-eks-api-openapi.yml,\n  openapi/cloudguard-aws-elastic-ip-api-openapi.yml, openapi/cloudguard-aws-elasticsearch-domain-api-openapi.yml,\n\
   \  openapi/cloudguard-aws-emr-cluster-api-openapi.yml, openapi/cloudguard-aws-load-balancers-network-interfaces-api-openapi.yml,\n  openapi/cloudguard-aws-organization-management-api-openapi.yml, openapi/cloudguard-aws-organization-management-onboarding-api-openapi.yml,\n  openapi/cloudguard-aws-organizations-api-openapi.yml, openapi/cloudguard-aws-quick-sight-account-api-openapi.yml,\n  openapi/cloudguard-aws-quick-sight-group-api-openapi.yml, openapi/cloudguard-aws-quick-sight-user-api-openapi.yml,\n  openapi/cloudguard-aws-quick-sight-vpc-connections-api-openapi.yml, openapi/cloudguard-aws-sage-maker-api-openapi.yml,\n  openapi/cloudguard-aws-security-group-api-openapi.yml, openapi/cloudguard-aws-security-group-policy-api-openapi.yml,\n  openapi/cloudguard-aws-unified-onboarding-api-openapi.yml, openapi/cloudguard-aws-vpc-endpoint-api-openapi.yml,\n  openapi/cloudguard-azure-analysis-service-api-openapi.yml, openapi/cloudguard-azure-api-openapi.yml,\n  openapi/cloudguard-azure-application-gateway-api-openapi.yml,\
   \ openapi/cloudguard-azure-application-security-group-api-openapi.yml,\n  openapi/cloudguard-azure-cloud-account-api-openapi.yml, openapi/cloudguard-azure-compute-gallery-image-api-openapi.yml,\n  openapi/cloudguard-azure-cosmos-db-account-api-openapi.yml, openapi/cloudguard-azure-disk-api-openapi.yml,\n  openapi/cloudguard-azure-function-api-openapi.yml, openapi/cloudguard-azure-key-vault-api-openapi.yml,\n  openapi/cloudguard-azure-kubernetes-api-openapi.yml, openapi/cloudguard-azure-load-balancer-api-openapi.yml,\n  openapi/cloudguard-azure-lock-api-openapi.yml, openapi/cloudguard-azure-log-profile-api-openapi.yml,\n  openapi/cloudguard-azure-logic-app-api-openapi.yml, openapi/cloudguard-azure-organization-management-api-openapi.yml,\n  openapi/cloudguard-azure-policy-assignment-api-openapi.yml, openapi/cloudguard-azure-redis-cache-api-openapi.yml,\n  openapi/cloudguard-azure-resource-group-api-openapi.yml, openapi/cloudguard-azure-route-table-api-openapi.yml,\n  openapi/cloudguard-azure-security-group-api-openapi.yml,\
   \ openapi/cloudguard-azure-security-group-policy-api-openapi.yml,\n  openapi/cloudguard-azure-snapshot-api-openapi.yml, openapi/cloudguard-azure-sql-server-api-openapi.yml,\n  openapi/cloudguard-azure-storage-accounts-api-openapi.yml, openapi/cloudguard-azure-storage-blob-container-api-openapi.yml,\n  openapi/cloudguard-azure-subnet-api-openapi.yml, openapi/cloudguard-azure-user-api-openapi.yml,\n  openapi/cloudguard-azure-virtual-machine-api-openapi.yml, openapi/cloudguard-azure-virtual-machine-image-api-openapi.yml,\n  openapi/cloudguard-azure-virtual-machine-scale-set-api-openapi.yml, openapi/cloudguard-azure-virtual-network-peering-api-openapi.yml,\n  openapi/cloudguard-azure-web-app-api-openapi.yml, openapi/cloudguard-big-table-api-openapi.yml,\n  openapi/cloudguard-billable-assets-api-openapi.yml, openapi/cloudguard-billable-assets-report-api-openapi.yml,\n  openapi/cloudguard-business-priority-modifier-api-openapi.yml, openapi/cloudguard-cloud-acm-certificate-api-openapi.yml,\n\
@@ -1382,7 +1377,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/cloudg
   \ openapi/cloudguard-gcp-organization-management-api-openapi.yml,\n  openapi/cloudguard-gcp-project-info-api-openapi.yml, openapi/cloudguard-gcp-pub-sub-api-openapi.yml,\n  openapi/cloudguard-generic-list-api-openapi.yml, openapi/cloudguard-global-search-api-openapi.yml,\n  openapi/cloudguard-google-cloud-account-api-openapi.yml, openapi/cloudguard-google-cloud-firewall-rule-api-openapi.yml,\n  openapi/cloudguard-google-cloud-function-api-openapi.yml, openapi/cloudguard-google-cloud-iam-policy-api-openapi.yml,\n  openapi/cloudguard-google-cloud-network-api-openapi.yml, openapi/cloudguard-google-cloud-subnet-api-openapi.yml,\n  openapi/cloudguard-google-cloudvm-instance-api-openapi.yml, openapi/cloudguard-group-risk-management-api-openapi.yml,\n  openapi/cloudguard-iam-safe-lease-api-openapi.yml, openapi/cloudguard-ignore-cves-api-openapi.yml,\n  openapi/cloudguard-ignore-malwares-api-openapi.yml, openapi/cloudguard-image-admission-exclusion-api-openapi.yml,\n  openapi/cloudguard-integration-api-openapi.yml,\
   \ openapi/cloudguard-intelligence-api-openapi.yml,\n  openapi/cloudguard-ip-address-metadata-api-openapi.yml, openapi/cloudguard-ip-list-api-openapi.yml,\n  openapi/cloudguard-kubernetes-account-api-openapi.yml, openapi/cloudguard-kubernetes-admission-control-api-openapi.yml,\n  openapi/cloudguard-kubernetes-image-admission-exclusion-api-openapi.yml, openapi/cloudguard-kubernetes-image-assurance-api-openapi.yml,\n  openapi/cloudguard-kubernetes-image-assurance-policy-api-openapi.yml, openapi/cloudguard-kubernetes-pod-group-api-openapi.yml,\n  openapi/cloudguard-notification-api-openapi.yml, openapi/cloudguard-oci-cloud-account-api-openapi.yml,\n  openapi/cloudguard-oci-compartment-api-openapi.yml, openapi/cloudguard-organizational-unit-api-openapi.yml,\n  openapi/cloudguard-protected-asset-api-openapi.yml, openapi/cloudguard-protected-assets-report-api-openapi.yml,\n  openapi/cloudguard-protego-statistics-api-openapi.yml, openapi/cloudguard-remediation-actions-api-openapi.yml,\n  openapi/cloudguard-remediation-api-openapi.yml,\
   \ openapi/cloudguard-reports-api-openapi.yml,\n  openapi/cloudguard-risk-modifiers-api-openapi.yml, openapi/cloudguard-role-api-openapi.yml,\n  openapi/cloudguard-rules-api-openapi.yml, openapi/cloudguard-sbomexport-api-openapi.yml, openapi/cloudguard-security-graph-issues-api-openapi.yml,\n  openapi/cloudguard-security-graph-query-api-openapi.yml, openapi/cloudguard-security-issues-api-openapi.yml,\n  openapi/cloudguard-serverless-api-openapi.yml, openapi/cloudguard-serverless-policy-api-openapi.yml,\n  openapi/cloudguard-service-account-api-openapi.yml, openapi/cloudguard-settings-api-openapi.yml,\n  openapi/cloudguard-shift-left-account-api-openapi.yml, openapi/cloudguard-shift-left-api-openapi.yml,\n  openapi/cloudguard-shift-left-policy-api-openapi.yml, openapi/cloudguard-tenable-account-api-openapi.yml,\n  openapi/cloudguard-user-api-openapi.yml, openapi/cloudguard-vulnerabilities-api-openapi.yml,\n  openapi/cloudguard-vulnerability-exclusions-api-openapi.yml, openapi/cloudguard-vulnerability-policy-api-openapi.yml,\n\
-  \  openapi/cloudguard-waf-api-openapi.yml, openapi/cloudguard-workload-account-setting-api-openapi.yml,\n  openapi/cloudguard-workload-image-assurance-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 823\n  by_action_class:\n    acting: 376\n    connected: 447\n  by_consequence:\n    write: 332\n    read: 447\n    safety-critical: 43\n    physical: 1\n  human_in_the_loop_required: 43\noperations:\n- path: /v2/accesslease/aws\n  method: post\n  operationId: AccessLease_AcquireAwsLease_post_/v2/accesslease/aws\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
+  \  openapi/cloudguard-waf-api-openapi.yml, openapi/cloudguard-workload-account-setting-api-openapi.yml,\n  openapi/cloudguard-workload-image-assurance-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 823\n  by_action_class:\n    acting: 372\n    connected: 451\n  by_consequence:\n    write: 348\n    read: 451\n    safety-critical: 23\n    physical: 1\n  human_in_the_loop_required: 23\noperations:\n- path: /v2/accesslease/aws\n  method: post\n  operationId: AccessLease_AcquireAwsLease_post_/v2/accesslease/aws\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
   \      - high-value\n    audit: required\n- path: /v2/AccessLease\n  method: get\n  operationId: AccessLease_Get_get_/v2/AccessLease\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/AccessLease/{id}\n  method: delete\n  operationId: AccessLease_Delete_delete_/v2/AccessLease/{id}\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/access-lease-invitation/access/{invitationId}\n  method: get\n  operationId: AccessLeaseInvitation_AccessInvitation_get_/v2/access-lease-invitation/access/{invitationId}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path:\
   \ /v2/AccessLeaseInvitation\n  method: get\n  operationId: AccessLeaseInvitation_GetPendingInvitations_get_/v2/AccessLeaseInvitation\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/AccessLeaseInvitation\n  method: post\n  operationId: AccessLeaseInvitation_CreateInvitationAsync_post_/v2/AccessLeaseInvitation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/AccessLeaseInvitation/{id}\n  method: delete\n  operationId: AccessLeaseInvitation_Delete_delete_/v2/AccessLeaseInvitation/{id}\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n\
   \      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/AccountTrust/assumable-roles\n  method: get\n  operationId: AccountTrust_GetAssumableRoles_get_/v2/AccountTrust/assumable-roles\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/AccountTrust\n  method: get\n  operationId: AccountTrust_Get_get_/v2/AccountTrust\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/AccountTrust\n  method: post\n  operationId: AccountTrust_Post_post_/v2/AccountTrust\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n  \
@@ -1403,10 +1398,10 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/cloudg
   \      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/AlibabaCloudAccount/organizationalUnit/move\n  method: put\n  operationId: AlibabaCloudAccount_MoveCloudAccountsToOrganizationalUnit_put_/v2/AlibabaCloudAccount/organizationalUnit/move\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/AlibabaCloudAccount/organizationalUnit/moveAll\n  method: put\n  operationId: AlibabaCloudAccount_MoveAllCloudAccountsToOrganizationalUnit_put_/v2/AlibabaCloudAccount/organizationalUnit/moveAll\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n \
   \     triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/AlibabaCloudAccount/organizationalUnit/attach\n  method: post\n  operationId: AlibabaCloudAccount_PostAttachMulti_post_/v2/AlibabaCloudAccount/organizationalUnit/attach\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/AlibabaCloudAccount\n  method: get\n  operationId: AlibabaCloudAccount_Get_get_/v2/AlibabaCloudAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/AlibabaCloudAccount\n  method: post\n  operationId: AlibabaCloudAccount_Post_post_/v2/AlibabaCloudAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject:\
   \ required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/AlibabaCloudAccount/{id}\n  method: get\n  operationId: AlibabaCloudAccount_Get_get_/v2/AlibabaCloudAccount/{id}\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/AlibabaCloudAccount/{id}\n  method: delete\n  operationId: AlibabaCloudAccount_Delete_delete_/v2/AlibabaCloudAccount/{id}\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/assessment/bundleV2\n  method: post\n  operationId: Assessment_RunBundleV2Async_post_/v2/assessment/bundleV2\n\
-  \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/AssessmentHistoryV2/bundleResults\n  method: get\n  operationId: AssessmentHistoryV2_GetBundleResults_get_/v2/AssessmentHistoryV2/bundleResults\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/AssessmentHistoryV2/assessmentTrendOrganizationalUnit\n  method: get\n  operationId: AssessmentHistoryV2_GetAssessmentTrendOrganizationalUnit_get_/v2/AssessmentHistoryV2/assessmentTrendOrganizationalUnit\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (288 KB total) ---\n# Full\
+  \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/AssessmentHistoryV2/bundleResults\n  method: get\n  operationId: AssessmentHistoryV2_GetBundleResults_get_/v2/AssessmentHistoryV2/bundleResults\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v2/AssessmentHistoryV2/assessmentTrendOrganizationalUnit\n  method: get\n  operationId: AssessmentHistoryV2_GetAssessmentTrendOrganizationalUnit_get_/v2/AssessmentHistoryV2/assessmentTrendOrganizationalUnit\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (287 KB total) ---\n# Full\
   \ source: https://artifacts.apis.io/cloudguard/agentic-access/cloudguard-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/cloudguard/agentic-access/cloudguard-agentic-access.yml
-summary_line: 823 operations · 376 acting · 43 human-in-the-loop
+summary_line: 823 operations · 372 acting · 23 human-in-the-loop
 tags:
 - Check Point
 - CNAPP

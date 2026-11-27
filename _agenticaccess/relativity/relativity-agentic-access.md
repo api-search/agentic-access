@@ -317,12 +317,12 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/relativity/openapi/relativity-restore-jobs-api-openapi.yml
 consequence_counts:
-  physical: 5
+  physical: 7
   read: 333
-  safety-critical: 20
-  write: 391
+  safety-critical: 8
+  write: 401
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 20
+human_in_the_loop: 8
 kind: agentic-access
 layout: agentic-access
 method: generated
@@ -352,56 +352,6 @@ notable_actions:
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/begin/
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/cancel/
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/documents-configurations/
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/end/
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/pause/
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/rdos-configurations/
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/resume/
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/sources/{sourceID}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /import-service/v1/workspaces/{workspaceID}/import-jobs/{importJobID}/sources/{sourceID}/delete
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
   method: DELETE
   path: /relativity-arm/v1/jobs/{jobID}/terminate
 - action_class: acting
@@ -419,16 +369,6 @@ notable_actions:
   human_in_the_loop: required
   method: POST
   path: /relativity-infrastructure/v1/workspaces/-1/worker-servers/{serverID}/stop-worker
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v2/transfer/jobs
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: DELETE
-  path: /v2/transfer/jobs/{jobId}
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -454,14 +394,24 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /relativity-notifications/v1/workspaces/-1/notifications/email
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /v2/transfer/jobs
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /v2/transfer/jobs/{jobId}
 operation_count: 749
 overview: 'Relativity exposes 749 API operations that an AI agent could call, of which 416 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 333 read, 391 write, 5 physical, and 20 safety-critical.
+  By consequence: 333 read, 401 write, 7 physical, and 8 safety-critical.
 
 
-  20 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  8 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -471,10 +421,10 @@ slug: relativity-agentic-access
 source_filename: relativity-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/relativity-annotationservice-api-openapi.yml, openapi/relativity-archivejobs-api-openapi.yml,\n  openapi/relativity-arm-module-v1-api-openapi.yml, openapi/relativity-arm-module-v3-api-openapi.yml,\n  openapi/relativity-billablesummaryreports-api-openapi.yml, openapi/relativity-billingconfiguration-api-openapi.yml,\n  openapi/relativity-billinginsights-api-openapi.yml, openapi/relativity-client-side-libraries-module-api-openapi.yml,\n  openapi/relativity-coldstorage-api-openapi.yml, openapi/relativity-collectapi-api-openapi.yml,\n  openapi/relativity-conceptual-analytics-v1-api-openapi.yml, openapi/relativity-directory-api-openapi.yml,\n  openapi/relativity-document-configuration-module-api-openapi.yml, openapi/relativity-documentviewerservice-api-openapi.yml,\n  openapi/relativity-dtsearchindex-module-v1-api-openapi.yml, openapi/relativity-glacier-jobs-api-openapi.yml,\n  openapi/relativity-glacier-restore-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/relativity-annotationservice-api-openapi.yml, openapi/relativity-archivejobs-api-openapi.yml,\n  openapi/relativity-arm-module-v1-api-openapi.yml, openapi/relativity-arm-module-v3-api-openapi.yml,\n  openapi/relativity-billablesummaryreports-api-openapi.yml, openapi/relativity-billingconfiguration-api-openapi.yml,\n  openapi/relativity-billinginsights-api-openapi.yml, openapi/relativity-client-side-libraries-module-api-openapi.yml,\n  openapi/relativity-coldstorage-api-openapi.yml, openapi/relativity-collectapi-api-openapi.yml,\n  openapi/relativity-conceptual-analytics-v1-api-openapi.yml, openapi/relativity-directory-api-openapi.yml,\n  openapi/relativity-document-configuration-module-api-openapi.yml, openapi/relativity-documentviewerservice-api-openapi.yml,\n  openapi/relativity-dtsearchindex-module-v1-api-openapi.yml, openapi/relativity-glacier-jobs-api-openapi.yml,\n  openapi/relativity-glacier-restore-api-openapi.yml,\
   \ openapi/relativity-glacier-storage-api-openapi.yml,\n  openapi/relativity-glacier-store-api-openapi.yml, openapi/relativity-health-check-module-api-openapi.yml,\n  openapi/relativity-identity-module-v1-api-openapi.yml, openapi/relativity-import-job-module-api-openapi.yml,\n  openapi/relativity-import-source-module-api-openapi.yml, openapi/relativity-job-actions-api-openapi.yml,\n  openapi/relativity-jobinformation-api-openapi.yml, openapi/relativity-legal-hold-module-api-openapi.yml,\n  openapi/relativity-metadata-api-openapi.yml, openapi/relativity-metrics-module-api-openapi.yml,\n  openapi/relativity-object-manager-v1-api-openapi.yml, openapi/relativity-objectmanagerapi-api-openapi.yml,\n  openapi/relativity-permissions-access-control-api-openapi.yml, openapi/relativity-persistenthighlightservice-api-openapi.yml,\n  openapi/relativity-processing-module-v1-api-openapi.yml, openapi/relativity-processing-module-v2-api-openapi.yml,\n  openapi/relativity-rdo-configuration-module-api-openapi.yml,\
   \ openapi/relativity-relativity-automated-workflows-api-openapi.yml,\n  openapi/relativity-relativity-environment-module-v1-api-openapi.yml, openapi/relativity-relativity-infrastructure-module-v1-api-openapi.yml,\n  openapi/relativity-relativity-mass-operation-module-v2-api-openapi.yml, openapi/relativity-relativity-notifications-module-v1-api-openapi.yml,\n  openapi/relativity-relativity-pivot-module-v1-api-openapi.yml, openapi/relativity-relativity-structured-analytics-v1-api-openapi.yml,\n  openapi/relativity-reports-api-openapi.yml, openapi/relativity-restore-jobs-api-openapi.yml,\n  openapi/relativity-shortmessageviewerservice-api-openapi.yml, openapi/relativity-tab-manager-v1-api-openapi.yml,\n  openapi/relativity-transfercontrollerv2-api-openapi.yml, openapi/relativity-versioned-imaging-module-v1-api-openapi.yml,\n  openapi/relativity-versioned-production-module-v1-api-openapi.yml, openapi/relativity-web-import-export-v1-api-openapi.yml,\n  openapi/relativity-workspace-api-openapi.yml,\
-  \ openapi/relativity-workspacejob-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 749\n  by_action_class:\n    acting: 416\n    connected: 333\n  by_consequence:\n    write: 391\n    read: 333\n    safety-critical: 20\n    physical: 5\n  human_in_the_loop_required: 20\noperations:\n- path: /v{version}/workspaces/{workspaceID}/Annotations/save\n  method: post\n  operationId: postV{version}WorkspacesByWorkspaceIDAnnotationsSave\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v{version}/workspaces/{workspaceID}/Annotations/{documentID}/{markUpSetID}\n\
+  \ openapi/relativity-workspacejob-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 749\n  by_action_class:\n    acting: 416\n    connected: 333\n  by_consequence:\n    write: 401\n    read: 333\n    safety-critical: 8\n    physical: 7\n  human_in_the_loop_required: 8\noperations:\n- path: /v{version}/workspaces/{workspaceID}/Annotations/save\n  method: post\n  operationId: postV{version}WorkspacesByWorkspaceIDAnnotationsSave\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v{version}/workspaces/{workspaceID}/Annotations/{documentID}/{markUpSetID}\n\
   \  method: get\n  operationId: getV{version}WorkspacesByWorkspaceIDAnnotationsByDocumentIDByMarkUpSetID\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v{version}/workspaces/{workspaceID}/Annotations/{documentID}/{markUpSetID}\n  method: delete\n  operationId: deleteV{version}WorkspacesByWorkspaceIDAnnotationsByDocumentIDByMarkUpSetID\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v3/archive-jobs\n  method: post\n  operationId: postV3ArchiveJobs\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n\
   \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v3/archive-jobs/{jobID}\n  method: get\n  operationId: getV3ArchiveJobsByJobID\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v3/archive-jobs/{jobID}\n  method: put\n  operationId: putV3ArchiveJobsByJobID\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v3/archive-jobs/{jobID}\n  method: delete\n  operationId: deleteV3ArchiveJobsByJobID\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
   \      - high-value\n    audit: required\n- path: /relativity-arm/v1/tasks/{taskId}/retry\n  method: post\n  operationId: Relativity.ARM.Services.Interfaces.V1.TaskAction.IArmTaskActionManager.RetryFailedTaskAsync\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /relativity-arm/v1/restore-jobs\n  method: post\n  operationId: Relativity.ARM.Services.Interfaces.V1.Restore.IArmRestoreJobManager.CreateAsync\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /relativity-arm/v1/restore-jobs/{jobID}\n  method: get\n  operationId:\
@@ -504,9 +454,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/relati
   \ method: get\n  operationId: getCollectServicesV1CollectAPIByWorkspaceArtifactIdCollectionByCollectionArtifactId\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n    scope:\n    - readAccess\n    - writeAccess\n- path: /collect-services/v1/CollectAPI/{workspaceId}/collection/{collectionArtifactId}/stop\n  method: patch\n  operationId: patchCollectServicesV1CollectAPIByWorkspaceIdCollectionByCollectionArtifactIdStop\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n    scope:\n    - readAccess\n    - writeAccess\n- path: /conceptual-analytics/v1/workspaces/{workspaceID}/indexes/\n  method: post\n  operationId: Analytics.Conceptual.Service.Interfaces.Public.v1.IConceptualIndexService.CreateAsync\n\
   \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /conceptual-analytics/v1/workspaces/{workspaceID}/indexes/{indexID}\n  method: get\n  operationId: Analytics.Conceptual.Service.Interfaces.Public.v1.IConceptualIndexService.ReadAsync\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /conceptual-analytics/v1/workspaces/{workspaceID}/indexes/{indexID}\n  method: put\n  operationId: Analytics.Conceptual.Service.Interfaces.Public.v1.IConceptualIndexService.UpdateAsync\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n\
   \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /conceptual-analytics/v1/workspaces/{workspaceID}/indexes/{indexID}\n  method: delete\n  operationId: Analytics.Conceptual.Service.Interfaces.Public.v1.IConceptualIndexService.DeleteAsync\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /conceptual-analytics/v1/workspaces/{workspaceID}/indexes/{indexID}/status\n  method: get\n  operationId: Analytics.Conceptual.Service.Interfaces.Public.v1.IConceptualIndexService.GetStatusAsync\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /conceptual-analytics/v1/workspaces/{workspaceID}/indexes/{indexID}/job\n  method: post\n \
-  \ operationId: Analytics.Conceptual.Service.Interfaces.Public.v1.IConceptualIndexService.SubmitJobAsync\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (300 KB total) ---\n# Full source: https://artifacts.apis.io/relativity/agentic-access/relativity-agentic-access.yml\n"
+  \ operationId: Analytics.Conceptual.Service.Interfaces.Public.v1.IConceptualIndexService.SubmitJobAsync\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (298 KB total) ---\n# Full source: https://artifacts.apis.io/relativity/agentic-access/relativity-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/relativity/agentic-access/relativity-agentic-access.yml
-summary_line: 749 operations · 416 acting · 20 human-in-the-loop
+summary_line: 749 operations · 416 acting · 8 human-in-the-loop
 tags:
 - eDiscovery
 - Legal

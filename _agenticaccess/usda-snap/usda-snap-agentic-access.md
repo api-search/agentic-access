@@ -22,7 +22,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Usda Snap Agentic Access
+name: USDA SNAP Retailer Locator Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3

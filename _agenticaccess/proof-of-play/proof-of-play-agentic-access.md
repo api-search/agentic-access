@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Proof Of Play Agentic Access
+name: Proof of Play Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

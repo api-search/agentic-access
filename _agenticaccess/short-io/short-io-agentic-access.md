@@ -80,7 +80,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Short Io Agentic Access
+name: Short.io Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -173,7 +173,7 @@ source_yaml: "generated: '2026-10-27'\nmethod: generated\nsource: openapi/short-
 source_yaml_url: https://artifacts.apis.io/short-io/agentic-access/short-io-agentic-access.yml
 summary_line: 106 operations · 73 acting · 2 human-in-the-loop
 tags:
-- URL-shortening
+- URL Shortening
 - Analytics
 - QR Codes
 - Enterprise

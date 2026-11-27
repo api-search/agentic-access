@@ -122,7 +122,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Tiktok Ads Agentic Access
+name: TikTok Marketing API Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -208,5 +208,4 @@ tags:
 - Audience Management
 - Reporting
 - Product Catalog
-- Agent Ready
 ---

@@ -146,7 +146,7 @@ human_in_the_loop: 7
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Bics Network Agentic Access
+name: BICS Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

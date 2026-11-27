@@ -72,7 +72,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Wundergraph Agentic Access
+name: WunderGraph Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 38

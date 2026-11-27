@@ -43,7 +43,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Agentrapay Ai Agentic Access
+name: Agentra Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -79,6 +79,6 @@ tags:
 - Identity Verification
 - Reputation Scoring
 - Transaction Authorization
-- Non‑Custodial Wallet
+- Non-Custodial Wallet
 - Agent Infrastructure
 ---

@@ -4,24 +4,18 @@ action_class_counts:
   acting: 7
   connected: 11
 api_specs:
-- filename: github-container-registry-organization-packages-api-openapi.yml
+- filename: github-container-registry-merge-queue-api-openapi.yml
   format: yaml
-  label: GitHub Container Registry Organization Packages API
-  slug: github-container-registry-organization-packages-api
+  label: GitHub Container Registry Merge Queue API
+  slug: github-container-registry-merge-queue-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/github-container-registry/openapi/github-container-registry-organization-packages-api-openapi.yml
-- filename: github-container-registry-user-namespace-packages-api-openapi.yml
+  url: https://artifacts.apis.io/github-container-registry/openapi/github-container-registry-merge-queue-api-openapi.yml
+- filename: github-container-registry-packages-api-openapi.yml
   format: yaml
-  label: GitHub Container Registry User Namespace Packages API
-  slug: github-container-registry-user-namespace-packages-api
+  label: GitHub Container Registry Packages API
+  slug: github-container-registry-packages-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/github-container-registry/openapi/github-container-registry-user-namespace-packages-api-openapi.yml
-- filename: github-container-registry-user-packages-api-openapi.yml
-  format: yaml
-  label: GitHub Container Registry User Packages API
-  slug: github-container-registry-user-packages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github-container-registry/openapi/github-container-registry-user-packages-api-openapi.yml
+  url: https://artifacts.apis.io/github-container-registry/openapi/github-container-registry-packages-api-openapi.yml
 consequence_counts:
   read: 11
   write: 7
@@ -30,7 +24,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Github Container Registry Agentic Access
+name: GitHub Container Registry Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 18

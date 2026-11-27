@@ -72,7 +72,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Xmatters Agentic Access
+name: xMatters Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 36

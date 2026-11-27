@@ -20,7 +20,7 @@ human_in_the_loop: 10
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Pyload Agentic Access
+name: pyLoad Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

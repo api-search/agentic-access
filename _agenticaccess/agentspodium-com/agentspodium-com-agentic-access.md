@@ -56,7 +56,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Agentspodium Com Agentic Access
+name: AgentsPodium Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

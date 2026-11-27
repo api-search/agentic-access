@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Botx402 Io Agentic Access
+name: BotX402 Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 3
@@ -53,7 +53,7 @@ source_yaml_url: https://artifacts.apis.io/botx402-io/agentic-access/botx402-io-
 summary_line: 3 operations · 1 acting
 tags:
 - Company
-- Pay-Per-Use
+- Pay-per-use
 - Bots
 - Business
 - Automation

@@ -42,7 +42,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Betslipdoctor Ai Agentic Access
+name: BetSlip Doctor Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

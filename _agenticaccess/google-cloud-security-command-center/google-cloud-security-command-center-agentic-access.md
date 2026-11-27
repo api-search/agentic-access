@@ -4,30 +4,24 @@ action_class_counts:
   acting: 3
   connected: 4
 api_specs:
-- filename: google-cloud-security-command-center-assets-api-openapi.yml
+- filename: google-cloud-security-command-center-folders-api-openapi.yml
   format: yaml
-  label: Google Cloud Security Command Center Assets API
-  slug: google-cloud-security-command-center-assets-api
+  label: Google Cloud Security Command Center Folders API
+  slug: google-cloud-security-command-center-folders-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-security-command-center/openapi/google-cloud-security-command-center-assets-api-openapi.yml
-- filename: google-cloud-security-command-center-findings-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-security-command-center/openapi/google-cloud-security-command-center-folders-api-openapi.yml
+- filename: google-cloud-security-command-center-organizations-api-openapi.yml
   format: yaml
-  label: Google Cloud Security Command Center Findings API
-  slug: google-cloud-security-command-center-findings-api
+  label: Google Cloud Security Command Center Organizations API
+  slug: google-cloud-security-command-center-organizations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-security-command-center/openapi/google-cloud-security-command-center-findings-api-openapi.yml
-- filename: google-cloud-security-command-center-notificationconfigs-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-security-command-center/openapi/google-cloud-security-command-center-organizations-api-openapi.yml
+- filename: google-cloud-security-command-center-projects-api-openapi.yml
   format: yaml
-  label: Google Cloud Security Command Center NotificationConfigs API
-  slug: google-cloud-security-command-center-notificationconfigs-api
+  label: Google Cloud Security Command Center Projects API
+  slug: google-cloud-security-command-center-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-security-command-center/openapi/google-cloud-security-command-center-notificationconfigs-api-openapi.yml
-- filename: google-cloud-security-command-center-sources-api-openapi.yml
-  format: yaml
-  label: Google Cloud Security Command Center Sources API
-  slug: google-cloud-security-command-center-sources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-cloud-security-command-center/openapi/google-cloud-security-command-center-sources-api-openapi.yml
+  url: https://artifacts.apis.io/google-cloud-security-command-center/openapi/google-cloud-security-command-center-projects-api-openapi.yml
 consequence_counts:
   read: 4
   write: 3

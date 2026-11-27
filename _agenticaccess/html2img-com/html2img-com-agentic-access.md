@@ -3,30 +3,12 @@ acting_count: 1
 action_class_counts:
   acting: 1
 api_specs:
-- filename: html2img-com-account-api-openapi.yml
-  format: yaml
-  label: html2img-com Account API
-  slug: html2img-com-account-api
+- filename: html2img-com-api-openapi.json
+  format: json
+  label: HTML to Image API API
+  slug: html-to-image-api-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/html2img-com/openapi/html2img-com-account-api-openapi.yml
-- filename: html2img-com-html-rendering-api-openapi.yml
-  format: yaml
-  label: html2img-com HTML rendering API
-  slug: html2img-com-html-rendering-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/html2img-com/openapi/html2img-com-html-rendering-api-openapi.yml
-- filename: html2img-com-screenshots-api-openapi.yml
-  format: yaml
-  label: html2img-com Screenshots API
-  slug: html2img-com-screenshots-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/html2img-com/openapi/html2img-com-screenshots-api-openapi.yml
-- filename: html2img-com-templates-api-openapi.yml
-  format: yaml
-  label: html2img-com Templates API
-  slug: html2img-com-templates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/html2img-com/openapi/html2img-com-templates-api-openapi.yml
+  url: https://artifacts.apis.io/html2img-com/openapi/_original/html2img-com-api-openapi.json
 consequence_counts:
   write: 1
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -34,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Html2Img Com Agentic Access
+name: html2img-com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 1

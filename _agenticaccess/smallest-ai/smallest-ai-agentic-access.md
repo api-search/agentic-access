@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Smallest Ai Agentic Access
+name: Smallest AI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

@@ -1,8 +1,8 @@
 ---
-acting_count: 335
+acting_count: 331
 action_class_counts:
-  acting: 335
-  connected: 221
+  acting: 331
+  connected: 225
 api_specs:
 - filename: langsmith-access-policies-api-openapi.yml
   format: yaml
@@ -443,16 +443,16 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/langsmith/openapi/langsmith-oauth-api-openapi.yml
 consequence_counts:
-  physical: 8
-  read: 221
-  safety-critical: 16
-  write: 311
+  physical: 6
+  read: 225
+  safety-critical: 11
+  write: 314
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 16
+human_in_the_loop: 11
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Langsmith Agentic Access
+name: LangSmith Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -478,16 +478,6 @@ notable_actions:
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
-  method: POST
-  path: /openai/v1/chat/completions
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /openai/v1/responses
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
   method: DELETE
   path: /v1/fleet/auth-agents/{agent_id}/connections/{connection_id}
 - action_class: acting
@@ -500,21 +490,6 @@ notable_actions:
   human_in_the_loop: required
   method: DELETE
   path: /v1/fleet/auth-tokens/{token_id}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /v1/fleet/skills
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: PUT
-  path: /v1/fleet/skills/{skillID}
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: DELETE
-  path: /v1/fleet/skills/{skillID}
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -559,16 +534,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /api/v1/repos/{owner}/{repo}/owners
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /api/v1/repos/{owner}/{repo}/owners
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /api/v1/sso/email-verification/send
 - action_class: acting
   consequence: physical
@@ -576,13 +541,13 @@ notable_actions:
   method: POST
   path: /aws-marketplace/register
 operation_count: 556
-overview: 'LangSmith exposes 556 API operations that an AI agent could call, of which 335 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'LangSmith exposes 556 API operations that an AI agent could call, of which 331 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 221 read, 311 write, 8 physical, and 16 safety-critical.
+  By consequence: 225 read, 314 write, 6 physical, and 11 safety-critical.
 
 
-  16 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  11 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -592,10 +557,10 @@ slug: langsmith-agentic-access
 source_filename: langsmith-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/langsmith-access-policies-api-openapi.yml, openapi/langsmith-ace-api-openapi.yml,\n  openapi/langsmith-agents-api-openapi.yml, openapi/langsmith-alert-rules-api-openapi.yml, openapi/langsmith-annotation-queues-api-openapi.yml,\n  openapi/langsmith-api-key-api-openapi.yml, openapi/langsmith-audit-logs-api-openapi.yml, openapi/langsmith-auth-api-openapi.yml,\n  openapi/langsmith-aws-marketplace-api-openapi.yml, openapi/langsmith-backfills-api-openapi.yml,\n  openapi/langsmith-beacon-api-openapi.yml, openapi/langsmith-bulk-exports-api-openapi.yml,\n  openapi/langsmith-charts-api-openapi.yml, openapi/langsmith-comments-api-openapi.yml, openapi/langsmith-commits-api-openapi.yml,\n  openapi/langsmith-data-planes-api-openapi.yml, openapi/langsmith-datasets-api-openapi.yml,\n  openapi/langsmith-directories-api-openapi.yml, openapi/langsmith-evaluators-api-openapi.yml,\n  openapi/langsmith-examples-api-openapi.yml, openapi/langsmith-experiment-view-overrides-api-openapi.yml,\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/langsmith-access-policies-api-openapi.yml, openapi/langsmith-ace-api-openapi.yml,\n  openapi/langsmith-agents-api-openapi.yml, openapi/langsmith-alert-rules-api-openapi.yml, openapi/langsmith-annotation-queues-api-openapi.yml,\n  openapi/langsmith-api-key-api-openapi.yml, openapi/langsmith-audit-logs-api-openapi.yml, openapi/langsmith-auth-api-openapi.yml,\n  openapi/langsmith-aws-marketplace-api-openapi.yml, openapi/langsmith-backfills-api-openapi.yml,\n  openapi/langsmith-beacon-api-openapi.yml, openapi/langsmith-bulk-exports-api-openapi.yml,\n  openapi/langsmith-charts-api-openapi.yml, openapi/langsmith-comments-api-openapi.yml, openapi/langsmith-commits-api-openapi.yml,\n  openapi/langsmith-data-planes-api-openapi.yml, openapi/langsmith-datasets-api-openapi.yml,\n  openapi/langsmith-directories-api-openapi.yml, openapi/langsmith-evaluators-api-openapi.yml,\n  openapi/langsmith-examples-api-openapi.yml, openapi/langsmith-experiment-view-overrides-api-openapi.yml,\n\
   \  openapi/langsmith-experiments-api-openapi.yml, openapi/langsmith-features-api-openapi.yml,\n  openapi/langsmith-feedback-api-openapi.yml, openapi/langsmith-feedback-configs-api-openapi.yml,\n  openapi/langsmith-fleet-auth-api-openapi.yml, openapi/langsmith-fleet-github-app-api-openapi.yml,\n  openapi/langsmith-fleet-integrations-api-openapi.yml, openapi/langsmith-fleet-mcp-api-openapi.yml,\n  openapi/langsmith-fleet-threads-api-openapi.yml, openapi/langsmith-fleet-usage-api-openapi.yml,\n  openapi/langsmith-fleet-webhooks-api-openapi.yml, openapi/langsmith-gateway-api-openapi.yml,\n  openapi/langsmith-gateway-policies-api-openapi.yml, openapi/langsmith-hub-environments-api-openapi.yml,\n  openapi/langsmith-info-api-openapi.yml, openapi/langsmith-integrations-api-openapi.yml, openapi/langsmith-likes-api-openapi.yml,\n  openapi/langsmith-mcp-api-openapi.yml, openapi/langsmith-mcp-vendors-api-openapi.yml, openapi/langsmith-me-api-openapi.yml,\n  openapi/langsmith-metrics-api-openapi.yml,\
   \ openapi/langsmith-model-price-map-api-openapi.yml,\n  openapi/langsmith-nps-api-openapi.yml, openapi/langsmith-oauth-api-openapi.yml, openapi/langsmith-ok-api-openapi.yml,\n  openapi/langsmith-optimization-jobs-api-openapi.yml, openapi/langsmith-organizations-api-openapi.yml,\n  openapi/langsmith-orgs-api-openapi.yml, openapi/langsmith-ownerships-api-openapi.yml, openapi/langsmith-playground-settings-api-openapi.yml,\n  openapi/langsmith-prompt-webhooks-api-openapi.yml, openapi/langsmith-prompts-api-openapi.yml,\n  openapi/langsmith-public-api-openapi.yml, openapi/langsmith-repos-api-openapi.yml, openapi/langsmith-run-api-openapi.yml,\n  openapi/langsmith-runs-api-openapi.yml, openapi/langsmith-sandboxes-api-openapi.yml, openapi/langsmith-sandboxes-internal-api-openapi.yml,\n  openapi/langsmith-scim-tokens-api-openapi.yml, openapi/langsmith-service-accounts-api-openapi.yml,\n  openapi/langsmith-sessions-api-openapi.yml, openapi/langsmith-settings-api-openapi.yml, openapi/langsmith-skills-api-openapi.yml,\n\
-  \  openapi/langsmith-tag-transitions-api-openapi.yml, openapi/langsmith-tags-api-openapi.yml,\n  openapi/langsmith-tenant-api-openapi.yml, openapi/langsmith-threads-api-openapi.yml, openapi/langsmith-tools-api-openapi.yml,\n  openapi/langsmith-tracer-sessions-api-openapi.yml, openapi/langsmith-ttl-settings-api-openapi.yml,\n  openapi/langsmith-usage-limits-api-openapi.yml, openapi/langsmith-workspaces-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 556\n  by_action_class:\n    connected: 221\n    acting: 335\n  by_consequence:\n    read: 221\n    write: 311\n    physical: 8\n    safety-critical: 16\n  human_in_the_loop_required: 16\noperations:\n- path: /v1/platform/orgs/current/access-policies\n  method: get\n  operationId: getV1PlatformOrgsCurrentAccessPolicies\n\
+  \  openapi/langsmith-tag-transitions-api-openapi.yml, openapi/langsmith-tags-api-openapi.yml,\n  openapi/langsmith-tenant-api-openapi.yml, openapi/langsmith-threads-api-openapi.yml, openapi/langsmith-tools-api-openapi.yml,\n  openapi/langsmith-tracer-sessions-api-openapi.yml, openapi/langsmith-ttl-settings-api-openapi.yml,\n  openapi/langsmith-usage-limits-api-openapi.yml, openapi/langsmith-workspaces-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 556\n  by_action_class:\n    connected: 225\n    acting: 331\n  by_consequence:\n    read: 225\n    write: 314\n    physical: 6\n    safety-critical: 11\n  human_in_the_loop_required: 11\noperations:\n- path: /v1/platform/orgs/current/access-policies\n  method: get\n  operationId: getV1PlatformOrgsCurrentAccessPolicies\n\
   \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/platform/orgs/current/access-policies\n  method: post\n  operationId: postV1PlatformOrgsCurrentAccessPolicies\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/platform/orgs/current/access-policies/roles/{role_id}/access-policies\n  method: post\n  operationId: postV1PlatformOrgsCurrentAccessPoliciesRolesByRoleIdAccessPolicies\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
   - path: /v1/platform/orgs/current/access-policies/{access_policy_id}\n  method: get\n  operationId: getV1PlatformOrgsCurrentAccessPoliciesByAccessPolicyId\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/platform/orgs/current/access-policies/{access_policy_id}\n  method: delete\n  operationId: deleteV1PlatformOrgsCurrentAccessPoliciesByAccessPolicyId\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/ace/execute\n  method: post\n  operationId: execute_api_v1_ace_execute_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n  \
   \    human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/fleet/agents\n  method: get\n  operationId: getV1FleetAgents\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/fleet/agents\n  method: post\n  operationId: postV1FleetAgents\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/fleet/agents/{agentID}\n  method: get\n  operationId: getV1FleetAgentsByAgentID\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/fleet/agents/{agentID}\n  method: patch\n  operationId: patchV1FleetAgentsByAgentID\n\
@@ -627,7 +592,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/langsm
   \    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/org-charts/section\n  method: get\n  operationId: org_read_sections_api_v1_org_charts_section_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/org-charts/section\n  method: post\n  operationId: org_create_section_api_v1_org_charts_section_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/org-charts\n  method: post\n  operationId: org_read_charts_api_v1_org_charts_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject:\
   \ required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/org-charts/preview\n  method: post\n  operationId: org_read_chart_preview_api_v1_org_charts_preview_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (188 KB total) ---\n# Full source: https://artifacts.apis.io/langsmith/agentic-access/langsmith-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/langsmith/agentic-access/langsmith-agentic-access.yml
-summary_line: 556 operations · 335 acting · 16 human-in-the-loop
+summary_line: 556 operations · 331 acting · 11 human-in-the-loop
 tags:
 - Artificial Intelligence
 - LLM

@@ -151,7 +151,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Picsart Socialin Agentic Access
+name: PicsArt (Socialin) Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

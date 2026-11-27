@@ -1,6 +1,8 @@
 ---
-acting_count: 0
-action_class_counts: {}
+acting_count: 1
+action_class_counts:
+  acting: 1
+  connected: 10
 api_specs:
 - filename: chocodata-amazon-api-openapi.yml
   format: yaml
@@ -44,8 +46,10 @@ api_specs:
   slug: chocodata-google-play-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chocodata/openapi/chocodata-google-play-api-openapi.yml
-consequence_counts: {}
-description: ''
+consequence_counts:
+  read: 10
+  write: 1
+description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
@@ -54,7 +58,10 @@ name: Chocodata Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 11
-overview: 'Chocodata exposes 11 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Chocodata exposes 11 API operations that an AI agent could call, of which 1 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+
+
+  By consequence: 10 read and 1 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -64,11 +71,12 @@ slug: chocodata-agentic-access
 source_filename: chocodata-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-03'\nmethod: generated\nsource: openapi/chocodata-openapi.json + https://chocodata.com/docs (billing, batch, auth guides)\nnote: >-\n  Recommended x-agentic-access classifications for each OpenAPI operation. Chocodata is almost\n  entirely a read surface — every operation except createBatch is a GET scrape with no state\n  change on the provider side beyond credit consumption (5 credits per successful request,\n  non-2xx free). The consequential dimension is spend, not mutation.\noperations:\n  - operationId: scrape\n    action_class: read\n    consequence: billable-read\n    scope: any supported site/resource\n    token: api-key (api_key query parameter)\n    escalation: none\n    note: 5 credits per successful call; agent spend is bounded by plan credits and rate ceilings.\n  - operationId: universalGet\n    action_class: read\n    consequence: billable-read\n    scope: any URL on the web\n    token: api-key\n    escalation: none\n  - operationId: getProduct\n\
-  \    action_class: read\n    consequence: billable-read\n    scope: single Amazon product\n    token: api-key\n    escalation: none\n  - operationId: getSearch\n    action_class: read\n    consequence: billable-read\n    scope: Amazon search results\n    token: api-key\n    escalation: none\n  - operationId: getAppStoreProduct\n    action_class: read\n    consequence: billable-read\n    scope: single App Store app\n    token: api-key\n    escalation: none\n  - operationId: getAppStoreReviews\n    action_class: read\n    consequence: billable-read\n    scope: App Store reviews for one app\n    token: api-key\n    escalation: none\n  - operationId: getGooglePlayProduct\n    action_class: read\n    consequence: billable-read\n    scope: single Google Play app\n    token: api-key\n    escalation: none\n  - operationId: getYouTubeTranscript\n    action_class: read\n    consequence: billable-read\n    scope: transcript of one YouTube video\n    token: api-key\n    escalation: none\n  - operationId:\
-  \ getYouTubeComments\n    action_class: read\n    consequence: billable-read\n    scope: comments of one YouTube video\n    token: api-key\n    escalation: none\n  - operationId: getRedditPost\n    action_class: read\n    consequence: billable-read\n    scope: single Reddit post with comment tree\n    token: api-key\n    escalation: none\n  - operationId: createBatch\n    action_class: create\n    consequence: bulk-spend\n    scope: up to 1,000 items per submission, each billed independently on success (up to 5,000 credits per batch)\n    token: api-key\n    escalation: recommend human confirmation above the agent's spend cap — no cancel operation exists once submitted\n    note: The one mutating operation; no documented reversal or cancellation path.\n"
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/chocodata-amazon-api-openapi.yml, openapi/chocodata-app-store-api-openapi.yml,\n  openapi/chocodata-chocodata-api-openapi.yml, openapi/chocodata-google-play-api-openapi.yml,\n  openapi/chocodata-reddit-api-openapi.yml, openapi/chocodata-universal-api-openapi.yml, openapi/chocodata-youtube-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 11\n  by_action_class:\n    connected: 10\n    acting: 1\n  by_consequence:\n    read: 10\n    write: 1\n  human_in_the_loop_required: 0\noperations:\n- path: /api/v1/amazon/product\n  method: get\n  operationId: getProduct\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n   \
+  \   max-ttl: 3600\n    audit: none\n- path: /api/v1/amazon/search\n  method: get\n  operationId: getSearch\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/amazon/batch\n  method: post\n  operationId: createBatch\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/appstore/product\n  method: get\n  operationId: getAppStoreProduct\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/appstore/reviews\n  method: get\n  operationId: getAppStoreReviews\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
+  \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/{site}/{resource}\n  method: get\n  operationId: scrape\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/googleplay/product\n  method: get\n  operationId: getGooglePlayProduct\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/reddit/post\n  method: get\n  operationId: getRedditPost\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/universal/get\n  method: get\n  operationId: universalGet\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/youtube/transcript\n  method:\
+  \ get\n  operationId: getYouTubeTranscript\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/youtube/comments\n  method: get\n  operationId: getYouTubeComments\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
 source_yaml_url: https://artifacts.apis.io/chocodata/agentic-access/chocodata-agentic-access.yml
-summary_line: 11 operations
+summary_line: 11 operations · 1 acting
 tags:
 - Web Scraping
 - Data Extraction

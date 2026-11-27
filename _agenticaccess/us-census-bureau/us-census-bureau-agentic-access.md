@@ -126,7 +126,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Us Census Bureau Agentic Access
+name: US Census Bureau Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 47

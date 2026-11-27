@@ -1,0 +1,73 @@
+---
+acting_count: 4
+action_class_counts:
+  acting: 4
+  connected: 4
+api_specs:
+- filename: fluxtail-io-facets-api-openapi.yml
+  format: yaml
+  label: Fluxtail Facets API
+  slug: fluxtail-io-facets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fluxtail-io/openapi/fluxtail-io-facets-api-openapi.yml
+- filename: fluxtail-io-histogram-api-openapi.yml
+  format: yaml
+  label: Fluxtail Histogram API
+  slug: fluxtail-io-histogram-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fluxtail-io/openapi/fluxtail-io-histogram-api-openapi.yml
+- filename: fluxtail-io-logs-api-openapi.yml
+  format: yaml
+  label: Fluxtail Logs API
+  slug: fluxtail-io-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fluxtail-io/openapi/fluxtail-io-logs-api-openapi.yml
+- filename: fluxtail-io-receivers-api-openapi.yml
+  format: yaml
+  label: Fluxtail Receivers API
+  slug: fluxtail-io-receivers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fluxtail-io/openapi/fluxtail-io-receivers-api-openapi.yml
+consequence_counts:
+  physical: 1
+  read: 4
+  write: 3
+description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
+human_in_the_loop: 0
+kind: agentic-access
+layout: agentic-access
+method: generated
+name: Fluxtail Agentic Access
+name_suffix: Agentic Access
+notable_actions:
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /v1/receivers/{receiverId}/logs
+operation_count: 8
+overview: 'Fluxtail exposes 8 API operations that an AI agent could call, of which 4 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+
+
+  By consequence: 4 read, 3 write, and 1 physical.
+
+
+  Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
+provider_name: Fluxtail
+provider_slug: fluxtail-io
+slug: fluxtail-io-agentic-access
+source_filename: fluxtail-io-agentic-access.yml
+source_heading: Agentic Access
+source_url: ''
+source_yaml: "generated: '2026-11-08'\nmethod: generated\nsource: openapi/ingest.yaml, openapi/stream.yaml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 8\n  by_action_class:\n    acting: 4\n    connected: 4\n  by_consequence:\n    physical: 1\n    write: 3\n    read: 4\n  human_in_the_loop_required: 0\noperations:\n- path: /v1/receivers/{receiverId}/logs\n  method: post\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/receivers/{receiverId}/otlp/v1/logs\n  method:\
+  \ post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/receivers/{receiverId}/prometheus/metrics\n  method: post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/receivers/{receiverId}/prometheus/api/v1/write\n  method: post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/logs\n\
+  \  method: get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/histogram\n  method: get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/facets\n  method: get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/facets/batch\n  method: get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml_url: https://artifacts.apis.io/fluxtail-io/agentic-access/fluxtail-io-agentic-access.yml
+summary_line: 8 operations · 4 acting
+tags:
+- Company
+- Logging
+- Centralized
+- MCP
+- Artificial Intelligence
+---

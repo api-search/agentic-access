@@ -91,7 +91,7 @@ human_in_the_loop: 4
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Uc Davis Agentic Access
+name: University of California, Davis Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

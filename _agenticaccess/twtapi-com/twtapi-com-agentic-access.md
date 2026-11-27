@@ -62,7 +62,7 @@ human_in_the_loop: 5
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Twtapi Com Agentic Access
+name: twtapi-com Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

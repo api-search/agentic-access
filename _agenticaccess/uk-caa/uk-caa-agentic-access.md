@@ -16,7 +16,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Uk Caa Agentic Access
+name: UK Civil Aviation Authority Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 2

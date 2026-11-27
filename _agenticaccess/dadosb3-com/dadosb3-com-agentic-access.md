@@ -528,7 +528,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Dadosb3 Com Agentic Access
+name: Dados B3 Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 176

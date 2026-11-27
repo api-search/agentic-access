@@ -12,7 +12,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Izotope Agentic Access
+name: iZotope Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 13
@@ -44,7 +44,7 @@ tags:
 - Mastering
 - Audio Restoration
 - Audio Repair
-- Post-Production
+- Post‑Production
 - Plugins
 - VST
 - AudioUnit

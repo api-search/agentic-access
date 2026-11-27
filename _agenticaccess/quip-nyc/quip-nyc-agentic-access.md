@@ -12,7 +12,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: searched
-name: Quip Nyc Agentic Access
+name: Quip NYC Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 13

@@ -4,6 +4,12 @@ action_class_counts:
   acting: 4
   connected: 4
 api_specs:
+- filename: google-cloud-endpoints-operations-api-openapi.yml
+  format: yaml
+  label: Google Cloud Endpoints Operations API
+  slug: google-cloud-endpoints-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-endpoints/openapi/google-cloud-endpoints-operations-api-openapi.yml
 - filename: google-cloud-endpoints-services-api-openapi.yml
   format: yaml
   label: Google Cloud Endpoints Services API

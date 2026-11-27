@@ -4,78 +4,72 @@ action_class_counts:
   acting: 9
   connected: 12
 api_specs:
-- filename: azure-cosmos-db-collections-api-openapi.yml
+- filename: azure-cosmos-db-datatransfer-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Collections API
-  slug: azure-cosmos-db-collections-api
+  label: Azure Cosmos DB Data Transfer API
+  slug: azure-cosmos-db-datatransfer-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-collections-api-openapi.yml
-- filename: azure-cosmos-db-databases-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-datatransfer-api-openapi.yml
+- filename: azure-cosmos-db-fleets-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Databases API
-  slug: azure-cosmos-db-databases-api
+  label: Azure Cosmos DB Fleets API
+  slug: azure-cosmos-db-fleets-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-databases-api-openapi.yml
-- filename: azure-cosmos-db-documents-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-fleets-api-openapi.yml
+- filename: azure-cosmos-db-graphapicompute-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Documents API
-  slug: azure-cosmos-db-documents-api
+  label: Azure Cosmos DB Graph API Compute API
+  slug: azure-cosmos-db-graphapicompute-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-documents-api-openapi.yml
-- filename: azure-cosmos-db-offers-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-graphapicompute-api-openapi.yml
+- filename: azure-cosmos-db-materializedviewsbuilder-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Offers API
-  slug: azure-cosmos-db-offers-api
+  label: Azure Cosmos DB Materialized Views Builder API
+  slug: azure-cosmos-db-materializedviewsbuilder-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-offers-api-openapi.yml
-- filename: azure-cosmos-db-permissions-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-materializedviewsbuilder-api-openapi.yml
+- filename: azure-cosmos-db-notebookworkspacesresource-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Permissions API
-  slug: azure-cosmos-db-permissions-api
+  label: Azure Cosmos DB Notebook Workspaces Resource API
+  slug: azure-cosmos-db-notebookworkspacesresource-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-permissions-api-openapi.yml
-- filename: azure-cosmos-db-stored-procedures-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-notebookworkspacesresource-api-openapi.yml
+- filename: azure-cosmos-db-operations-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Stored Procedures API
-  slug: azure-cosmos-db-stored-procedures-api
+  label: Azure Cosmos DB Operations API
+  slug: azure-cosmos-db-operations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-stored-procedures-api-openapi.yml
-- filename: azure-cosmos-db-triggers-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-operations-api-openapi.yml
+- filename: azure-cosmos-db-privatelinkresources-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Triggers API
-  slug: azure-cosmos-db-triggers-api
+  label: Azure Cosmos DB Private Link Resources API
+  slug: azure-cosmos-db-privatelinkresources-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-triggers-api-openapi.yml
-- filename: azure-cosmos-db-user-defined-functions-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-privatelinkresources-api-openapi.yml
+- filename: azure-cosmos-db-providers-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB User Defined Functions API
-  slug: azure-cosmos-db-user-defined-functions-api
+  label: Azure Cosmos DB Providers API
+  slug: azure-cosmos-db-providers-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-user-defined-functions-api-openapi.yml
-- filename: azure-cosmos-db-users-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-providers-api-openapi.yml
+- filename: azure-cosmos-db-sqldedicatedgateway-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Users API
-  slug: azure-cosmos-db-users-api
+  label: Azure Cosmos DB Sql Dedicated Gateway API
+  slug: azure-cosmos-db-sqldedicatedgateway-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-users-api-openapi.yml
-- filename: azure-cosmos-db-collections-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-sqldedicatedgateway-api-openapi.yml
+- filename: azure-cosmos-db-subscriptions-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Collections API
-  slug: microsoft-azure-cosmos-db-collections-api
+  label: Azure Cosmos DB Subscriptions API
+  slug: azure-cosmos-db-subscriptions-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-collections-api-openapi.yml
-- filename: azure-cosmos-db-databases-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-subscriptions-api-openapi.yml
+- filename: azure-cosmos-db-private-endpoint-connections-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Databases API
-  slug: microsoft-azure-cosmos-db-databases-api
+  label: Azure Cosmos DB Private Endpoint Connections API
+  slug: azure-cosmos-db-private-endpoint-connections-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-databases-api-openapi.yml
-- filename: azure-cosmos-db-documents-api-openapi.yml
-  format: yaml
-  label: Azure Cosmos DB Documents API
-  slug: microsoft-azure-cosmos-db-documents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-documents-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-private-endpoint-connections-api-openapi.yml
 consequence_counts:
   read: 12
   write: 9
@@ -84,7 +78,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Azure Cosmos Db Agentic Access
+name: Azure Cosmos DB Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 21

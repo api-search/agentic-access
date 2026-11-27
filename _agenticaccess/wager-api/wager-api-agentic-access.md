@@ -40,7 +40,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Wager Api Agentic Access
+name: Wager API Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 9

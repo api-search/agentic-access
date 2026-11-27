@@ -287,10 +287,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/snyk/openapi/snyk-service-accounts-api-openapi.yml
 consequence_counts:
-  physical: 22
+  physical: 12
   read: 147
   safety-critical: 10
-  write: 101
+  write: 111
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 10
 kind: agentic-access
@@ -353,46 +353,6 @@ notable_actions:
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /groups/{group_id}/memberships
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /groups/{group_id}/memberships/{membership_id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PATCH
-  path: /groups/{group_id}/memberships/{membership_id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /orgs/{org_id}/collections/{collection_id}/relationships/projects
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{org_id}/collections/{collection_id}/relationships/projects
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /orgs/{org_id}/memberships
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: DELETE
-  path: /orgs/{org_id}/memberships/{membership_id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PATCH
-  path: /orgs/{org_id}/memberships/{membership_id}
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /tenants/{tenant_id}/brokers/installs/{install_id}/deployments
 - action_class: acting
   consequence: physical
@@ -424,11 +384,36 @@ notable_actions:
   human_in_the_loop: conditional
   method: PATCH
   path: /tenants/{tenant_id}/brokers/installs/{install_id}/deployments/{deployment_id}/connections/{connection_id}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /tenants/{tenant_id}/brokers/installs/{install_id}/deployments/{deployment_id}/connections/{connection_id}/bulk_migration
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /tenants/{tenant_id}/brokers/installs/{install_id}/deployments/{deployment_id}/contexts
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /tenants/{tenant_id}/brokers/installs/{install_id}/deployments/{deployment_id}/credentials
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /tenants/{tenant_id}/brokers/installs/{install_id}/deployments/{deployment_id}/credentials/{credential_id}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PATCH
+  path: /tenants/{tenant_id}/brokers/installs/{install_id}/deployments/{deployment_id}/credentials/{credential_id}
 operation_count: 280
 overview: 'Snyk exposes 280 API operations that an AI agent could call, of which 133 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 147 read, 101 write, 22 physical, and 10 safety-critical.
+  By consequence: 147 read, 111 write, 12 physical, and 10 safety-critical.
 
 
   10 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
@@ -441,9 +426,9 @@ slug: snyk-agentic-access
 source_filename: snyk-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/snyk-access-requests-api-openapi.yml, openapi/snyk-aibom-api-openapi.yml, openapi/snyk-apps-api-openapi.yml,\n  openapi/snyk-asset-api-openapi.yml, openapi/snyk-audit-logs-api-openapi.yml, openapi/snyk-brokerconnections-api-openapi.yml,\n  openapi/snyk-brokercontexts-api-openapi.yml, openapi/snyk-brokerdeployments-api-openapi.yml,\n  openapi/snyk-catalog-resource-api-openapi.yml, openapi/snyk-cloud-api-openapi.yml, openapi/snyk-collection-api-openapi.yml,\n  openapi/snyk-container-image-api-openapi.yml, openapi/snyk-containerregistryimportpolicy-api-openapi.yml,\n  openapi/snyk-custom-base-images-api-openapi.yml, openapi/snyk-deploymentcredentials-api-openapi.yml,\n  openapi/snyk-export-api-openapi.yml, openapi/snyk-findings-api-openapi.yml, openapi/snyk-group-api-openapi.yml,\n  openapi/snyk-groups-api-openapi.yml, openapi/snyk-iacsettings-api-openapi.yml, openapi/snyk-integrations-api-openapi.yml,\n  openapi/snyk-inventory-assets-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/snyk-access-requests-api-openapi.yml, openapi/snyk-aibom-api-openapi.yml, openapi/snyk-apps-api-openapi.yml,\n  openapi/snyk-asset-api-openapi.yml, openapi/snyk-audit-logs-api-openapi.yml, openapi/snyk-brokerconnections-api-openapi.yml,\n  openapi/snyk-brokercontexts-api-openapi.yml, openapi/snyk-brokerdeployments-api-openapi.yml,\n  openapi/snyk-catalog-resource-api-openapi.yml, openapi/snyk-cloud-api-openapi.yml, openapi/snyk-collection-api-openapi.yml,\n  openapi/snyk-container-image-api-openapi.yml, openapi/snyk-containerregistryimportpolicy-api-openapi.yml,\n  openapi/snyk-custom-base-images-api-openapi.yml, openapi/snyk-deploymentcredentials-api-openapi.yml,\n  openapi/snyk-export-api-openapi.yml, openapi/snyk-findings-api-openapi.yml, openapi/snyk-group-api-openapi.yml,\n  openapi/snyk-groups-api-openapi.yml, openapi/snyk-iacsettings-api-openapi.yml, openapi/snyk-integrations-api-openapi.yml,\n  openapi/snyk-inventory-assets-api-openapi.yml,\
   \ openapi/snyk-invites-api-openapi.yml, openapi/snyk-issues-api-openapi.yml,\n  openapi/snyk-languagessettings-api-openapi.yml, openapi/snyk-learn-assignment-api-openapi.yml,\n  openapi/snyk-learn-progress-api-openapi.yml, openapi/snyk-oauth2-api-openapi.yml, openapi/snyk-open-api-api-openapi.yml,\n  openapi/snyk-opensourcesettings-api-openapi.yml, openapi/snyk-orgs-api-openapi.yml, openapi/snyk-package-api-openapi.yml,\n  openapi/snyk-package-version-api-openapi.yml, openapi/snyk-personal-access-token-api-openapi.yml,\n  openapi/snyk-policies-api-openapi.yml, openapi/snyk-projects-api-openapi.yml, openapi/snyk-pull-request-templates-api-openapi.yml,\n  openapi/snyk-sastsettings-api-openapi.yml, openapi/snyk-sbom-api-openapi.yml, openapi/snyk-service-accounts-api-openapi.yml,\n  openapi/snyk-slack-api-openapi.yml, openapi/snyk-slacksettings-api-openapi.yml, openapi/snyk-targets-api-openapi.yml,\n  openapi/snyk-tenantrole-api-openapi.yml, openapi/snyk-tenants-api-openapi.yml, openapi/snyk-tests-api-openapi.yml,\n\
-  \  openapi/snyk-users-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 280\n  by_action_class:\n    connected: 147\n    acting: 133\n  by_consequence:\n    read: 147\n    write: 101\n    safety-critical: 10\n    physical: 22\n  human_in_the_loop_required: 10\noperations:\n- path: /self/access_requests\n  method: get\n  operationId: getAccessRequests\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/ai_bom_jobs/{job_id}\n  method: get\n  operationId: getAiBomJob\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/ai_boms\n\
+  \  openapi/snyk-users-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 280\n  by_action_class:\n    connected: 147\n    acting: 133\n  by_consequence:\n    read: 147\n    write: 111\n    safety-critical: 10\n    physical: 12\n  human_in_the_loop_required: 10\noperations:\n- path: /self/access_requests\n  method: get\n  operationId: getAccessRequests\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/ai_bom_jobs/{job_id}\n  method: get\n  operationId: getAiBomJob\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/ai_boms\n\
   \  method: post\n  operationId: createAiBom\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/ai_boms/upload\n  method: post\n  operationId: createAndUploadAiBom\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/ai_boms/{ai_bom_id}\n  method: get\n  operationId: getAiBom\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /groups/{group_id}/apps/installs\n  method: get\n  operationId: getAppInstallsForGroup\n\
   \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /groups/{group_id}/apps/installs\n  method: post\n  operationId: createGroupAppInstall\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /groups/{group_id}/apps/installs/{install_id}\n  method: delete\n  operationId: deleteGroupAppInstallById\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /groups/{group_id}/apps/installs/{install_id}/secrets\n\
   \  method: post\n  operationId: updateGroupAppInstallSecret\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/app_bots\n  method: get\n  operationId: getAppBots\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/app_bots/{bot_id}\n  method: delete\n  operationId: deleteAppBot\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /orgs/{org_id}/apps\n  method:\
@@ -472,9 +457,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/snyk-a
   \  method: patch\n  operationId: updateEnvironment\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/cloud/permissions\n  method: post\n  operationId: getPermissions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/cloud/resources\n  method: get\n  operationId: listResources\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/cloud/scans\n  method: get\n  operationId: listScan\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n\
   \    audit: none\n- path: /orgs/{org_id}/cloud/scans\n  method: post\n  operationId: createScan\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/cloud/scans/{scan_id}\n  method: get\n  operationId: getScan\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/collections\n  method: get\n  operationId: getCollections\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/collections\n  method: post\n  operationId: createCollection\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject:\
   \ required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/collections/{collection_id}\n  method: delete\n  operationId: deleteCollection\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/collections/{collection_id}\n  method: get\n  operationId: getCollection\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/collections/{collection_id}\n  method: patch\n  operationId: updateCollection\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject:\
-  \ required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/collections/{collection_id}/relationships/projects\n  method: delete\n  operationId: deleteProjectsCollection\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/collections/{collection_id}/relationships/projects\n  method: get\n  operationId: getProjectsOfCollection\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/collections/{collection_id}/relationships/projects\n\
-  \  method: post\n  operationId: updateCollectionWithProjects\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/container_images\n  method: get\n  operationId: listContainerImage\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/container_images/{image_id}\n  method: get\n  operationId: getContainerImage\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/container_images/{image_id}/relationships/image_target_refs\n  method: get\n  operationId: listImageTargetRefs\n\
-  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/container_import/{integration_id}/policy\n  method: delete\n  operationId: deleteContainerRegistryImportPolicy\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (86 KB total) ---\n# Full source: https://artifacts.apis.io/snyk/agentic-access/snyk-agentic-access.yml\n"
+  \ required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/collections/{collection_id}/relationships/projects\n  method: delete\n  operationId: deleteProjectsCollection\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/collections/{collection_id}/relationships/projects\n  method: get\n  operationId: getProjectsOfCollection\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/collections/{collection_id}/relationships/projects\n  method: post\n  operationId: updateCollectionWithProjects\n\
+  \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/container_images\n  method: get\n  operationId: listContainerImage\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/container_images/{image_id}\n  method: get\n  operationId: getContainerImage\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/container_images/{image_id}/relationships/image_target_refs\n  method: get\n  operationId: listImageTargetRefs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n\
+  \      max-ttl: 3600\n    audit: none\n- path: /orgs/{org_id}/container_import/{integration_id}/policy\n  method: delete\n  operationId: deleteContainerRegistryImportPolicy\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /orgs/{org_id}/container_import/{integration_id}/policy\n  method: get\n  operationId: getContainerRegistryImportPolicy\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (85 KB total) ---\n# Full source: https://artifacts.apis.io/snyk/agentic-access/snyk-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/snyk/agentic-access/snyk-agentic-access.yml
 summary_line: 280 operations · 133 acting · 10 human-in-the-loop
 tags:

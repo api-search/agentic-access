@@ -122,7 +122,7 @@ human_in_the_loop: 8
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Mentio Dev Agentic Access
+name: mentio-dev Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting

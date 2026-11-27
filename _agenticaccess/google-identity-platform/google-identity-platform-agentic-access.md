@@ -10,6 +10,30 @@ api_specs:
   slug: google-identity-platform-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-identity-platform/openapi/google-identity-platform-accounts-api-openapi.yml
+- filename: google-identity-platform-projects-api-openapi.yml
+  format: yaml
+  label: Google Identity Platform Identity Platform Projects API
+  slug: google-identity-platform-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-identity-platform/openapi/google-identity-platform-projects-api-openapi.yml
+- filename: google-identity-platform-defaultsupportedidps-api-openapi.yml
+  format: yaml
+  label: Google Identity Platform Default Supported Idps API
+  slug: google-identity-platform-defaultsupportedidps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-identity-platform/openapi/google-identity-platform-defaultsupportedidps-api-openapi.yml
+- filename: google-identity-platform-recaptchaconfig-api-openapi.yml
+  format: yaml
+  label: Google Identity Platform Recaptcha Config API
+  slug: google-identity-platform-recaptchaconfig-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-identity-platform/openapi/google-identity-platform-recaptchaconfig-api-openapi.yml
+- filename: google-identity-platform-password-policy-api-openapi.yml
+  format: yaml
+  label: Google Identity Platform Password Policy API
+  slug: google-identity-platform-password-policy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-identity-platform/openapi/google-identity-platform-password-policy-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 1
@@ -51,7 +75,6 @@ tags:
 - Google Cloud
 - Identity
 - Multi-Tenancy
-- OAuth
 - OpenID Connect
 - SAML
 - Identity Federation

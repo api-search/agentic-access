@@ -46,7 +46,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Flyfrugal Fyi Agentic Access
+name: Fly Frugal Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 14
@@ -72,7 +72,6 @@ summary_line: 14 operations
 tags:
 - Travel
 - Data
-- API
 - MCP
 - Flight Deals
 - Company

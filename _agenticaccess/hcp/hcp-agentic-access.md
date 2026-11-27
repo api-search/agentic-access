@@ -42,7 +42,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Hcp Agentic Access
+name: HashiCorp Cloud Platform Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 9

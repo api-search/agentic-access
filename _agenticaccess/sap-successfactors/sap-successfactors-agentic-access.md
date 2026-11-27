@@ -60,7 +60,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Sap Successfactors Agentic Access
+name: SAP SuccessFactors Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 9

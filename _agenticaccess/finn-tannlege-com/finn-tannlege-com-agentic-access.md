@@ -42,7 +42,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Finn Tannlege Com Agentic Access
+name: Finn-tannlege Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 11

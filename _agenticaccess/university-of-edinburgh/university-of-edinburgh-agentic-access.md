@@ -35,7 +35,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: derived
-name: University Of Edinburgh Agentic Access
+name: University of Edinburgh Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 14

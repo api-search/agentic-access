@@ -269,48 +269,18 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/appwrite/openapi/appwrite-graph-ql-api-openapi.yml
 consequence_counts:
-  physical: 54
+  physical: 34
   read: 357
-  safety-critical: 7
-  write: 604
+  safety-critical: 1
+  write: 630
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 7
+human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
 name: Appwrite Agentic Access
 name_suffix: Agentic Access
 notable_actions:
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /domains/{domainId}/presets/google-workspace
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /domains/{domainId}/presets/icloud
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /domains/{domainId}/presets/mailgun
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /domains/{domainId}/presets/outlook
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /domains/{domainId}/presets/proton-mail
-- action_class: acting
-  consequence: safety-critical
-  human_in_the_loop: required
-  method: POST
-  path: /domains/{domainId}/presets/zoho
 - action_class: acting
   consequence: safety-critical
   human_in_the_loop: required
@@ -341,21 +311,6 @@ notable_actions:
   human_in_the_loop: conditional
   method: PATCH
   path: /account/payment-methods/{paymentMethodId}/setup
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /console/programs/{programId}/memberships
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /databases/{databaseId}/collections/{collectionId}/attributes/relationship
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: PATCH
-  path: /databases/{databaseId}/collections/{collectionId}/attributes/relationship/{key}
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -406,14 +361,59 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /functions/{functionId}/deployments/vcs
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /functions/{functionId}/deployments/{deploymentId}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PATCH
+  path: /functions/{functionId}/deployments/{deploymentId}/status
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /organizations/{organizationId}/addons/{addonId}/confirmations
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /organizations/{organizationId}/invoices/{invoiceId}/payments
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PATCH
+  path: /organizations/{organizationId}/invoices/{invoiceId}/status
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PATCH
+  path: /organizations/{organizationId}/payment-method
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /organizations/{organizationId}/payment-method
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PATCH
+  path: /organizations/{organizationId}/payment-method/backup
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /organizations/{organizationId}/payment-method/backup
 operation_count: 1022
 overview: 'Appwrite exposes 1022 API operations that an AI agent could call, of which 665 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 357 read, 604 write, 54 physical, and 7 safety-critical.
+  By consequence: 357 read, 630 write, 34 physical, and 1 safety-critical.
 
 
-  7 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
+  1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -423,9 +423,9 @@ slug: appwrite-agentic-access
 source_filename: appwrite-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/appwrite-account-api-openapi.yml, openapi/appwrite-activities-api-openapi.yml,\n  openapi/appwrite-advisor-api-openapi.yml, openapi/appwrite-affiliates-api-openapi.yml, openapi/appwrite-apps-api-openapi.yml,\n  openapi/appwrite-assistant-api-openapi.yml, openapi/appwrite-avatars-api-openapi.yml, openapi/appwrite-backups-api-openapi.yml,\n  openapi/appwrite-console-api-openapi.yml, openapi/appwrite-databases-api-openapi.yml, openapi/appwrite-documentsdb-api-openapi.yml,\n  openapi/appwrite-domains-api-openapi.yml, openapi/appwrite-embeddings-api-openapi.yml, openapi/appwrite-functions-api-openapi.yml,\n  openapi/appwrite-graph-ql-api-openapi.yml, openapi/appwrite-growth-api-openapi.yml, openapi/appwrite-locale-api-openapi.yml,\n  openapi/appwrite-manager-api-openapi.yml, openapi/appwrite-messaging-api-openapi.yml, openapi/appwrite-migrations-api-openapi.yml,\n  openapi/appwrite-mongo-api-openapi.yml, openapi/appwrite-mysql-api-openapi.yml,\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/appwrite-account-api-openapi.yml, openapi/appwrite-activities-api-openapi.yml,\n  openapi/appwrite-advisor-api-openapi.yml, openapi/appwrite-affiliates-api-openapi.yml, openapi/appwrite-apps-api-openapi.yml,\n  openapi/appwrite-assistant-api-openapi.yml, openapi/appwrite-avatars-api-openapi.yml, openapi/appwrite-backups-api-openapi.yml,\n  openapi/appwrite-console-api-openapi.yml, openapi/appwrite-databases-api-openapi.yml, openapi/appwrite-documentsdb-api-openapi.yml,\n  openapi/appwrite-domains-api-openapi.yml, openapi/appwrite-embeddings-api-openapi.yml, openapi/appwrite-functions-api-openapi.yml,\n  openapi/appwrite-graph-ql-api-openapi.yml, openapi/appwrite-growth-api-openapi.yml, openapi/appwrite-locale-api-openapi.yml,\n  openapi/appwrite-manager-api-openapi.yml, openapi/appwrite-messaging-api-openapi.yml, openapi/appwrite-migrations-api-openapi.yml,\n  openapi/appwrite-mongo-api-openapi.yml, openapi/appwrite-mysql-api-openapi.yml,\
   \ openapi/appwrite-notifications-api-openapi.yml,\n  openapi/appwrite-oauth2-api-openapi.yml, openapi/appwrite-organization-api-openapi.yml, openapi/appwrite-organizations-api-openapi.yml,\n  openapi/appwrite-ping-api-openapi.yml, openapi/appwrite-postgresql-api-openapi.yml, openapi/appwrite-presences-api-openapi.yml,\n  openapi/appwrite-project-api-openapi.yml, openapi/appwrite-projects-api-openapi.yml, openapi/appwrite-proxy-api-openapi.yml,\n  openapi/appwrite-regions-api-openapi.yml, openapi/appwrite-sites-api-openapi.yml, openapi/appwrite-storage-api-openapi.yml,\n  openapi/appwrite-tablesdb-api-openapi.yml, openapi/appwrite-teams-api-openapi.yml, openapi/appwrite-tokens-api-openapi.yml,\n  openapi/appwrite-usage-api-openapi.yml, openapi/appwrite-users-api-openapi.yml, openapi/appwrite-vcs-api-openapi.yml,\n  openapi/appwrite-vectorsdb-api-openapi.yml, openapi/appwrite-waf-api-openapi.yml, openapi/appwrite-webhooks-api-openapi.yml\ndescription: Recommended x-agentic-access execution\
-  \ contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1022\n  by_action_class:\n    connected: 357\n    acting: 665\n  by_consequence:\n    read: 357\n    write: 604\n    physical: 54\n    safety-critical: 7\n  human_in_the_loop_required: 7\noperations:\n- path: /account\n  method: get\n  operationId: accountGet\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account\n  method: post\n  operationId: accountCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account\n\
+  \ contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 1022\n  by_action_class:\n    connected: 357\n    acting: 665\n  by_consequence:\n    read: 357\n    write: 630\n    physical: 34\n    safety-critical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /account\n  method: get\n  operationId: accountGet\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account\n  method: post\n  operationId: accountCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account\n\
   \  method: delete\n  operationId: accountDelete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account/billing-addresses\n  method: get\n  operationId: accountListBillingAddresses\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account/billing-addresses\n  method: post\n  operationId: accountCreateBillingAddress\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account/billing-addresses/{billingAddressId}\n  method:\
   \ get\n  operationId: accountGetBillingAddress\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account/billing-addresses/{billingAddressId}\n  method: put\n  operationId: accountUpdateBillingAddress\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account/billing-addresses/{billingAddressId}\n  method: delete\n  operationId: accountDeleteBillingAddress\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account/consents\n\
   \  method: get\n  operationId: accountListConsents\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account/consents/{consentId}\n  method: get\n  operationId: accountGetConsent\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account/consents/{consentId}\n  method: delete\n  operationId: accountDeleteConsent\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account/consents/{consentId}/tokens\n  method: get\n  operationId: accountListConsentTokens\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n\
@@ -456,9 +456,9 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/appwri
   \ patch\n  operationId: affiliatesUpdateReward\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /apps\n  method: get\n  operationId: appsList\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /apps\n  method: post\n  operationId: appsCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /apps/scopes/installations\n  method: get\n  operationId: appsListInstallationScopes\n  x-agentic-access:\n    action-class: connected\n\
   \    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /apps/scopes/oauth2\n  method: get\n  operationId: appsListOAuth2Scopes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /apps/{appId}\n  method: get\n  operationId: appsGet\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /apps/{appId}\n  method: put\n  operationId: appsUpdate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /apps/{appId}\n  method: delete\n  operationId: appsDelete\n  x-agentic-access:\n    action-class: acting\n    consequence:\
   \ write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /apps/{appId}/installations\n  method: get\n  operationId: appsListInstallations\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /apps/{appId}/installations/{installationId}\n  method: get\n  operationId: appsGetInstallation\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /apps/{appId}/installations/{installationId}\n  method: delete\n  operationId: appsDeleteInstallation\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
-  \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /apps/{appId}/installations/{installationId}/tokens\n  method: post\n  operationId: appsCreateInstallationToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /apps/{appId}/keys\n  method: get\n  operationId: appsListKeys\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (320 KB total) ---\n# Full source: https://artifacts.apis.io/appwrite/agentic-access/appwrite-agentic-access.yml\n"
+  \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /apps/{appId}/installations/{installationId}/tokens\n  method: post\n  operationId: appsCreateInstallationToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /apps/{appId}/keys\n  method: get\n  operationId: appsListKeys\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n# --- truncated at 32 KB (319 KB total) ---\n# Full source: https://artifacts.apis.io/appwrite/agentic-access/appwrite-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/appwrite/agentic-access/appwrite-agentic-access.yml
-summary_line: 1022 operations · 665 acting · 7 human-in-the-loop
+summary_line: 1022 operations · 665 acting · 1 human-in-the-loop
 tags:
 - Application
 - Backend

@@ -72,7 +72,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Agile Crm Agentic Access
+name: Agile CRM Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 71

@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Graphite Com Agentic Access
+name: Graphite Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 7
@@ -61,7 +61,7 @@ summary_line: 7 operations · 5 acting
 tags:
 - Code Review
 - Stacked PRs
-- Merge Queue
+- merge-queue
 - AI Code Review
 - Developer Tools
 - GitHub

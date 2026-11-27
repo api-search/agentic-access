@@ -34,7 +34,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Intelycare Agentic Access
+name: IntelyCare Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 6

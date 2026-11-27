@@ -89,32 +89,22 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-vienna/openapi/university-of-vienna-data-stream-api-openapi.yml
 consequence_counts:
-  physical: 10
+  physical: 6
   read: 70
-  write: 65
+  write: 69
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: University Of Vienna Agentic Access
+name: University of Vienna Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
   method: POST
-  path: /collection/{pid}/members/add
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
   path: /collection/{pid}/members/order
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /collection/{pid}/members/remove
 - action_class: acting
   consequence: physical
   human_in_the_loop: conditional
@@ -140,21 +130,11 @@ notable_actions:
   human_in_the_loop: conditional
   method: POST
   path: /members/order/xml2json
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /object/{pid}/relationship/add
-- action_class: acting
-  consequence: physical
-  human_in_the_loop: conditional
-  method: POST
-  path: /object/{pid}/relationship/remove
 operation_count: 145
 overview: 'University of Vienna exposes 145 API operations that an AI agent could call, of which 75 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 70 read, 65 write, and 10 physical.
+  By consequence: 70 read, 69 write, and 6 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -164,8 +144,8 @@ slug: university-of-vienna-agentic-access
 source_filename: university-of-vienna-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/university-of-vienna-data-stream-api-openapi.yml, openapi/university-of-vienna-directory-api-openapi.yml,\n  openapi/university-of-vienna-imageserver-api-openapi.yml, openapi/university-of-vienna-lists-api-openapi.yml,\n  openapi/university-of-vienna-misc-api-openapi.yml, openapi/university-of-vienna-oai-pmh-api-openapi.yml,\n  openapi/university-of-vienna-object-advanced-api-openapi.yml, openapi/university-of-vienna-object-basics-api-openapi.yml,\n  openapi/university-of-vienna-relationships-api-openapi.yml, openapi/university-of-vienna-search-api-openapi.yml,\n  openapi/university-of-vienna-session-api-openapi.yml, openapi/university-of-vienna-stats-api-openapi.yml,\n  openapi/university-of-vienna-templates-api-openapi.yml, openapi/university-of-vienna-vocabularies-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point\
-  \ for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 145\n  by_action_class:\n    connected: 70\n    acting: 75\n  by_consequence:\n    read: 70\n    write: 65\n    physical: 10\n  human_in_the_loop_required: 0\noperations:\n- path: /uwmetadata/tree\n  method: get\n  operationId: getUwmetadataTree\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /uwmetadata/json2xml\n  method: post\n  operationId: postUwmetadataJson2xml\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /uwmetadata/xml2json\n  method: post\n  operationId: postUwmetadataXml2json\n  x-agentic-access:\n\
+source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/university-of-vienna-data-stream-api-openapi.yml, openapi/university-of-vienna-directory-api-openapi.yml,\n  openapi/university-of-vienna-imageserver-api-openapi.yml, openapi/university-of-vienna-lists-api-openapi.yml,\n  openapi/university-of-vienna-misc-api-openapi.yml, openapi/university-of-vienna-oai-pmh-api-openapi.yml,\n  openapi/university-of-vienna-object-advanced-api-openapi.yml, openapi/university-of-vienna-object-basics-api-openapi.yml,\n  openapi/university-of-vienna-relationships-api-openapi.yml, openapi/university-of-vienna-search-api-openapi.yml,\n  openapi/university-of-vienna-session-api-openapi.yml, openapi/university-of-vienna-stats-api-openapi.yml,\n  openapi/university-of-vienna-templates-api-openapi.yml, openapi/university-of-vienna-vocabularies-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point\
+  \ for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 145\n  by_action_class:\n    connected: 70\n    acting: 75\n  by_consequence:\n    read: 70\n    write: 69\n    physical: 6\n  human_in_the_loop_required: 0\noperations:\n- path: /uwmetadata/tree\n  method: get\n  operationId: getUwmetadataTree\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /uwmetadata/json2xml\n  method: post\n  operationId: postUwmetadataJson2xml\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /uwmetadata/xml2json\n  method: post\n  operationId: postUwmetadataXml2json\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /uwmetadata/validate\n  method: post\n  operationId: postUwmetadataValidate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /uwmetadata/json2xml_validate\n  method: post\n  operationId: postUwmetadataJson2xmlValidate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n-\
   \ path: /mods/tree\n  method: get\n  operationId: getModsTree\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /mods/json2xml\n  method: post\n  operationId: postModsJson2xml\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /mods/xml2json\n  method: post\n  operationId: postModsXml2json\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /mods/validate\n  method: post\n  operationId: postModsValidate\n  x-agentic-access:\n\
   \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /mods/json2xml_validate\n  method: post\n  operationId: postModsJson2xmlValidate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rights/json2xml\n  method: post\n  operationId: postRightsJson2xml\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /rights/xml2json\n\
@@ -198,7 +178,7 @@ source_yaml: "generated: '2026-09-23'\nmethod: generated\nsource: openapi/univer
   \      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /picture/create\n  method: post\n  operationId: postPictureCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /audio/create\n  method: post\n  operationId: postAudioCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /video/create\n  method: post\n  operationId: postVideoCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n\
   \      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /document/create\n  method: post\n  operationId: postDocumentCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /unknown/create\n  method: post\n  operationId: postUnknownCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /collection/create\n  method: post\n  operationId: postCollectionCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n   \
   \ audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /container/create\n  method: post\n  operationId: postContainerCreate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /object/{pid}/info\n  method: get\n  operationId: getObjectByPidInfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /object/{pid}/thumbnail\n  method: get\n  operationId: getObjectByPidThumbnail\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\n\n\
-  # --- truncated at 32 KB (42 KB total) ---\n# Full source: https://artifacts.apis.io/university-of-vienna/agentic-access/university-of-vienna-agentic-access.yml\n"
+  # --- truncated at 32 KB (41 KB total) ---\n# Full source: https://artifacts.apis.io/university-of-vienna/agentic-access/university-of-vienna-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/university-of-vienna/agentic-access/university-of-vienna-agentic-access.yml
 summary_line: 145 operations · 75 acting
 tags:
