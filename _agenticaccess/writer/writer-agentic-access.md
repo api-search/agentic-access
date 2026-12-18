@@ -46,6 +46,18 @@ api_specs:
   slug: writer-vision-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/writer/openapi/writer-vision-api-openapi.yml
+- filename: writer-consumption-api-api-openapi.yml
+  format: yaml
+  label: Writer Consumption API
+  slug: writer-consumption-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writer/openapi/writer-consumption-api-api-openapi.yml
+- filename: writer-logs-export-api-api-openapi.yml
+  format: yaml
+  label: Writer Logs Export API
+  slug: writer-logs-export-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writer/openapi/writer-logs-export-api-api-openapi.yml
 consequence_counts:
   read: 11
   write: 19

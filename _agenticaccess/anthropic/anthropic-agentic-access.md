@@ -118,12 +118,6 @@ api_specs:
   slug: anthropic-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/anthropic/openapi/anthropic-workspaces-api-openapi.yml
-- filename: anthropic-anthropic-api-api-openapi.yml
-  format: yaml
-  label: Anthropic API
-  slug: anthropic-anthropic-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/anthropic/openapi/anthropic-anthropic-api-api-openapi.yml
 - filename: anthropic-complete-api-openapi.yml
   format: yaml
   label: Anthropic Complete API

@@ -4,18 +4,6 @@ action_class_counts:
   acting: 12
   connected: 15
 api_specs:
-- filename: replicate-accounts-api-openapi.yml
-  format: yaml
-  label: Replicate Accounts API
-  slug: replicate-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-accounts-api-openapi.yml
-- filename: replicate-cancel-api-openapi.yml
-  format: yaml
-  label: Replicate Cancel API
-  slug: replicate-cancel-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-cancel-api-openapi.yml
 - filename: replicate-collections-api-openapi.yml
   format: yaml
   label: Replicate Collections API
@@ -34,12 +22,6 @@ api_specs:
   slug: replicate-hardware-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replicate/openapi/replicate-hardware-api-openapi.yml
-- filename: replicate-model-api-openapi.yml
-  format: yaml
-  label: Replicate Model API
-  slug: replicate-model-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-model-api-openapi.yml
 - filename: replicate-models-api-openapi.yml
   format: yaml
   label: Replicate Models API
@@ -52,24 +34,36 @@ api_specs:
   slug: replicate-predictions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replicate/openapi/replicate-predictions-api-openapi.yml
-- filename: replicate-secrets-api-openapi.yml
-  format: yaml
-  label: Replicate Secrets API
-  slug: replicate-secrets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-secrets-api-openapi.yml
-- filename: replicate-training-api-openapi.yml
-  format: yaml
-  label: Replicate Training API
-  slug: replicate-training-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-training-api-openapi.yml
 - filename: replicate-trainings-api-openapi.yml
   format: yaml
   label: Replicate Trainings API
   slug: replicate-trainings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replicate/openapi/replicate-trainings-api-openapi.yml
+- filename: replicate-account-api-openapi.yml
+  format: yaml
+  label: Replicate Account API
+  slug: replicate-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-account-api-openapi.yml
+- filename: replicate-files-api-openapi.yml
+  format: yaml
+  label: Replicate Files API
+  slug: replicate-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-files-api-openapi.yml
+- filename: replicate-search-api-openapi.yml
+  format: yaml
+  label: Replicate Search API
+  slug: replicate-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-search-api-openapi.yml
+- filename: replicate-webhooks-api-openapi.yml
+  format: yaml
+  label: Replicate Webhooks API
+  slug: replicate-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-webhooks-api-openapi.yml
 consequence_counts:
   physical: 4
   read: 15
