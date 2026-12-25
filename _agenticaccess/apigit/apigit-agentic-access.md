@@ -16,12 +16,6 @@ api_specs:
   slug: apigit-repositories-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apigit/openapi/apigit-repositories-api-openapi.yml
-- filename: apigit-tests-api-openapi.yml
-  format: yaml
-  label: APIGit Tests API
-  slug: apigit-tests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apigit/openapi/apigit-tests-api-openapi.yml
 - filename: apigit-apis-api-openapi.yml
   format: yaml
   label: APIGit APIs API
@@ -66,5 +60,4 @@ tags:
 - Governance
 - Mocking
 - Platform
-- Testing
 ---
