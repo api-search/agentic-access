@@ -149,6 +149,6 @@ tags:
 - Legal
 - Open Data
 - Switzerland
-- CourtDecisions
+- Court Decisions
 - Legislation
 ---

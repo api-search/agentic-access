@@ -3,6 +3,13 @@ acting_count: 2
 action_class_counts:
   acting: 2
   connected: 2
+api_specs:
+- filename: ogenalabs-com-token-risk-api-openapi.yml
+  format: yaml
+  label: ogenalabs-com Token Risk API
+  slug: ogenalabs-com-token-risk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ogenalabs-com/openapi/ogenalabs-com-token-risk-api-openapi.yml
 consequence_counts:
   read: 2
   safety-critical: 1

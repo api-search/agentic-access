@@ -78,7 +78,7 @@ tags:
 - South Korea
 - Identity
 - OAuth
-- KakaoTalk
+- Kakao Talk
 - LLM
 - Authentication
 ---

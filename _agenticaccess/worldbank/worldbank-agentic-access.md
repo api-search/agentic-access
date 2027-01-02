@@ -39,6 +39,30 @@ api_specs:
   slug: worldbank-topics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/worldbank/openapi/worldbank-topics-api-openapi.yml
+- filename: worldbank-data-api-openapi.yml
+  format: yaml
+  label: World Bank Data API
+  slug: worldbank-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worldbank/openapi/worldbank-data-api-openapi.yml
+- filename: worldbank-metadata-api-openapi.yml
+  format: yaml
+  label: World Bank Metadata API
+  slug: worldbank-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worldbank/openapi/worldbank-metadata-api-openapi.yml
+- filename: worldbank-other-api-openapi.yml
+  format: yaml
+  label: World Bank Other API
+  slug: worldbank-other-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worldbank/openapi/worldbank-other-api-openapi.yml
+- filename: worldbank-search-api-openapi.yml
+  format: yaml
+  label: World Bank Search API
+  slug: worldbank-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worldbank/openapi/worldbank-search-api-openapi.yml
 consequence_counts:
   read: 12
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

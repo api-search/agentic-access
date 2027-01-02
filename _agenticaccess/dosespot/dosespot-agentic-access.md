@@ -284,7 +284,7 @@ source_yaml_url: https://artifacts.apis.io/dosespot/agentic-access/dosespot-agen
 summary_line: 188 operations · 108 acting · 2 human-in-the-loop
 tags:
 - e-Prescribing
-- eRx
+- E RX
 - Healthcare
 - Electronic Health Records
 - Pharmacy

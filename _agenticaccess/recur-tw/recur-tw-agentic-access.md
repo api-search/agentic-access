@@ -79,7 +79,7 @@ summary_line: 10 operations · 5 acting
 tags:
 - Subscription
 - Payments
-- CreatorEconomy
+- Creator Economy
 - Taiwan
-- SaaS
+- Software-as-a-Service
 ---

@@ -339,11 +339,11 @@ summary_line: 234 operations · 129 acting
 tags:
 - Company
 - Recruiting
-- Applicant Tracking System
+- Applicant Tracking
 - CRM
 - Staffing
 - Artificial Intelligence
-- HR Tech
-- Webhooks
+- Human Resources
+- Webhook
 - MCP
 ---

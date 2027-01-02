@@ -90,6 +90,6 @@ source_yaml_url: https://artifacts.apis.io/astraluno-com/agentic-access/astralun
 summary_line: 9 operations · 1 acting
 tags:
 - Astrology
-- BirthChart
+- Birth Chart
 - Horoscope
 ---

@@ -16,12 +16,6 @@ api_specs:
   slug: ukg-benefits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ukg/openapi/ukg-benefits-api-openapi.yml
-- filename: ukg-employees-api-openapi.yml
-  format: yaml
-  label: UKG Employees API
-  slug: ukg-employees-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ukg/openapi/ukg-employees-api-openapi.yml
 - filename: ukg-organization-api-openapi.yml
   format: yaml
   label: UKG Organization API
@@ -52,6 +46,12 @@ api_specs:
   slug: ukg-timekeeping-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ukg/openapi/ukg-timekeeping-api-openapi.yml
+- filename: ukg-employees-api-openapi.yml
+  format: yaml
+  label: UKG Employees API
+  slug: ukg-employees-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ukg/openapi/ukg-employees-api-openapi.yml
 consequence_counts:
   read: 16
   write: 2

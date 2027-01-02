@@ -106,7 +106,7 @@ source_yaml_url: https://artifacts.apis.io/myzone/agentic-access/myzone-agentic-
 summary_line: 41 operations · 18 acting
 tags:
 - Fitness
-- MotivationTechnology
+- Motivation Technology
 - Wearables
 - Gym Management
 - Software-as-a-Service

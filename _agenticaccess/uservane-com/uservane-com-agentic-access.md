@@ -55,8 +55,8 @@ source_yaml_url: https://artifacts.apis.io/uservane-com/agentic-access/uservane-
 summary_line: 8 operations · 6 acting
 tags:
 - Company
-- SaaS
-- Survey
-- AI
-- CustomerFeedback
+- Software-as-a-Service
+- Surveys
+- Artificial Intelligence
+- Customer Feedback
 ---

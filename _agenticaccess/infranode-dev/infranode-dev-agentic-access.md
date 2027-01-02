@@ -5,31 +5,31 @@ action_class_counts:
 api_specs:
 - filename: infranode-dev-cities-api-openapi.yml
   format: yaml
-  label: infranode-dev Cities API
+  label: InfraNode Cities API
   slug: infranode-dev-cities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/infranode-dev/openapi/infranode-dev-cities-api-openapi.yml
 - filename: infranode-dev-compare-api-openapi.yml
   format: yaml
-  label: infranode-dev Compare API
+  label: InfraNode Compare API
   slug: infranode-dev-compare-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/infranode-dev/openapi/infranode-dev-compare-api-openapi.yml
 - filename: infranode-dev-live-api-openapi.yml
   format: yaml
-  label: infranode-dev Live API
+  label: InfraNode Live API
   slug: infranode-dev-live-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/infranode-dev/openapi/infranode-dev-live-api-openapi.yml
 - filename: infranode-dev-meta-api-openapi.yml
   format: yaml
-  label: infranode-dev Meta API
+  label: InfraNode Meta API
   slug: infranode-dev-meta-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/infranode-dev/openapi/infranode-dev-meta-api-openapi.yml
 - filename: infranode-dev-stations-api-openapi.yml
   format: yaml
-  label: infranode-dev Stations API
+  label: InfraNode Stations API
   slug: infranode-dev-stations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/infranode-dev/openapi/infranode-dev-stations-api-openapi.yml
@@ -40,18 +40,18 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: infranode-dev Agentic Access
+name: InfraNode Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 122
-overview: 'infranode-dev exposes 122 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'InfraNode exposes 122 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 122 read.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: infranode-dev
+provider_name: InfraNode
 provider_slug: infranode-dev
 slug: infranode-dev-agentic-access
 source_filename: infranode-dev-agentic-access.yml
@@ -95,4 +95,7 @@ tags:
 - Germany
 - Cities
 - Public APIs
+- MCP
+- Weather
+- Transit
 ---

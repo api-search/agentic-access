@@ -107,6 +107,6 @@ summary_line: 23 operations · 7 acting
 tags:
 - Business
 - Software-as-a-Service
-- ServiceIndustry
+- Service Industry
 - Artificial Intelligence
 ---

@@ -31,7 +31,7 @@ source_yaml: "generated: '2026-11-03'\nmethod: generated\nsource: openapi/cardvo
 source_yaml_url: https://artifacts.apis.io/cardvolume-com/agentic-access/cardvolume-com-agentic-access.yml
 summary_line: 5 operations
 tags:
-- CardVolume
+- Card Volume
 - Trading Cards
 - Collectibles
 - Market Data

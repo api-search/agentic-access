@@ -380,7 +380,7 @@ tags:
 - Direct Debit
 - Fintech
 - Malaysia
-- DuitNow
+- Duit Now
 - FPX
 - Webhook
 - Razorpay

@@ -76,8 +76,8 @@ source_yaml_url: https://artifacts.apis.io/namesniper-pro/agentic-access/namesni
 summary_line: 19 operations · 15 acting
 tags:
 - Company
-- UsernameChecker
-- HandleMonitor
+- Username Checker
+- Handle Monitor
 - Social Media
 - Domain Search
 ---

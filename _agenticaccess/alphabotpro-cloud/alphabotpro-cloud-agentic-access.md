@@ -104,5 +104,5 @@ tags:
 - Automation
 - Signals
 - MT5
-- PropFirm
+- Prop Firm
 ---

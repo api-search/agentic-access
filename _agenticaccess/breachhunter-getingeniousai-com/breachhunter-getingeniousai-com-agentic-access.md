@@ -3,6 +3,25 @@ acting_count: 1
 action_class_counts:
   acting: 1
   connected: 8
+api_specs:
+- filename: breachhunter-getingeniousai-com-health-api-openapi.yml
+  format: yaml
+  label: BreachHunter (Ingenious AI) Health API
+  slug: breachhunter-getingeniousai-com-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/breachhunter-getingeniousai-com/openapi/breachhunter-getingeniousai-com-health-api-openapi.yml
+- filename: breachhunter-getingeniousai-com-scans-api-openapi.yml
+  format: yaml
+  label: BreachHunter (Ingenious AI) Scans API
+  slug: breachhunter-getingeniousai-com-scans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/breachhunter-getingeniousai-com/openapi/breachhunter-getingeniousai-com-scans-api-openapi.yml
+- filename: breachhunter-getingeniousai-com-usage-api-openapi.yml
+  format: yaml
+  label: BreachHunter (Ingenious AI) Usage API
+  slug: breachhunter-getingeniousai-com-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/breachhunter-getingeniousai-com/openapi/breachhunter-getingeniousai-com-usage-api-openapi.yml
 consequence_counts:
   read: 8
   write: 1

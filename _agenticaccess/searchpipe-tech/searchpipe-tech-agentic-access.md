@@ -6,106 +6,112 @@ action_class_counts:
 api_specs:
 - filename: searchpipe-tech-account-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Account API
+  label: SearchPipe Account API
   slug: searchpipe-tech-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-account-api-openapi.yml
 - filename: searchpipe-tech-admin-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Admin API
+  label: SearchPipe Admin API
   slug: searchpipe-tech-admin-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-admin-api-openapi.yml
 - filename: searchpipe-tech-agent-setup-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Agent Setup API
+  label: SearchPipe Agent Setup API
   slug: searchpipe-tech-agent-setup-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-agent-setup-api-openapi.yml
 - filename: searchpipe-tech-api-keys-api-openapi.yml
   format: yaml
-  label: searchpipe-tech API Keys API
+  label: SearchPipe API Keys API
   slug: searchpipe-tech-api-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-api-keys-api-openapi.yml
 - filename: searchpipe-tech-auth-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Auth API
+  label: SearchPipe Auth API
   slug: searchpipe-tech-auth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-auth-api-openapi.yml
 - filename: searchpipe-tech-billing-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Billing API
+  label: SearchPipe Billing API
   slug: searchpipe-tech-billing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-billing-api-openapi.yml
 - filename: searchpipe-tech-dashboard-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Dashboard API
+  label: SearchPipe Dashboard API
   slug: searchpipe-tech-dashboard-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-dashboard-api-openapi.yml
 - filename: searchpipe-tech-extract-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Extract API
+  label: SearchPipe Extract API
   slug: searchpipe-tech-extract-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-extract-api-openapi.yml
 - filename: searchpipe-tech-feedback-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Feedback API
+  label: SearchPipe Feedback API
   slug: searchpipe-tech-feedback-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-feedback-api-openapi.yml
 - filename: searchpipe-tech-healthz-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Healthz API
+  label: SearchPipe Healthz API
   slug: searchpipe-tech-healthz-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-healthz-api-openapi.yml
 - filename: searchpipe-tech-messages-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Messages API
+  label: SearchPipe Messages API
   slug: searchpipe-tech-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-messages-api-openapi.yml
 - filename: searchpipe-tech-payments-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Payments API
+  label: SearchPipe Payments API
   slug: searchpipe-tech-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-payments-api-openapi.yml
 - filename: searchpipe-tech-search-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Search API
+  label: SearchPipe Search API
   slug: searchpipe-tech-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-search-api-openapi.yml
 - filename: searchpipe-tech-seo-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Seo API
+  label: SearchPipe Seo API
   slug: searchpipe-tech-seo-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-seo-api-openapi.yml
 - filename: searchpipe-tech-site-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Site API
+  label: SearchPipe Site API
   slug: searchpipe-tech-site-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-site-api-openapi.yml
 - filename: searchpipe-tech-usage-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Usage API
+  label: SearchPipe Usage API
   slug: searchpipe-tech-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-usage-api-openapi.yml
 - filename: searchpipe-tech-verify-api-openapi.yml
   format: yaml
-  label: searchpipe-tech Verify API
+  label: SearchPipe Verify API
   slug: searchpipe-tech-verify-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-verify-api-openapi.yml
+- filename: searchpipe-tech-notifications-api-openapi.yml
+  format: yaml
+  label: SearchPipe Notifications API
+  slug: searchpipe-tech-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/searchpipe-tech/openapi/searchpipe-tech-notifications-api-openapi.yml
 consequence_counts:
   physical: 9
   read: 82
@@ -116,7 +122,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: searchpipe-tech Agentic Access
+name: SearchPipe Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -180,7 +186,7 @@ notable_actions:
   method: POST
   path: /payments/webhooks/{provider}
 operation_count: 116
-overview: 'searchpipe-tech exposes 116 API operations that an AI agent could call, of which 34 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'SearchPipe exposes 116 API operations that an AI agent could call, of which 34 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 82 read, 22 write, 9 physical, and 3 safety-critical.
@@ -190,7 +196,7 @@ overview: 'searchpipe-tech exposes 116 API operations that an AI agent could cal
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: searchpipe-tech
+provider_name: SearchPipe
 provider_slug: searchpipe-tech
 slug: searchpipe-tech-agentic-access
 source_filename: searchpipe-tech-agentic-access.yml

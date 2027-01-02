@@ -60,5 +60,5 @@ tags:
 - Price Comparison
 - Brazilian
 - Retail Tech
-- ConsumerPlatform
+- Consumer Platform
 ---

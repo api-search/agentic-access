@@ -370,11 +370,11 @@ source_yaml_url: https://artifacts.apis.io/hyre-io/agentic-access/hyre-io-agenti
 summary_line: 52 operations · 46 acting
 tags:
 - Company
-- Recruitment
+- Recruiting
 - Applicant Tracking
 - Artificial Intelligence
 - AI Agents
-- Model Context Protocol
+- MCP
 - CRM
 - Netherlands
 ---

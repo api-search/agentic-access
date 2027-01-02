@@ -51,9 +51,9 @@ summary_line: 9 operations · 9 acting · 1 human-in-the-loop
 tags:
 - Company
 - Artificial Intelligence
-- Large Language Models
+- LLM
 - Security
 - Penetration Testing
 - Offensive Security
-- OpenAI Compatible
+- OpenAI-Compatible
 ---

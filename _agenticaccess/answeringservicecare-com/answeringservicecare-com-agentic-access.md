@@ -60,7 +60,7 @@ summary_line: 6 operations · 1 acting
 tags:
 - Telephony
 - Call Center
-- VirtualAnswering
+- Virtual Answering
 - Customer Service
 - Communications
 ---

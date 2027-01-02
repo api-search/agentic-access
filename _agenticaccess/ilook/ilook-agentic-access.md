@@ -32,6 +32,6 @@ summary_line: 1 operation · 1 acting
 tags:
 - Company
 - Artificial Intelligence
-- FaceAnalysis
+- Face Analysis
 - Image Processing
 ---

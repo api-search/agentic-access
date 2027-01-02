@@ -59,9 +59,8 @@ source_yaml: "generated: '2026-11-27'\nmethod: generated\nsource: openapi/trueli
 source_yaml_url: https://artifacts.apis.io/truelist-io/agentic-access/truelist-io-agentic-access.yml
 summary_line: 7 operations · 3 acting
 tags:
-- Email Validation
-- API
-- SaaS
+- Email Verification
+- Software-as-a-Service
 - Data Quality
 - Marketing
 ---

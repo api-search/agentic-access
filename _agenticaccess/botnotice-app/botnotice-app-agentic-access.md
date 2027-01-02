@@ -78,7 +78,7 @@ tags:
 - AI disclosure
 - chatbot compliance
 - Recordkeeping
-- website widget
+- Website Widget
 - managed compliance
 - subscription pricing
 ---

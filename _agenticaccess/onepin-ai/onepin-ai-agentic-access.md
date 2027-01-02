@@ -31,6 +31,6 @@ source_yaml_url: https://artifacts.apis.io/onepin-ai/agentic-access/onepin-ai-ag
 summary_line: 1 operation
 tags:
 - Text-to-Speech
-- AI-voice
+- AI Voice
 - Speech Production
 ---

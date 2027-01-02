@@ -66,7 +66,7 @@ source_yaml_url: https://artifacts.apis.io/hexscan-xyz/agentic-access/hexscan-xy
 summary_line: 7 operations · 3 acting
 tags:
 - Company
-- TokenSecurity
+- Token Security
 - Cryptocurrency
 - Blockchain
 - Risk Assessment

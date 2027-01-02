@@ -3,18 +3,6 @@ acting_count: 0
 action_class_counts:
   connected: 9
 api_specs:
-- filename: dbnomics-datasets-api-openapi.yml
-  format: yaml
-  label: DBnomics Datasets API
-  slug: dbnomics-datasets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-datasets-api-openapi.yml
-- filename: dbnomics-providers-api-openapi.yml
-  format: yaml
-  label: DBnomics Providers API
-  slug: dbnomics-providers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-providers-api-openapi.yml
 - filename: dbnomics-search-api-openapi.yml
   format: yaml
   label: DBnomics Search API
@@ -27,6 +15,24 @@ api_specs:
   slug: dbnomics-series-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-series-api-openapi.yml
+- filename: dbnomics-last-updates-api-openapi.yml
+  format: yaml
+  label: DBnomics Last Updates API
+  slug: dbnomics-last-updates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-last-updates-api-openapi.yml
+- filename: dbnomics-datasets-api-openapi.yml
+  format: yaml
+  label: DBnomics Datasets API
+  slug: dbnomics-datasets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-datasets-api-openapi.yml
+- filename: dbnomics-providers-api-openapi.yml
+  format: yaml
+  label: DBnomics Providers API
+  slug: dbnomics-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-providers-api-openapi.yml
 consequence_counts:
   read: 9
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

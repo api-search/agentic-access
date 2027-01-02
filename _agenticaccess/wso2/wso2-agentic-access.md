@@ -70,12 +70,6 @@ api_specs:
   slug: wso2-api-chat-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-api-chat-api-openapi.yml
-- filename: wso2-api-documents-api-openapi.yml
-  format: yaml
-  label: WSO2 API Documents API
-  slug: wso2-api-documents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-api-documents-api-openapi.yml
 - filename: wso2-api-monetization-api-openapi.yml
   format: yaml
   label: WSO2 API Monetization API
@@ -88,12 +82,6 @@ api_specs:
   slug: wso2-api-provider-change-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-api-provider-change-api-openapi.yml
-- filename: wso2-apis-api-openapi.yml
-  format: yaml
-  label: WSO2 APIs API
-  slug: wso2-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-apis-api-openapi.yml
 - filename: wso2-application-api-openapi.yml
   format: yaml
   label: WSO2 Application API
@@ -136,12 +124,6 @@ api_specs:
   slug: wso2-application-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-application-tokens-api-openapi.yml
-- filename: wso2-applications-api-openapi.yml
-  format: yaml
-  label: WSO2 Applications API
-  slug: wso2-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-applications-api-openapi.yml
 - filename: wso2-artifact-compliance-api-openapi.yml
   format: yaml
   label: WSO2 Artifact Compliance API
@@ -250,12 +232,6 @@ api_specs:
   slug: wso2-graphql-policies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-graphql-policies-api-openapi.yml
-- filename: wso2-import-export-api-openapi.yml
-  format: yaml
-  label: WSO2 Import Export API
-  slug: wso2-import-export-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-import-export-api-openapi.yml
 - filename: wso2-key-manager-collection-api-openapi.yml
   format: yaml
   label: WSO2 Key Manager (Collection) API
@@ -322,12 +298,6 @@ api_specs:
   slug: wso2-org-themes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-org-themes-api-openapi.yml
-- filename: wso2-organizations-api-openapi.yml
-  format: yaml
-  label: WSO2 Organizations API
-  slug: wso2-organizations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-organizations-api-openapi.yml
 - filename: wso2-platform-gateways-api-openapi.yml
   format: yaml
   label: WSO2 Platform Gateways API
@@ -400,12 +370,6 @@ api_specs:
   slug: wso2-services-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-services-api-openapi.yml
-- filename: wso2-settings-api-openapi.yml
-  format: yaml
-  label: WSO2 Settings API
-  slug: wso2-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-settings-api-openapi.yml
 - filename: wso2-subscription-policy-collection-api-openapi.yml
   format: yaml
   label: WSO2 Subscription Policy (Collection) API
@@ -418,12 +382,6 @@ api_specs:
   slug: wso2-subscription-policy-individual-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-subscription-policy-individual-api-openapi.yml
-- filename: wso2-subscriptions-api-openapi.yml
-  format: yaml
-  label: WSO2 Subscriptions API
-  slug: wso2-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-subscriptions-api-openapi.yml
 - filename: wso2-system-scopes-api-openapi.yml
   format: yaml
   label: WSO2 System Scopes API
@@ -460,12 +418,6 @@ api_specs:
   slug: wso2-tenant-theme-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-tenant-theme-api-openapi.yml
-- filename: wso2-tenants-api-openapi.yml
-  format: yaml
-  label: WSO2 Tenants API
-  slug: wso2-tenants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-tenants-api-openapi.yml
 - filename: wso2-throttling-policies-api-openapi.yml
   format: yaml
   label: WSO2 Throttling Policies API
@@ -490,18 +442,6 @@ api_specs:
   slug: wso2-undeploy-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-undeploy-api-api-openapi.yml
-- filename: wso2-unified-search-api-openapi.yml
-  format: yaml
-  label: WSO2 Unified Search API
-  slug: wso2-unified-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-unified-search-api-openapi.yml
-- filename: wso2-users-api-openapi.yml
-  format: yaml
-  label: WSO2 Users API
-  slug: wso2-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-users-api-openapi.yml
 - filename: wso2-webhooks-api-openapi.yml
   format: yaml
   label: WSO2 Webhooks API
@@ -526,24 +466,240 @@ api_specs:
   slug: wso2-api-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-api-keys-api-openapi.yml
-- filename: wso2-endpoints-api-openapi.yml
-  format: yaml
-  label: WSO2 Endpoints API
-  slug: wso2-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-endpoints-api-openapi.yml
-- filename: wso2-llm-provider-api-openapi.yml
-  format: yaml
-  label: WSO2 LLM Provider API
-  slug: wso2-llm-provider-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wso2/openapi/wso2-llm-provider-api-openapi.yml
 - filename: wso2-llm-providers-api-openapi.yml
   format: yaml
   label: WSO2 LLM Providers API
   slug: wso2-llm-providers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wso2/openapi/wso2-llm-providers-api-openapi.yml
+- filename: wso2-agent-cards-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Agent Cards API
+  slug: wso2-agent-cards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-agent-cards-api-openapi.yml
+- filename: wso2-agent-proxies-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Agent Proxies API
+  slug: wso2-agent-proxies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-agent-proxies-api-openapi.yml
+- filename: wso2-agent-proxy-deployments-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Agent Proxy Deployments API
+  slug: wso2-agent-proxy-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-agent-proxy-deployments-api-openapi.yml
+- filename: wso2-api-portals-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) API Portals API
+  slug: wso2-api-portals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-api-portals-api-openapi.yml
+- filename: wso2-api-publications-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) API Publications API
+  slug: wso2-api-publications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-api-publications-api-openapi.yml
+- filename: wso2-api-thumbnail-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) API Thumbnail API
+  slug: wso2-api-thumbnail-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-api-thumbnail-api-openapi.yml
+- filename: wso2-deployments-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Deployments API
+  slug: wso2-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-deployments-api-openapi.yml
+- filename: wso2-gateway-policies-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Gateway Policies API
+  slug: wso2-gateway-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-gateway-policies-api-openapi.yml
+- filename: wso2-gateway-tokens-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Gateway Tokens API
+  slug: wso2-gateway-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-gateway-tokens-api-openapi.yml
+- filename: wso2-gateways-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Gateways API
+  slug: wso2-gateways-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-gateways-api-openapi.yml
+- filename: wso2-graphql-api-deployments-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) GraphQL API Deployments API
+  slug: wso2-graphql-api-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-graphql-api-deployments-api-openapi.yml
+- filename: wso2-graphql-apis-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) GraphQL APIs API
+  slug: wso2-graphql-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-graphql-apis-api-openapi.yml
+- filename: wso2-llm-provider-deployments-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) LLM Provider Deployments API
+  slug: wso2-llm-provider-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-llm-provider-deployments-api-openapi.yml
+- filename: wso2-llm-provider-templates-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) LLM Provider Templates API
+  slug: wso2-llm-provider-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-llm-provider-templates-api-openapi.yml
+- filename: wso2-llm-proxies-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) LLM Proxies API
+  slug: wso2-llm-proxies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-llm-proxies-api-openapi.yml
+- filename: wso2-llm-proxy-deployments-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) LLM Proxy Deployments API
+  slug: wso2-llm-proxy-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-llm-proxy-deployments-api-openapi.yml
+- filename: wso2-mcp-proxies-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) MCP Proxies API
+  slug: wso2-mcp-proxies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-mcp-proxies-api-openapi.yml
+- filename: wso2-mcp-proxy-deployments-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) MCP Proxy Deployments API
+  slug: wso2-mcp-proxy-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-mcp-proxy-deployments-api-openapi.yml
+- filename: wso2-meters-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Meters API
+  slug: wso2-meters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-meters-api-openapi.yml
+- filename: wso2-projects-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Projects API
+  slug: wso2-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-projects-api-openapi.yml
+- filename: wso2-rest-api-deployments-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) REST API Deployments API
+  slug: wso2-rest-api-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-rest-api-deployments-api-openapi.yml
+- filename: wso2-rest-apis-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) REST APIs API
+  slug: wso2-rest-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-rest-apis-api-openapi.yml
+- filename: wso2-secrets-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Secrets API
+  slug: wso2-secrets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-secrets-api-openapi.yml
+- filename: wso2-service-accounts-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Service Accounts API
+  slug: wso2-service-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-service-accounts-api-openapi.yml
+- filename: wso2-subscriptionplans-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Subscription Plans API
+  slug: wso2-subscriptionplans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-subscriptionplans-api-openapi.yml
+- filename: wso2-webhook-secrets-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Webhook Secrets API
+  slug: wso2-webhook-secrets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-webhook-secrets-api-openapi.yml
+- filename: wso2-api-documents-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) API Documents API
+  slug: wso2-api-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-api-documents-api-openapi.yml
+- filename: wso2-apis-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) APIs API
+  slug: wso2-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-apis-api-openapi.yml
+- filename: wso2-applications-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Applications API
+  slug: wso2-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-applications-api-openapi.yml
+- filename: wso2-endpoints-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Endpoints API
+  slug: wso2-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-endpoints-api-openapi.yml
+- filename: wso2-import-export-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Import Export API
+  slug: wso2-import-export-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-import-export-api-openapi.yml
+- filename: wso2-llm-provider-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) LLM Provider API
+  slug: wso2-llm-provider-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-llm-provider-api-openapi.yml
+- filename: wso2-organizations-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Organizations API
+  slug: wso2-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-organizations-api-openapi.yml
+- filename: wso2-settings-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Settings API
+  slug: wso2-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-settings-api-openapi.yml
+- filename: wso2-subscriptions-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Subscriptions API
+  slug: wso2-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-subscriptions-api-openapi.yml
+- filename: wso2-tenants-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Tenants API
+  slug: wso2-tenants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-tenants-api-openapi.yml
+- filename: wso2-unified-search-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Unified Search API
+  slug: wso2-unified-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-unified-search-api-openapi.yml
+- filename: wso2-users-api-openapi.yml
+  format: yaml
+  label: Choreo Labs (formerly WSO2) Users API
+  slug: wso2-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wso2/openapi/wso2-users-api-openapi.yml
 consequence_counts:
   read: 146
   safety-critical: 6
@@ -553,7 +709,7 @@ human_in_the_loop: 6
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: WSO2 Agentic Access
+name: Choreo Labs (formerly WSO2) Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -587,7 +743,7 @@ notable_actions:
   method: PUT
   path: /config/correlation/
 operation_count: 268
-overview: 'WSO2 exposes 268 API operations that an AI agent could call, of which 122 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Choreo Labs (formerly WSO2) exposes 268 API operations that an AI agent could call, of which 122 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 146 read, 116 write, and 6 safety-critical.
@@ -597,7 +753,7 @@ overview: 'WSO2 exposes 268 API operations that an AI agent could call, of which
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: WSO2
+provider_name: Choreo Labs (formerly WSO2)
 provider_slug: wso2
 slug: wso2-agentic-access
 source_filename: wso2-agentic-access.yml
@@ -649,4 +805,21 @@ tags:
 - REST
 - Identity Federation
 - API Gateway
+- Ai Apps
+- CI/CD
+- Cloud-Native
+- DevOps
+- Developer Portal
+- FinOps
+- IDE
+- Internal Developer Platform
+- Kubernetes
+- Lifecycle
+- Observability
+- Orchestration
+- Platform Engineering
+- Pro-Code-API-Composition
+- Unified
+- WSO2
+- Workflows
 ---

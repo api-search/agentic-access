@@ -127,7 +127,7 @@ tags:
 - QCS
 - QPU
 - Quil
-- pyQuil
+- PY Quil
 - NISQ
 - Fault-Tolerant Quantum Computing
 - Quantum-Classical Hybrid

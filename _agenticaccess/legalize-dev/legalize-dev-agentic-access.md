@@ -94,7 +94,7 @@ source_yaml: "generated: '2026-11-15'\nmethod: generated\nsource: openapi/legali
 source_yaml_url: https://artifacts.apis.io/legalize-dev/agentic-access/legalize-dev-agentic-access.yml
 summary_line: 24 operations · 6 acting
 tags:
-- OpenLegislation
+- Open Legislation
 - Open Source
 - Data
 - Transparency

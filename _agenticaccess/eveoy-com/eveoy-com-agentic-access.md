@@ -62,9 +62,9 @@ source_yaml: "generated: '2026-11-07'\nmethod: generated\nsource: openapi/eveoy-
 source_yaml_url: https://artifacts.apis.io/eveoy-com/agentic-access/eveoy-com-agentic-access.yml
 summary_line: 4 operations · 3 acting
 tags:
-- CustomerPhotos
-- InStoreSampling
-- BuyAndTry
+- Customer Photos
+- In Store Sampling
+- Buy and Try
 - Marketing
 - Retail
 ---

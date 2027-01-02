@@ -58,6 +58,12 @@ api_specs:
   slug: gladia-open-router-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/gladia/openapi/gladia-open-router-api-openapi.yml
+- filename: gladia-gladia-control-api-api-openapi.yml
+  format: yaml
+  label: Gladia Gladia Control API
+  slug: gladia-gladia-control-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gladia/openapi/gladia-gladia-control-api-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 11

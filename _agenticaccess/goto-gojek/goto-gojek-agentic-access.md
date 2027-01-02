@@ -95,4 +95,10 @@ tags:
 - Southeast Asia
 - Gojek
 - Tokopedia
+- Consumer
+- On-Demand
+- Fintech
+- Digital Wallet
+- Logistics
+- Marketplace
 ---

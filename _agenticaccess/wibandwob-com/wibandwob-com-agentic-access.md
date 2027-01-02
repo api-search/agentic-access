@@ -97,5 +97,5 @@ tags:
 - Generative Art
 - Symbients
 - AI Agents
-- Llms.txt
+- llms.txt
 ---

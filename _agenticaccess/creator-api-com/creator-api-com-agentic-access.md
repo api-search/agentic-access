@@ -319,7 +319,7 @@ source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/creato
 source_yaml_url: https://artifacts.apis.io/creator-api-com/agentic-access/creator-api-com-agentic-access.yml
 summary_line: 212 operations · 109 acting · 1 human-in-the-loop
 tags:
-- OnlyFans
+- Only Fans
 - Fansly
 - Fanvue
 - 4based

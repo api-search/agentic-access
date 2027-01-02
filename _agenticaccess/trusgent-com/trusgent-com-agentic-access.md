@@ -98,10 +98,10 @@ source_yaml: "generated: '2026-11-27'\nmethod: generated\nsource: openapi/trusge
 source_yaml_url: https://artifacts.apis.io/trusgent-com/agentic-access/trusgent-com-agentic-access.yml
 summary_line: 22 operations · 5 acting
 tags:
-- identity
-- trust layer
+- Identity
+- TrustLayer
 - AI verification
-- agent infrastructure
-- open API
+- Agent Infrastructure
+- OpenAPI
 - portable identifier
 ---

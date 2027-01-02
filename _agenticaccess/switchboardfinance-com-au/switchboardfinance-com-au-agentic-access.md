@@ -94,11 +94,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: generated\nsource: openapi/switch
 source_yaml_url: https://artifacts.apis.io/switchboardfinance-com-au/agentic-access/switchboardfinance-com-au-agentic-access.yml
 summary_line: 8 operations · 4 acting
 tags:
-- Non‑Bank Lending
-- Business Loans
-- Equipment Finance
-- Invoice Finance
-- Property Finance
-- Self‑Employed
-- Broker
+- Finance
+- Brokerage
+- Australia
+- Non-Bank
+- Small Business
 ---

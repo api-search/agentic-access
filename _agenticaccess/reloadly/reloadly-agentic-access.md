@@ -4,18 +4,6 @@ action_class_counts:
   acting: 4
   connected: 13
 api_specs:
-- filename: reloadly-authentication-api-openapi.yml
-  format: yaml
-  label: Reloadly Authentication API
-  slug: reloadly-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reloadly/openapi/reloadly-authentication-api-openapi.yml
-- filename: reloadly-balance-api-openapi.yml
-  format: yaml
-  label: Reloadly Balance API
-  slug: reloadly-balance-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reloadly/openapi/reloadly-balance-api-openapi.yml
 - filename: reloadly-discounts-api-openapi.yml
   format: yaml
   label: Reloadly Discounts API
@@ -46,6 +34,18 @@ api_specs:
   slug: reloadly-top-ups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reloadly/openapi/reloadly-top-ups-api-openapi.yml
+- filename: reloadly-authentication-api-openapi.yml
+  format: yaml
+  label: Reloadly Authentication API
+  slug: reloadly-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reloadly/openapi/reloadly-authentication-api-openapi.yml
+- filename: reloadly-balance-api-openapi.yml
+  format: yaml
+  label: Reloadly Balance API
+  slug: reloadly-balance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reloadly/openapi/reloadly-balance-api-openapi.yml
 - filename: reloadly-transactions-api-openapi.yml
   format: yaml
   label: Reloadly Transactions API

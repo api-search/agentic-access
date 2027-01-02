@@ -100,8 +100,8 @@ tags:
 - Twitter
 - Reddit
 - Public Data
-- social-media-api
+- Social Media API
 - MCP
-- creator-analytics
+- Creator Analytics
 - Social Listening
 ---

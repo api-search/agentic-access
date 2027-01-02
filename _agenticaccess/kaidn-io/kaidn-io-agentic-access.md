@@ -89,7 +89,6 @@ source_yaml_url: https://artifacts.apis.io/kaidn-io/agentic-access/kaidn-io-agen
 summary_line: 25 operations · 16 acting
 tags:
 - Company
-- Fraud Detection
 - Fraud Prevention
 - Risk Scoring
 - Device Fingerprinting

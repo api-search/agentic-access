@@ -41,5 +41,5 @@ tags:
 - Privacy
 - Smart Contracts
 - Homomorphic Encryption
-- decentralized-apps
+- Decentralized Apps
 ---

@@ -22,12 +22,6 @@ api_specs:
   slug: elliptic-criteria-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elliptic/openapi/elliptic-criteria-api-openapi.yml
-- filename: elliptic-customers-api-openapi.yml
-  format: yaml
-  label: Elliptic Customers API
-  slug: elliptic-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/elliptic/openapi/elliptic-customers-api-openapi.yml
 - filename: elliptic-health-api-openapi.yml
   format: yaml
   label: Elliptic Health API
@@ -94,6 +88,12 @@ api_specs:
   slug: elliptic-wallet-workflow-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elliptic/openapi/elliptic-wallet-workflow-api-openapi.yml
+- filename: elliptic-customers-api-openapi.yml
+  format: yaml
+  label: Elliptic Customers API
+  slug: elliptic-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elliptic/openapi/elliptic-customers-api-openapi.yml
 consequence_counts:
   read: 25
   write: 14

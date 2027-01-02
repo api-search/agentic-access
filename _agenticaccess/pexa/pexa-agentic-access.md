@@ -46,12 +46,6 @@ api_specs:
   slug: pexa-notification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pexa/openapi/pexa-notification-api-openapi.yml
-- filename: pexa-notification-service-api-openapi.yml
-  format: yaml
-  label: PEXA Notification Service [$] API
-  slug: pexa-notification-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pexa/openapi/pexa-notification-service-api-openapi.yml
 - filename: pexa-notificationregistration-api-openapi.yml
   format: yaml
   label: PEXA Notification Registration API

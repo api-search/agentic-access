@@ -4,12 +4,6 @@ action_class_counts:
   acting: 44
   connected: 129
 api_specs:
-- filename: castoredc-metadata-api-openapi.yml
-  format: yaml
-  label: Castor Metadata API
-  slug: castoredc-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/castoredc/openapi/castoredc-metadata-api-openapi.yml
 - filename: castoredc-beta-api-openapi.yml
   format: yaml
   label: Castor Beta API
@@ -274,6 +268,12 @@ api_specs:
   slug: castoredc-visit-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/castoredc/openapi/castoredc-visit-api-openapi.yml
+- filename: castoredc-metadata-api-openapi.yml
+  format: yaml
+  label: Castor Metadata API
+  slug: castoredc-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/castoredc/openapi/castoredc-metadata-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 129

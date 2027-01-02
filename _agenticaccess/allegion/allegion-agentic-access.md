@@ -16,12 +16,6 @@ api_specs:
   slug: allegion-commands-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/allegion/openapi/allegion-commands-api-openapi.yml
-- filename: allegion-devices-api-openapi.yml
-  format: yaml
-  label: Allegion Devices API
-  slug: allegion-devices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/allegion/openapi/allegion-devices-api-openapi.yml
 - filename: allegion-mobile-credentials-api-openapi.yml
   format: yaml
   label: Allegion Mobile Credentials API
@@ -34,6 +28,12 @@ api_specs:
   slug: allegion-webhook-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/allegion/openapi/allegion-webhook-subscriptions-api-openapi.yml
+- filename: allegion-devices-api-openapi.yml
+  format: yaml
+  label: Allegion Devices API
+  slug: allegion-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allegion/openapi/allegion-devices-api-openapi.yml
 consequence_counts:
   read: 10
   write: 10

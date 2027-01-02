@@ -3,13 +3,6 @@ acting_count: 8
 action_class_counts:
   acting: 8
   connected: 1
-api_specs:
-- filename: bloomberg-reference-data-api-openapi.yml
-  format: yaml
-  label: Bloomberg BLPAPI Core
-  slug: bloomberg-blpapi-core
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bloomberg/openapi/bloomberg-reference-data-api-openapi.yml
 consequence_counts:
   read: 1
   safety-critical: 1
@@ -65,4 +58,8 @@ tags:
 - Transaction Cost Analysis
 - Financial Data
 - Terminal
+- BQL
+- Query Language
+- Data Query
+- Bloomberg
 ---

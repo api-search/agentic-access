@@ -82,9 +82,13 @@ tags:
 - PLM
 - CAD
 - Manufacturing
-- SolidWorks
+- Solid Works
 - CATIA
 - ENOVIA
 - Engineering
 - 3D Collaboration
+- Database
+- Distributed SQL
+- Cloud
+- ACID
 ---

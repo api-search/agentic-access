@@ -60,4 +60,7 @@ tags:
 - Developer Community
 - Technology News
 - Y Combinator
+- News Aggregator
+- Community Discussion
+- Startup Ecosystem
 ---

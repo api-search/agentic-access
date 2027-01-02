@@ -74,5 +74,5 @@ tags:
 - Productivity
 - Collaboration
 - MCP
-- AI Assistants
+- AI Assistant
 ---

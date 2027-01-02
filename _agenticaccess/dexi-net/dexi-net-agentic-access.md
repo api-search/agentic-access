@@ -47,7 +47,7 @@ source_yaml_url: https://artifacts.apis.io/dexi-net/agentic-access/dexi-net-agen
 summary_line: 3 operations · 1 acting
 tags:
 - Knowledge Management
-- Personal-Productivity
+- Personal Productivity
 - Note Taking
 - Bookmarking
 - RSS-Feeds

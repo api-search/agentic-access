@@ -79,4 +79,6 @@ tags:
 - News
 - MCP
 - Signals
+- Newsletters
+- Media
 ---

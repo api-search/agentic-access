@@ -48,7 +48,7 @@ summary_line: 2 operations · 1 acting
 tags:
 - Company
 - Artificial Intelligence
-- BrandCitation
+- Brand Citation
 - SEO
 - Analytics
 ---

@@ -92,7 +92,7 @@ source_yaml_url: https://artifacts.apis.io/jobstarling/agentic-access/jobstarlin
 summary_line: 26 operations · 17 acting · 1 human-in-the-loop
 tags:
 - Company
-- Jobs
+- Job
 - Job Board
 - Hiring
 - Pay Transparency

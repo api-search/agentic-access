@@ -47,7 +47,7 @@ source_yaml_url: https://artifacts.apis.io/dreamthreads/agentic-access/dreamthre
 summary_line: 4 operations · 3 acting
 tags:
 - dream analysis
-- Dream interpretation
+- Dream Interpretation
 - Natural Language Processing
 - structured parsing
 - AI Agents

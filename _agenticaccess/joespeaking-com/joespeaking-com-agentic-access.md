@@ -39,5 +39,5 @@ tags:
 - Artificial Intelligence
 - Language Learning
 - IELTS
-- MockTests
+- Mock Tests
 ---

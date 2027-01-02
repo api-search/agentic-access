@@ -114,7 +114,7 @@ summary_line: 135 operations · 69 acting · 6 human-in-the-loop
 tags:
 - Company
 - Artificial Intelligence
-- ExternalCapabilities
-- DurableJobs
+- External Capabilities
+- Durable Jobs
 - Billing
 ---

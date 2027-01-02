@@ -85,7 +85,7 @@ tags:
 - Data Cleaning
 - LLM Tooling
 - AI Agents
-- x402-micropayments
+- x402 Micropayments
 - Agent-Native
 - A2A
 - MCP

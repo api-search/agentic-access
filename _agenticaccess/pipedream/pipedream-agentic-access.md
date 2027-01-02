@@ -190,4 +190,6 @@ tags:
 - AI Agents
 - Workflow Automation
 - Integration
+- Health
+- Public APIs
 ---

@@ -4,12 +4,6 @@ action_class_counts:
   acting: 72
   connected: 210
 api_specs:
-- filename: akash-inference-api-openapi.yml
-  format: yaml
-  label: AkashML Inference API
-  slug: akashml-inference-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akash/openapi/akash-inference-api-openapi.yml
 - filename: akash-addresses-api-openapi.yml
   format: yaml
   label: Akash Network Addresses API
@@ -34,12 +28,6 @@ api_specs:
   slug: akash-api-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akash/openapi/akash-api-keys-api-openapi.yml
-- filename: akash-auth-api-openapi.yml
-  format: yaml
-  label: Akash Network Auth API
-  slug: akash-auth-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akash/openapi/akash-auth-api-openapi.yml
 - filename: akash-bank-api-openapi.yml
   format: yaml
   label: Akash Network Bank API
@@ -202,12 +190,6 @@ api_specs:
   slug: akash-tendermint-rpc-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akash/openapi/akash-tendermint-rpc-api-openapi.yml
-- filename: akash-transactions-api-openapi.yml
-  format: yaml
-  label: Akash Network Transactions API
-  slug: akash-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akash/openapi/akash-transactions-api-openapi.yml
 - filename: akash-users-api-openapi.yml
   format: yaml
   label: Akash Network Users API
@@ -232,6 +214,42 @@ api_specs:
   slug: akash-walletsetting-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akash/openapi/akash-walletsetting-api-openapi.yml
+- filename: akash-anthropic-api-openapi.yml
+  format: yaml
+  label: Akash Network Anthropic API
+  slug: akash-anthropic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-anthropic-api-openapi.yml
+- filename: akash-images-api-openapi.yml
+  format: yaml
+  label: Akash Network Images API
+  slug: akash-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-images-api-openapi.yml
+- filename: akash-inference-api-openapi.yml
+  format: yaml
+  label: Akash Network Inference API
+  slug: akash-inference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-inference-api-openapi.yml
+- filename: akash-models-api-openapi.yml
+  format: yaml
+  label: Akash Network Models API
+  slug: akash-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-models-api-openapi.yml
+- filename: akash-auth-api-openapi.yml
+  format: yaml
+  label: Akash Network Auth API
+  slug: akash-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-auth-api-openapi.yml
+- filename: akash-transactions-api-openapi.yml
+  format: yaml
+  label: Akash Network Transactions API
+  slug: akash-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-transactions-api-openapi.yml
 consequence_counts:
   physical: 30
   read: 210

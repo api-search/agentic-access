@@ -172,7 +172,7 @@ tags:
 - Company
 - Business Research
 - Lead Generation
-- CustomerReviews
+- Customer Reviews
 - Sales Prospecting
 - MCP
 - AI Agents

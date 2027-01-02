@@ -4,48 +4,60 @@ action_class_counts:
   acting: 8
   connected: 6
 api_specs:
-- filename: murf-subpackage-auth-api-openapi.yml
+- filename: murf-auth-api-openapi.yml
   format: yaml
-  label: Murf Subpackage Auth API
-  slug: murf-subpackage-auth-api
+  label: Murf Auth API
+  slug: murf-auth-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/murf/openapi/murf-subpackage-auth-api-openapi.yml
-- filename: murf-subpackage-dubbing-subpackage-dubbing-jobs-api-openapi.yml
+  url: https://artifacts.apis.io/murf/openapi/murf-auth-api-openapi.yml
+- filename: murf-jobs-api-openapi.yml
   format: yaml
-  label: Murf subpackage_dubbing.subpackage_dubbing/jobs API
-  slug: murf-subpackage-dubbing-subpackage-dubbing-jobs-api
+  label: Murf Jobs API
+  slug: murf-jobs-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/murf/openapi/murf-subpackage-dubbing-subpackage-dubbing-jobs-api-openapi.yml
-- filename: murf-subpackage-dubbing-subpackage-dubbing-languages-api-openapi.yml
+  url: https://artifacts.apis.io/murf/openapi/murf-jobs-api-openapi.yml
+- filename: murf-languages-api-openapi.yml
   format: yaml
-  label: Murf Subpackage Dubbing.subpackage Dubbing/languages API
-  slug: murf-subpackage-dubbing-subpackage-dubbing-languages-api
+  label: Murf Languages API
+  slug: murf-languages-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/murf/openapi/murf-subpackage-dubbing-subpackage-dubbing-languages-api-openapi.yml
-- filename: murf-subpackage-dubbing-subpackage-dubbing-projects-api-openapi.yml
+  url: https://artifacts.apis.io/murf/openapi/murf-languages-api-openapi.yml
+- filename: murf-projects-api-openapi.yml
   format: yaml
-  label: Murf Subpackage Dubbing.subpackage Dubbing/projects API
-  slug: murf-subpackage-dubbing-subpackage-dubbing-projects-api
+  label: Murf Projects API
+  slug: murf-projects-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/murf/openapi/murf-subpackage-dubbing-subpackage-dubbing-projects-api-openapi.yml
-- filename: murf-subpackage-text-api-openapi.yml
+  url: https://artifacts.apis.io/murf/openapi/murf-projects-api-openapi.yml
+- filename: murf-text-api-openapi.yml
   format: yaml
-  label: Murf Subpackage Text API
-  slug: murf-subpackage-text-api
+  label: Murf Text API
+  slug: murf-text-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/murf/openapi/murf-subpackage-text-api-openapi.yml
-- filename: murf-subpackage-texttospeech-api-openapi.yml
+  url: https://artifacts.apis.io/murf/openapi/murf-text-api-openapi.yml
+- filename: murf-voicechanger-api-openapi.yml
   format: yaml
-  label: Murf Subpackage Text To Speech API
-  slug: murf-subpackage-texttospeech-api
+  label: Murf Voice Changer API
+  slug: murf-voicechanger-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/murf/openapi/murf-subpackage-texttospeech-api-openapi.yml
-- filename: murf-subpackage-voicechanger-api-openapi.yml
+  url: https://artifacts.apis.io/murf/openapi/murf-voicechanger-api-openapi.yml
+- filename: murf-voicecloning-api-openapi.yml
   format: yaml
-  label: Murf Subpackage Voice Changer API
-  slug: murf-subpackage-voicechanger-api
+  label: Murf Voice Cloning API
+  slug: murf-voicecloning-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/murf/openapi/murf-subpackage-voicechanger-api-openapi.yml
+  url: https://artifacts.apis.io/murf/openapi/murf-voicecloning-api-openapi.yml
+- filename: murf-speech-to-text-api-openapi.yml
+  format: yaml
+  label: Murf Speech To Text API
+  slug: murf-speech-to-text-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/murf/openapi/murf-speech-to-text-api-openapi.yml
+- filename: murf-text-to-speech-api-openapi.yml
+  format: yaml
+  label: Murf Text To Speech API
+  slug: murf-text-to-speech-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/murf/openapi/murf-text-to-speech-api-openapi.yml
 consequence_counts:
   read: 6
   write: 8

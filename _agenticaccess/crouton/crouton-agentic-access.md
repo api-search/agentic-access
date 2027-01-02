@@ -101,7 +101,6 @@ source_yaml_url: https://artifacts.apis.io/crouton/agentic-access/crouton-agenti
 summary_line: 45 operations · 17 acting
 tags:
 - Company
-- Operations
 - Org Data
 - People Operations
 - Resource Allocation

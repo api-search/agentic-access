@@ -68,7 +68,7 @@ source_yaml_url: https://artifacts.apis.io/demarker-io/agentic-access/demarker-i
 summary_line: 15 operations · 8 acting
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Image Processing
 - Watermark Removal
 - Metadata

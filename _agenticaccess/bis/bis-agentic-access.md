@@ -3,18 +3,6 @@ acting_count: 0
 action_class_counts:
   connected: 18
 api_specs:
-- filename: bis-data-availability-queries-api-openapi.yml
-  format: yaml
-  label: BIS Data availability queries API
-  slug: bis-data-availability-queries-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bis/openapi/bis-data-availability-queries-api-openapi.yml
-- filename: bis-data-queries-api-openapi.yml
-  format: yaml
-  label: BIS Data queries API
-  slug: bis-data-queries-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bis/openapi/bis-data-queries-api-openapi.yml
 - filename: bis-item-queries-api-openapi.yml
   format: yaml
   label: BIS Item queries API
@@ -27,6 +15,18 @@ api_specs:
   slug: bis-structure-queries-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bis/openapi/bis-structure-queries-api-openapi.yml
+- filename: bis-data-availability-queries-api-openapi.yml
+  format: yaml
+  label: BIS Data availability queries API
+  slug: bis-data-availability-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bis/openapi/bis-data-availability-queries-api-openapi.yml
+- filename: bis-data-queries-api-openapi.yml
+  format: yaml
+  label: BIS Data queries API
+  slug: bis-data-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bis/openapi/bis-data-queries-api-openapi.yml
 consequence_counts:
   read: 18
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

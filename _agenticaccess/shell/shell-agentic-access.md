@@ -4,12 +4,6 @@ action_class_counts:
   acting: 9
   connected: 19
 api_specs:
-- filename: shell-accounts-api-openapi.yml
-  format: yaml
-  label: Shell Accounts API
-  slug: shell-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/shell/openapi/shell-accounts-api-openapi.yml
 - filename: shell-cards-api-openapi.yml
   format: yaml
   label: Shell Cards API
@@ -64,6 +58,12 @@ api_specs:
   slug: shell-sites-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shell/openapi/shell-sites-api-openapi.yml
+- filename: shell-accounts-api-openapi.yml
+  format: yaml
+  label: Shell Accounts API
+  slug: shell-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shell/openapi/shell-accounts-api-openapi.yml
 - filename: shell-transactions-api-openapi.yml
   format: yaml
   label: Shell Transactions API

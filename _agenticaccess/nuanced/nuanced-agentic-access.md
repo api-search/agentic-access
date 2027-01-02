@@ -57,7 +57,7 @@ tags:
 - Developer Tools
 - Documentation
 - AI Agents
-- Model Context Protocol
+- MCP
 - Collaboration
 - Desktop Application
 ---

@@ -64,7 +64,7 @@ summary_line: 16 operations · 9 acting
 tags:
 - Trading
 - Cloud
-- MetaTrader
+- Meta Trader
 - Copy Trading
 - Finance
 ---

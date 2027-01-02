@@ -73,7 +73,7 @@ tags:
 - Company
 - Artificial Intelligence
 - AI Agents
-- Customer Support
+- Customer Service
 - Help Desk
 - MCP
 - Automation

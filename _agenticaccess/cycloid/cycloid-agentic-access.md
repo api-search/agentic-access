@@ -459,7 +459,7 @@ tags:
 - DevOps
 - FinOps
 - GitOps
-- GreenOps
+- Green Ops
 - Infrastructure as Code
 - Internal Developer Platform
 - Internal Developer Portal
@@ -468,6 +468,6 @@ tags:
 - RBAC
 - Self-Service
 - Service Catalog
-- StackForms
+- Stack Forms
 - Terraform
 ---

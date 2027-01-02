@@ -3,6 +3,13 @@ acting_count: 2
 action_class_counts:
   acting: 2
   connected: 10
+api_specs:
+- filename: chatbreaker-getingeniousai-com-openapi.yml
+  format: yaml
+  label: ChatBreaker API
+  slug: chatbreaker-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chatbreaker-getingeniousai-com/openapi/chatbreaker-getingeniousai-com-openapi.yml
 consequence_counts:
   read: 10
   write: 2

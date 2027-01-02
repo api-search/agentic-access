@@ -286,7 +286,7 @@ tags:
 - Company
 - AI Agents
 - AI Safety
-- agent-guardrails
+- Agent Guardrails
 - Compliance
 - EU AI Act
 - MCP

@@ -64,7 +64,7 @@ summary_line: 5 operations
 tags:
 - Artificial Intelligence
 - Data-Structuring
-- AI-Readiness
+- AI Readiness
 - Knowledge-Representation
 - Services
 ---

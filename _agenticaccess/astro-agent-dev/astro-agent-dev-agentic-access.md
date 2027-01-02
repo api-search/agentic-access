@@ -55,7 +55,7 @@ source_yaml_url: https://artifacts.apis.io/astro-agent-dev/agentic-access/astro-
 summary_line: 25 operations · 23 acting
 tags:
 - Company
-- AstroFinance
+- Astro Finance
 - Astrology
 - Market Data
 ---

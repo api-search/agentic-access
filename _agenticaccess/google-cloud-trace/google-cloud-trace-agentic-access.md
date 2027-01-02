@@ -1,8 +1,7 @@
 ---
-acting_count: 3
+acting_count: 2
 action_class_counts:
-  acting: 3
-  connected: 2
+  acting: 2
 api_specs:
 - filename: google-cloud-trace-projects-api-openapi.yml
   format: yaml
@@ -11,8 +10,7 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-trace/openapi/google-cloud-trace-projects-api-openapi.yml
 consequence_counts:
-  read: 2
-  write: 3
+  write: 2
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
 human_in_the_loop: 0
 kind: agentic-access
@@ -21,11 +19,11 @@ method: generated
 name: Google Cloud Trace Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
-operation_count: 5
-overview: 'Google Cloud Trace exposes 5 API operations that an AI agent could call, of which 3 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+operation_count: 2
+overview: 'Google Cloud Trace exposes 2 API operations that an AI agent could call, of which 2 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 2 read and 3 write.
+  By consequence: 2 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -35,11 +33,10 @@ slug: google-cloud-trace-agentic-access
 source_filename: google-cloud-trace-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-07-15'\nmethod: generated\nsource: openapi/openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 5\n  by_action_class:\n    acting: 3\n    connected: 2\n  by_consequence:\n    write: 3\n    read: 2\n  human_in_the_loop_required: 0\noperations:\n- path: /v2/projects/{projectId}/traces:batchWrite\n  method: post\n  operationId: batchWriteSpans\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v2/projects/{projectId}/traces/{traceId}/spans\n  method: post\n  operationId: createSpan\n  x-agentic-access:\n\
-  \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/projects/{projectId}/traces\n  method: get\n  operationId: listTraces\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /v1/projects/{projectId}/traces\n  method: patch\n  operationId: patchTraces\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /v1/projects/{projectId}/traces/{traceId}\n  method: get\n  operationId: getTrace\n  x-agentic-access:\n    action-class: connected\n    consequence:\
-  \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml: "generated: '2026-11-28'\nmethod: generated\nsource: openapi/google-cloud-trace-projects-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 2\n  by_action_class:\n    acting: 2\n  by_consequence:\n    write: 2\n  human_in_the_loop_required: 0\noperations:\n- path: /v2/projects/{projectsId}/traces:batchWrite\n  method: post\n  operationId: cloudtrace.projects.traces.batchWrite\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - https://www.googleapis.com/auth/cloud-platform\n    - https://www.googleapis.com/auth/trace.append\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n    \
+  \  - high-value\n    audit: required\n- path: /v2/projects/{projectsId}/traces/{tracesId}/spans/{spansId}\n  method: post\n  operationId: cloudtrace.projects.traces.spans.createSpan\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    scope:\n    - https://www.googleapis.com/auth/cloud-platform\n    - https://www.googleapis.com/auth/trace.append\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n"
 source_yaml_url: https://artifacts.apis.io/google-cloud-trace/agentic-access/google-cloud-trace-agentic-access.yml
-summary_line: 5 operations · 3 acting
+summary_line: 2 operations · 2 acting
 tags:
 - Distributed Tracing
 - Google Cloud

@@ -4,6 +4,12 @@ action_class_counts:
   acting: 293
   connected: 119
 api_specs:
+- filename: limble-cmms-limble-api-v2-openapi.yml
+  format: yaml
+  label: Limble API V2
+  slug: limble-api-v2
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/limble-cmms/openapi/limble-cmms-limble-api-v2-openapi.yml
 - filename: limble-cmms-routes-api-openapi.yml
   format: yaml
   label: Limble CMMS Routes API

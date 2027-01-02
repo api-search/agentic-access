@@ -4,6 +4,18 @@ action_class_counts:
   acting: 1
   connected: 1
 api_specs:
+- filename: fashn-account-api-openapi.yml
+  format: yaml
+  label: FASHN AI Account API
+  slug: fashn-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fashn/openapi/fashn-account-api-openapi.yml
+- filename: fashn-agent-api-openapi.yml
+  format: yaml
+  label: FASHN AI Agent API
+  slug: fashn-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fashn/openapi/fashn-agent-api-openapi.yml
 - filename: fashn-predictions-api-openapi.yml
   format: yaml
   label: FASHN AI Predictions API
@@ -44,4 +56,5 @@ tags:
 - Clothing
 - Fashion
 - Virtual Try-On
+- Generative AI
 ---

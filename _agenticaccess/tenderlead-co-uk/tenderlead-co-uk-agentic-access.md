@@ -73,7 +73,7 @@ summary_line: 7 operations · 2 acting
 tags:
 - Company
 - Tender
-- UK
 - Procurement
-- SaaS
+- United Kingdom
+- Software-as-a-Service
 ---

@@ -76,7 +76,7 @@ tags:
 - Developer Portal
 - Managed Backstage
 - Scaffolder
-- TechDocs
+- Tech Docs
 - Service Catalog
 - Platform Engineering
 - Developer Tools

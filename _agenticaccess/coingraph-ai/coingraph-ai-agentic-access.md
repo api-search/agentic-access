@@ -98,7 +98,7 @@ summary_line: 25 operations · 10 acting · 1 human-in-the-loop
 tags:
 - Crypto Data
 - AI Agents
-- trading agents
+- Trading Agents
 - Wallets
 - On-Chain Data
 - Market Data

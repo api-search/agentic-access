@@ -38,4 +38,9 @@ source_yaml_url: https://artifacts.apis.io/home-depot/agentic-access/home-depot-
 summary_line: 1 operation
 tags:
 - Fortune 100
+- Retail
+- Home Improvement
+- DIY
+- Construction
+- E-Commerce
 ---

@@ -66,7 +66,7 @@ source_yaml: "generated: '2026-11-17'\nmethod: generated\nsource: openapi/mailfo
 source_yaml_url: https://artifacts.apis.io/mailfornet-com/agentic-access/mailfornet-com-agentic-access.yml
 summary_line: 12 operations · 5 acting
 tags:
-- temporary-email
+- Temporary Email
 - Disposable Email
 - Email Verification
 - Privacy

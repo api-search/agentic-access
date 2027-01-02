@@ -59,7 +59,7 @@ source_yaml_url: https://artifacts.apis.io/cardealscore-com/agentic-access/carde
 summary_line: 5 operations · 3 acting
 tags:
 - Company
-- UsedCar
+- Used Car
 - Artificial Intelligence
 - Pricing
 - MCP

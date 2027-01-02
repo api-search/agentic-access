@@ -184,6 +184,12 @@ api_specs:
   slug: companionguard-getingeniousai-com-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/companionguard-getingeniousai-com/openapi/companionguard-getingeniousai-com-usage-api-openapi.yml
+- filename: companionguard-getingeniousai-com-login-api-openapi.yml
+  format: yaml
+  label: CompanionGuard (Ingenious AI) Login API
+  slug: companionguard-getingeniousai-com-login-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companionguard-getingeniousai-com/openapi/companionguard-getingeniousai-com-login-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 104
@@ -273,7 +279,7 @@ summary_line: 127 operations · 23 acting · 3 human-in-the-loop
 tags:
 - Artificial Intelligence
 - Safety
-- CompanionBots
+- Companion Bots
 - Conversational AI
 - Free Tier
 ---

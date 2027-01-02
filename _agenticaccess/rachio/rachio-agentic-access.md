@@ -4,12 +4,6 @@ action_class_counts:
   acting: 49
   connected: 30
 api_specs:
-- filename: rachio-public-api-openapi.yml
-  format: yaml
-  label: Rachio Public API
-  slug: rachio-public-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rachio/openapi/rachio-public-api-openapi.yml
 - filename: rachio-lightingservice-api-openapi.yml
   format: yaml
   label: Rachio Lighting Service API

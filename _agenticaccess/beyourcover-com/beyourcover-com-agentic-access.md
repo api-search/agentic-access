@@ -94,7 +94,7 @@ summary_line: 34 operations · 19 acting
 tags:
 - Company
 - Artificial Intelligence
-- BookCover
+- Book Cover
 - Design
 - Publishing
 ---

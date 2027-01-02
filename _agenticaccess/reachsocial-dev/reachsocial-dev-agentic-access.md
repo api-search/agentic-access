@@ -4,48 +4,12 @@ action_class_counts:
   acting: 20
   connected: 7
 api_specs:
-- filename: reachsocial-dev-catalog-api-openapi.yml
+- filename: reachsocial-dev-openapi.yml
   format: yaml
-  label: ReachSocial Catalog API
-  slug: reachsocial-dev-catalog-api
+  label: ReachSocial API
+  slug: reachsocial-dev-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-catalog-api-openapi.yml
-- filename: reachsocial-dev-jobs-api-openapi.yml
-  format: yaml
-  label: ReachSocial Jobs API
-  slug: reachsocial-dev-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-jobs-api-openapi.yml
-- filename: reachsocial-dev-operations-api-openapi.yml
-  format: yaml
-  label: ReachSocial Operations API
-  slug: reachsocial-dev-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-operations-api-openapi.yml
-- filename: reachsocial-dev-owner-api-openapi.yml
-  format: yaml
-  label: ReachSocial Owner API
-  slug: reachsocial-dev-owner-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-owner-api-openapi.yml
-- filename: reachsocial-dev-payments-api-openapi.yml
-  format: yaml
-  label: ReachSocial Payments API
-  slug: reachsocial-dev-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-payments-api-openapi.yml
-- filename: reachsocial-dev-resolve-api-openapi.yml
-  format: yaml
-  label: ReachSocial Resolve API
-  slug: reachsocial-dev-resolve-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-resolve-api-openapi.yml
-- filename: reachsocial-dev-services-api-openapi.yml
-  format: yaml
-  label: ReachSocial Services API
-  slug: reachsocial-dev-services-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-services-api-openapi.yml
+  url: https://artifacts.apis.io/reachsocial-dev/openapi/reachsocial-dev-openapi.yml
 consequence_counts:
   physical: 1
   read: 7
@@ -94,4 +58,7 @@ tags:
 - Data
 - Public
 - Payments
+- MCP
+- Agents
+- x402
 ---

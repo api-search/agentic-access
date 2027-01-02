@@ -36,5 +36,6 @@ tags:
 - QR
 - Generator
 - Free
+- No Sign Up
 - Privacy
 ---

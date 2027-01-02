@@ -40,12 +40,6 @@ api_specs:
   slug: tui-group-availability-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-availability-api-openapi.yml
-- filename: tui-group-baggage-api-openapi.yml
-  format: yaml
-  label: TUI Group Baggage API
-  slug: tui-group-baggage-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-baggage-api-openapi.yml
 - filename: tui-group-bagtag-api-openapi.yml
   format: yaml
   label: TUI Group Bag Tag API
@@ -112,12 +106,6 @@ api_specs:
   slug: tui-group-booking-passengers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-booking-passengers-api-openapi.yml
-- filename: tui-group-booking-payments-api-openapi.yml
-  format: yaml
-  label: TUI Group Booking/payments API
-  slug: tui-group-booking-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-booking-payments-api-openapi.yml
 - filename: tui-group-booking-retrieve-api-openapi.yml
   format: yaml
   label: TUI Group Booking/retrieve API
@@ -148,12 +136,6 @@ api_specs:
   slug: tui-group-booking-ssrs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-booking-ssrs-api-openapi.yml
-- filename: tui-group-bookings-api-openapi.yml
-  format: yaml
-  label: TUI Group Bookings API
-  slug: tui-group-bookings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-bookings-api-openapi.yml
 - filename: tui-group-bundles-api-openapi.yml
   format: yaml
   label: TUI Group Bundles API
@@ -280,18 +262,6 @@ api_specs:
   slug: tui-group-g7-content-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-g7-content-api-openapi.yml
-- filename: tui-group-graph-api-openapi.yml
-  format: yaml
-  label: TUI Group Graph API
-  slug: tui-group-graph-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-graph-api-openapi.yml
-- filename: tui-group-health-api-openapi.yml
-  format: yaml
-  label: TUI Group Health API
-  slug: tui-group-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-health-api-openapi.yml
 - filename: tui-group-holidayofferscontroller-usl-api-api-openapi.yml
   format: yaml
   label: TUI Group HolidayOffersController USL API
@@ -322,12 +292,6 @@ api_specs:
   slug: tui-group-legs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-legs-api-openapi.yml
-- filename: tui-group-live-search-packages-beta-api-openapi.yml
-  format: yaml
-  label: TUI Group Live Search Packages (Beta) API
-  slug: tui-group-live-search-packages-beta-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-live-search-packages-beta-api-openapi.yml
 - filename: tui-group-logs-api-openapi.yml
   format: yaml
   label: TUI Group Logs API
@@ -538,12 +502,6 @@ api_specs:
   slug: tui-group-servicelist-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-servicelist-api-openapi.yml
-- filename: tui-group-settings-api-openapi.yml
-  format: yaml
-  label: TUI Group Settings API
-  slug: tui-group-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-settings-api-openapi.yml
 - filename: tui-group-soap-api-openapi.yml
   format: yaml
   label: TUI Group Soap API
@@ -568,12 +526,6 @@ api_specs:
   slug: tui-group-timestamp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-timestamp-api-openapi.yml
-- filename: tui-group-token-api-openapi.yml
-  format: yaml
-  label: TUI Group Token API
-  slug: tui-group-token-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-token-api-openapi.yml
 - filename: tui-group-travelmessage-api-openapi.yml
   format: yaml
   label: TUI Group Travel Message API
@@ -640,6 +592,24 @@ api_specs:
   slug: tui-group-air-shopping-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-air-shopping-api-openapi.yml
+- filename: tui-group-baggage-api-openapi.yml
+  format: yaml
+  label: TUI Group Baggage API
+  slug: tui-group-baggage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-baggage-api-openapi.yml
+- filename: tui-group-booking-payments-api-openapi.yml
+  format: yaml
+  label: TUI Group Booking/payments API
+  slug: tui-group-booking-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-booking-payments-api-openapi.yml
+- filename: tui-group-bookings-api-openapi.yml
+  format: yaml
+  label: TUI Group Bookings API
+  slug: tui-group-bookings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-bookings-api-openapi.yml
 - filename: tui-group-check-in-api-openapi.yml
   format: yaml
   label: TUI Group Check In API
@@ -658,12 +628,30 @@ api_specs:
   slug: tui-group-fare-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-fare-rules-api-openapi.yml
+- filename: tui-group-graph-api-openapi.yml
+  format: yaml
+  label: TUI Group Graph API
+  slug: tui-group-graph-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-graph-api-openapi.yml
 - filename: tui-group-graph-ql-api-openapi.yml
   format: yaml
   label: TUI Group Graph QL API
   slug: tui-group-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-graph-ql-api-openapi.yml
+- filename: tui-group-health-api-openapi.yml
+  format: yaml
+  label: TUI Group Health API
+  slug: tui-group-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-health-api-openapi.yml
+- filename: tui-group-live-search-packages-beta-api-openapi.yml
+  format: yaml
+  label: TUI Group Live Search Packages (Beta) API
+  slug: tui-group-live-search-packages-beta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-live-search-packages-beta-api-openapi.yml
 - filename: tui-group-order-change-api-openapi.yml
   format: yaml
   label: TUI Group Order Change API
@@ -682,6 +670,18 @@ api_specs:
   slug: tui-group-seat-maps-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-seat-maps-api-openapi.yml
+- filename: tui-group-settings-api-openapi.yml
+  format: yaml
+  label: TUI Group Settings API
+  slug: tui-group-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-settings-api-openapi.yml
+- filename: tui-group-token-api-openapi.yml
+  format: yaml
+  label: TUI Group Token API
+  slug: tui-group-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-token-api-openapi.yml
 consequence_counts:
   physical: 85
   read: 622

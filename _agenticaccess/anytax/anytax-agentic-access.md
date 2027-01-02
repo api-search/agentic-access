@@ -10,12 +10,6 @@ api_specs:
   slug: anytax-country-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/anytax/openapi/anytax-country-api-api-openapi.yml
-- filename: anytax-e-r-api-api-openapi.yml
-  format: yaml
-  label: AnyTax EÜR API
-  slug: anytax-e-r-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/anytax/openapi/anytax-e-r-api-api-openapi.yml
 - filename: anytax-elster-import-api-api-openapi.yml
   format: yaml
   label: AnyTax ELSTER Import API
@@ -100,6 +94,18 @@ api_specs:
   slug: anytax-auth-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/anytax/openapi/anytax-auth-api-api-openapi.yml
+- filename: anytax-eur-api-api-openapi.yml
+  format: yaml
+  label: AnyTax EÜR API
+  slug: anytax-eur-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anytax/openapi/anytax-eur-api-api-openapi.yml
+- filename: anytax-supporting-documents-api-openapi.yml
+  format: yaml
+  label: AnyTax Supporting documents API
+  slug: anytax-supporting-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anytax/openapi/anytax-supporting-documents-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 30
@@ -195,6 +201,7 @@ source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/anytax
 source_yaml_url: https://artifacts.apis.io/anytax/agentic-access/anytax-agentic-access.yml
 summary_line: 65 operations · 35 acting · 6 human-in-the-loop
 tags:
+- Company
 - Fintech
 - Tax
 - Integration

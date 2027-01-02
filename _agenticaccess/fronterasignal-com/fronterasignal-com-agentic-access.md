@@ -178,6 +178,6 @@ tags:
 - Company
 - Data
 - Markets
-- RioGrandeValley
+- Rio Grande Valley
 - News
 ---

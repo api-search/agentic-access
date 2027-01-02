@@ -70,6 +70,6 @@ tags:
 - Payroll
 - Social Security
 - Labor Law
-- CalculBrutEnNet
+- Calcul Brut EN Net
 - Company
 ---

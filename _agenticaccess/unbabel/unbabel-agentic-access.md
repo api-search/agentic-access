@@ -76,8 +76,8 @@ tags:
 - Translation
 - Localization
 - Language Operations
-- LangOps
+- Lang Ops
 - Machine Translation
-- Human-in-the-Loop
+- Human-in-the-loop
 - Artificial Intelligence
 ---

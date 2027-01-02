@@ -10,18 +10,90 @@ api_specs:
   slug: qwen-embeddings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/qwen/openapi/qwen-embeddings-api-openapi.yml
-- filename: qwen-models-api-openapi.yml
+- filename: qwen-compatible-mode-api-openapi.yml
   format: yaml
-  label: Qwen Models API
-  slug: qwen-models-api
+  label: Qwen Compatible Mode API
+  slug: qwen-compatible-mode-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/qwen/openapi/qwen-models-api-openapi.yml
+  url: https://artifacts.apis.io/qwen/openapi/qwen-compatible-mode-api-openapi.yml
+- filename: qwen-entitlement-api-openapi.yml
+  format: yaml
+  label: Qwen Entitlement API
+  slug: qwen-entitlement-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-entitlement-api-openapi.yml
+- filename: qwen-health-api-openapi.yml
+  format: yaml
+  label: Qwen Health API
+  slug: qwen-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-health-api-openapi.yml
+- filename: qwen-mcp-api-openapi.yml
+  format: yaml
+  label: Qwen MCP API
+  slug: qwen-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-mcp-api-openapi.yml
+- filename: qwen-oss-api-openapi.yml
+  format: yaml
+  label: Qwen Oss API
+  slug: qwen-oss-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-oss-api-openapi.yml
+- filename: qwen-plugin-auth-api-openapi.yml
+  format: yaml
+  label: Qwen Plugin Auth API
+  slug: qwen-plugin-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-plugin-auth-api-openapi.yml
+- filename: qwen-plugin-hub-api-openapi.yml
+  format: yaml
+  label: Qwen Plugin Hub API
+  slug: qwen-plugin-hub-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-plugin-hub-api-openapi.yml
+- filename: qwen-plugin-mcp-api-openapi.yml
+  format: yaml
+  label: Qwen Plugin Mcp API
+  slug: qwen-plugin-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-plugin-mcp-api-openapi.yml
+- filename: qwen-protocol-api-openapi.yml
+  format: yaml
+  label: Qwen Protocol API
+  slug: qwen-protocol-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-protocol-api-openapi.yml
+- filename: qwen-services-api-openapi.yml
+  format: yaml
+  label: Qwen Services API
+  slug: qwen-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-services-api-openapi.yml
+- filename: qwen-status-taobao-api-openapi.yml
+  format: yaml
+  label: Qwen Status.taobao API
+  slug: qwen-status-taobao-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-status-taobao-api-openapi.yml
+- filename: qwen-tasks-api-openapi.yml
+  format: yaml
+  label: Qwen Tasks API
+  slug: qwen-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-tasks-api-openapi.yml
 - filename: qwen-chat-completions-api-openapi.yml
   format: yaml
   label: Qwen Chat Completions API
   slug: qwen-chat-completions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/qwen/openapi/qwen-chat-completions-api-openapi.yml
+- filename: qwen-models-api-openapi.yml
+  format: yaml
+  label: Qwen Models API
+  slug: qwen-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-models-api-openapi.yml
 consequence_counts:
   read: 1
   write: 2

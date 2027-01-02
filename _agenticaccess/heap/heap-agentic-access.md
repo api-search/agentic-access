@@ -64,7 +64,7 @@ source_yaml_url: https://artifacts.apis.io/heap/agentic-access/heap-agentic-acce
 summary_line: 5 operations · 5 acting
 tags:
 - Analytics
-- Autocapture
+- Auto Capture
 - Digital Analytics
 - Product Analytics
 - Session Replay

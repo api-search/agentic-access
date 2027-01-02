@@ -39,6 +39,12 @@ api_specs:
   slug: the-odds-api-sports-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/the-odds-api/openapi/the-odds-api-sports-api-openapi.yml
+- filename: the-odds-api-historical-events-api-openapi.yml
+  format: yaml
+  label: The Odds API historical events API
+  slug: the-odds-api-historical-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-odds-api/openapi/the-odds-api-historical-events-api-openapi.yml
 consequence_counts:
   read: 10
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

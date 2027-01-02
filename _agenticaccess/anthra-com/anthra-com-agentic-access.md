@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/anthra-com/agentic-access/anthra-com-
 summary_line: 1 operation
 tags:
 - Artificial Intelligence
-- BookCreation
+- Book Creation
 - Writing
 - Illustration
 - Audiobook

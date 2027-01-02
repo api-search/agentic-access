@@ -108,7 +108,7 @@ source_yaml: "generated: '2026-07-15'\nmethod: generated\nsource: openapi/micros
 source_yaml_url: https://artifacts.apis.io/microsoft-bicep/agentic-access/microsoft-bicep-agentic-access.yml
 summary_line: 23 operations · 14 acting
 tags:
-- ArmTemplates
+- ARM Templates
 - Microsoft Azure
 - Cloud
 - Deployment

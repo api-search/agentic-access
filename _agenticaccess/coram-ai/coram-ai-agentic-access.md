@@ -64,6 +64,30 @@ api_specs:
   slug: coram-ai-permissions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-permissions-api-openapi.yml
+- filename: coram-ai-archives-api-openapi.yml
+  format: yaml
+  label: Coram Ai Archives API
+  slug: coram-ai-archives-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-archives-api-openapi.yml
+- filename: coram-ai-downloads-api-openapi.yml
+  format: yaml
+  label: Coram Ai Downloads API
+  slug: coram-ai-downloads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-downloads-api-openapi.yml
+- filename: coram-ai-face-profiles-api-openapi.yml
+  format: yaml
+  label: Coram Ai Face Profiles API
+  slug: coram-ai-face-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-face-profiles-api-openapi.yml
+- filename: coram-ai-webhooks-api-openapi.yml
+  format: yaml
+  label: Coram Ai Webhooks API
+  slug: coram-ai-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-webhooks-api-openapi.yml
 consequence_counts:
   read: 21
   safety-critical: 8
@@ -73,7 +97,7 @@ human_in_the_loop: 8
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Coram Ai Agentic Access
+name: Coram AI Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -117,7 +141,7 @@ notable_actions:
   method: DELETE
   path: /v1/access-control/permissions/{permission_id}
 operation_count: 44
-overview: 'Coram Ai exposes 44 API operations that an AI agent could call, of which 23 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Coram AI exposes 44 API operations that an AI agent could call, of which 23 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 21 read, 15 write, and 8 safety-critical.
@@ -127,7 +151,7 @@ overview: 'Coram Ai exposes 44 API operations that an AI agent could call, of wh
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: Coram Ai
+provider_name: Coram AI
 provider_slug: coram-ai
 slug: coram-ai-agentic-access
 source_filename: coram-ai-agentic-access.yml

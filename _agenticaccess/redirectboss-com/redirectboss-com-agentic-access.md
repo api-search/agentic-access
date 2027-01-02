@@ -57,7 +57,6 @@ summary_line: 18 operations · 7 acting
 tags:
 - Redirects
 - Domain Management
-- API
 - MCP
-- SaaS
+- Software-as-a-Service
 ---

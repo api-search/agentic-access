@@ -139,10 +139,10 @@ summary_line: 32 operations · 22 acting
 tags:
 - Company
 - Accounts Receivable
-- Collections
+- Collection
 - B2B Payments
 - Fintech
 - Bank Reconciliation
-- Webhooks
-- AI
+- Webhook
+- Artificial Intelligence
 ---

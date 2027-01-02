@@ -3,13 +3,6 @@ acting_count: 2
 action_class_counts:
   acting: 2
   connected: 1
-api_specs:
-- filename: rime-ai-plants-api-openapi.yml
-  format: yaml
-  label: Rime Plants API
-  slug: rime-ai-plants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rime-ai/openapi/rime-ai-plants-api-openapi.yml
 consequence_counts:
   read: 1
   write: 2

@@ -4,12 +4,6 @@ action_class_counts:
   acting: 6
   connected: 2
 api_specs:
-- filename: amazon-ads-openapi-generated.yml
-  format: yaml
-  label: Amazon Ads API
-  slug: amazon-ads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amazon-ads/openapi/_ae-authored/amazon-ads-openapi-generated.yml
 - filename: amazon-ads-activategiftcard-api-openapi.yml
   format: yaml
   label: Amazon Ads Activategiftcard API

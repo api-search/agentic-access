@@ -70,12 +70,6 @@ api_specs:
   slug: appdynamics-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-events-api-openapi.yml
-- filename: appdynamics-health-rules-api-openapi.yml
-  format: yaml
-  label: AppDynamics Health Rules API
-  slug: appdynamics-health-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-health-rules-api-openapi.yml
 - filename: appdynamics-health-rules-export-import-api-openapi.yml
   format: yaml
   label: AppDynamics Health Rules Export/Import API
@@ -154,6 +148,12 @@ api_specs:
   slug: appdynamics-transaction-detection-export-import-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-transaction-detection-export-import-api-openapi.yml
+- filename: appdynamics-health-rules-api-openapi.yml
+  format: yaml
+  label: AppDynamics Health Rules API
+  slug: appdynamics-health-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-health-rules-api-openapi.yml
 consequence_counts:
   read: 33
   write: 32

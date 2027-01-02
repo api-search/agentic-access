@@ -15,6 +15,24 @@ api_specs:
   slug: themeparks-wiki-entities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/themeparks-wiki/openapi/themeparks-wiki-entities-api-openapi.yml
+- filename: themeparks-wiki-entity-api-openapi.yml
+  format: yaml
+  label: ThemeParks.wiki Entity API
+  slug: themeparks-wiki-entity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/themeparks-wiki/openapi/themeparks-wiki-entity-api-openapi.yml
+- filename: themeparks-wiki-me-api-openapi.yml
+  format: yaml
+  label: ThemeParks.wiki Me API
+  slug: themeparks-wiki-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/themeparks-wiki/openapi/themeparks-wiki-me-api-openapi.yml
+- filename: themeparks-wiki-search-api-openapi.yml
+  format: yaml
+  label: ThemeParks.wiki Search API
+  slug: themeparks-wiki-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/themeparks-wiki/openapi/themeparks-wiki-search-api-openapi.yml
 consequence_counts:
   read: 6
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

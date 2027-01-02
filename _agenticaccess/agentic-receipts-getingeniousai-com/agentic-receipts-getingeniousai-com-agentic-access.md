@@ -3,6 +3,25 @@ acting_count: 2
 action_class_counts:
   acting: 2
   connected: 4
+api_specs:
+- filename: agentic-receipts-getingeniousai-com-health-api-openapi.yml
+  format: yaml
+  label: Agentic Receipts (Ingenious AI) Health API
+  slug: agentic-receipts-getingeniousai-com-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentic-receipts-getingeniousai-com/openapi/agentic-receipts-getingeniousai-com-health-api-openapi.yml
+- filename: agentic-receipts-getingeniousai-com-receipts-api-openapi.yml
+  format: yaml
+  label: Agentic Receipts (Ingenious AI) Receipts API
+  slug: agentic-receipts-getingeniousai-com-receipts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentic-receipts-getingeniousai-com/openapi/agentic-receipts-getingeniousai-com-receipts-api-openapi.yml
+- filename: agentic-receipts-getingeniousai-com-usage-api-openapi.yml
+  format: yaml
+  label: Agentic Receipts (Ingenious AI) Usage API
+  slug: agentic-receipts-getingeniousai-com-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentic-receipts-getingeniousai-com/openapi/agentic-receipts-getingeniousai-com-usage-api-openapi.yml
 consequence_counts:
   read: 4
   write: 2

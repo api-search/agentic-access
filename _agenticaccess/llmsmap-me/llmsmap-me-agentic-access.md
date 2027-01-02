@@ -45,8 +45,8 @@ source_yaml_url: https://artifacts.apis.io/llmsmap-me/agentic-access/llmsmap-me-
 summary_line: 3 operations
 tags:
 - Directory
-- AI-Readiness
-- Llms.txt
+- AI Readiness
+- llms.txt
 - Llms Full.txt
 - Generators
 - Crawlers

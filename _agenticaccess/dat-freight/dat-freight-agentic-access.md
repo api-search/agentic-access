@@ -84,7 +84,7 @@ tags:
 - Load Board
 - Logistics
 - Freight Rates
-- RateView
+- Rate View
 - Supply Chain
 - Transportation
 - Analytics

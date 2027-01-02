@@ -292,7 +292,7 @@ source_yaml_url: https://artifacts.apis.io/evrythng/agentic-access/evrythng-agen
 summary_line: 188 operations · 102 acting
 tags:
 - Company
-- Internet of Things
+- IoT
 - Product Cloud
 - Digital Identity
 - GS1 Digital Link

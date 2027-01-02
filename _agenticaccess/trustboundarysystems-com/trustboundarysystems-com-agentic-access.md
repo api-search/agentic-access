@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/trustboundarysystems-com/agentic-acce
 summary_line: 2 operations
 tags:
 - Blockchain
-- AI
+- Artificial Intelligence
 - Security
 - Financial Services
 - Consulting

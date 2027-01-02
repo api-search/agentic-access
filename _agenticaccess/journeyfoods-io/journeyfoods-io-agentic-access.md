@@ -147,7 +147,7 @@ summary_line: 57 operations · 19 acting · 2 human-in-the-loop
 tags:
 - Company
 - Food
-- CPG
+- Consumer Packaged Goods
 - Supply Chain
 - Ingredients
 - Nutrition

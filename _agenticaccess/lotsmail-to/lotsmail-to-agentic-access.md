@@ -6,7 +6,7 @@ action_class_counts:
 api_specs:
 - filename: lotsmail-to-lotsmail-api-openapi.yml
   format: yaml
-  label: LotsTech AI Solutions Private Limited Lots Mail API
+  label: LotsMail API
   slug: lotsmail-to-lotsmail-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lotsmail-to/openapi/lotsmail-to-lotsmail-api-openapi.yml
@@ -20,7 +20,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: LotsTech AI Solutions Private Limited Agentic Access
+name: LotsMail Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -64,7 +64,7 @@ notable_actions:
   method: POST
   path: /api/v1/lotsmail/workspaces/:workspace_id/transfer
 operation_count: 36
-overview: 'LotsTech AI Solutions Private Limited exposes 36 API operations that an AI agent could call, of which 22 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'LotsMail exposes 36 API operations that an AI agent could call, of which 22 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 14 read, 14 write, 7 physical, and 1 safety-critical.
@@ -74,7 +74,7 @@ overview: 'LotsTech AI Solutions Private Limited exposes 36 API operations that 
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: LotsTech AI Solutions Private Limited
+provider_name: LotsMail
 provider_slug: lotsmail-to
 slug: lotsmail-to-agentic-access
 source_filename: lotsmail-to-agentic-access.yml

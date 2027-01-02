@@ -61,8 +61,9 @@ summary_line: 3 operations · 3 acting
 tags:
 - Invoicing
 - Invoice Generator
-- DocumentExport
+- Document Export
 - Payment QR
+- No Sign Up
 - CSV Import
 - Company Lookup
 ---

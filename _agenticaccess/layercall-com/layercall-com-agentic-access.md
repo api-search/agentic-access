@@ -82,6 +82,6 @@ summary_line: 19 operations · 12 acting
 tags:
 - Company
 - Fraud Prevention
-- TrustIntelligence
+- Trust Intelligence
 - Security
 ---

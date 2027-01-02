@@ -274,7 +274,7 @@ source_yaml: "generated: '2026-11-27'\nmethod: generated\nsource: openapi/userto
 source_yaml_url: https://artifacts.apis.io/usertold-ai/agentic-access/usertold-ai-agentic-access.yml
 summary_line: 200 operations · 116 acting · 5 human-in-the-loop
 tags:
-- AI
+- Artificial Intelligence
 - Analytics
 - User Experience
 - Feedback

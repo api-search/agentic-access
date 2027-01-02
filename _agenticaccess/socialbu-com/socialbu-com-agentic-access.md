@@ -1,0 +1,165 @@
+---
+acting_count: 44
+action_class_counts:
+  acting: 44
+  connected: 48
+api_specs:
+- filename: socialbu-com-accounts-api-openapi.yml
+  format: yaml
+  label: SocialBu Accounts API
+  slug: socialbu-com-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-accounts-api-openapi.yml
+- filename: socialbu-com-advocacy-api-openapi.yml
+  format: yaml
+  label: SocialBu Advocacy API
+  slug: socialbu-com-advocacy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-advocacy-api-openapi.yml
+- filename: socialbu-com-ai-tools-api-openapi.yml
+  format: yaml
+  label: SocialBu AI Tools API
+  slug: socialbu-com-ai-tools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-ai-tools-api-openapi.yml
+- filename: socialbu-com-authentication-api-openapi.yml
+  format: yaml
+  label: SocialBu Authentication API
+  slug: socialbu-com-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-authentication-api-openapi.yml
+- filename: socialbu-com-content-generation-api-openapi.yml
+  format: yaml
+  label: SocialBu Content Generation API
+  slug: socialbu-com-content-generation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-content-generation-api-openapi.yml
+- filename: socialbu-com-curation-api-openapi.yml
+  format: yaml
+  label: SocialBu Curation API
+  slug: socialbu-com-curation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-curation-api-openapi.yml
+- filename: socialbu-com-insights-api-openapi.yml
+  format: yaml
+  label: SocialBu Insights API
+  slug: socialbu-com-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-insights-api-openapi.yml
+- filename: socialbu-com-media-upload-api-openapi.yml
+  format: yaml
+  label: SocialBu Media Upload API
+  slug: socialbu-com-media-upload-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-media-upload-api-openapi.yml
+- filename: socialbu-com-notifications-api-openapi.yml
+  format: yaml
+  label: SocialBu Notifications API
+  slug: socialbu-com-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-notifications-api-openapi.yml
+- filename: socialbu-com-posts-api-openapi.yml
+  format: yaml
+  label: SocialBu Posts API
+  slug: socialbu-com-posts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-posts-api-openapi.yml
+- filename: socialbu-com-queues-api-openapi.yml
+  format: yaml
+  label: SocialBu Queues API
+  slug: socialbu-com-queues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-queues-api-openapi.yml
+- filename: socialbu-com-social-inbox-api-openapi.yml
+  format: yaml
+  label: SocialBu Social Inbox API
+  slug: socialbu-com-social-inbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-social-inbox-api-openapi.yml
+- filename: socialbu-com-social-listening-api-openapi.yml
+  format: yaml
+  label: SocialBu Social Listening API
+  slug: socialbu-com-social-listening-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-social-listening-api-openapi.yml
+- filename: socialbu-com-tags-api-openapi.yml
+  format: yaml
+  label: SocialBu Tags API
+  slug: socialbu-com-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-tags-api-openapi.yml
+- filename: socialbu-com-team-api-openapi.yml
+  format: yaml
+  label: SocialBu Team API
+  slug: socialbu-com-team-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/socialbu-com/openapi/socialbu-com-team-api-openapi.yml
+consequence_counts:
+  physical: 1
+  read: 48
+  write: 43
+description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
+human_in_the_loop: 0
+kind: agentic-access
+layout: agentic-access
+method: generated
+name: SocialBu Agentic Access
+name_suffix: Agentic Access
+notable_actions:
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /queues/{id}/shuffle
+operation_count: 92
+overview: 'SocialBu exposes 92 API operations that an AI agent could call, of which 44 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+
+
+  By consequence: 48 read, 43 write, and 1 physical.
+
+
+  Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
+provider_name: SocialBu
+provider_slug: socialbu-com
+slug: socialbu-com-agentic-access
+source_filename: socialbu-com-agentic-access.yml
+source_heading: Agentic Access
+source_url: ''
+source_yaml: "generated: '2026-11-25'\nmethod: generated\nsource: openapi/socialbu-com-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 92\n  by_action_class:\n    connected: 48\n    acting: 44\n  by_consequence:\n    read: 48\n    write: 43\n    physical: 1\n  human_in_the_loop_required: 0\noperations:\n- path: /\n  method: get\n  operationId: discoverApi\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/get_token\n  method: post\n  operationId: getToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop:\
+  \ conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /auth/logout\n  method: post\n  operationId: logout\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /posts\n  method: get\n  operationId: getPosts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /posts\n  method: post\n  operationId: createPost\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /posts/supported-options\n\
+  \  method: get\n  operationId: getSupportedOptions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /tags\n  method: get\n  operationId: listTags\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /tags\n  method: post\n  operationId: createTag\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /tags/{id}\n  method: patch\n  operationId: updateTag\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n  \
+  \    triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /tags/{id}\n  method: delete\n  operationId: deleteTag\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /queues\n  method: get\n  operationId: listQueues\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /queues/{id}\n  method: delete\n  operationId: deleteQueue\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /queues/{id}/posts\n  method:\
+  \ get\n  operationId: listQueuePosts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /queues/{id}/posts\n  method: post\n  operationId: createQueuePost\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /queues/{id}/shuffle\n  method: post\n  operationId: shuffleQueue\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /posts/{postId}\n  method: get\n  operationId: getPost\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /posts/{postId}\n  method: delete\n  operationId: deletePost\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /posts/{postId}\n  method: patch\n  operationId: updatePost\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /posts/{postId}/publish\n  method: post\n  operationId: publishPostNow\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject:\
+  \ required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /posts/bulk_delete\n  method: post\n  operationId: bulkDeletePosts\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /upload_media\n  method: post\n  operationId: uploadMediaFile\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /upload_media_by_url\n  method: post\n  operationId: uploadMediaByUrl\n  x-agentic-access:\n   \
+  \ action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /upload_media/status\n  method: get\n  operationId: checkMediaStatus\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounts\n  method: get\n  operationId: getAccounts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounts\n  method: post\n  operationId: connectAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
+  \    audit: required\n- path: /accounts/{accountId}\n  method: get\n  operationId: getAccount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /accounts/{accountId}\n  method: patch\n  operationId: updateAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accounts/{accountId}\n  method: delete\n  operationId: deleteAccount\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /accounts/bulk_delete\n  method: post\n\
+  \  operationId: bulkDeleteAccounts\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /teams\n  method: get\n  operationId: getTeams\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /teams\n  method: post\n  operationId: createTeam\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /teams/{teamId}\n  method: get\n  operationId: getTeam\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject:\
+  \ optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /teams/{teamId}\n  method: put\n  operationId: updateTeam\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /teams/{teamId}\n  method: delete\n  operationId: deleteTeam\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /teams/{teamId}/advocates\n  method: get\n  operationId: listTeamAdvocates\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /teams/{teamId}/advocates\n\
+  \  method: post\n  operationId: addTeamAdvocate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /teams/{teamId}/advocates/invite\n  method: post\n  operationId: inviteTeamAdvocate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /teams/{teamId}/advocates/{userId}\n  method: delete\n  operationId: removeTeamAdvocate\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n     \
+  \ triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /advocacy/teams\n  method: get\n  operationId: listMyAdvocacyTeams\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /advocacy/teams/{teamId}/accept\n  method: post\n  operationId: acceptAdvocacyEnrollment\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /advocacy/teams/{teamId}\n  method: delete\n  operationId: leaveAdvocacyTeam\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n\
+  \    audit: required\n- path: /ai/tools\n  method: get\n  operationId: listAiTools\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /ai/tools/{slug}\n  method: post\n  operationId: runAiTool\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /insights/posts/counts\n  method: get\n  operationId: getPostsCounts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/posts/best-day\n  method: get\n  operationId: getBestPostingDay\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl:\
+  \ 3600\n    audit: none\n- path: /insights/posts/metrics\n  method: get\n  operationId: getPostsMetrics\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/posts/top_posts\n  method: get\n  operationId: getTopPosts\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/accounts/metrics\n  method: get\n  operationId: getAccountsMetrics\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/stats\n  method: get\n  operationId: getUserStats\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/teams/metrics\n  method: get\n  operationId: getTeamsMetrics\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/teams/activity\n  method: get\n  operationId: getTeamActivity\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/automations/logs\n  method: get\n  operationId: getAutomationLogs\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/accounts/followers\n  method: get\n  operationId: getAllFollowers\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/accounts/followers/growth\n  method: get\n  operationId: getFollowersGrowth\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
+  \    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/accounts/engagement/rate\n  method: get\n  operationId: getEngagementRate\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/accounts/engagement/trend\n  method: get\n  operationId: getEngagementTrend\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /insights/open-conversations-count\n  method: get\n  operationId: getOpenConversationsCount\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /inbox\n  method: get\n  operationId: getSocialInboxes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit:\
+  \ none\n- path: /inbox/{inboxId}\n  method: get\n  operationId: getSocialInboxConversations\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /inbox/{inboxId}/{convoId}\n  method: get\n  operationId: getSocialInboxConversation\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /inbox/{inboxId}/{convoId}/items\n  method: get\n  operationId: getSocialInboxConversationItems\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /inbox/{inboxId}/{convoId}/items/{itemId}/replies\n  method: get\n  operationId: getSocialInboxConversationItemReplies\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
+  - path: /inbox/{inboxId}/status\n  method: patch\n  operationId: updateSocialInboxConversationStatuses\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /inbox/{inboxId}/{convoId}/{action}\n  method: post\n  operationId: performSocialInboxConversationAction\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /inbox/{inboxId}/{convoId}/items/{itemId}/{action}\n  method: post\n  operationId: performSocialInboxConversationItemAction\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
+  \    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/sources\n  method: get\n  operationId: getListeningSources\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /listen/streams\n  method: get\n  operationId: getListeningStreams\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /listen/streams\n  method: post\n  operationId: createListeningStream\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/streams/{id}\n\
+  \  method: get\n  operationId: getListeningStream\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /listen/streams/{id}\n  method: patch\n  operationId: updateListeningStream\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/streams/{id}\n  method: delete\n  operationId: deleteListeningStream\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/streams/{id}/items\n  method: get\n  operationId: getListeningStreamItems\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /listen/streams/{id}/activity\n  method: get\n  operationId: getListeningStreamActivity\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /listen/streams/{id}/items/{itemId}/tags\n  method: patch\n  operationId: updateListeningItemTags\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/streams/{id}/items/bulk_archive\n  method: patch\n  operationId: bulkArchiveListeningStreamItems\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n\
+  \    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/streams/{id}/items/archive_all\n  method: patch\n  operationId: archiveAllListeningStreamItems\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/streams/{id}/items/bulk_delete\n  method: post\n  operationId: bulkDeleteListeningStreamItems\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/streams/{id}/items/{itemId}\n  method: get\n\
+  \  operationId: getListeningStreamItem\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /listen/streams/{id}/items/{itemId}\n  method: delete\n  operationId: deleteListeningStreamItem\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/streams/{id}/items/{itemId}/archive\n  method: patch\n  operationId: archiveListeningStreamItem\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /listen/streams/{id}/items/{itemId}/unarchive\n\
+  \  method: patch\n  operationId: unarchiveListeningStreamItem\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /curation/topics\n  method: get\n  operationId: getTopics\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /curation/items\n  method: get\n  operationId: getItems\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /curation/rss-url\n  method: get\n  operationId: getCurationRssUrl\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /curation/embed-url\n\
+  \  method: get\n  operationId: getCurationEmbedUrl\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /curation/items/{id}\n  method: get\n  operationId: getItem\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /notifications\n  method: get\n  operationId: getNotifications\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /notifications/unread\n  method: get\n  operationId: getUnreadNotifications\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /notifications/{id}\n  method: get\n  operationId: getNotification\n  x-agentic-access:\n    action-class: connected\n    consequence:\
+  \ read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /notifications/{id}/mark_read\n  method: post\n  operationId: markAsRead\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /notifications/{id}/mark_unread\n  method: post\n  operationId: markAsUnread\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /notifications/mark_all_read\n  method: post\n  operationId: markAllAsRead\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n\
+  \    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n"
+source_yaml_url: https://artifacts.apis.io/socialbu-com/agentic-access/socialbu-com-agentic-access.yml
+summary_line: 92 operations · 44 acting
+tags:
+- Social Media Management
+- Artificial Intelligence
+- Scheduling
+- Team Collaboration
+- Analytics
+- Automation
+---

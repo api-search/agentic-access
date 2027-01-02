@@ -32,7 +32,7 @@ summary_line: 1 operation
 tags:
 - Travel
 - Artificial Intelligence
-- AudioTours
+- Audio Tours
 - Europe
 - Mobile App
 ---

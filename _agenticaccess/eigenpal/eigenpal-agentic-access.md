@@ -4,24 +4,6 @@ action_class_counts:
   acting: 54
   connected: 54
 api_specs:
-- filename: eigenpal-automations-api-openapi.yml
-  format: yaml
-  label: Eigenpal Automations API
-  slug: eigenpal-automations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-automations-api-openapi.yml
-- filename: eigenpal-evaluation-api-openapi.yml
-  format: yaml
-  label: Eigenpal Evaluation API
-  slug: eigenpal-evaluation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-evaluation-api-openapi.yml
-- filename: eigenpal-files-api-openapi.yml
-  format: yaml
-  label: Eigenpal Files API
-  slug: eigenpal-files-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-files-api-openapi.yml
 - filename: eigenpal-metadata-api-openapi.yml
   format: yaml
   label: Eigenpal Metadata API
@@ -70,6 +52,48 @@ api_specs:
   slug: eigenpal-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-templates-api-openapi.yml
+- filename: eigenpal-anonymizer-api-openapi.yml
+  format: yaml
+  label: Eigenpal Anonymizer API
+  slug: eigenpal-anonymizer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-anonymizer-api-openapi.yml
+- filename: eigenpal-automations-api-openapi.yml
+  format: yaml
+  label: Eigenpal Automations API
+  slug: eigenpal-automations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-automations-api-openapi.yml
+- filename: eigenpal-evaluation-api-openapi.yml
+  format: yaml
+  label: Eigenpal Evaluation API
+  slug: eigenpal-evaluation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-evaluation-api-openapi.yml
+- filename: eigenpal-files-api-openapi.yml
+  format: yaml
+  label: Eigenpal Files API
+  slug: eigenpal-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-files-api-openapi.yml
+- filename: eigenpal-projects-api-openapi.yml
+  format: yaml
+  label: Eigenpal Projects API
+  slug: eigenpal-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-projects-api-openapi.yml
+- filename: eigenpal-promotion-api-openapi.yml
+  format: yaml
+  label: Eigenpal Promotion API
+  slug: eigenpal-promotion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-promotion-api-openapi.yml
+- filename: eigenpal-variables-api-openapi.yml
+  format: yaml
+  label: Eigenpal Variables API
+  slug: eigenpal-variables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eigenpal/openapi/eigenpal-variables-api-openapi.yml
 consequence_counts:
   read: 54
   write: 54

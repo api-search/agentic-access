@@ -3,30 +3,6 @@ acting_count: 0
 action_class_counts:
   connected: 108
 api_specs:
-- filename: congress-gov-amendments-api-openapi.yml
-  format: yaml
-  label: Congress.gov API Amendments API
-  slug: congress-gov-amendments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-amendments-api-openapi.yml
-- filename: congress-gov-bill-api-openapi.yml
-  format: yaml
-  label: Congress.gov API Bill API
-  slug: congress-gov-bill-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-bill-api-openapi.yml
-- filename: congress-gov-bound-congressional-record-api-openapi.yml
-  format: yaml
-  label: Congress.gov API Bound Congressional Record API
-  slug: congress-gov-bound-congressional-record-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-bound-congressional-record-api-openapi.yml
-- filename: congress-gov-committee-api-openapi.yml
-  format: yaml
-  label: Congress.gov API Committee API
-  slug: congress-gov-committee-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-committee-api-openapi.yml
 - filename: congress-gov-committee-meeting-api-openapi.yml
   format: yaml
   label: Congress.gov API Committee Meeting API
@@ -123,6 +99,30 @@ api_specs:
   slug: congress-gov-treaty-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-treaty-api-openapi.yml
+- filename: congress-gov-amendments-api-openapi.yml
+  format: yaml
+  label: Congress.gov API Amendments API
+  slug: congress-gov-amendments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-amendments-api-openapi.yml
+- filename: congress-gov-bill-api-openapi.yml
+  format: yaml
+  label: Congress.gov API Bill API
+  slug: congress-gov-bill-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-bill-api-openapi.yml
+- filename: congress-gov-bound-congressional-record-api-openapi.yml
+  format: yaml
+  label: Congress.gov API Bound Congressional Record API
+  slug: congress-gov-bound-congressional-record-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-bound-congressional-record-api-openapi.yml
+- filename: congress-gov-committee-api-openapi.yml
+  format: yaml
+  label: Congress.gov API Committee API
+  slug: congress-gov-committee-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-committee-api-openapi.yml
 consequence_counts:
   read: 108
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -130,18 +130,18 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Congress.gov API Agentic Access
+name: Library of Congress Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 108
-overview: 'Congress.gov API exposes 108 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Library of Congress exposes 108 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 108 read.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: Congress.gov API
+provider_name: Library of Congress
 provider_slug: congress-gov
 slug: congress-gov-agentic-access
 source_filename: congress-gov-agentic-access.yml

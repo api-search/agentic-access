@@ -70,6 +70,12 @@ api_specs:
   slug: yunqi-data-source-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/yunqi/openapi/yunqi-data-source-api-openapi.yml
+- filename: yunqi-datasource-api-openapi.yml
+  format: yaml
+  label: Yunqi (ClickZetta / Singdata Lakehouse) Data Source API
+  slug: yunqi-datasource-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/yunqi/openapi/yunqi-datasource-api-openapi.yml
 consequence_counts:
   read: 27
   safety-critical: 8

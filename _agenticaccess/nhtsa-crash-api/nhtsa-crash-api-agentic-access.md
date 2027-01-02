@@ -21,6 +21,48 @@ api_specs:
   slug: nhtsa-crash-api-fars-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nhtsa-crash-api/openapi/nhtsa-crash-api-fars-api-openapi.yml
+- filename: nhtsa-crash-api-childseats-api-openapi.yml
+  format: yaml
+  label: NHTSA Crash API Child Seats API
+  slug: nhtsa-crash-api-childseats-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhtsa-crash-api/openapi/nhtsa-crash-api-childseats-api-openapi.yml
+- filename: nhtsa-crash-api-equipment-api-openapi.yml
+  format: yaml
+  label: NHTSA Crash API Equipment API
+  slug: nhtsa-crash-api-equipment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhtsa-crash-api/openapi/nhtsa-crash-api-equipment-api-openapi.yml
+- filename: nhtsa-crash-api-ewr-api-openapi.yml
+  format: yaml
+  label: NHTSA Crash API Ewr API
+  slug: nhtsa-crash-api-ewr-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhtsa-crash-api/openapi/nhtsa-crash-api-ewr-api-openapi.yml
+- filename: nhtsa-crash-api-foreigncampaigns-api-openapi.yml
+  format: yaml
+  label: NHTSA Crash API Foreign Campaigns API
+  slug: nhtsa-crash-api-foreigncampaigns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhtsa-crash-api/openapi/nhtsa-crash-api-foreigncampaigns-api-openapi.yml
+- filename: nhtsa-crash-api-safetyissues-api-openapi.yml
+  format: yaml
+  label: NHTSA Crash API Safety Issues API
+  slug: nhtsa-crash-api-safetyissues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhtsa-crash-api/openapi/nhtsa-crash-api-safetyissues-api-openapi.yml
+- filename: nhtsa-crash-api-tires-api-openapi.yml
+  format: yaml
+  label: NHTSA Crash API Tires API
+  slug: nhtsa-crash-api-tires-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhtsa-crash-api/openapi/nhtsa-crash-api-tires-api-openapi.yml
+- filename: nhtsa-crash-api-vehicles-api-openapi.yml
+  format: yaml
+  label: NHTSA Crash API Vehicles API
+  slug: nhtsa-crash-api-vehicles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhtsa-crash-api/openapi/nhtsa-crash-api-vehicles-api-openapi.yml
 consequence_counts:
   read: 6
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

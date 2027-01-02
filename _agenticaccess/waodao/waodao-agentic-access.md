@@ -3,30 +3,6 @@ acting_count: 0
 action_class_counts:
   connected: 5
 api_specs:
-- filename: postman-collection.json
-  format: json
-  label: WAODAO Art Chain API
-  slug: waodao-artchain-api
-  spec_type: Postman
-  url: https://waodao.ai/postman-collection.json
-- filename: postman-collection.json
-  format: json
-  label: WAODAO Liquidity Pools API
-  slug: waodao-liquidity-pools-api
-  spec_type: Postman
-  url: https://waodao.ai/postman-collection.json
-- filename: postman-collection.json
-  format: json
-  label: WAODAO Schema API
-  slug: waodao-schema-api
-  spec_type: Postman
-  url: https://waodao.ai/postman-collection.json
-- filename: waodao-token-metadata-api-openapi.yml
-  format: yaml
-  label: WAODAO Token Metadata API
-  slug: waodao-token-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/waodao/openapi/waodao-token-metadata-api-openapi.yml
 - filename: waodao-artchain-api-openapi.yml
   format: yaml
   label: WAODAO Art Chain API
@@ -45,6 +21,12 @@ api_specs:
   slug: waodao-schema-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/waodao/openapi/waodao-schema-api-openapi.yml
+- filename: waodao-token-metadata-api-openapi.yml
+  format: yaml
+  label: WAODAO Token Metadata API
+  slug: waodao-token-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/waodao/openapi/waodao-token-metadata-api-openapi.yml
 consequence_counts:
   read: 5
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -75,7 +57,7 @@ source_yaml_url: https://artifacts.apis.io/waodao/agentic-access/waodao-agentic-
 summary_line: 5 operations
 tags:
 - AI Agents
-- ArtChain
+- Art Chain
 - Human and AI
 - NFT Metadata
 - On-chain Culture

@@ -208,7 +208,7 @@ summary_line: 81 operations · 40 acting · 2 human-in-the-loop
 tags:
 - Company
 - Artificial Intelligence
-- BrandIndex
+- Brand Index
 - Data API
 - Platform
 ---

@@ -4,12 +4,6 @@ action_class_counts:
   acting: 6
   connected: 13
 api_specs:
-- filename: amazon-business-openapi-generated.yml
-  format: yaml
-  label: Amazon Business API
-  slug: amazon-business-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amazon-business/openapi/_ae-authored/amazon-business-openapi-generated.yml
 - filename: amazon-business-ab-invoice-api-openapi.yml
   format: yaml
   label: Amazon Business Ab Invoice API
@@ -85,5 +79,5 @@ tags:
 - B2B
 - Procurement
 - Marketplace
-- BulkPurchasing
+- Bulk Purchasing
 ---

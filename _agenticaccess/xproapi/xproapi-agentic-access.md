@@ -3,51 +3,39 @@ acting_count: 0
 action_class_counts:
   connected: 19
 api_specs:
-- filename: xproapi-default-api-openapi.yml
-  format: yaml
-  label: Xproapi Default API
-  slug: xproapi-default-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/xproapi/openapi/xproapi-default-api-openapi.yml
-- filename: xproapi-follow-followings-api-openapi.yml
-  format: yaml
-  label: Xproapi Follow, Followings API
-  slug: xproapi-follow-followings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/xproapi/openapi/xproapi-follow-followings-api-openapi.yml
 - filename: xproapi-tweet-activity-api-openapi.yml
   format: yaml
-  label: Xproapi Tweet Activity API
+  label: Xproapi.com Tweet Activity API
   slug: xproapi-tweet-activity-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-tweet-activity-api-openapi.yml
 - filename: xproapi-tweets-api-openapi.yml
   format: yaml
-  label: Xproapi Tweets API
+  label: Xproapi.com Tweets API
   slug: xproapi-tweets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-tweets-api-openapi.yml
 - filename: xproapi-users-api-openapi.yml
   format: yaml
-  label: Xproapi Users API
+  label: Xproapi.com Users API
   slug: xproapi-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-users-api-openapi.yml
 - filename: xproapi-followers-api-openapi.yml
   format: yaml
-  label: Xproapi Followers API
+  label: Xproapi.com Followers API
   slug: xproapi-followers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-followers-api-openapi.yml
 - filename: xproapi-following-api-openapi.yml
   format: yaml
-  label: Xproapi Following API
+  label: Xproapi.com Following API
   slug: xproapi-following-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-following-api-openapi.yml
 - filename: xproapi-mentions-api-openapi.yml
   format: yaml
-  label: Xproapi Mentions API
+  label: Xproapi.com Mentions API
   slug: xproapi-mentions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-mentions-api-openapi.yml
@@ -58,18 +46,18 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Xproapi Agentic Access
+name: Xproapi.com Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 19
-overview: 'Xproapi exposes 19 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Xproapi.com exposes 19 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 19 read.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: Xproapi
+provider_name: Xproapi.com
 provider_slug: xproapi
 slug: xproapi-agentic-access
 source_filename: xproapi-agentic-access.yml

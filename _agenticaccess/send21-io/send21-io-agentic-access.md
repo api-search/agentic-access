@@ -203,6 +203,6 @@ tags:
 - Company
 - Payments
 - Cryptocurrency
-- Non-Custodial
+- Non-custodial
 - Artificial Intelligence
 ---

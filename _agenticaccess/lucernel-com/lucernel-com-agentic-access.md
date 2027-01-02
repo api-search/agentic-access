@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/lucernel-com/agentic-access/lucernel-
 summary_line: 6 operations
 tags:
 - Software-as-a-Service
-- iPhone
+- I Phone
 - Web App
 - Independent
 - Tools

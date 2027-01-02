@@ -88,6 +88,42 @@ api_specs:
   slug: deskcrew-io-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-webhooks-api-openapi.yml
+- filename: deskcrew-io-change-feed-api-openapi.yml
+  format: yaml
+  label: DeskCrew Change feed API
+  slug: deskcrew-io-change-feed-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-change-feed-api-openapi.yml
+- filename: deskcrew-io-deskcrew-apps-api-openapi.yml
+  format: yaml
+  label: DeskCrew DeskCrew apps API
+  slug: deskcrew-io-deskcrew-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-deskcrew-apps-api-openapi.yml
+- filename: deskcrew-io-error-reports-api-openapi.yml
+  format: yaml
+  label: DeskCrew Error reports API
+  slug: deskcrew-io-error-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-error-reports-api-openapi.yml
+- filename: deskcrew-io-feedback-api-openapi.yml
+  format: yaml
+  label: DeskCrew Feedback API
+  slug: deskcrew-io-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-feedback-api-openapi.yml
+- filename: deskcrew-io-help-articles-api-openapi.yml
+  format: yaml
+  label: DeskCrew Help articles API
+  slug: deskcrew-io-help-articles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-help-articles-api-openapi.yml
+- filename: deskcrew-io-rewards-api-openapi.yml
+  format: yaml
+  label: DeskCrew Rewards API
+  slug: deskcrew-io-rewards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-rewards-api-openapi.yml
 consequence_counts:
   physical: 11
   read: 70

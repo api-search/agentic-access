@@ -634,6 +634,18 @@ api_specs:
   slug: conduyt-com-tax-rates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/conduyt-com/openapi/conduyt-com-tax-rates-api-openapi.yml
+- filename: conduyt-com-deal-views-api-openapi.yml
+  format: yaml
+  label: Conduyt Deal Views API
+  slug: conduyt-com-deal-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduyt-com/openapi/conduyt-com-deal-views-api-openapi.yml
+- filename: conduyt-com-lead-rings-api-openapi.yml
+  format: yaml
+  label: Conduyt Lead Rings API
+  slug: conduyt-com-lead-rings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduyt-com/openapi/conduyt-com-lead-rings-api-openapi.yml
 consequence_counts:
   physical: 28
   read: 404

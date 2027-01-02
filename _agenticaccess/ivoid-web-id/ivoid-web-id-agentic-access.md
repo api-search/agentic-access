@@ -3,18 +3,6 @@ acting_count: 0
 action_class_counts:
   connected: 151
 api_specs:
-- filename: ivoid-web-id-ai-artificial-intelligence-api-openapi.yml
-  format: yaml
-  label: Void API AI (Artificial Intelligence) API
-  slug: ivoid-web-id-ai-artificial-intelligence-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ivoid-web-id/openapi/ivoid-web-id-ai-artificial-intelligence-api-openapi.yml
-- filename: ivoid-web-id-anime-reactions-api-openapi.yml
-  format: yaml
-  label: Void API Anime Reactions API
-  slug: ivoid-web-id-anime-reactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ivoid-web-id/openapi/ivoid-web-id-anime-reactions-api-openapi.yml
 - filename: ivoid-web-id-downloader-api-openapi.yml
   format: yaml
   label: Void API Downloader API
@@ -63,6 +51,18 @@ api_specs:
   slug: ivoid-web-id-tools-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ivoid-web-id/openapi/ivoid-web-id-tools-api-openapi.yml
+- filename: ivoid-web-id-ai-artificial-intelligence-api-openapi.yml
+  format: yaml
+  label: Void API AI (Artificial Intelligence) API
+  slug: ivoid-web-id-ai-artificial-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ivoid-web-id/openapi/ivoid-web-id-ai-artificial-intelligence-api-openapi.yml
+- filename: ivoid-web-id-anime-reactions-api-openapi.yml
+  format: yaml
+  label: Void API Anime Reactions API
+  slug: ivoid-web-id-anime-reactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ivoid-web-id/openapi/ivoid-web-id-anime-reactions-api-openapi.yml
 consequence_counts:
   read: 151
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

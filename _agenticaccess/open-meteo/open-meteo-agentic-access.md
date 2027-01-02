@@ -57,6 +57,18 @@ api_specs:
   slug: open-meteo-weather-forecast-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/open-meteo/openapi/open-meteo-weather-forecast-apis-api-openapi.yml
+- filename: open-meteo-search-api-openapi.yml
+  format: yaml
+  label: Open-Meteo Search API
+  slug: open-meteo-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/open-meteo/openapi/open-meteo-search-api-openapi.yml
+- filename: open-meteo-get-api-openapi.yml
+  format: yaml
+  label: Open-Meteo Get API
+  slug: open-meteo-get-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/open-meteo/openapi/open-meteo-get-api-openapi.yml
 consequence_counts:
   read: 9
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

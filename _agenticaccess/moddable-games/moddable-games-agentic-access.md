@@ -95,7 +95,7 @@ source_yaml: "generated: '2026-11-18'\nmethod: generated\nsource: openapi/moddab
 source_yaml_url: https://artifacts.apis.io/moddable-games/agentic-access/moddable-games-agentic-access.yml
 summary_line: 91 operations · 65 acting · 2 human-in-the-loop
 tags:
-- BoardGame
+- Board Game
 - Open Source
 - Community
 - CC0

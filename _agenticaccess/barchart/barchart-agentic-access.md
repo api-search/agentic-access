@@ -63,6 +63,12 @@ api_specs:
   slug: barchart-cryptocurrency-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/barchart/openapi/barchart-cryptocurrency-data-api-openapi.yml
+- filename: barchart-cmdtymatch-api-openapi.yml
+  format: yaml
+  label: Barchart cmdtyMatch API
+  slug: barchart-cmdtymatch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/barchart/openapi/barchart-cmdtymatch-api-openapi.yml
 consequence_counts:
   read: 95
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

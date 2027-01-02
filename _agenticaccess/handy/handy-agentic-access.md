@@ -36,7 +36,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: handy Agentic Access
+name: Handy Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -70,14 +70,14 @@ notable_actions:
   method: POST
   path: /api/v1/orders/{partner_order_id}/line_items/{line_no}/cancel
 operation_count: 10
-overview: 'handy exposes 10 API operations that an AI agent could call, of which 6 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Handy exposes 10 API operations that an AI agent could call, of which 6 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 4 read and 6 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: handy
+provider_name: Handy
 provider_slug: handy
 slug: handy-agentic-access
 source_filename: handy-agentic-access.yml

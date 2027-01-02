@@ -68,9 +68,9 @@ tags:
 - Company
 - Artificial Intelligence
 - Machine Learning
-- Large Language Models
+- LLM
 - Knowledge Distillation
 - Privacy
-- OpenAI Compatible
+- OpenAI-Compatible
 - Research
 ---

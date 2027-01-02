@@ -70,6 +70,12 @@ api_specs:
   slug: unicum-gg-players-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/unicum-gg/openapi/unicum-gg-players-api-openapi.yml
+- filename: unicum-gg-calendar-api-openapi.yml
+  format: yaml
+  label: unicum.gg Calendar API
+  slug: unicum-gg-calendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unicum-gg/openapi/unicum-gg-calendar-api-openapi.yml
 consequence_counts:
   physical: 3
   read: 117
@@ -151,4 +157,5 @@ tags:
 - Stats
 - World of Tanks
 - Leaderboards
+- MCP
 ---

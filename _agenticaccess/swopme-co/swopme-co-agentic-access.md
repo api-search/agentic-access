@@ -4,6 +4,12 @@ action_class_counts:
   acting: 71
   connected: 39
 api_specs:
+- filename: swopme-co-openapi-generated.yml
+  format: yaml
+  label: Swop API
+  slug: swopme-co-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/swopme-co/openapi/_ae-authored/swopme-co-openapi-generated.yml
 - filename: swopme-co-control-api-openapi.yml
   format: yaml
   label: Swop Control API
@@ -12,7 +18,7 @@ api_specs:
   url: https://artifacts.apis.io/swopme-co/openapi/swopme-co-control-api-openapi.yml
 - filename: swopme-co-oidc-api-openapi.yml
   format: yaml
-  label: Swop Oidc API
+  label: Swop OIDC API
   slug: swopme-co-oidc-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/swopme-co/openapi/swopme-co-oidc-api-openapi.yml
@@ -252,9 +258,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: generated\nsource: openapi/swopme
 source_yaml_url: https://artifacts.apis.io/swopme-co/agentic-access/swopme-co-agentic-access.yml
 summary_line: 110 operations · 71 acting · 22 human-in-the-loop
 tags:
-- FinTech
+- Company
+- Decentralized
 - Identity
 - Payments
-- AI
-- Wallet
+- Artificial Intelligence
 ---

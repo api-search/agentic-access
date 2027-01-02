@@ -101,7 +101,7 @@ summary_line: 30 operations · 22 acting
 tags:
 - Company
 - Fintech
-- Digital Wallets
+- Digital Wallet
 - Payments
 - Africa
 - Cryptocurrency

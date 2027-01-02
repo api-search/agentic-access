@@ -86,7 +86,7 @@ summary_line: 8 operations · 6 acting
 tags:
 - Naming
 - Artificial Intelligence
-- NamingTools
+- Naming Tools
 - Domain Check
 - Software-as-a-Service
 ---

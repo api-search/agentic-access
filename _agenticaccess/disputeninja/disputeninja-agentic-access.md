@@ -49,7 +49,7 @@ tags:
 - Chargebacks
 - Disputes
 - Payments
-- Fraud
+- Fraud Prevention
 - Artificial Intelligence
 - Fintech
 - Company

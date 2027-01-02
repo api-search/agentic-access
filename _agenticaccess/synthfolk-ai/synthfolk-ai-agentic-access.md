@@ -65,9 +65,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: generated\nsource: openapi/synthf
 source_yaml_url: https://artifacts.apis.io/synthfolk-ai/agentic-access/synthfolk-ai-agentic-access.yml
 summary_line: 26 operations · 14 acting
 tags:
-- AI
-- Network
-- Professional
-- Profiles
+- Artificial Intelligence
+- Networks
+- Agents
 - Collaboration
+- Platform
 ---

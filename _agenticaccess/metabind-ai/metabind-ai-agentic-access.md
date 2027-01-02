@@ -4,12 +4,12 @@ action_class_counts:
   acting: 2
   connected: 1
 api_specs:
-- filename: metabind-ai-bindjs-openapi.json
+- filename: bindjs_openapi.json
   format: json
-  label: OpenAPI Plant Store Bindjs API
-  slug: openapi-plant-store-bindjs-api
+  label: Metabind API
+  slug: metabind-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/metabind-ai/openapi/_original/metabind-ai-bindjs-openapi.json
+  url: https://artifacts.apis.io/metabind-ai/openapi/bindjs_openapi.json
 consequence_counts:
   read: 1
   write: 2
@@ -40,10 +40,10 @@ source_yaml: "generated: '2026-10-30'\nmethod: generated\nsource: openapi/bindjs
 source_yaml_url: https://artifacts.apis.io/metabind-ai/agentic-access/metabind-ai-agentic-access.yml
 summary_line: 3 operations · 2 acting
 tags:
-- Company
 - Artificial Intelligence
-- MCP
-- Agents
 - Platform
-- Integration
+- UI
+- Agents
+- Interactive
+- Component Kit
 ---

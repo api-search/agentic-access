@@ -152,7 +152,7 @@ summary_line: 51 operations · 30 acting · 4 human-in-the-loop
 tags:
 - Company
 - Employee Experience
-- MobileFirst
+- Mobile First
 - Frontline Workers
 - Communications
 ---

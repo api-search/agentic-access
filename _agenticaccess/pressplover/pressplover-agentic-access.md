@@ -97,5 +97,5 @@ tags:
 - AI Agents
 - MCP
 - Content Moderation
-- User-Generated Content
+- User Generated Content
 ---

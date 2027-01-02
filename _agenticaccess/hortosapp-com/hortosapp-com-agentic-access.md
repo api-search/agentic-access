@@ -50,5 +50,5 @@ tags:
 - Horticulture
 - Marketplace
 - Wholesale
-- PlantData
+- Plant Data
 ---

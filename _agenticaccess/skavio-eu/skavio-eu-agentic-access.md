@@ -298,7 +298,7 @@ source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/skavio
 source_yaml_url: https://artifacts.apis.io/skavio-eu/agentic-access/skavio-eu-agentic-access.yml
 summary_line: 165 operations · 83 acting · 18 human-in-the-loop
 tags:
-- BusinessTools
+- Business Tools
 - Document Processing
 - Invoice Automation
 - Audio Transcription

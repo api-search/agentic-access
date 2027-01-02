@@ -134,7 +134,7 @@ source_yaml_url: https://artifacts.apis.io/inngest/agentic-access/inngest-agenti
 summary_line: 56 operations · 22 acting
 tags:
 - AI Agents
-- AgentKit
+- Agent Kit
 - Background Jobs
 - Connect
 - Cron Jobs

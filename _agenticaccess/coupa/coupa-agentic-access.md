@@ -4,6 +4,12 @@ action_class_counts:
   acting: 19
   connected: 8
 api_specs:
+- filename: coupa-treasury-api-openapi.yml
+  format: yaml
+  label: Coupa Treasury API
+  slug: coupa-treasury-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coupa/openapi/coupa-treasury-api-openapi.yml
 - filename: coupa-invoices-api-openapi.yml
   format: yaml
   label: Coupa Invoices API

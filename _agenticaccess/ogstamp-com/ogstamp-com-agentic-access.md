@@ -77,7 +77,7 @@ source_yaml: "generated: '2026-10-31'\nmethod: generated\nsource: openapi/ogstam
 source_yaml_url: https://artifacts.apis.io/ogstamp-com/agentic-access/ogstamp-com-agentic-access.yml
 summary_line: 8 operations · 3 acting
 tags:
-- OpenGraph
+- Open Graph
 - Image Generation
 - Pay-as-you-go
 - Social Media

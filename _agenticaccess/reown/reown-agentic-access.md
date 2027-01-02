@@ -58,8 +58,8 @@ summary_line: 6 operations
 tags:
 - Web3
 - Wallets
-- WalletConnect
-- AppKit
+- Wallet Connect
+- App Kit
 - RPC
 - Real-Time
 ---

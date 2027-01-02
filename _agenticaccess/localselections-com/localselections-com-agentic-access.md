@@ -90,7 +90,7 @@ source_yaml_url: https://artifacts.apis.io/localselections-com/agentic-access/lo
 summary_line: 10 operations · 5 acting
 tags:
 - Company
-- DecisionGames
+- Decision Games
 - Location-based
 - Entertainment
 - Food

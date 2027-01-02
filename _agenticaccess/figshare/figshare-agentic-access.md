@@ -4,12 +4,6 @@ action_class_counts:
   acting: 79
   connected: 78
 api_specs:
-- filename: figshare-altmetric-api-openapi.yml
-  format: yaml
-  label: Figshare Altmetric API
-  slug: figshare-altmetric-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/figshare/openapi/figshare-altmetric-api-openapi.yml
 - filename: figshare-articles-api-openapi.yml
   format: yaml
   label: Figshare Articles API
@@ -64,6 +58,12 @@ api_specs:
   slug: figshare-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/figshare/openapi/figshare-oauth-api-openapi.yml
+- filename: figshare-altmetric-api-openapi.yml
+  format: yaml
+  label: Figshare Altmetric API
+  slug: figshare-altmetric-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/figshare/openapi/figshare-altmetric-api-openapi.yml
 consequence_counts:
   read: 78
   safety-critical: 2

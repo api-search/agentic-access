@@ -109,6 +109,7 @@ summary_line: 55 operations · 20 acting · 1 human-in-the-loop
 tags:
 - Compliance
 - Risk Screening
-- Investigations
+- Payments
+- AI Agents
 - Developer Tools
 ---

@@ -53,6 +53,6 @@ tags:
 - Legal
 - Open Source
 - Templates
-- PracticeGuides
+- Practice Guides
 - Free
 ---

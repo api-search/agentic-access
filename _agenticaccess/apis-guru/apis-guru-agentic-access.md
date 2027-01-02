@@ -9,6 +9,12 @@ api_specs:
   slug: apis-guru-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apis-guru/openapi/apis-guru-apis-api-openapi.yml
+- filename: apis-guru-documents-api-openapi.yml
+  format: yaml
+  label: APIs.guru Documents API
+  slug: apis-guru-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apis-guru/openapi/apis-guru-documents-api-openapi.yml
 consequence_counts:
   read: 7
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

@@ -39,6 +39,12 @@ api_specs:
   slug: frankfurter-rate-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/frankfurter/openapi/frankfurter-rate-api-openapi.yml
+- filename: frankfurter-current-rates-api-openapi.yml
+  format: yaml
+  label: Frankfurter Current Rates API
+  slug: frankfurter-current-rates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frankfurter/openapi/frankfurter-current-rates-api-openapi.yml
 consequence_counts:
   read: 13
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

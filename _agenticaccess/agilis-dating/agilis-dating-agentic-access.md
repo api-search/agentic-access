@@ -4,18 +4,30 @@ action_class_counts:
   acting: 9
   connected: 12
 api_specs:
-- filename: agilis-dating-events-api-openapi.yml
-  format: yaml
-  label: Agilis Dating Ltd Events API
-  slug: agilis-dating-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-events-api-openapi.yml
 - filename: agilis-dating-offers-api-openapi.yml
   format: yaml
-  label: Agilis Dating Ltd Offers API
+  label: 'Agilis Advertising API: Offers'
   slug: agilis-dating-offers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-offers-api-openapi.yml
+- filename: agilis-dating-events-api-openapi.yml
+  format: yaml
+  label: 'Agilis Advertising API: Events'
+  slug: agilis-dating-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-events-api-openapi.yml
+- filename: agilis-dating-webhooks-api-openapi.yml
+  format: yaml
+  label: 'Agilis Advertising API: Webhooks'
+  slug: agilis-dating-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-webhooks-api-openapi.yml
+- filename: agilis-dating-reference-api-openapi.yml
+  format: yaml
+  label: 'Agilis Advertising API: Reference'
+  slug: agilis-dating-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-reference-api-openapi.yml
 consequence_counts:
   read: 12
   write: 9
@@ -24,18 +36,18 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Agilis Dating Ltd Agentic Access
+name: Agilis Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 21
-overview: 'Agilis Dating Ltd exposes 21 API operations that an AI agent could call, of which 9 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Agilis exposes 21 API operations that an AI agent could call, of which 9 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 12 read and 9 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: Agilis Dating Ltd
+provider_name: Agilis
 provider_slug: agilis-dating
 slug: agilis-dating-agentic-access
 source_filename: agilis-dating-agentic-access.yml
@@ -55,4 +67,8 @@ tags:
 - Advertising
 - Free
 - United Kingdom
+- Advertising API
+- Webhook
+- MCP
+- SDK
 ---

@@ -216,6 +216,6 @@ tags:
 - M2M
 - NTN-IoT
 - Satellite
-- SuperNetwork
+- Super Network
 - Machine-to-Machine
 ---

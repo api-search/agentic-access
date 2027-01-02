@@ -35,7 +35,7 @@ summary_line: 4 operations · 1 acting
 tags:
 - Solana
 - Cleanup
-- RentRecovery
+- Rent Recovery
 - Blockchain
-- Crypto
+- Cryptocurrency
 ---

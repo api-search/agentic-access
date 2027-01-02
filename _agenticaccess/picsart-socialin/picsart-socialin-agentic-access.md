@@ -4,141 +4,147 @@ action_class_counts:
   acting: 63
   connected: 21
 api_specs:
+- filename: picsart-socialin-openapi-generated.yml
+  format: yaml
+  label: Picsart API Platform
+  slug: picsart-api-platform
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/picsart-socialin/openapi/_ae-authored/picsart-socialin-openapi-generated.yml
 - filename: picsart-socialin-ads-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Ads API
+  label: Picsart Legacy Creative Ads API
   slug: picsart-socialin-ads-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-ads-api-openapi.yml
 - filename: picsart-socialin-audio-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Audio API
+  label: Picsart Legacy Creative Audio API
   slug: picsart-socialin-audio-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-audio-api-openapi.yml
 - filename: picsart-socialin-classification-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Classification API
+  label: Picsart Legacy Creative Classification API
   slug: picsart-socialin-classification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-classification-api-openapi.yml
 - filename: picsart-socialin-content-generation-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Content Generation API
+  label: Picsart Legacy Creative Content Generation API
   slug: picsart-socialin-content-generation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-content-generation-api-openapi.yml
 - filename: picsart-socialin-conversion-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Conversion API
+  label: Picsart Legacy Creative Conversion API
   slug: picsart-socialin-conversion-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-conversion-api-openapi.yml
 - filename: picsart-socialin-edit-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Edit API
+  label: Picsart Legacy Creative Edit API
   slug: picsart-socialin-edit-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-edit-api-openapi.yml
 - filename: picsart-socialin-editing-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Editing API
+  label: Picsart Legacy Creative Editing API
   slug: picsart-socialin-editing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-editing-api-openapi.yml
 - filename: picsart-socialin-effects-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Effects API
+  label: Picsart Legacy Creative Effects API
   slug: picsart-socialin-effects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-effects-api-openapi.yml
 - filename: picsart-socialin-image2image-inpainting-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Image2Image / Inpainting API
+  label: Picsart Legacy Creative Image2Image / Inpainting API
   slug: picsart-socialin-image2image-inpainting-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-image2image-inpainting-api-openapi.yml
 - filename: picsart-socialin-metadata-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Metadata API
+  label: Picsart Legacy Creative Metadata API
   slug: picsart-socialin-metadata-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-metadata-api-openapi.yml
 - filename: picsart-socialin-photo-enhancement-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Photo enhancement API
+  label: Picsart Legacy Creative Photo enhancement API
   slug: picsart-socialin-photo-enhancement-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-photo-enhancement-api-openapi.yml
 - filename: picsart-socialin-remove-background-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Remove Background API
+  label: Picsart Legacy Creative Remove Background API
   slug: picsart-socialin-remove-background-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-remove-background-api-openapi.yml
 - filename: picsart-socialin-replay-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Replay API
+  label: Picsart Legacy Creative Replay API
   slug: picsart-socialin-replay-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-replay-api-openapi.yml
 - filename: picsart-socialin-surfacemap-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Surfacemap API
+  label: Picsart Legacy Creative Surfacemap API
   slug: picsart-socialin-surfacemap-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-surfacemap-api-openapi.yml
 - filename: picsart-socialin-text2audio-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Text2Audio API
+  label: Picsart Legacy Creative Text2Audio API
   slug: picsart-socialin-text2audio-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-text2audio-api-openapi.yml
 - filename: picsart-socialin-text2image-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Text2Image API
+  label: Picsart Legacy Creative Text2Image API
   slug: picsart-socialin-text2image-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-text2image-api-openapi.yml
 - filename: picsart-socialin-text2text-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Text2Text API
+  label: Picsart Legacy Creative Text2Text API
   slug: picsart-socialin-text2text-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-text2text-api-openapi.yml
 - filename: picsart-socialin-text2video-image2video-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Text2Video & Image2Video API
+  label: Picsart Legacy Creative Text2Video & Image2Video API
   slug: picsart-socialin-text2video-image2video-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-text2video-image2video-api-openapi.yml
 - filename: picsart-socialin-transcriptions-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Transcriptions API
+  label: Picsart Legacy Creative Transcriptions API
   slug: picsart-socialin-transcriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-transcriptions-api-openapi.yml
 - filename: picsart-socialin-utilities-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Utilities API
+  label: Picsart Legacy Creative Utilities API
   slug: picsart-socialin-utilities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-utilities-api-openapi.yml
 - filename: picsart-socialin-variable-data-content-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Variable Data Content API
+  label: Picsart Legacy Creative Variable Data Content API
   slug: picsart-socialin-variable-data-content-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-variable-data-content-api-openapi.yml
 - filename: picsart-socialin-video-enhancement-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Video enhancement API
+  label: Picsart Legacy Creative Video enhancement API
   slug: picsart-socialin-video-enhancement-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-video-enhancement-api-openapi.yml
 - filename: picsart-socialin-watermark-api-openapi.yml
   format: yaml
-  label: PicsArt (Socialin) Watermark API
+  label: Picsart Legacy Creative Watermark API
   slug: picsart-socialin-watermark-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/picsart-socialin/openapi/picsart-socialin-watermark-api-openapi.yml
@@ -151,7 +157,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: PicsArt (Socialin) Agentic Access
+name: Picsart Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -165,14 +171,14 @@ notable_actions:
   method: POST
   path: /styletransfer
 operation_count: 84
-overview: 'PicsArt (Socialin) exposes 84 API operations that an AI agent could call, of which 63 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Picsart exposes 84 API operations that an AI agent could call, of which 63 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 21 read, 61 write, and 2 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: PicsArt (Socialin)
+provider_name: Picsart
 provider_slug: picsart-socialin
 slug: picsart-socialin-agentic-access
 source_filename: picsart-socialin-agentic-access.yml
@@ -220,4 +226,8 @@ tags:
 - Background Removal
 - Machine Learning
 - Content Generation
+- AI Models
+- MCP
+- CLI
+- SDK
 ---

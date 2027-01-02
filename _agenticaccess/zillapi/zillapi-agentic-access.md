@@ -6,43 +6,43 @@ action_class_counts:
 api_specs:
 - filename: zillapi-account-api-openapi.yml
   format: yaml
-  label: Zillapi Account API
+  label: ZillAPI Account API
   slug: zillapi-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-account-api-openapi.yml
 - filename: zillapi-buildings-api-openapi.yml
   format: yaml
-  label: Zillapi Buildings API
+  label: ZillAPI Buildings API
   slug: zillapi-buildings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-buildings-api-openapi.yml
 - filename: zillapi-jobs-api-openapi.yml
   format: yaml
-  label: Zillapi Jobs API
+  label: ZillAPI Jobs API
   slug: zillapi-jobs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-jobs-api-openapi.yml
 - filename: zillapi-listings-api-openapi.yml
   format: yaml
-  label: Zillapi Listings API
+  label: ZillAPI Listings API
   slug: zillapi-listings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-listings-api-openapi.yml
 - filename: zillapi-properties-api-openapi.yml
   format: yaml
-  label: Zillapi Properties API
+  label: ZillAPI Properties API
   slug: zillapi-properties-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-properties-api-openapi.yml
 - filename: zillapi-search-api-openapi.yml
   format: yaml
-  label: Zillapi Search API
+  label: ZillAPI Search API
   slug: zillapi-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-search-api-openapi.yml
 - filename: zillapi-webhooks-api-openapi.yml
   format: yaml
-  label: Zillapi Webhooks API
+  label: ZillAPI Webhooks API
   slug: zillapi-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zillapi/openapi/zillapi-webhooks-api-openapi.yml
@@ -55,7 +55,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Zillapi Agentic Access
+name: ZillAPI Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -64,7 +64,7 @@ notable_actions:
   method: DELETE
   path: /v1/webhooks/{id}
 operation_count: 29
-overview: 'Zillapi exposes 29 API operations that an AI agent could call, of which 3 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'ZillAPI exposes 29 API operations that an AI agent could call, of which 3 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 26 read, 2 write, and 1 safety-critical.
@@ -74,7 +74,7 @@ overview: 'Zillapi exposes 29 API operations that an AI agent could call, of whi
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: Zillapi
+provider_name: ZillAPI
 provider_slug: zillapi
 slug: zillapi-agentic-access
 source_filename: zillapi-agentic-access.yml

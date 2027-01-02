@@ -87,7 +87,7 @@ source_yaml: "generated: '2026-11-15'\nmethod: generated\nsource: openapi/lassar
 source_yaml_url: https://artifacts.apis.io/lassare-com/agentic-access/lassare-com-agentic-access.yml
 summary_line: 18 operations · 9 acting
 tags:
-- Human-in-the-Loop
+- Human-in-the-loop
 - MCP Protocol
 - Remote agent control
 - Developer Tools

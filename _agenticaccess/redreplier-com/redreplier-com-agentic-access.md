@@ -85,8 +85,8 @@ source_yaml_url: https://artifacts.apis.io/redreplier-com/agentic-access/redrepl
 summary_line: 22 operations · 13 acting · 2 human-in-the-loop
 tags:
 - Reddit
-- Lead-Generation
-- AI
+- Lead Generation
+- Artificial Intelligence
 - Marketing
 - Sales
 ---

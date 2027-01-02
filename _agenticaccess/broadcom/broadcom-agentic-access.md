@@ -22,12 +22,6 @@ api_specs:
   slug: broadcom-authentication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/broadcom/openapi/broadcom-authentication-api-openapi.yml
-- filename: broadcom-clusters-api-openapi.yml
-  format: yaml
-  label: Broadcom Clusters API
-  slug: broadcom-clusters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/broadcom/openapi/broadcom-clusters-api-openapi.yml
 - filename: broadcom-content-library-api-openapi.yml
   format: yaml
   label: Broadcom Content Library API
@@ -52,12 +46,6 @@ api_specs:
   slug: broadcom-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/broadcom/openapi/broadcom-events-api-openapi.yml
-- filename: broadcom-hosts-api-openapi.yml
-  format: yaml
-  label: Broadcom Hosts API
-  slug: broadcom-hosts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/broadcom/openapi/broadcom-hosts-api-openapi.yml
 - filename: broadcom-network-pools-api-openapi.yml
   format: yaml
   label: Broadcom Network Pools API
@@ -124,6 +112,18 @@ api_specs:
   slug: broadcom-workload-domains-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/broadcom/openapi/broadcom-workload-domains-api-openapi.yml
+- filename: broadcom-clusters-api-openapi.yml
+  format: yaml
+  label: Broadcom Clusters API
+  slug: broadcom-clusters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/broadcom/openapi/broadcom-clusters-api-openapi.yml
+- filename: broadcom-hosts-api-openapi.yml
+  format: yaml
+  label: Broadcom Hosts API
+  slug: broadcom-hosts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/broadcom/openapi/broadcom-hosts-api-openapi.yml
 consequence_counts:
   read: 29
   safety-critical: 1

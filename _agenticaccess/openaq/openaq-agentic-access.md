@@ -188,4 +188,9 @@ summary_line: 64 operations
 tags:
 - Data
 - Data Quality
+- Air Quality Data
+- Non-Profit
+- Open Data
+- Environmental Data
+- Research
 ---

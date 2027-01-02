@@ -4,12 +4,6 @@ action_class_counts:
   acting: 9
   connected: 19
 api_specs:
-- filename: pdb-general-api-openapi.yml
-  format: yaml
-  label: RCSB PDB General API
-  slug: pdb-general-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pdb/openapi/pdb-general-api-openapi.yml
 - filename: pdb-metadata-service-api-openapi.yml
   format: yaml
   label: RCSB PDB Metadata Service API
@@ -28,6 +22,12 @@ api_specs:
   slug: pdb-suggest-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pdb/openapi/pdb-suggest-service-api-openapi.yml
+- filename: pdb-general-api-openapi.yml
+  format: yaml
+  label: RCSB PDB General API
+  slug: pdb-general-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pdb/openapi/pdb-general-api-openapi.yml
 consequence_counts:
   read: 19
   write: 9

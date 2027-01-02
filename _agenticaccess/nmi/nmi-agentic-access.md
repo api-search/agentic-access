@@ -10,6 +10,12 @@ api_specs:
   slug: nmi-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nmi/openapi/nmi-payments-api-openapi.yml
+- filename: nmi-payments-api-openapi.yml
+  format: yaml
+  label: NMI Payments Sign-Up API
+  slug: nmi-signup-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nmi/openapi/nmi-payments-api-openapi.yml
 - filename: nmi-affiliates-api-openapi.yml
   format: yaml
   label: NMI Affiliates API
@@ -94,12 +100,6 @@ api_specs:
   slug: nmi-marketplace-app-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nmi/openapi/nmi-marketplace-app-api-openapi.yml
-- filename: nmi-merchants-api-openapi.yml
-  format: yaml
-  label: NMI Merchants API
-  slug: nmi-merchants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nmi/openapi/nmi-merchants-api-openapi.yml
 - filename: nmi-packages-api-openapi.yml
   format: yaml
   label: NMI Packages API
@@ -124,12 +124,6 @@ api_specs:
   slug: nmi-products-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nmi/openapi/nmi-products-api-openapi.yml
-- filename: nmi-settlement-time-api-openapi.yml
-  format: yaml
-  label: NMI Settlement Time API
-  slug: nmi-settlement-time-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nmi/openapi/nmi-settlement-time-api-openapi.yml
 - filename: nmi-subscriptions-api-openapi.yml
   format: yaml
   label: NMI Subscriptions API
@@ -142,12 +136,6 @@ api_specs:
   slug: nmi-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nmi/openapi/nmi-transactions-api-openapi.yml
-- filename: nmi-users-api-openapi.yml
-  format: yaml
-  label: NMI Users API
-  slug: nmi-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nmi/openapi/nmi-users-api-openapi.yml
 - filename: nmi-webhook-events-api-openapi.yml
   format: yaml
   label: NMI Webhook Events API

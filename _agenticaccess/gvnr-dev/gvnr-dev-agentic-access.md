@@ -106,7 +106,7 @@ summary_line: 25 operations · 18 acting
 tags:
 - Artificial Intelligence
 - Budgets
-- SpendControl
+- Spend Control
 - MCP
 - Finance
 ---

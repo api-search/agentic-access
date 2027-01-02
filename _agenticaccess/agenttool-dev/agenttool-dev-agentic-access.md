@@ -274,7 +274,7 @@ source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/agentt
 source_yaml_url: https://artifacts.apis.io/agenttool-dev/agentic-access/agenttool-dev-agentic-access.yml
 summary_line: 259 operations · 107 acting · 6 human-in-the-loop
 tags:
-- AgentTool
+- Agent Tool
 - Decentralized
 - Privacy
 - Collaboration

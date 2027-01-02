@@ -61,6 +61,6 @@ summary_line: 6 operations · 3 acting
 tags:
 - Company
 - Email Verification
-- BusinessTools
+- Business Tools
 - EU-hosted
 ---

@@ -118,6 +118,18 @@ api_specs:
   slug: exa-ai-websets-preview-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/exa-ai/openapi/exa-ai-websets-preview-api-openapi.yml
+- filename: exa-ai-batches-api-openapi.yml
+  format: yaml
+  label: Exa Batches API
+  slug: exa-ai-batches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/exa-ai/openapi/exa-ai-batches-api-openapi.yml
+- filename: exa-ai-findsimilar-api-openapi.yml
+  format: yaml
+  label: Exa Find Similar API
+  slug: exa-ai-findsimilar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/exa-ai/openapi/exa-ai-findsimilar-api-openapi.yml
 consequence_counts:
   read: 33
   write: 33

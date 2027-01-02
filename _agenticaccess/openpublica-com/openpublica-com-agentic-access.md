@@ -60,7 +60,7 @@ source_yaml: "generated: '2026-11-20'\nmethod: generated\nsource: openapi/openpu
 source_yaml_url: https://artifacts.apis.io/openpublica-com/agentic-access/openpublica-com-agentic-access.yml
 summary_line: 21 operations
 tags:
-- OpenPublica
+- Open Publica
 - Civic Tech
 - Transparency
 - Meetings

@@ -117,7 +117,7 @@ summary_line: 18 operations · 7 acting
 tags:
 - Checkout
 - Crypto Payments
-- Non-Custodial
+- Non-custodial
 - Online Payments
 - Payment Gateway
 - Webhook

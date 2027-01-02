@@ -263,4 +263,6 @@ summary_line: 221 operations · 134 acting · 1 human-in-the-loop
 tags:
 - Platform
 - Security
+- DAST
+- Automation
 ---

@@ -179,9 +179,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/tapeti
 source_yaml_url: https://artifacts.apis.io/tapetide-com/agentic-access/tapetide-com-agentic-access.yml
 summary_line: 153 operations
 tags:
-- AI
+- Artificial Intelligence
 - Finance
-- Stock-Market
+- Stock Market
 - Analytics
 - Indian-Market
 ---

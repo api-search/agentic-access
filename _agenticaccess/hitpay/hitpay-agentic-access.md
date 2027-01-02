@@ -278,7 +278,7 @@ summary_line: 89 operations · 45 acting
 tags:
 - Payments
 - Fintech
-- PayNow
+- Pay Now
 - Southeast Asia
 - Small Business
 ---

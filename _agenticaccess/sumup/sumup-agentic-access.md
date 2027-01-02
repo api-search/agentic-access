@@ -158,4 +158,10 @@ tags:
 - Fintech
 - Mobile Payments
 - Online Payments
+- Loyalty
+- Rewards
+- Customer Engagement
+- Marketing
+- Small Business
+- Loyalty & Incentives
 ---

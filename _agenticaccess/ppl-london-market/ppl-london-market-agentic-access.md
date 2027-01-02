@@ -16,18 +16,6 @@ api_specs:
   slug: ppl-london-market-document-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-document-api-openapi.yml
-- filename: ppl-london-market-health-api-openapi.yml
-  format: yaml
-  label: PPL Health API
-  slug: ppl-london-market-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
-- filename: ppl-london-market-negotiation-api-openapi.yml
-  format: yaml
-  label: PPL Negotiation API
-  slug: ppl-london-market-negotiation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-notification-api-openapi.yml
   format: yaml
   label: PPL Notification API
@@ -76,9 +64,21 @@ api_specs:
   slug: ppl-london-market-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-transaction-api-openapi.yml
+- filename: ppl-london-market-health-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Health API
+  slug: ppl-london-market-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
+- filename: ppl-london-market-negotiation-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Negotiation API
+  slug: ppl-london-market-negotiation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-version-api-openapi.yml
   format: yaml
-  label: PPL Version API
+  label: Placing Platform Limited Version API
   slug: ppl-london-market-version-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-version-api-openapi.yml
@@ -91,7 +91,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: PPL Agentic Access
+name: Placing Platform Limited Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -105,14 +105,14 @@ notable_actions:
   method: POST
   path: /submissions/{submissionId}/send
 operation_count: 67
-overview: 'PPL exposes 67 API operations that an AI agent could call, of which 29 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Placing Platform Limited exposes 67 API operations that an AI agent could call, of which 29 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 38 read, 27 write, and 2 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: PPL
+provider_name: Placing Platform Limited
 provider_slug: ppl-london-market
 slug: ppl-london-market-agentic-access
 source_filename: ppl-london-market-agentic-access.yml

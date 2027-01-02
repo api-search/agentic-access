@@ -92,7 +92,7 @@ source_yaml_url: https://artifacts.apis.io/invowerk-dev/agentic-access/invowerk-
 summary_line: 7 operations · 4 acting
 tags:
 - Invoicing
-- e-invoice
+- E-invoice
 - PDF
 - Germany
 ---

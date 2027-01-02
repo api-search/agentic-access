@@ -21,18 +21,18 @@ api_specs:
   slug: ikea-parts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ikea/openapi/ikea-parts-api-openapi.yml
-- filename: ikea-products-api-openapi.yml
-  format: yaml
-  label: IKEA Products API
-  slug: ikea-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ikea/openapi/ikea-products-api-openapi.yml
 - filename: ikea-stores-api-openapi.yml
   format: yaml
   label: IKEA Stores API
   slug: ikea-stores-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ikea/openapi/ikea-stores-api-openapi.yml
+- filename: ikea-products-api-openapi.yml
+  format: yaml
+  label: IKEA Products API
+  slug: ikea-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ikea/openapi/ikea-products-api-openapi.yml
 consequence_counts:
   read: 9
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -70,4 +70,19 @@ tags:
 - Community
 - Unofficial API
 - Smart Home
+- B2B
+- Big-Box
+- Buy Back
+- Click and Collect
+- Delivery
+- E-Commerce
+- Furniture
+- Home Smart
+- IKEA Family
+- Kitchen
+- Loyalty
+- Mobile App
+- Planning Tools
+- Sustainability
+- Swedish
 ---

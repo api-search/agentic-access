@@ -46,9 +46,8 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/talari
 source_yaml_url: https://artifacts.apis.io/talarion-com/agentic-access/talarion-com-agentic-access.yml
 summary_line: 3 operations · 1 acting
 tags:
-- AI
+- Artificial Intelligence
 - Search
-- KnowledgeBase
+- Knowledge Base
 - LLM
-- API
 ---

@@ -4,12 +4,6 @@ action_class_counts:
   acting: 3
   connected: 30
 api_specs:
-- filename: odds-api-io-arbitrage-bets-api-openapi.yml
-  format: yaml
-  label: Odds-API.io Arbitrage Bets API
-  slug: odds-api-io-arbitrage-bets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-arbitrage-bets-api-openapi.yml
 - filename: odds-api-io-bookmakers-api-openapi.yml
   format: yaml
   label: Odds-API.io Bookmakers API
@@ -88,6 +82,24 @@ api_specs:
   slug: odds-api-io-value-bets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-value-bets-api-openapi.yml
+- filename: odds-api-io-same-game-parlays-api-openapi.yml
+  format: yaml
+  label: Odds-API.io Same Game Parlays API
+  slug: odds-api-io-same-game-parlays-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-same-game-parlays-api-openapi.yml
+- filename: odds-api-io-arbitrage-bets-api-openapi.yml
+  format: yaml
+  label: Odds-API.io Arbitrage Bets API
+  slug: odds-api-io-arbitrage-bets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-arbitrage-bets-api-openapi.yml
+- filename: odds-api-io-websocket-api-openapi.yml
+  format: yaml
+  label: Odds-API.io WebSocket API
+  slug: odds-api-io-websocket-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-websocket-api-openapi.yml
 consequence_counts:
   read: 30
   write: 3
@@ -129,4 +141,5 @@ tags:
 - Betting
 - Real-Time
 - Data
+- Sports Data
 ---

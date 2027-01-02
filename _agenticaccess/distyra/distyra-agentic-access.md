@@ -6,55 +6,55 @@ action_class_counts:
 api_specs:
 - filename: distyra-authentication-api-openapi.yml
   format: yaml
-  label: Brightfield Software Authentication API
+  label: Distyra Authentication API
   slug: distyra-authentication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-authentication-api-openapi.yml
 - filename: distyra-billing-api-openapi.yml
   format: yaml
-  label: Brightfield Software Billing API
+  label: Distyra Billing API
   slug: distyra-billing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-billing-api-openapi.yml
 - filename: distyra-catalog-api-openapi.yml
   format: yaml
-  label: Brightfield Software Catalog API
+  label: Distyra Catalog API
   slug: distyra-catalog-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-catalog-api-openapi.yml
 - filename: distyra-connect-api-openapi.yml
   format: yaml
-  label: Brightfield Software Connect API
+  label: Distyra Connect API
   slug: distyra-connect-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-connect-api-openapi.yml
 - filename: distyra-enrichment-api-openapi.yml
   format: yaml
-  label: Brightfield Software Enrichment API
+  label: Distyra Enrichment API
   slug: distyra-enrichment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-enrichment-api-openapi.yml
 - filename: distyra-feedback-api-openapi.yml
   format: yaml
-  label: Brightfield Software Feedback API
+  label: Distyra Feedback API
   slug: distyra-feedback-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-feedback-api-openapi.yml
 - filename: distyra-system-api-openapi.yml
   format: yaml
-  label: Brightfield Software System API
+  label: Distyra System API
   slug: distyra-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-system-api-openapi.yml
 - filename: distyra-underwriting-api-openapi.yml
   format: yaml
-  label: Brightfield Software Underwriting API
+  label: Distyra Underwriting API
   slug: distyra-underwriting-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-underwriting-api-openapi.yml
 - filename: distyra-webhooks-api-openapi.yml
   format: yaml
-  label: Brightfield Software Webhooks API
+  label: Distyra Webhooks API
   slug: distyra-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-webhooks-api-openapi.yml
@@ -67,7 +67,7 @@ human_in_the_loop: 3
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Brightfield Software Agentic Access
+name: Distyra Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -86,7 +86,7 @@ notable_actions:
   method: DELETE
   path: /v1/underwrite/collection-links/{id}
 operation_count: 50
-overview: 'Brightfield Software exposes 50 API operations that an AI agent could call, of which 26 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Distyra exposes 50 API operations that an AI agent could call, of which 26 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 24 read, 23 write, and 3 safety-critical.
@@ -96,7 +96,7 @@ overview: 'Brightfield Software exposes 50 API operations that an AI agent could
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: Brightfield Software
+provider_name: Distyra
 provider_slug: distyra
 slug: distyra-agentic-access
 source_filename: distyra-agentic-access.yml
@@ -125,4 +125,7 @@ tags:
 - Banking
 - Fintech
 - European
+- Open Banking
+- PSD2
+- Transaction Enrichment
 ---

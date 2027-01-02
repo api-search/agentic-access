@@ -64,7 +64,7 @@ tags:
 - Consumer
 - Bookmarking
 - Resource Capture
-- Read-it-later
+- Read-it-Later
 - FastAPI
 - Self-Hosted
 ---

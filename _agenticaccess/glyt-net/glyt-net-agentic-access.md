@@ -60,7 +60,7 @@ source_yaml_url: https://artifacts.apis.io/glyt-net/agentic-access/glyt-net-agen
 summary_line: 6 operations · 3 acting
 tags:
 - Company
-- Human-in-the-Loop
+- Human-in-the-loop
 - Agent-Approval
 - Security
 - Automation

@@ -78,18 +78,18 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Mailfloss Agentic Access
+name: mailfloss Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 33
-overview: 'Mailfloss exposes 33 API operations that an AI agent could call, of which 14 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'mailfloss exposes 33 API operations that an AI agent could call, of which 14 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 19 read and 14 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: Mailfloss
+provider_name: mailfloss
 provider_slug: mailfloss
 slug: mailfloss-agentic-access
 source_filename: mailfloss-agentic-access.yml

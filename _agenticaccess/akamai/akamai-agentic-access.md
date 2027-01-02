@@ -34,12 +34,6 @@ api_specs:
   slug: akamai-activation-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-activation-status-api-openapi.yml
-- filename: akamai-activations-api-openapi.yml
-  format: yaml
-  label: Akamai Activations API
-  slug: akamai-activations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-activations-api-openapi.yml
 - filename: akamai-active-property-hostnames-api-openapi.yml
   format: yaml
   label: Akamai Active property hostnames API
@@ -196,18 +190,6 @@ api_specs:
   slug: akamai-configuration-version-export-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-configuration-version-export-api-openapi.yml
-- filename: akamai-contracts-and-groups-api-openapi.yml
-  format: yaml
-  label: Akamai Contracts and groups API
-  slug: akamai-contracts-and-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-contracts-and-groups-api-openapi.yml
-- filename: akamai-contracts-api-openapi.yml
-  format: yaml
-  label: Akamai Contracts API
-  slug: akamai-contracts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-contracts-api-openapi.yml
 - filename: akamai-cookie-settings-api-openapi.yml
   format: yaml
   label: Akamai Cookie Settings API
@@ -226,12 +208,6 @@ api_specs:
   slug: akamai-cp-code-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-cp-code-api-openapi.yml
-- filename: akamai-cp-codes-api-openapi.yml
-  format: yaml
-  label: Akamai CP codes API
-  slug: akamai-cp-codes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-cp-codes-api-openapi.yml
 - filename: akamai-custom-behaviors-api-openapi.yml
   format: yaml
   label: Akamai Custom behaviors API
@@ -304,12 +280,6 @@ api_specs:
   slug: akamai-elements-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-elements-api-openapi.yml
-- filename: akamai-endpoints-api-openapi.yml
-  format: yaml
-  label: Akamai Endpoints API
-  slug: akamai-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-endpoints-api-openapi.yml
 - filename: akamai-enrollments-api-openapi.yml
   format: yaml
   label: Akamai Enrollments API
@@ -484,12 +454,6 @@ api_specs:
   slug: akamai-onboarding-post-activation-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-onboarding-post-activation-validation-api-openapi.yml
-- filename: akamai-permission-groups-api-openapi.yml
-  format: yaml
-  label: Akamai Permission groups API
-  slug: akamai-permission-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-permission-groups-api-openapi.yml
 - filename: akamai-personally-identifiable-information-api-openapi.yml
   format: yaml
   label: Akamai Personally identifiable information API
@@ -514,18 +478,6 @@ api_specs:
   slug: akamai-prefetch-requests-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-prefetch-requests-api-openapi.yml
-- filename: akamai-products-api-openapi.yml
-  format: yaml
-  label: Akamai Products API
-  slug: akamai-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-products-api-openapi.yml
-- filename: akamai-properties-api-openapi.yml
-  format: yaml
-  label: Akamai Properties API
-  slug: akamai-properties-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-properties-api-openapi.yml
 - filename: akamai-property-activations-api-openapi.yml
   format: yaml
   label: Akamai Property activations API
@@ -748,12 +700,6 @@ api_specs:
   slug: akamai-slow-post-protections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-slow-post-protections-api-openapi.yml
-- filename: akamai-subscriptions-api-openapi.yml
-  format: yaml
-  label: Akamai Subscriptions API
-  slug: akamai-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-subscriptions-api-openapi.yml
 - filename: akamai-url-arl-api-openapi.yml
   format: yaml
   label: Akamai URL/ARL API
@@ -778,12 +724,6 @@ api_specs:
   slug: akamai-validations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-validations-api-openapi.yml
-- filename: akamai-versions-api-openapi.yml
-  format: yaml
-  label: Akamai Versions API
-  slug: akamai-versions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akamai/openapi/akamai-versions-api-openapi.yml
 - filename: akamai-waf-rules-attack-groups-api-openapi.yml
   format: yaml
   label: 'Akamai WAF rules: Attack groups API'
@@ -838,12 +778,108 @@ api_specs:
   slug: akamai-watermark-limits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-watermark-limits-api-openapi.yml
+- filename: akamai-property-report-api-openapi.yml
+  format: yaml
+  label: Akamai Property report API
+  slug: akamai-property-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-property-report-api-openapi.yml
+- filename: akamai-activations-api-openapi.yml
+  format: yaml
+  label: Akamai Activations API
+  slug: akamai-activations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-activations-api-openapi.yml
+- filename: akamai-contracts-and-groups-api-openapi.yml
+  format: yaml
+  label: Akamai Contracts and groups API
+  slug: akamai-contracts-and-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-contracts-and-groups-api-openapi.yml
+- filename: akamai-contracts-api-openapi.yml
+  format: yaml
+  label: Akamai Contracts API
+  slug: akamai-contracts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-contracts-api-openapi.yml
+- filename: akamai-cp-codes-api-openapi.yml
+  format: yaml
+  label: Akamai CP codes API
+  slug: akamai-cp-codes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-cp-codes-api-openapi.yml
+- filename: akamai-endpoints-api-openapi.yml
+  format: yaml
+  label: Akamai Endpoints API
+  slug: akamai-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-endpoints-api-openapi.yml
 - filename: akamai-graph-ql-api-openapi.yml
   format: yaml
   label: Akamai Graph QL API
   slug: akamai-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akamai/openapi/akamai-graph-ql-api-openapi.yml
+- filename: akamai-permission-groups-api-openapi.yml
+  format: yaml
+  label: Akamai Permission Groups API
+  slug: akamai-permission-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-permission-groups-api-openapi.yml
+- filename: akamai-products-api-openapi.yml
+  format: yaml
+  label: Akamai Products API
+  slug: akamai-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-products-api-openapi.yml
+- filename: akamai-properties-api-openapi.yml
+  format: yaml
+  label: Akamai Properties API
+  slug: akamai-properties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-properties-api-openapi.yml
+- filename: akamai-subscriptions-api-openapi.yml
+  format: yaml
+  label: Akamai Subscriptions API
+  slug: akamai-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-subscriptions-api-openapi.yml
+- filename: akamai-versions-api-openapi.yml
+  format: yaml
+  label: Akamai Versions API
+  slug: akamai-versions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-versions-api-openapi.yml
+- filename: akamai-filter-operations-api-openapi.yml
+  format: yaml
+  label: Akamai Filter operations API
+  slug: akamai-filter-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-filter-operations-api-openapi.yml
+- filename: akamai-multistep-groups-api-openapi.yml
+  format: yaml
+  label: Akamai Multistep groups API
+  slug: akamai-multistep-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-multistep-groups-api-openapi.yml
+- filename: akamai-resource-operations-api-openapi.yml
+  format: yaml
+  label: Akamai Resource operations API
+  slug: akamai-resource-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-resource-operations-api-openapi.yml
+- filename: akamai-resources-and-operations-api-openapi.yml
+  format: yaml
+  label: Akamai Resources and operations API
+  slug: akamai-resources-and-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-resources-and-operations-api-openapi.yml
+- filename: akamai-verify-operations-api-openapi.yml
+  format: yaml
+  label: Akamai Verify operations API
+  slug: akamai-verify-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akamai/openapi/akamai-verify-operations-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 263
@@ -932,4 +968,10 @@ tags:
 - Networks
 - Platform
 - Security
+- API Discovery
+- API Security
+- Cloud Security
+- Posture Management
+- Runtime Protection
+- Threat Protection
 ---

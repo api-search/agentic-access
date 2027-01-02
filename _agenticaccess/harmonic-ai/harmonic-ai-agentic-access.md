@@ -76,7 +76,7 @@ tags:
 - Venture Capital
 - Company Data
 - People Data
-- investor-data
+- Investor Data
 - Funding Data
 - Data Enrichment
 - Sales Intelligence

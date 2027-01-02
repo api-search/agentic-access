@@ -80,4 +80,11 @@ source_yaml_url: https://artifacts.apis.io/western-digital/agentic-access/wester
 summary_line: 16 operations · 6 acting
 tags:
 - Fortune 500
+- Storage
+- Hard Drives
+- Data Center
+- Gaming
+- Surveillance
+- Enterprise
+- NAS - Fortune 500
 ---

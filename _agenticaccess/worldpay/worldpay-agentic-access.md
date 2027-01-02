@@ -4,24 +4,18 @@ action_class_counts:
   acting: 69
   connected: 28
 api_specs:
-- filename: worldpay-fraudsight-api-openapi.yml
+- filename: worldpay-events-openapi.yaml
   format: yaml
-  label: Worldpay FraudSight API
-  slug: worldpay-fraudsight-api
+  label: Worldpay Events API
+  slug: worldpay-events-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/worldpay/openapi/worldpay-fraudsight-api-openapi.yml
+  url: https://artifacts.apis.io/worldpay/openapi/worldpay-events-openapi.yaml
 - filename: worldpay-3ds-actions-api-openapi.yml
   format: yaml
   label: Worldpay 3DS actions API
   slug: worldpay-3ds-actions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/worldpay/openapi/worldpay-3ds-actions-api-openapi.yml
-- filename: worldpay-accounts-api-openapi.yml
-  format: yaml
-  label: Worldpay Accounts API
-  slug: worldpay-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/worldpay/openapi/worldpay-accounts-api-openapi.yml
 - filename: worldpay-achverifications-api-openapi.yml
   format: yaml
   label: Worldpay AchVerifications API
@@ -88,12 +82,6 @@ api_specs:
   slug: worldpay-identity-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/worldpay/openapi/worldpay-identity-verification-api-openapi.yml
-- filename: worldpay-manage-payments-api-openapi.yml
-  format: yaml
-  label: Worldpay Manage payments API
-  slug: worldpay-manage-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/worldpay/openapi/worldpay-manage-payments-api-openapi.yml
 - filename: worldpay-moneytransfers-api-openapi.yml
   format: yaml
   label: Worldpay MoneyTransfers API
@@ -190,6 +178,12 @@ api_specs:
   slug: worldpay-verifiedtokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/worldpay/openapi/worldpay-verifiedtokens-api-openapi.yml
+- filename: worldpay-accounts-api-openapi.yml
+  format: yaml
+  label: Worldpay Accounts API
+  slug: worldpay-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worldpay/openapi/worldpay-accounts-api-openapi.yml
 - filename: worldpay-card-payments-api-openapi.yml
   format: yaml
   label: Worldpay Card Payments API
@@ -202,6 +196,12 @@ api_specs:
   slug: worldpay-foreign-exchange-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/worldpay/openapi/worldpay-foreign-exchange-api-openapi.yml
+- filename: worldpay-manage-payments-api-openapi.yml
+  format: yaml
+  label: Worldpay Manage Payments API
+  slug: worldpay-manage-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worldpay/openapi/worldpay-manage-payments-api-openapi.yml
 - filename: worldpay-payment-queries-api-openapi.yml
   format: yaml
   label: Worldpay Payment Queries API

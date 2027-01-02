@@ -41,7 +41,7 @@ source_yaml_url: https://artifacts.apis.io/dagger/agentic-access/dagger-agentic-
 summary_line: 2 operations · 1 acting
 tags:
 - Build Automation
-- BuildKit
+- Build Kit
 - CI/CD
 - Containers
 - DAG

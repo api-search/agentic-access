@@ -84,4 +84,8 @@ tags:
 - Image Generation
 - LLM
 - Storytelling
+- AI Image Generation
+- Story Generation
+- Anime Art
+- Creative Tools
 ---

@@ -4,6 +4,12 @@ action_class_counts:
   acting: 21
   connected: 22
 api_specs:
+- filename: linkace-openapi.yml
+  format: yaml
+  label: LinkAce API
+  slug: linkace-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linkace/openapi/linkace-openapi.yml
 - filename: linkace-bulk-api-openapi.yml
   format: yaml
   label: LinkAce Bulk API
@@ -52,6 +58,12 @@ api_specs:
   slug: linkace-trash-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/linkace/openapi/linkace-trash-api-openapi.yml
+- filename: linkace-linkace-api-api-openapi.yml
+  format: yaml
+  label: LinkAce LinkAce API
+  slug: linkace-linkace-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linkace/openapi/linkace-linkace-api-api-openapi.yml
 consequence_counts:
   read: 22
   write: 21

@@ -33,6 +33,24 @@ api_specs:
   slug: thegamesdb-publishers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/thegamesdb/openapi/thegamesdb-publishers-api-openapi.yml
+- filename: thegamesdb-countries-api-openapi.yml
+  format: yaml
+  label: TheGamesDB Countries API
+  slug: thegamesdb-countries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thegamesdb/openapi/thegamesdb-countries-api-openapi.yml
+- filename: thegamesdb-regions-api-openapi.yml
+  format: yaml
+  label: TheGamesDB Regions API
+  slug: thegamesdb-regions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thegamesdb/openapi/thegamesdb-regions-api-openapi.yml
+- filename: thegamesdb-utility-api-openapi.yml
+  format: yaml
+  label: TheGamesDB Utility API
+  slug: thegamesdb-utility-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thegamesdb/openapi/thegamesdb-utility-api-openapi.yml
 consequence_counts:
   read: 26
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

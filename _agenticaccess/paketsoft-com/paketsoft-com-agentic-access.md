@@ -80,5 +80,11 @@ source_yaml: "generated: '2026-11-16'\nmethod: generated\nsource: openapi/pakets
 source_yaml_url: https://artifacts.apis.io/paketsoft-com/agentic-access/paketsoft-com-agentic-access.yml
 summary_line: 20 operations · 9 acting
 tags:
-- Company
+- E-Commerce
+- Turkish
+- Store
+- Webhook
+- MCP
+- Order
+- Inventory
 ---

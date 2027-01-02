@@ -10,6 +10,12 @@ api_specs:
   slug: google-cloud-error-reporting-projects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-error-reporting/openapi/google-cloud-error-reporting-projects-api-openapi.yml
+- filename: google-cloud-error-reporting-v1beta1-api-openapi.yml
+  format: yaml
+  label: Google Cloud Error Reporting V1beta1 API
+  slug: google-cloud-error-reporting-v1beta1-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-error-reporting/openapi/google-cloud-error-reporting-v1beta1-api-openapi.yml
 consequence_counts:
   read: 3
   write: 3

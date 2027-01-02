@@ -255,7 +255,7 @@ tags:
 - AI Agents
 - Agent Harnesses
 - Agent Runtimes
-- Sandboxes
+- Sandbox
 - Developer Tools
 - Y Combinator
 ---

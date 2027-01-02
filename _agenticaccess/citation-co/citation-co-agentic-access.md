@@ -142,7 +142,7 @@ summary_line: 47 operations · 26 acting · 1 human-in-the-loop
 tags:
 - Citations
 - Bibliography
-- WritingTool
+- Writing Tool
 - Academic
 - Productivity
 ---

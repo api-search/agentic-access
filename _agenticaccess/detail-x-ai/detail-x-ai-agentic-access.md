@@ -1,0 +1,59 @@
+---
+acting_count: 13
+action_class_counts:
+  acting: 13
+  connected: 16
+api_specs:
+- filename: detail-x-ai-openapi.yml
+  format: yaml
+  label: Detail-X Public API
+  slug: detail-x-public-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/detail-x-ai/openapi/detail-x-ai-openapi.yml
+consequence_counts:
+  read: 16
+  write: 13
+description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
+human_in_the_loop: 0
+kind: agentic-access
+layout: agentic-access
+method: generated
+name: Detail-X Agentic Access
+name_suffix: Agentic Access
+notable_actions: []
+operation_count: 29
+overview: 'Detail-X exposes 29 API operations that an AI agent could call, of which 13 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+
+
+  By consequence: 16 read and 13 write.
+
+
+  Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
+provider_name: Detail-X
+provider_slug: detail-x-ai
+slug: detail-x-ai-agentic-access
+source_filename: detail-x-ai-agentic-access.yml
+source_heading: Agentic Access
+source_url: ''
+source_yaml: "generated: '2026-12-24'\nmethod: generated\nsource: openapi/detail-x-ai-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 29\n  by_action_class:\n    connected: 16\n    acting: 13\n  by_consequence:\n    read: 16\n    write: 13\n  human_in_the_loop_required: 0\noperations:\n- path: /api/v1/auth/me\n  method: get\n  operationId: read_users_me_api_v1_auth_me_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/developer/generations/{generation_id}\n  method: get\n  operationId: detail_api_v1_developer_generations__generation_id__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n\
+  \    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/developer/generations\n  method: post\n  operationId: create_api_v1_developer_generations_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/generation-capabilities\n  method: get\n  operationId: capabilities_api_v1_generation_capabilities_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/generation-capacity\n  method: get\n  operationId: capacity_api_v1_generation_capacity_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/generation-estimates\n \
+  \ method: post\n  operationId: estimates_api_v1_generation_estimates_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/generations\n  method: post\n  operationId: create_api_v1_generations_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/generations\n  method: get\n  operationId: history_api_v1_generations_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/generation-batch-estimates\n\
+  \  method: post\n  operationId: batch_estimates_api_v1_generation_batch_estimates_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/generation-batches\n  method: post\n  operationId: create_batch_api_v1_generation_batches_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/generation-history\n  method: get\n  operationId: records_api_v1_generation_history_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
+  - path: /api/v1/generations/{generation_id}\n  method: get\n  operationId: detail_api_v1_generations__generation_id__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/generations/{generation_id}\n  method: delete\n  operationId: remove_api_v1_generations__generation_id__delete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/frame-previews\n  method: get\n  operationId: list_frame_previews_api_v1_frame_previews_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/uploads\n  method: get\n  operationId: list_uploads_api_v1_uploads_get\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/upload-policy\n  method: get\n  operationId: upload_policy_api_v1_upload_policy_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/upload-sessions\n  method: post\n  operationId: start_upload_api_v1_upload_sessions_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/upload-sessions\n  method: get\n  operationId: list_sessions_api_v1_upload_sessions_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl:\
+  \ 3600\n    audit: none\n- path: /api/v1/upload-sessions/{session_id}\n  method: get\n  operationId: session_detail_api_v1_upload_sessions__session_id__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/upload-sessions/{session_id}/parts\n  method: post\n  operationId: sign_parts_api_v1_upload_sessions__session_id__parts_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/upload-sessions/{session_id}/thumbnail\n  method: post\n  operationId: sign_thumbnail_api_v1_upload_sessions__session_id__thumbnail_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n\
+  \      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/upload-sessions/{session_id}/resume\n  method: post\n  operationId: resume_upload_api_v1_upload_sessions__session_id__resume_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/upload-sessions/{session_id}/complete\n  method: post\n  operationId: complete_upload_api_v1_upload_sessions__session_id__complete_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
+  - path: /api/v1/upload-sessions/{session_id}/cancel\n  method: post\n  operationId: cancel_upload_api_v1_upload_sessions__session_id__cancel_post\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/uploads/{upload_id}\n  method: get\n  operationId: detail_api_v1_uploads__upload_id__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/uploads/{upload_id}\n  method: delete\n  operationId: remove_upload_api_v1_uploads__upload_id__delete\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n   \
+  \   triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/media-deletions\n  method: get\n  operationId: deletion_status_api_v1_media_deletions_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/media-deletions/{deletion_id}\n  method: get\n  operationId: deletion_detail_api_v1_media_deletions__deletion_id__get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/billing/transactions\n  method: get\n  operationId: transactions_api_v1_billing_transactions_get\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml_url: https://artifacts.apis.io/detail-x-ai/agentic-access/detail-x-ai-agentic-access.yml
+summary_line: 29 operations · 13 acting
+tags:
+- Company
+- Video
+- Video Upscaling
+- Artificial Intelligence
+- Super Resolution
+- Frame Interpolation
+- Media Processing
+- MCP
+---

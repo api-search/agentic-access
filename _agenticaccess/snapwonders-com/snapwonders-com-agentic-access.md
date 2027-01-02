@@ -61,7 +61,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: snapwonders-com Agentic Access
+name: snapWONDERS Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -70,14 +70,14 @@ notable_actions:
   method: POST
   path: /api/upload
 operation_count: 33
-overview: 'snapwonders-com exposes 33 API operations that an AI agent could call, of which 13 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'snapWONDERS exposes 33 API operations that an AI agent could call, of which 13 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 20 read, 12 write, and 1 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: snapwonders-com
+provider_name: snapWONDERS
 provider_slug: snapwonders-com
 slug: snapwonders-com-agentic-access
 source_filename: snapwonders-com-agentic-access.yml

@@ -3,18 +3,6 @@ acting_count: 0
 action_class_counts:
   connected: 11
 api_specs:
-- filename: sportsgameodds-account-api-openapi.yml
-  format: yaml
-  label: SportsGameOdds Account API
-  slug: sportsgameodds-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-account-api-openapi.yml
-- filename: sportsgameodds-events-api-openapi.yml
-  format: yaml
-  label: SportsGameOdds Events API
-  slug: sportsgameodds-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-events-api-openapi.yml
 - filename: sportsgameodds-leagues-api-openapi.yml
   format: yaml
   label: SportsGameOdds Leagues API
@@ -51,6 +39,18 @@ api_specs:
   slug: sportsgameodds-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-teams-api-openapi.yml
+- filename: sportsgameodds-account-api-openapi.yml
+  format: yaml
+  label: SportsGameOdds Account API
+  slug: sportsgameodds-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-account-api-openapi.yml
+- filename: sportsgameodds-events-api-openapi.yml
+  format: yaml
+  label: SportsGameOdds Events API
+  slug: sportsgameodds-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-events-api-openapi.yml
 consequence_counts:
   read: 11
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

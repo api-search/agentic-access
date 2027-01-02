@@ -4,24 +4,6 @@ action_class_counts:
   acting: 6
   connected: 5
 api_specs:
-- filename: spider-cloud-crawling-api-openapi.yml
-  format: yaml
-  label: Spider Crawling API
-  slug: spider-cloud-crawling-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-crawling-api-openapi.yml
-- filename: spider-cloud-data-api-openapi.yml
-  format: yaml
-  label: Spider Data API
-  slug: spider-cloud-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-data-api-openapi.yml
-- filename: spider-cloud-fetch-api-openapi.yml
-  format: yaml
-  label: Spider Fetch API
-  slug: spider-cloud-fetch-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-fetch-api-openapi.yml
 - filename: spider-cloud-links-api-openapi.yml
   format: yaml
   label: Spider Links API
@@ -58,6 +40,48 @@ api_specs:
   slug: spider-cloud-unblocker-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-unblocker-api-openapi.yml
+- filename: spider-cloud-account-api-openapi.yml
+  format: yaml
+  label: Spider Account API
+  slug: spider-cloud-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-account-api-openapi.yml
+- filename: spider-cloud-ai-api-openapi.yml
+  format: yaml
+  label: Spider AI API
+  slug: spider-cloud-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-ai-api-openapi.yml
+- filename: spider-cloud-core-api-openapi.yml
+  format: yaml
+  label: Spider Core API
+  slug: spider-cloud-core-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-core-api-openapi.yml
+- filename: spider-cloud-crawling-api-openapi.yml
+  format: yaml
+  label: Spider Crawling API
+  slug: spider-cloud-crawling-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-crawling-api-openapi.yml
+- filename: spider-cloud-data-api-openapi.yml
+  format: yaml
+  label: Spider Data API
+  slug: spider-cloud-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-data-api-openapi.yml
+- filename: spider-cloud-fetch-api-openapi.yml
+  format: yaml
+  label: Spider Fetch API
+  slug: spider-cloud-fetch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-fetch-api-openapi.yml
+- filename: spider-cloud-unlimited-api-openapi.yml
+  format: yaml
+  label: Spider Unlimited API
+  slug: spider-cloud-unlimited-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/spider-cloud/openapi/spider-cloud-unlimited-api-openapi.yml
 consequence_counts:
   read: 5
   write: 6

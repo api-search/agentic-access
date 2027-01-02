@@ -68,6 +68,6 @@ summary_line: 10 operations · 4 acting
 tags:
 - Company
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Automation
 ---

@@ -3,6 +3,25 @@ acting_count: 1
 action_class_counts:
   acting: 1
   connected: 8
+api_specs:
+- filename: vibe-audit-getingeniousai-com-audits-api-openapi.yml
+  format: yaml
+  label: Ingenious AI Audits API
+  slug: vibe-audit-getingeniousai-com-audits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibe-audit-getingeniousai-com/openapi/vibe-audit-getingeniousai-com-audits-api-openapi.yml
+- filename: vibe-audit-getingeniousai-com-health-api-openapi.yml
+  format: yaml
+  label: Ingenious AI Health API
+  slug: vibe-audit-getingeniousai-com-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibe-audit-getingeniousai-com/openapi/vibe-audit-getingeniousai-com-health-api-openapi.yml
+- filename: vibe-audit-getingeniousai-com-usage-api-openapi.yml
+  format: yaml
+  label: Ingenious AI Usage API
+  slug: vibe-audit-getingeniousai-com-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibe-audit-getingeniousai-com/openapi/vibe-audit-getingeniousai-com-usage-api-openapi.yml
 consequence_counts:
   read: 8
   write: 1

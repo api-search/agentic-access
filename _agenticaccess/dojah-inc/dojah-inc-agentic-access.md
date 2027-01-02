@@ -190,7 +190,7 @@ tags:
 - Identity Verification
 - KYC
 - AML
-- Anti-Fraud
+- Fraud Prevention
 - Biometrics
 - Compliance
 - Africa

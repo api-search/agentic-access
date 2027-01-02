@@ -28,6 +28,78 @@ api_specs:
   slug: paga-reference-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paga/openapi/paga-reference-api-openapi.yml
+- filename: paga-airtime-and-data-api-openapi.yml
+  format: yaml
+  label: Paga Airtime and data API
+  slug: paga-airtime-and-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-airtime-and-data-api-openapi.yml
+- filename: paga-bank-transfer-ach-wire-and-swift-api-openapi.yml
+  format: yaml
+  label: Paga Bank Transfer (ACH, Wire and Swift) API
+  slug: paga-bank-transfer-ach-wire-and-swift-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-bank-transfer-ach-wire-and-swift-api-openapi.yml
+- filename: paga-bank-ussd-api-openapi.yml
+  format: yaml
+  label: Paga Bank USSD API
+  slug: paga-bank-ussd-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-bank-ussd-api-openapi.yml
+- filename: paga-bill-payment-api-openapi.yml
+  format: yaml
+  label: Paga Bill payment API
+  slug: paga-bill-payment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-bill-payment-api-openapi.yml
+- filename: paga-checkout-api-openapi.yml
+  format: yaml
+  label: Paga Checkout API
+  slug: paga-checkout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-checkout-api-openapi.yml
+- filename: paga-direct-debit-open-banking-api-openapi.yml
+  format: yaml
+  label: Paga Direct Debit (Open Banking) API
+  slug: paga-direct-debit-open-banking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-direct-debit-open-banking-api-openapi.yml
+- filename: paga-dynamic-virtual-account-api-openapi.yml
+  format: yaml
+  label: Paga Dynamic virtual account API
+  slug: paga-dynamic-virtual-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-dynamic-virtual-account-api-openapi.yml
+- filename: paga-money-transfer-api-openapi.yml
+  format: yaml
+  label: Paga Money transfer API
+  slug: paga-money-transfer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-money-transfer-api-openapi.yml
+- filename: paga-paga-wallet-api-openapi.yml
+  format: yaml
+  label: Paga Paga Wallet API
+  slug: paga-paga-wallet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-paga-wallet-api-openapi.yml
+- filename: paga-refunds-api-openapi.yml
+  format: yaml
+  label: Paga Refunds API
+  slug: paga-refunds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-refunds-api-openapi.yml
+- filename: paga-subsidiary-accounts-api-openapi.yml
+  format: yaml
+  label: Paga Subsidiary Accounts API
+  slug: paga-subsidiary-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-subsidiary-accounts-api-openapi.yml
+- filename: paga-your-business-account-api-openapi.yml
+  format: yaml
+  label: Paga Your business account API
+  slug: paga-your-business-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-your-business-account-api-openapi.yml
 consequence_counts:
   physical: 13
   read: 6

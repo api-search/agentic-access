@@ -4,42 +4,42 @@ action_class_counts:
   acting: 6
   connected: 7
 api_specs:
-- filename: mailsenpai-account-api-openapi.yml
-  format: yaml
-  label: SMTP Senpai (MailSenpai) Account API
-  slug: mailsenpai-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-account-api-openapi.yml
 - filename: mailsenpai-log-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Log API
+  label: SMTP Senpai Log API
   slug: mailsenpai-log-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-log-api-openapi.yml
 - filename: mailsenpai-sending-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Sending API
+  label: SMTP Senpai Sending API
   slug: mailsenpai-sending-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-sending-api-openapi.yml
 - filename: mailsenpai-suppression-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Suppression API
+  label: SMTP Senpai Suppression API
   slug: mailsenpai-suppression-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-suppression-api-openapi.yml
 - filename: mailsenpai-webhooks-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Webhooks API
+  label: SMTP Senpai Webhooks API
   slug: mailsenpai-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-webhooks-api-openapi.yml
 - filename: mailsenpai-website-forms-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Website forms API
+  label: SMTP Senpai Website forms API
   slug: mailsenpai-website-forms-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-website-forms-api-openapi.yml
+- filename: mailsenpai-account-api-openapi.yml
+  format: yaml
+  label: MailSenpai Account API
+  slug: mailsenpai-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-account-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 7
@@ -49,7 +49,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: SMTP Senpai (MailSenpai) Agentic Access
+name: MailSenpai Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -63,14 +63,14 @@ notable_actions:
   method: POST
   path: /webhook/prova
 operation_count: 13
-overview: 'SMTP Senpai (MailSenpai) exposes 13 API operations that an AI agent could call, of which 6 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'MailSenpai exposes 13 API operations that an AI agent could call, of which 6 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 7 read, 4 write, and 2 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: SMTP Senpai (MailSenpai)
+provider_name: MailSenpai
 provider_slug: mailsenpai
 slug: mailsenpai-agentic-access
 source_filename: mailsenpai-agentic-access.yml
@@ -85,8 +85,8 @@ source_yaml_url: https://artifacts.apis.io/mailsenpai/agentic-access/mailsenpai-
 summary_line: 13 operations · 6 acting
 tags:
 - Email Marketing
-- B2B outreach
 - SMTP relay
 - Artificial Intelligence
 - Newsletter platform
+- Transactional Email
 ---

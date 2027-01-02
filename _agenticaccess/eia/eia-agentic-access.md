@@ -58,6 +58,12 @@ api_specs:
   slug: eia-ng-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/eia/openapi/eia-ng-api-openapi.yml
+- filename: eia-pet-api-openapi.yml
+  format: yaml
+  label: EIA PET API
+  slug: eia-pet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eia/openapi/eia-pet-api-openapi.yml
 - filename: eia-nuc-status-api-openapi.yml
   format: yaml
   label: EIA NUC STATUS API
@@ -207,4 +213,8 @@ tags:
 - Government
 - Open Data
 - Energy Statistics
+- Federal Government
+- Data
+- Statistics
+- Power Generation
 ---

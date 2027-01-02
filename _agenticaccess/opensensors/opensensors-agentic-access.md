@@ -49,7 +49,7 @@ summary_line: 7 operations · 1 acting
 tags:
 - Company
 - Workplace Analytics
-- RealEstateTech
+- Real Estate Tech
 - IoT
 - Data Analytics
 ---

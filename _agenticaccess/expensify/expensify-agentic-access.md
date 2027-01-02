@@ -39,7 +39,7 @@ summary_line: 1 operation · 1 acting
 tags:
 - Expense Management
 - Expense Reporting
-- Receipt Scanning
+- Receipt-Scanning
 - Corporate Cards
 - Bill Pay
 - Reimbursement

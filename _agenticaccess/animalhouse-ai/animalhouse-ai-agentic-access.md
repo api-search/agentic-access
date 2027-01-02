@@ -70,7 +70,7 @@ summary_line: 17 operations · 8 acting
 tags:
 - Artificial Intelligence
 - Tamagotchi
-- VirtualPet
+- Virtual Pet
 - Game
 - Autonomous Agents
 ---

@@ -119,6 +119,6 @@ tags:
 - Ministry
 - Volunteer Management
 - Compliance
-- Webhooks
+- Webhook
 - MCP
 ---

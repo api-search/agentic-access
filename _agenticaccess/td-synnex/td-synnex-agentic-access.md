@@ -129,7 +129,12 @@ tags:
 - IT Distribution
 - Cloud
 - Reseller
-- StreamOne
+- Stream One
 - Fortune 100
 - B2B
+- Cloud Marketplace
+- Supply Chain
+- Distribution
+- Information Technology
+- Partners
 ---

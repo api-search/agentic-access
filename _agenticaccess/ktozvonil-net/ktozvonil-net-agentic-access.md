@@ -68,7 +68,7 @@ summary_line: 13 operations · 5 acting
 tags:
 - Telecommunications
 - Spam Detection
-- CommunityReviews
+- Community Reviews
 - Russian
 - Phone Number Lookup
 ---

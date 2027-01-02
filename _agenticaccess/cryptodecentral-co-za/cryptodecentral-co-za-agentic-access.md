@@ -4,18 +4,6 @@ action_class_counts:
   acting: 1
   connected: 13
 api_specs:
-- filename: cryptodecentral-co-za-content-api-openapi.yml
-  format: yaml
-  label: CryptoDecentral Content API
-  slug: cryptodecentral-co-za-content-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cryptodecentral-co-za/openapi/cryptodecentral-co-za-content-api-openapi.yml
-- filename: cryptodecentral-co-za-directory-api-openapi.yml
-  format: yaml
-  label: CryptoDecentral Directory API
-  slug: cryptodecentral-co-za-directory-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cryptodecentral-co-za/openapi/cryptodecentral-co-za-directory-api-openapi.yml
 - filename: cryptodecentral-co-za-discovery-api-openapi.yml
   format: yaml
   label: CryptoDecentral Discovery API
@@ -28,6 +16,18 @@ api_specs:
   slug: cryptodecentral-co-za-meta-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cryptodecentral-co-za/openapi/cryptodecentral-co-za-meta-api-openapi.yml
+- filename: cryptodecentral-co-za-content-api-openapi.yml
+  format: yaml
+  label: CryptoDecentral Content API
+  slug: cryptodecentral-co-za-content-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptodecentral-co-za/openapi/cryptodecentral-co-za-content-api-openapi.yml
+- filename: cryptodecentral-co-za-directory-api-openapi.yml
+  format: yaml
+  label: CryptoDecentral Directory API
+  slug: cryptodecentral-co-za-directory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptodecentral-co-za/openapi/cryptodecentral-co-za-directory-api-openapi.yml
 consequence_counts:
   read: 13
   write: 1

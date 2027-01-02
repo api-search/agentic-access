@@ -153,7 +153,7 @@ tags:
 - Bioinformatics
 - Ancestry
 - Precision Medicine
-- polygenic-risk-score
+- Polygenic Risk Score
 - Clinical Laboratory
 - Genetic Testing
 - Biobank

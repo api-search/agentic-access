@@ -287,7 +287,7 @@ summary_line: 142 operations · 85 acting · 3 human-in-the-loop
 tags:
 - Company
 - AI Agents
-- Human-in-the-Loop
+- Human-in-the-loop
 - Approvals
 - MCP
 - Agent Governance

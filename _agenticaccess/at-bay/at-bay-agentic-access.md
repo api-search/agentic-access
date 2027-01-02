@@ -69,7 +69,7 @@ summary_line: 12 operations · 7 acting
 tags:
 - Insurance
 - Cyber Insurance
-- InsurSec
+- Insur Sec
 - Insurtech
 - Tech E&O
 - Professional Liability

@@ -47,9 +47,8 @@ source_yaml_url: https://artifacts.apis.io/usetested-com/agentic-access/useteste
 summary_line: 5 operations · 1 acting
 tags:
 - Directory
-- API
 - Testing
-- On‑chain
+- Onchain
 - Agent Services
 - Machine Payments
 ---

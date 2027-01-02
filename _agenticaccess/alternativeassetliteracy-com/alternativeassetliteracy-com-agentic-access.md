@@ -2,13 +2,6 @@
 acting_count: 0
 action_class_counts:
   connected: 2
-api_specs:
-- filename: original.json
-  format: json
-  label: Alternative Asset Literacy API
-  slug: alternative-asset-literacy-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alternativeassetliteracy-com/openapi/original.json
 consequence_counts:
   read: 2
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

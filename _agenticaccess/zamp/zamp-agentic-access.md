@@ -4,12 +4,6 @@ action_class_counts:
   acting: 4
   connected: 5
 api_specs:
-- filename: zamp-openapi-generated.yml
-  format: yaml
-  label: Zamp API
-  slug: zamp-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zamp/openapi/_ae-authored/zamp-openapi-generated.yml
 - filename: zamp-addresses-api-openapi.yml
   format: yaml
   label: Zamp Addresses API

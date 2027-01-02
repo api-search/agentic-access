@@ -265,7 +265,7 @@ summary_line: 274 operations · 170 acting · 20 human-in-the-loop
 tags:
 - Directory
 - psilocybin centers
-- natural medicine
+- Natural Medicine
 - state program guides
 - license records
 ---

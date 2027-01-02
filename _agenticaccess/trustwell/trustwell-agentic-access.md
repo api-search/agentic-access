@@ -73,7 +73,7 @@ source_yaml: "generated: '2026-07-15'\nmethod: generated\nsource: openapi/trustw
 source_yaml_url: https://artifacts.apis.io/trustwell/agentic-access/trustwell-agentic-access.yml
 summary_line: 15 operations · 5 acting
 tags:
-- FoodIndustry
+- Food Industry
 - Food Safety
 - Nutrition
 - Supply Chain

@@ -69,6 +69,54 @@ api_specs:
   slug: openf1-weather-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openf1/openapi/openf1-weather-api-openapi.yml
+- filename: openf1-fastapi-api-openapi.yml
+  format: yaml
+  label: OpenF1 Fast API
+  slug: openf1-fastapi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-fastapi-api-openapi.yml
+- filename: openf1-metrics-api-openapi.yml
+  format: yaml
+  label: OpenF1 Metrics API
+  slug: openf1-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-metrics-api-openapi.yml
+- filename: openf1-mqtt-api-openapi.yml
+  format: yaml
+  label: OpenF1 Mqtt API
+  slug: openf1-mqtt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-mqtt-api-openapi.yml
+- filename: openf1-race-lap-api-openapi.yml
+  format: yaml
+  label: OpenF1 Race Lap API
+  slug: openf1-race-lap-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-race-lap-api-openapi.yml
+- filename: openf1-stripe-api-openapi.yml
+  format: yaml
+  label: OpenF1 Stripe API
+  slug: openf1-stripe-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-stripe-api-openapi.yml
+- filename: openf1-subscription-cancel-api-openapi.yml
+  format: yaml
+  label: OpenF1 Subscription Cancel API
+  slug: openf1-subscription-cancel-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-subscription-cancel-api-openapi.yml
+- filename: openf1-subscription-success-api-openapi.yml
+  format: yaml
+  label: OpenF1 Subscription Success API
+  slug: openf1-subscription-success-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-subscription-success-api-openapi.yml
+- filename: openf1-token-api-openapi.yml
+  format: yaml
+  label: OpenF1 Token API
+  slug: openf1-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-token-api-openapi.yml
 consequence_counts:
   read: 13
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

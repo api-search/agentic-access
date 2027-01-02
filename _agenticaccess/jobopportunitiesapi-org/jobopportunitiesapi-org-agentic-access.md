@@ -6,8 +6,8 @@ action_class_counts:
 api_specs:
 - filename: jobopportunitiesapi-org-companies-api-openapi.yml
   format: yaml
-  label: jobopportunitiesapi-org Companies API
-  slug: jobopportunitiesapi-org-companies-api
+  label: Job Opportunities API
+  slug: jobopportunitiesapi-org-main-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jobopportunitiesapi-org/openapi/jobopportunitiesapi-org-companies-api-openapi.yml
 - filename: jobopportunitiesapi-org-jobs-api-openapi.yml

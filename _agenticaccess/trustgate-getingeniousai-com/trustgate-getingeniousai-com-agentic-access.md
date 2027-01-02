@@ -3,6 +3,13 @@ acting_count: 3
 action_class_counts:
   acting: 3
   connected: 4
+api_specs:
+- filename: trustgate-getingeniousai-com-openapi.yml
+  format: yaml
+  label: TrustGate API
+  slug: trustgate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trustgate-getingeniousai-com/openapi/trustgate-getingeniousai-com-openapi.yml
 consequence_counts:
   read: 4
   safety-critical: 1

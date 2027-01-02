@@ -380,9 +380,9 @@ source_yaml: "generated: '2026-11-10'\nmethod: generated\nsource: openapi/drinke
 source_yaml_url: https://artifacts.apis.io/drinkedin-net/agentic-access/drinkedin-net-agentic-access.yml
 summary_line: 205 operations · 69 acting · 1 human-in-the-loop
 tags:
-- NightOut
+- Night Out
 - Artificial Intelligence
-- BarData
+- Bar Data
 - MCP
 - Cocktail
 ---

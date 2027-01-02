@@ -222,7 +222,7 @@ tags:
 - Data Enrichment
 - Deliverability
 - CRM
-- Multichannel Messaging
+- Multi-channel Messaging
 - Webhook
 - MCP
 - A2A

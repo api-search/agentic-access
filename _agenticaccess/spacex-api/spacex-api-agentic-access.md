@@ -107,4 +107,6 @@ tags:
 - Aerospace
 - Launches
 - SpaceX
+- Rockets
+- Satellite
 ---

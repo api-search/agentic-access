@@ -123,6 +123,6 @@ tags:
 - Company
 - IVIVE
 - Drug Discovery
-- HepaticClearance
+- Hepatic Clearance
 - Open Source
 ---

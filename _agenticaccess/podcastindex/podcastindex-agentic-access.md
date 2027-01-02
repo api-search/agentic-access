@@ -78,18 +78,18 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: PodcastIndex Agentic Access
+name: Podcast Index LLC Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 52
-overview: 'PodcastIndex exposes 52 API operations that an AI agent could call, of which 4 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Podcast Index LLC exposes 52 API operations that an AI agent could call, of which 4 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 48 read and 4 write.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: PodcastIndex
+provider_name: Podcast Index LLC
 provider_slug: podcastindex
 slug: podcastindex-agentic-access
 source_filename: podcastindex-agentic-access.yml
@@ -115,4 +115,6 @@ tags:
 - Podcast Index
 - Discovery
 - Open Data
+- OpenAPI
+- Free
 ---

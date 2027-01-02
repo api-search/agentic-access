@@ -4,12 +4,6 @@ action_class_counts:
   acting: 88
   connected: 73
 api_specs:
-- filename: crossmint-wallets-api-openapi.yml
-  format: yaml
-  label: Crossmint Wallets API
-  slug: crossmint-wallets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crossmint/openapi/crossmint-wallets-api-openapi.yml
 - filename: crossmint-actions-api-openapi.yml
   format: yaml
   label: Crossmint Actions API
@@ -160,6 +154,12 @@ api_specs:
   slug: crossmint-verifiable-credentials-types-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crossmint/openapi/crossmint-verifiable-credentials-types-api-openapi.yml
+- filename: crossmint-wallets-api-openapi.yml
+  format: yaml
+  label: Crossmint Wallets API
+  slug: crossmint-wallets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crossmint/openapi/crossmint-wallets-api-openapi.yml
 consequence_counts:
   physical: 25
   read: 73

@@ -290,8 +290,7 @@ tags:
 - Company
 - AI Agents
 - MCP
-- Model Context Protocol
-- Integrations
+- Integration
 - Automation
 - Open Source
 - Developer Tools

@@ -53,11 +53,11 @@ tags:
 - Open Data
 - Dart
 - kospi
-- kosdaq
+- KOSDAQ
 - konex
 - Filings
 - Stocks
 - MCP
-- Llms.txt
+- llms.txt
 - OpenAPI
 ---

@@ -28,12 +28,6 @@ api_specs:
   slug: unity-build-targets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/unity/openapi/unity-build-targets-api-openapi.yml
-- filename: unity-builds-api-openapi.yml
-  format: yaml
-  label: Unity Builds API
-  slug: unity-builds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/unity/openapi/unity-builds-api-openapi.yml
 - filename: unity-config-api-openapi.yml
   format: yaml
   label: Unity Config API
@@ -130,12 +124,6 @@ api_specs:
   slug: unity-player-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/unity/openapi/unity-player-data-api-openapi.yml
-- filename: unity-players-api-openapi.yml
-  format: yaml
-  label: Unity Players API
-  slug: unity-players-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/unity/openapi/unity-players-api-openapi.yml
 - filename: unity-purchases-api-openapi.yml
   format: yaml
   label: Unity Purchases API
@@ -190,6 +178,18 @@ api_specs:
   slug: unity-tickets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/unity/openapi/unity-tickets-api-openapi.yml
+- filename: unity-builds-api-openapi.yml
+  format: yaml
+  label: Unity Builds API
+  slug: unity-builds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unity/openapi/unity-builds-api-openapi.yml
+- filename: unity-players-api-openapi.yml
+  format: yaml
+  label: Unity Players API
+  slug: unity-players-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unity/openapi/unity-players-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 39

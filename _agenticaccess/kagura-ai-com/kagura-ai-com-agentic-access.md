@@ -571,7 +571,7 @@ source_yaml: "generated: '2026-11-13'\nmethod: generated\nsource: openapi/kagura
 source_yaml_url: https://artifacts.apis.io/kagura-ai-com/agentic-access/kagura-ai-com-agentic-access.yml
 summary_line: 358 operations · 188 acting · 17 human-in-the-loop
 tags:
-- Shared-Memory
+- Shared Memory
 - AI Agents
 - Cloud Platform
 - Dashboards

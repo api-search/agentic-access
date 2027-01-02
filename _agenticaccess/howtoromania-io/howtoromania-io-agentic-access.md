@@ -64,6 +64,12 @@ api_specs:
   slug: howtoromania-io-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/howtoromania-io/openapi/howtoromania-io-validation-api-openapi.yml
+- filename: howtoromania-io-base-data-free-api-openapi.yml
+  format: yaml
+  label: HowToRomania Base data (free) API
+  slug: howtoromania-io-base-data-free-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/howtoromania-io/openapi/howtoromania-io-base-data-free-api-openapi.yml
 consequence_counts:
   physical: 3
   read: 20

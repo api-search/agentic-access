@@ -47,7 +47,7 @@ source_yaml_url: https://artifacts.apis.io/free-sign-com/agentic-access/free-sig
 summary_line: 2 operations · 1 acting
 tags:
 - E-Signature
-- FreeSoftware
-- BrowserApp
+- Free Software
+- Browser App
 - Open Source
 ---

@@ -4,12 +4,6 @@ action_class_counts:
   acting: 30
   connected: 26
 api_specs:
-- filename: arcade-dev-admin-api-openapi.yml
-  format: yaml
-  label: arcade-dev Admin API
-  slug: arcade-dev-admin-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arcade-dev/openapi/arcade-dev-admin-api-openapi.yml
 - filename: arcade-dev-authorization-api-openapi.yml
   format: yaml
   label: arcade-dev Authorization API
@@ -46,9 +40,15 @@ api_specs:
   slug: arcade-dev-plugins-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arcade-dev/openapi/arcade-dev-plugins-api-openapi.yml
+- filename: arcade-dev-admin-api-openapi.yml
+  format: yaml
+  label: Arcade.dev Admin API
+  slug: arcade-dev-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcade-dev/openapi/arcade-dev-admin-api-openapi.yml
 - filename: arcade-dev-tools-api-openapi.yml
   format: yaml
-  label: arcade-dev Tools API
+  label: Arcade.dev Tools API
   slug: arcade-dev-tools-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arcade-dev/openapi/arcade-dev-tools-api-openapi.yml

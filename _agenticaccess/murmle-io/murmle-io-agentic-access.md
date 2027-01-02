@@ -49,7 +49,7 @@ tags:
 - Quizzes
 - Surveys
 - Q&A
-- Events
+- Event
 - Education
 - MCP
 ---

@@ -147,4 +147,7 @@ summary_line: 21 operations · 19 acting
 tags:
 - Company
 - E-Commerce
+- Retail
+- Latin America
+- Software-as-a-Service
 ---

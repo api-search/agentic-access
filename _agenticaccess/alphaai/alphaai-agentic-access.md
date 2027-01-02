@@ -5,40 +5,52 @@ action_class_counts:
 api_specs:
 - filename: alphaai-calendar-api-openapi.yml
   format: yaml
-  label: AlphaAI Calendar API
+  label: AlphAI Calendar API
   slug: alphaai-calendar-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-calendar-api-openapi.yml
 - filename: alphaai-news-api-openapi.yml
   format: yaml
-  label: AlphaAI News API
+  label: AlphAI News API
   slug: alphaai-news-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-news-api-openapi.yml
 - filename: alphaai-symbols-api-openapi.yml
   format: yaml
-  label: AlphaAI Symbols API
+  label: AlphAI Symbols API
   slug: alphaai-symbols-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-symbols-api-openapi.yml
 - filename: alphaai-coverage-api-openapi.yml
   format: yaml
-  label: AlphaAI Coverage API
+  label: AlphAI Coverage API
   slug: alphaai-coverage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-coverage-api-openapi.yml
 - filename: alphaai-radar-api-openapi.yml
   format: yaml
-  label: AlphaAI Radar API
+  label: AlphAI Radar API
   slug: alphaai-radar-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-radar-api-openapi.yml
 - filename: alphaai-stories-api-openapi.yml
   format: yaml
-  label: AlphaAI Stories API
+  label: AlphAI Stories API
   slug: alphaai-stories-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-stories-api-openapi.yml
+- filename: alphaai-oauth-api-openapi.yml
+  format: yaml
+  label: AlphAI OAuth API
+  slug: alphaai-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alphaai/openapi/alphaai-oauth-api-openapi.yml
+- filename: alphaai-well-known-api-openapi.yml
+  format: yaml
+  label: AlphAI .well Known API
+  slug: alphaai-well-known-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alphaai/openapi/alphaai-well-known-api-openapi.yml
 consequence_counts:
   read: 26
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -46,18 +58,18 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: AlphaAI Agentic Access
+name: AlphAI Agentic Access
 name_suffix: Agentic Access
 notable_actions: []
 operation_count: 26
-overview: 'AlphaAI exposes 26 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'AlphAI exposes 26 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 26 read.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: AlphaAI
+provider_name: AlphAI
 provider_slug: alphaai
 slug: alphaai-agentic-access
 source_filename: alphaai-agentic-access.yml

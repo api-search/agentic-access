@@ -16,6 +16,12 @@ api_specs:
   slug: maileroo-scheduled-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/maileroo/openapi/maileroo-scheduled-api-openapi.yml
+- filename: maileroo-openapi-generated.yml
+  format: yaml
+  label: Maileroo API
+  slug: maileroo-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/maileroo/openapi/_ae-authored/maileroo-openapi-generated.yml
 consequence_counts:
   physical: 3
   read: 1
@@ -64,7 +70,10 @@ source_yaml_url: https://artifacts.apis.io/maileroo/agentic-access/maileroo-agen
 summary_line: 5 operations · 4 acting
 tags:
 - Email
+- Email API
 - Email Delivery
+- Email Testing
+- Inbound Email
 - Marketing Email
 - SMTP
 - Transactional Email

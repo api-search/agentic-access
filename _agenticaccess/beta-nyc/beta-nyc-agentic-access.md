@@ -56,7 +56,7 @@ tags:
 - Company
 - Civic Technology
 - Open Data
-- Nonprofit
+- Non-Profit
 - New York City
 - Government
 - Community

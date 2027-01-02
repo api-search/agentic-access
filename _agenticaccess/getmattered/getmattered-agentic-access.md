@@ -4,6 +4,12 @@ action_class_counts:
   acting: 182
   connected: 120
 api_specs:
+- filename: getmattered-developer-api-openapi.yml
+  format: yaml
+  label: GetMattered Developer API
+  slug: getmattered-developer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getmattered/openapi/getmattered-developer-api-openapi.yml
 - filename: getmattered-achievements-api-openapi.yml
   format: yaml
   label: GetMattered Achievements API

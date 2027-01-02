@@ -88,12 +88,6 @@ api_specs:
   slug: mtn-group-banktech-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-banktech-api-openapi.yml
-- filename: mtn-group-callback-api-openapi.yml
-  format: yaml
-  label: MTN Group Callback API
-  slug: mtn-group-callback-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-callback-api-openapi.yml
 - filename: mtn-group-callmeback-api-openapi.yml
   format: yaml
   label: MTN Group Callmeback API
@@ -178,12 +172,6 @@ api_specs:
   slug: mtn-group-create-customer-preapproval-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-create-customer-preapproval-api-openapi.yml
-- filename: mtn-group-customer-api-openapi.yml
-  format: yaml
-  label: MTN Group Customer API
-  slug: mtn-group-customer-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customer-api-openapi.yml
 - filename: mtn-group-customer-attribute-api-openapi.yml
   format: yaml
   label: MTN Group Customer Attribute API
@@ -220,12 +208,6 @@ api_specs:
   slug: mtn-group-customerbillondemand-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customerbillondemand-api-openapi.yml
-- filename: mtn-group-customers-api-openapi.yml
-  format: yaml
-  label: MTN Group Customers API
-  slug: mtn-group-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customers-api-openapi.yml
 - filename: mtn-group-customertransferservice-api-openapi.yml
   format: yaml
   label: MTN Group Customer Transfer Service API
@@ -274,12 +256,6 @@ api_specs:
   slug: mtn-group-event-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-event-api-openapi.yml
-- filename: mtn-group-events-subscription-api-openapi.yml
-  format: yaml
-  label: MTN Group events subscription API
-  slug: mtn-group-events-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-events-subscription-api-openapi.yml
 - filename: mtn-group-geneysis-eec-tokens-api-openapi.yml
   format: yaml
   label: MTN Group GENEYSIS EEC TOKENS API
@@ -376,12 +352,6 @@ api_specs:
   slug: mtn-group-netflix-integration-controller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-netflix-integration-controller-api-openapi.yml
-- filename: mtn-group-notification-listeners-client-side-api-openapi.yml
-  format: yaml
-  label: MTN Group notification listeners (client side) API
-  slug: mtn-group-notification-listeners-client-side-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-notification-listeners-client-side-api-openapi.yml
 - filename: mtn-group-notifications-api-openapi.yml
   format: yaml
   label: MTN Group Notifications API
@@ -556,12 +526,6 @@ api_specs:
   slug: mtn-group-refund-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-refund-api-openapi.yml
-- filename: mtn-group-registration-api-openapi.yml
-  format: yaml
-  label: MTN Group Registration API
-  slug: mtn-group-registration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-registration-api-openapi.yml
 - filename: mtn-group-reporting-api-openapi.yml
   format: yaml
   label: MTN Group Reporting API
@@ -652,12 +616,6 @@ api_specs:
   slug: mtn-group-simmanagementservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-simmanagementservice-api-openapi.yml
-- filename: mtn-group-status-api-openapi.yml
-  format: yaml
-  label: MTN Group Status API
-  slug: mtn-group-status-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-status-api-openapi.yml
 - filename: mtn-group-submit-withdrawal-request-api-openapi.yml
   format: yaml
   label: MTN Group Submit Withdrawal Request API
@@ -802,18 +760,42 @@ api_specs:
   slug: mtn-group-verify-a-partner-s-financial-resources-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-verify-a-partner-s-financial-resources-api-openapi.yml
+- filename: mtn-group-callback-api-openapi.yml
+  format: yaml
+  label: MTN Group Callback API
+  slug: mtn-group-callback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-callback-api-openapi.yml
 - filename: mtn-group-channel-service-api-openapi.yml
   format: yaml
   label: MTN Group Channel Service API
   slug: mtn-group-channel-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-channel-service-api-openapi.yml
+- filename: mtn-group-customer-api-openapi.yml
+  format: yaml
+  label: MTN Group Customer API
+  slug: mtn-group-customer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customer-api-openapi.yml
 - filename: mtn-group-customer-bill-api-openapi.yml
   format: yaml
   label: MTN Group Customer Bill API
   slug: mtn-group-customer-bill-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customer-bill-api-openapi.yml
+- filename: mtn-group-customers-api-openapi.yml
+  format: yaml
+  label: MTN Group Customers API
+  slug: mtn-group-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customers-api-openapi.yml
+- filename: mtn-group-events-subscription-api-openapi.yml
+  format: yaml
+  label: MTN Group events subscription API
+  slug: mtn-group-events-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-events-subscription-api-openapi.yml
 - filename: mtn-group-financial-account-api-openapi.yml
   format: yaml
   label: MTN Group Financial Account API
@@ -832,12 +814,24 @@ api_specs:
   slug: mtn-group-get-info-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-get-info-api-openapi.yml
+- filename: mtn-group-notification-listeners-client-side-api-openapi.yml
+  format: yaml
+  label: MTN Group notification listeners (client side) API
+  slug: mtn-group-notification-listeners-client-side-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-notification-listeners-client-side-api-openapi.yml
 - filename: mtn-group-order-fulfillment-api-openapi.yml
   format: yaml
   label: MTN Group Order Fulfillment API
   slug: mtn-group-order-fulfillment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-order-fulfillment-api-openapi.yml
+- filename: mtn-group-registration-api-openapi.yml
+  format: yaml
+  label: MTN Group Registration API
+  slug: mtn-group-registration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-registration-api-openapi.yml
 - filename: mtn-group-service-order-api-openapi.yml
   format: yaml
   label: MTN Group Service Order API
@@ -850,6 +844,12 @@ api_specs:
   slug: mtn-group-shopping-cart-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-shopping-cart-api-openapi.yml
+- filename: mtn-group-status-api-openapi.yml
+  format: yaml
+  label: MTN Group Status API
+  slug: mtn-group-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-status-api-openapi.yml
 consequence_counts:
   physical: 46
   read: 205

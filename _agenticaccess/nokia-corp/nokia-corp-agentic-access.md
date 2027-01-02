@@ -263,7 +263,7 @@ tags:
 - Service Router
 - SR OS
 - SR Linux
-- WaveSuite
+- Wave Suite
 - NSP
 - Network Services Platform
 - Network as Code

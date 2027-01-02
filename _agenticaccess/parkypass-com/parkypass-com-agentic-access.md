@@ -69,7 +69,7 @@ source_yaml_url: https://artifacts.apis.io/parkypass-com/agentic-access/parkypas
 summary_line: 30 operations
 tags:
 - Company
-- ThemePark
+- Theme Park
 - Mobile App
 - Travel
 - Disney

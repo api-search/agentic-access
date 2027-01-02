@@ -281,7 +281,7 @@ summary_line: 122 operations · 74 acting · 1 human-in-the-loop
 tags:
 - Company
 - Accounting
-- Crypto
+- Cryptocurrency
 - Finance Operations
 - Bookkeeping
 - Reconciliation

@@ -265,7 +265,7 @@ summary_line: 262 operations · 162 acting · 20 human-in-the-loop
 tags:
 - Foreclosure
 - Housing Counseling
-- LegalAid
+- Legal Aid
 - Public Records
 - Directory
 - Real Estate

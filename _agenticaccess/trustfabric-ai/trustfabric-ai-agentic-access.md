@@ -516,8 +516,7 @@ source_yaml_url: https://artifacts.apis.io/trustfabric-ai/agentic-access/trustfa
 summary_line: 345 operations · 182 acting · 7 human-in-the-loop
 tags:
 - Payments
-- FinTech
-- API
+- Fintech
 - Platform
-- AgenticEconomy
+- Agentic Economy
 ---

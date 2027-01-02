@@ -3,9 +3,15 @@ acting_count: 0
 action_class_counts:
   connected: 1
 api_specs:
+- filename: sunrise-sunset-sunrise-sunset-org-api-api-openapi.yml
+  format: yaml
+  label: Sunrise Sunset Sunrise Sunset.org API
+  slug: sunrise-sunset-sunrise-sunset-org-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sunrise-sunset/openapi/sunrise-sunset-sunrise-sunset-org-api-api-openapi.yml
 - filename: sunrise-sunset-json-api-openapi.yml
   format: yaml
-  label: Sunrise Sunset Json API
+  label: Sunrise Sunset JSON API
   slug: sunrise-sunset-json-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sunrise-sunset/openapi/sunrise-sunset-json-api-openapi.yml
@@ -45,4 +51,5 @@ tags:
 - Weather
 - Geolocation
 - Free
+- Public APIs
 ---

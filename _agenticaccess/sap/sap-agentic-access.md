@@ -34,12 +34,6 @@ api_specs:
   slug: sap-bank-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sap/openapi/sap-bank-accounts-api-openapi.yml
-- filename: sap-business-partners-api-openapi.yml
-  format: yaml
-  label: SAP Business Partners API
-  slug: sap-business-partners-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sap/openapi/sap-business-partners-api-openapi.yml
 - filename: sap-configurations-api-openapi.yml
   format: yaml
   label: SAP Configurations API
@@ -100,6 +94,12 @@ api_specs:
   slug: sap-tax-numbers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sap/openapi/sap-tax-numbers-api-openapi.yml
+- filename: sap-business-partners-api-openapi.yml
+  format: yaml
+  label: SAP Business Partners API
+  slug: sap-business-partners-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap/openapi/sap-business-partners-api-openapi.yml
 consequence_counts:
   physical: 3
   read: 19

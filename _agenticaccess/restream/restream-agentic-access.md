@@ -34,6 +34,12 @@ api_specs:
   slug: restream-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/restream/openapi/restream-user-api-openapi.yml
+- filename: restream-openapi-generated.yml
+  format: yaml
+  label: Restream API
+  slug: restream-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/restream/openapi/_ae-authored/restream-openapi-generated.yml
 consequence_counts:
   read: 11
   write: 3
@@ -73,4 +79,6 @@ tags:
 - Live Streaming
 - Multistreaming
 - Video Streaming
+- WebSocket
+- MCP
 ---

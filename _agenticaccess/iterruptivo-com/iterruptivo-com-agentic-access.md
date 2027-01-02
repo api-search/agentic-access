@@ -99,8 +99,8 @@ source_yaml: "generated: '2026-11-12'\nmethod: generated\nsource: openapi/iterru
 source_yaml_url: https://artifacts.apis.io/iterruptivo-com/agentic-access/iterruptivo-com-agentic-access.yml
 summary_line: 29 operations · 16 acting · 1 human-in-the-loop
 tags:
-- AI‑First
-- SoftwareFactory
+- AI-First
+- Software Factory
 - Enterprise Software
 - EdTech
 - Cybersecurity

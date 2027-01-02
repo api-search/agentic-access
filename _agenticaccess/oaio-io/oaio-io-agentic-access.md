@@ -50,5 +50,4 @@ tags:
 - Fear and Greed Index
 - Financial Data
 - MCP
-- Free API
 ---

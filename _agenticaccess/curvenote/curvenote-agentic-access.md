@@ -86,7 +86,7 @@ source_yaml_url: https://artifacts.apis.io/curvenote/agentic-access/curvenote-ag
 summary_line: 34 operations · 15 acting
 tags:
 - Company
-- Scientific Publishing
+- Scholarly Publishing
 - Research
 - Content Management
 - Open Science

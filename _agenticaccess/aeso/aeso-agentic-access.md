@@ -63,12 +63,6 @@ api_specs:
   slug: aeso-poolparticipantlist-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/aeso/openapi/aeso-poolparticipantlist-api-openapi.yml
-- filename: aeso-price-api-openapi.yml
-  format: yaml
-  label: AESO Price API
-  slug: aeso-price-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/aeso/openapi/aeso-price-api-openapi.yml
 - filename: aeso-unitcommitment-api-openapi.yml
   format: yaml
   label: AESO Unit Commitment API
@@ -81,6 +75,12 @@ api_specs:
   slug: aeso-asset-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/aeso/openapi/aeso-asset-list-api-openapi.yml
+- filename: aeso-price-api-openapi.yml
+  format: yaml
+  label: AESO Price API
+  slug: aeso-price-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aeso/openapi/aeso-price-api-openapi.yml
 consequence_counts:
   read: 16
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

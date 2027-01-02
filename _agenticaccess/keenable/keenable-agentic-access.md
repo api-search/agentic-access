@@ -15,6 +15,54 @@ api_specs:
   slug: keenable-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/keenable/openapi/keenable-search-api-openapi.yml
+- filename: keenable-auth-api-openapi.yml
+  format: yaml
+  label: Keenable Auth API
+  slug: keenable-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keenable/openapi/keenable-auth-api-openapi.yml
+- filename: keenable-billing-api-openapi.yml
+  format: yaml
+  label: Keenable Billing API
+  slug: keenable-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keenable/openapi/keenable-billing-api-openapi.yml
+- filename: keenable-feedback-api-openapi.yml
+  format: yaml
+  label: Keenable Feedback API
+  slug: keenable-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keenable/openapi/keenable-feedback-api-openapi.yml
+- filename: keenable-mcp-api-openapi.yml
+  format: yaml
+  label: Keenable MCP API
+  slug: keenable-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keenable/openapi/keenable-mcp-api-openapi.yml
+- filename: keenable-monitors-api-openapi.yml
+  format: yaml
+  label: Keenable Monitors API
+  slug: keenable-monitors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keenable/openapi/keenable-monitors-api-openapi.yml
+- filename: keenable-monitors-v2-api-openapi.yml
+  format: yaml
+  label: Keenable Monitors v2 API
+  slug: keenable-monitors-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keenable/openapi/keenable-monitors-v2-api-openapi.yml
+- filename: keenable-select-api-openapi.yml
+  format: yaml
+  label: Keenable SELECT API
+  slug: keenable-select-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keenable/openapi/keenable-select-api-openapi.yml
+- filename: keenable-time-machine-api-openapi.yml
+  format: yaml
+  label: Keenable Time Machine API
+  slug: keenable-time-machine-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keenable/openapi/keenable-time-machine-api-openapi.yml
 consequence_counts:
   read: 4
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -48,4 +96,6 @@ tags:
 - AI Agents
 - AI Labs
 - Inference Platforms
+- Web Search API
+- Pay-as-you-go
 ---

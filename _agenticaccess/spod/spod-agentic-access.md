@@ -46,6 +46,12 @@ api_specs:
   slug: spod-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/spod/openapi/spod-subscriptions-api-openapi.yml
+- filename: spod-stocks-api-openapi.yml
+  format: yaml
+  label: SPOD Stocks API
+  slug: spod-stocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/spod/openapi/spod-stocks-api-openapi.yml
 consequence_counts:
   physical: 8
   read: 11

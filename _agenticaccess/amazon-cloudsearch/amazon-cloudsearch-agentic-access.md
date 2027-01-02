@@ -62,7 +62,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-cloudsearch/agentic-access/ama
 summary_line: 26 operations · 25 acting
 tags:
 - Amazon Web Services
-- CloudSearch
+- Cloud Search
 - Search
 - Full-Text Search
 - Managed

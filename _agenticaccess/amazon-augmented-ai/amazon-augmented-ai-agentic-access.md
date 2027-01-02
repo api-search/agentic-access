@@ -51,7 +51,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-augmented-ai/agentic-access/am
 summary_line: 5 operations · 3 acting · 1 human-in-the-loop
 tags:
 - Amazon Augmented AI
-- Human-in-the-Loop
+- Human-in-the-loop
 - Machine Learning
 - AI Review
 - Amazon Web Services

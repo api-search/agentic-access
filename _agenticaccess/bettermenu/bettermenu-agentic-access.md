@@ -95,7 +95,7 @@ source_yaml_url: https://artifacts.apis.io/bettermenu/agentic-access/bettermenu-
 summary_line: 82 operations · 42 acting
 tags:
 - Food Tech
-- RecipeFormulation
+- Recipe Formulation
 - FDA Compliance
 - Software-as-a-Service
 - Cloud

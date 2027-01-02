@@ -4,12 +4,36 @@ action_class_counts:
   acting: 3
   connected: 3
 api_specs:
+- filename: v2json-catalog-api-openapi.yml
+  format: yaml
+  label: V2JSON (SkyV2X) Catalog API
+  slug: v2json-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/v2json/openapi/v2json-catalog-api-openapi.yml
 - filename: v2json-decode-api-openapi.yml
   format: yaml
   label: V2JSON (SkyV2X) Decode API
   slug: v2json-decode-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/v2json/openapi/v2json-decode-api-openapi.yml
+- filename: v2json-encode-api-openapi.yml
+  format: yaml
+  label: V2JSON (SkyV2X) Encode API
+  slug: v2json-encode-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/v2json/openapi/v2json-encode-api-openapi.yml
+- filename: v2json-operations-api-openapi.yml
+  format: yaml
+  label: V2JSON (SkyV2X) Operations API
+  slug: v2json-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/v2json/openapi/v2json-operations-api-openapi.yml
+- filename: v2json-verify-api-openapi.yml
+  format: yaml
+  label: V2JSON (SkyV2X) Verify API
+  slug: v2json-verify-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/v2json/openapi/v2json-verify-api-openapi.yml
 consequence_counts:
   read: 3
   write: 3
@@ -46,4 +70,7 @@ tags:
 - ETSI
 - Codec
 - Free
+- Decoder
+- Encoder
+- REST API
 ---

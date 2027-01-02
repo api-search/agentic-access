@@ -39,7 +39,7 @@ summary_line: 1 operation
 tags:
 - Artificial Intelligence
 - Decision Infrastructure
-- Applied Intelligence
+- Applied-Intelligence
 - Pattern Intelligence
 - Asset Management
 - Logistics

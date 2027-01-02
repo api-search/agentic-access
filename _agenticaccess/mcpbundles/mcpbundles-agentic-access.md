@@ -71,7 +71,7 @@ summary_line: 10 operations · 6 acting · 2 human-in-the-loop
 tags:
 - Company
 - Directory
-- ManagedCloudPlatforms
+- Managed Cloud Platforms
 - Tools
 - Integration
 ---

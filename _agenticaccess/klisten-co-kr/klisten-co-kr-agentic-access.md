@@ -169,7 +169,7 @@ source_yaml_url: https://artifacts.apis.io/klisten-co-kr/agentic-access/klisten-
 summary_line: 46 operations · 26 acting · 2 human-in-the-loop
 tags:
 - Artificial Intelligence
-- ToolGuard
+- Tool Guard
 - MCP
 - Policy
 - Prepaid

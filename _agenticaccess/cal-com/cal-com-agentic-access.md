@@ -484,6 +484,36 @@ api_specs:
   slug: cal-com-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cal-com/openapi/cal-com-workflows-api-openapi.yml
+- filename: cal-com-contacts-api-openapi.yml
+  format: yaml
+  label: Cal.com Contacts API
+  slug: cal-com-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-contacts-api-openapi.yml
+- filename: cal-com-discover-api-openapi.yml
+  format: yaml
+  label: Cal.com Discover API
+  slug: cal-com-discover-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-discover-api-openapi.yml
+- filename: cal-com-event-type-sequences-api-openapi.yml
+  format: yaml
+  label: Cal.com Event Type Sequences API
+  slug: cal-com-event-type-sequences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-event-type-sequences-api-openapi.yml
+- filename: cal-com-feedback-api-openapi.yml
+  format: yaml
+  label: Cal.com Feedback API
+  slug: cal-com-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-feedback-api-openapi.yml
+- filename: cal-com-orgs-teams-event-type-sequences-api-openapi.yml
+  format: yaml
+  label: Cal.com Orgs / Teams / Event Type Sequences API
+  slug: cal-com-orgs-teams-event-type-sequences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-orgs-teams-event-type-sequences-api-openapi.yml
 - filename: cal-com-allow-lists-api-openapi.yml
   format: yaml
   label: Cal.com Allow Lists API

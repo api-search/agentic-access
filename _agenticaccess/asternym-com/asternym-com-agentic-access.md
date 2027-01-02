@@ -67,8 +67,8 @@ source_yaml_url: https://artifacts.apis.io/asternym-com/agentic-access/asternym-
 summary_line: 12 operations · 6 acting
 tags:
 - Astrology
-- BaZi
+- BA ZI
 - Numerology
 - Compatibility
-- BirthChart
+- Birth Chart
 ---

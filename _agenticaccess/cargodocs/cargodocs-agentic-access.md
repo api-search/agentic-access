@@ -87,7 +87,7 @@ summary_line: 12 operations · 5 acting
 tags:
 - Bills of Lading
 - eBoL
-- EssDocs
+- Ess Docs
 - MLETR
 - Shipping
 - Supply Chain

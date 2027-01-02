@@ -136,6 +136,36 @@ api_specs:
   slug: oura-ring-workout-routes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-workout-routes-api-openapi.yml
+- filename: oura-ring-account-api-openapi.yml
+  format: yaml
+  label: Oura Account API
+  slug: oura-ring-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-account-api-openapi.yml
+- filename: oura-ring-auth-cookie-api-openapi.yml
+  format: yaml
+  label: Oura Auth Cookie API
+  slug: oura-ring-auth-cookie-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-auth-cookie-api-openapi.yml
+- filename: oura-ring-auth-flow-api-openapi.yml
+  format: yaml
+  label: Oura Auth Flow API
+  slug: oura-ring-auth-flow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-auth-flow-api-openapi.yml
+- filename: oura-ring-me-api-openapi.yml
+  format: yaml
+  label: Oura Me API
+  slug: oura-ring-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-me-api-openapi.yml
+- filename: oura-ring-xsrf-api-openapi.yml
+  format: yaml
+  label: Oura Xsrf API
+  slug: oura-ring-xsrf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-xsrf-api-openapi.yml
 consequence_counts:
   read: 146
   write: 8
@@ -209,7 +239,7 @@ tags:
 - Resilience
 - Ring
 - Sleep
-- SpO2
+- SP O2
 - Stress
 - Wearables
 - Wellness

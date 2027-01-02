@@ -22,12 +22,6 @@ api_specs:
   slug: mux-com-ask-questions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-ask-questions-api-openapi.yml
-- filename: mux-com-assets-api-openapi.yml
-  format: yaml
-  label: Mux Assets API
-  slug: mux-com-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-assets-api-openapi.yml
 - filename: mux-com-captions-and-transcripts-api-openapi.yml
   format: yaml
   label: Mux Captions and Transcripts API
@@ -46,12 +40,6 @@ api_specs:
   slug: mux-com-dimensions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-dimensions-api-openapi.yml
-- filename: mux-com-direct-uploads-api-openapi.yml
-  format: yaml
-  label: Mux Direct Uploads API
-  slug: mux-com-direct-uploads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-direct-uploads-api-openapi.yml
 - filename: mux-com-drm-configurations-api-openapi.yml
   format: yaml
   label: Mux DRM Configurations API
@@ -106,12 +94,6 @@ api_specs:
   slug: mux-com-jobs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-jobs-api-openapi.yml
-- filename: mux-com-live-streams-api-openapi.yml
-  format: yaml
-  label: Mux Live Streams API
-  slug: mux-com-live-streams-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-live-streams-api-openapi.yml
 - filename: mux-com-metrics-api-openapi.yml
   format: yaml
   label: Mux Metrics API
@@ -214,12 +196,24 @@ api_specs:
   slug: mux-com-playback-ids-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-playback-ids-api-openapi.yml
-- filename: mux-com-mux-api-api-openapi.yml
+- filename: mux-com-assets-api-openapi.yml
   format: yaml
-  label: Mux API
-  slug: mux-com-mux-api-api
+  label: Mux Assets API
+  slug: mux-com-assets-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-mux-api-api-openapi.yml
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-assets-api-openapi.yml
+- filename: mux-com-direct-uploads-api-openapi.yml
+  format: yaml
+  label: Mux Direct Uploads API
+  slug: mux-com-direct-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-direct-uploads-api-openapi.yml
+- filename: mux-com-live-streams-api-openapi.yml
+  format: yaml
+  label: Mux Live Streams API
+  slug: mux-com-live-streams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-live-streams-api-openapi.yml
 - filename: mux-com-realtime-api-openapi.yml
   format: yaml
   label: Mux Realtime API

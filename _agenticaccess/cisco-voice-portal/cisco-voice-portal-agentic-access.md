@@ -16,12 +16,6 @@ api_specs:
   slug: cisco-voice-portal-application-configuration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-voice-portal/openapi/cisco-voice-portal-application-configuration-api-openapi.yml
-- filename: cisco-voice-portal-application-management-api-openapi.yml
-  format: yaml
-  label: Cisco Voice Portal Application Management API
-  slug: cisco-voice-portal-application-management-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-voice-portal/openapi/cisco-voice-portal-application-management-api-openapi.yml
 - filename: cisco-voice-portal-call-detail-records-api-openapi.yml
   format: yaml
   label: Cisco Voice Portal Call Detail Records API
@@ -148,6 +142,12 @@ api_specs:
   slug: cisco-voice-portal-vxml-server-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-voice-portal/openapi/cisco-voice-portal-vxml-server-management-api-openapi.yml
+- filename: cisco-voice-portal-application-management-api-openapi.yml
+  format: yaml
+  label: Cisco Voice Portal Application Management API
+  slug: cisco-voice-portal-application-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-voice-portal/openapi/cisco-voice-portal-application-management-api-openapi.yml
 consequence_counts:
   physical: 3
   read: 43

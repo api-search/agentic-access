@@ -102,7 +102,7 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/tamloo
 source_yaml_url: https://artifacts.apis.io/tamloot-cc/agentic-access/tamloot-cc-agentic-access.yml
 summary_line: 37 operations · 10 acting
 tags:
-- AI
+- Artificial Intelligence
 - CRM
 - Business
 - Productivity

@@ -132,7 +132,7 @@ summary_line: 15 operations · 6 acting · 1 human-in-the-loop
 tags:
 - Company
 - Insurance
-- AutoQuotes
+- Auto Quotes
 - Georgia
 - AI Integration
 ---

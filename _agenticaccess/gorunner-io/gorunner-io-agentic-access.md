@@ -250,8 +250,8 @@ tags:
 - Workflow Automation
 - AI Agents
 - MCP
-- Integrations
-- Low Code
+- Integration
+- Low-Code
 - Self-Hosted
 - Developer Tools
 ---

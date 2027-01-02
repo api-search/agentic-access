@@ -79,7 +79,7 @@ source_yaml: "generated: '2026-11-08'\nmethod: generated\nsource: openapi/aspici
 source_yaml_url: https://artifacts.apis.io/frontsail-app/agentic-access/frontsail-app-agentic-access.yml
 summary_line: 13 operations · 6 acting
 tags:
-- FrontSail
+- Front Sail
 - Artificial Intelligence
 - Application
 - Sites

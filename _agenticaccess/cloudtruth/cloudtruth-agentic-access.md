@@ -193,7 +193,7 @@ source_yaml_url: https://artifacts.apis.io/cloudtruth/agentic-access/cloudtruth-
 summary_line: 211 operations · 119 acting
 tags:
 - Company
-- ConfigManagement
+- Config Management
 - DevOps
 - Cloud
 - Security

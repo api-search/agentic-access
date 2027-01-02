@@ -10,12 +10,6 @@ api_specs:
   slug: lightroom-album-assets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lightroom/openapi/lightroom-album-assets-api-openapi.yml
-- filename: lightroom-albums-api-openapi.yml
-  format: yaml
-  label: Adobe Lightroom Albums API
-  slug: lightroom-albums-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lightroom/openapi/lightroom-albums-api-openapi.yml
 - filename: lightroom-assets-api-openapi.yml
   format: yaml
   label: Adobe Lightroom Assets API
@@ -64,6 +58,12 @@ api_specs:
   slug: lightroom-renditions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lightroom/openapi/lightroom-renditions-api-openapi.yml
+- filename: lightroom-albums-api-openapi.yml
+  format: yaml
+  label: Adobe Lightroom Albums API
+  slug: lightroom-albums-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lightroom/openapi/lightroom-albums-api-openapi.yml
 consequence_counts:
   read: 11
   write: 12

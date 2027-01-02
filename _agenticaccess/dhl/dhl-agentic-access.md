@@ -1,7 +1,8 @@
 ---
-acting_count: 0
+acting_count: 224
 action_class_counts:
-  connected: 4
+  acting: 224
+  connected: 282
 api_specs:
 - filename: dhl-find-by-address-api-openapi.yml
   format: yaml
@@ -940,20 +941,151 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dhl/openapi/dhl-workorder-api-openapi.yml
 consequence_counts:
-  read: 4
+  physical: 81
+  read: 282
+  safety-critical: 2
+  write: 141
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
-human_in_the_loop: 0
+human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
 name: DHL Agentic Access
 name_suffix: Agentic Access
-notable_actions: []
-operation_count: 4
-overview: 'DHL exposes 4 API operations that an AI agent could call, of which 0 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+notable_actions:
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: DELETE
+  path: /pickups/{dispatchConfirmationNumber}
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: PATCH
+  path: /pickups/{dispatchConfirmationNumber}
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /DCTRequest
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /app/retoure
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /app/shoppingcart
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /app/shoppingcart/pdf
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /app/shoppingcart/png
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /app/wallet
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /asn/confirmation/return
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /asn/receipt
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /asn/receipt
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /asn/receipt
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /asn/return
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /asn/return
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /asn/return
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /ccc/courier-pickup
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /ccc/createShipmentPlus
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /ccc/send-cCustoms
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /ccc/send-cevent
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /ccc/send-cpan
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /dispatchpreparation/v1/defaultinduction
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /dispatchpreparation/v1/defaultinduction
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: PUT
+  path: /dispatchpreparation/v1/defaultpayment
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /dispatchpreparation/v1/defaultpayment
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: DELETE
+  path: /dispatchpreparation/v1/defaultpayment
+operation_count: 506
+overview: 'DHL exposes 506 API operations that an AI agent could call, of which 224 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
-  By consequence: 4 read.
+  By consequence: 282 read, 141 write, 81 physical, and 2 safety-critical.
+
+
+  2 operations are classed safety-critical and should require human-in-the-loop approval at runtime.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
@@ -963,10 +1095,42 @@ slug: dhl-agentic-access
 source_filename: dhl-agentic-access.yml
 source_heading: Agentic Access
 source_url: ''
-source_yaml: "generated: '2026-07-15'\nmethod: generated\nsource: openapi/dhl-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 4\n  by_action_class:\n    connected: 4\n  by_consequence:\n    read: 4\n  human_in_the_loop_required: 0\noperations:\n- path: /find-by-address\n  method: get\n  operationId: findByAddress\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /find-by-geo\n  method: get\n  operationId: findByGeo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /find-by-location-id/{id}\n  method: get\n  operationId: findByLocationId\n\
-  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /find-by-keyword-id/{keywordId}\n  method: get\n  operationId: findByKeywordId\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n"
+source_yaml: "generated: '2026-11-28'\nmethod: generated\nsource: openapi/dhl-access-token-api-openapi.yml, openapi/dhl-account-api-openapi.yml, openapi/dhl-additionalservice-api-openapi.yml,\n  openapi/dhl-address-api-openapi.yml, openapi/dhl-addresses-api-openapi.yml, openapi/dhl-apiversionresource-api-openapi.yml,\n  openapi/dhl-appresource-api-openapi.yml, openapi/dhl-ataddressdata-api-openapi.yml, openapi/dhl-auth-api-openapi.yml,\n  openapi/dhl-authentication-and-authorization-api-openapi.yml, openapi/dhl-authentication-api-openapi.yml,\n  openapi/dhl-awbs-api-openapi.yml, openapi/dhl-buildings-api-openapi.yml, openapi/dhl-bulk-orders-api-openapi.yml,\n  openapi/dhl-bulk-recipients-api-openapi.yml, openapi/dhl-businessoperations-api-openapi.yml,\n  openapi/dhl-campaign-api-openapi.yml, openapi/dhl-cancel-pickup-api-openapi.yml, openapi/dhl-cancel-waybill-api-openapi.yml,\n  openapi/dhl-capabilities-api-openapi.yml, openapi/dhl-chaddressdata-api-openapi.yml, openapi/dhl-client-api-openapi.yml,\n\
+  \  openapi/dhl-containers-api-openapi.yml, openapi/dhl-cost-calculation-api-openapi.yml, openapi/dhl-courier-pickup-in-italy-and-france-api-openapi.yml,\n  openapi/dhl-customer-api-v1-api-openapi.yml, openapi/dhl-customers-api-openapi.yml, openapi/dhl-customforms-api-openapi.yml,\n  openapi/dhl-customs-declaration-api-v1-api-openapi.yml, openapi/dhl-customs-documents-api-openapi.yml,\n  openapi/dhl-data-api-openapi.yml, openapi/dhl-data-request-api-openapi.yml, openapi/dhl-default-induction-api-openapi.yml,\n  openapi/dhl-default-payment-api-openapi.yml, openapi/dhl-dialogpost-contracts-api-openapi.yml,\n  openapi/dhl-dialogpost-processing-results-api-openapi.yml, openapi/dhl-dialogpost-processings-api-openapi.yml,\n  openapi/dhl-document-api-openapi.yml, openapi/dhl-documentlist-api-openapi.yml, openapi/dhl-download-pin-code-master-api-openapi.yml,\n  openapi/dhl-dtc-api-openapi.yml, openapi/dhl-early-shipment-screening-api-openapi.yml, openapi/dhl-find-by-address-api-openapi.yml,\n \
+  \ openapi/dhl-find-by-geo-api-openapi.yml, openapi/dhl-find-by-keyword-id-api-openapi.yml, openapi/dhl-find-by-location-id-api-openapi.yml,\n  openapi/dhl-general-api-openapi.yml, openapi/dhl-generate-waybill-api-openapi.yml, openapi/dhl-get-access-token-api-openapi.yml,\n  openapi/dhl-get-all-products-and-sub-products-api-openapi.yml, openapi/dhl-get-domestic-transit-time-for-pin-code-and-product-api-openapi.yml,\n  openapi/dhl-get-services-for-pincode-and-product-api-openapi.yml, openapi/dhl-get-services-for-pincode-api-openapi.yml,\n  openapi/dhl-get-services-for-product-api-openapi.yml, openapi/dhl-global-error-controller-api-openapi.yml,\n  openapi/dhl-health-api-openapi.yml, openapi/dhl-housebill-numbers-api-openapi.yml, openapi/dhl-identifier-api-openapi.yml,\n  openapi/dhl-import-data-api-openapi.yml, openapi/dhl-inbound-logistics-order-api-openapi.yml,\n  openapi/dhl-inventory-management-api-openapi.yml, openapi/dhl-invoice-api-openapi.yml, openapi/dhl-item-master-api-openapi.yml,\n\
+  \  openapi/dhl-items-api-openapi.yml, openapi/dhl-label-access-api-openapi.yml, openapi/dhl-label-api-openapi.yml,\n  openapi/dhl-label-reprint-api-openapi.yml, openapi/dhl-labels-api-openapi.yml, openapi/dhl-labels-api-v1-api-openapi.yml,\n  openapi/dhl-letter-api-openapi.yml, openapi/dhl-locations-api-openapi.yml, openapi/dhl-login-api-openapi.yml,\n  openapi/dhl-lookups-api-openapi.yml, openapi/dhl-manifest-api-openapi.yml, openapi/dhl-manifests-api-openapi.yml,\n  openapi/dhl-names-api-openapi.yml, openapi/dhl-oauth-api-openapi.yml, openapi/dhl-order-records-api-openapi.yml,\n  openapi/dhl-orders-api-openapi.yml, openapi/dhl-outbound-logistics-order-api-openapi.yml,\n  openapi/dhl-outbound-push-apis-api-openapi.yml, openapi/dhl-permalink-api-openapi.yml, openapi/dhl-pickup-api-openapi.yml,\n  openapi/dhl-pickup-api-v1-api-openapi.yml, openapi/dhl-pickup-availability-api-openapi.yml,\n  openapi/dhl-pickup-registration-api-openapi.yml, openapi/dhl-pickup-requests-api-openapi.yml,\n \
+  \ openapi/dhl-placeholder-see-wadl-and-testsuite-api-openapi.yml, openapi/dhl-plugin-api-openapi.yml,\n  openapi/dhl-pod-documents-api-openapi.yml, openapi/dhl-post-office-boxes-api-openapi.yml,\n  openapi/dhl-postaktuell-processing-results-api-openapi.yml, openapi/dhl-postaktuell-processings-api-openapi.yml,\n  openapi/dhl-postnumbers-api-openapi.yml, openapi/dhl-postwurfspezial-processing-results-api-openapi.yml,\n  openapi/dhl-postwurfspezial-processings-api-openapi.yml, openapi/dhl-pricequote-api-openapi.yml,\n  openapi/dhl-print-api-openapi.yml, openapi/dhl-private-order-detail-api-openapi.yml, openapi/dhl-product-api-openapi.yml,\n  openapi/dhl-product-capabilities-api-v1-api-openapi.yml, openapi/dhl-product-finder-api-openapi.yml,\n  openapi/dhl-productcatalog-api-openapi.yml, openapi/dhl-productiondefinitions-api-openapi.yml,\n  openapi/dhl-products-api-openapi.yml, openapi/dhl-purchases-api-openapi.yml, openapi/dhl-push-api-api-openapi.yml,\n  openapi/dhl-rating-api-openapi.yml,\
+  \ openapi/dhl-reference-data-api-openapi.yml, openapi/dhl-referencedata-api-v1-api-openapi.yml,\n  openapi/dhl-return-order-api-openapi.yml, openapi/dhl-returns-api-openapi.yml, openapi/dhl-routing-api-openapi.yml,\n  openapi/dhl-sales-invoice-push-api-api-openapi.yml, openapi/dhl-selection-api-openapi.yml,\n  openapi/dhl-send-aggregate-api-openapi.yml, openapi/dhl-send-ccustoms-api-openapi.yml, openapi/dhl-send-cevent-api-openapi.yml,\n  openapi/dhl-send-connectlight-api-openapi.yml, openapi/dhl-send-connectplus-api-openapi.yml,\n  openapi/dhl-send-cpan-api-openapi.yml, openapi/dhl-servicepoint-api-openapi.yml, openapi/dhl-servicepoints-api-openapi.yml,\n  openapi/dhl-shipment-api-openapi.yml, openapi/dhl-shipment-booking-api-openapi.yml, openapi/dhl-shipment-label-api-openapi.yml,\n  openapi/dhl-shipment-list-api-openapi.yml, openapi/dhl-shipment-status-and-detail-api-openapi.yml,\n  openapi/dhl-shipment-status-api-openapi.yml, openapi/dhl-shipment-tracking-api-openapi.yml,\n  openapi/dhl-shipmentbooking-api-openapi.yml,\
+  \ openapi/dhl-shipments-and-labels-api-openapi.yml,\n  openapi/dhl-shipments-api-openapi.yml, openapi/dhl-shipping-label-api-v1-api-openapi.yml,\n  openapi/dhl-streetcodes-api-openapi.yml, openapi/dhl-subscriber-api-openapi.yml, openapi/dhl-subscription-creation-api-openapi.yml,\n  openapi/dhl-subscription-management-api-openapi.yml, openapi/dhl-temporary-selection-api-openapi.yml,\n  openapi/dhl-time-attendance-api-openapi.yml, openapi/dhl-time-windows-api-openapi.yml, openapi/dhl-timestamp-push-api-v1-api-openapi.yml,\n  openapi/dhl-timestamp-push-api-v2-api-openapi.yml, openapi/dhl-timetable-api-openapi.yml,\n  openapi/dhl-token-api-openapi.yml, openapi/dhl-track-and-trace-all-orders-types-api-openapi.yml,\n  openapi/dhl-track-and-trace-api-openapi.yml, openapi/dhl-tracking-api-openapi.yml, openapi/dhl-tracking-api-v1-api-openapi.yml,\n  openapi/dhl-trackings-api-openapi.yml, openapi/dhl-transportation-order-api-openapi.yml, openapi/dhl-update-e-waybill-api-openapi.yml,\n  openapi/dhl-userresource-api-openapi.yml,\
+  \ openapi/dhl-validation-api-openapi.yml, openapi/dhl-vendor-api-openapi.yml,\n  openapi/dhl-workorder-api-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 506\n  by_action_class:\n    acting: 224\n    connected: 282\n  by_consequence:\n    write: 141\n    read: 282\n    physical: 81\n    safety-critical: 2\n  human_in_the_loop_required: 2\noperations:\n- path: /auth/v1/accesstoken\n  method: post\n  operationId: postAuthV1Accesstoken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account/v4/webhooks\n  method:\
+  \ post\n  operationId: postAccountV4Webhooks\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account/v4/webhooks\n  method: get\n  operationId: getAccountV4Webhooks\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account/v4/webhooks/{hookId}\n  method: get\n  operationId: getAccountV4WebhooksByHookId\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /account/v4/webhooks/{hookId}\n  method: put\n  operationId: putAccountV4WebhooksByHookId\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience:\
+  \ null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /account/v4/webhooks/{hookId}\n  method: delete\n  operationId: deleteAccountV4WebhooksByHookId\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /products/{productId}/additionalservices\n  method: get\n  operationId: additionalservicesProductsProductcodeAdditionalservices\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /products/{productId}/additionalservices/validationresults\n  method: post\n  operationId: additionalservicesValidationResults\n  x-agentic-access:\n    action-class:\
+  \ acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /address-validate\n  method: get\n  operationId: exp-api-address-validate\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dispatchpreparation/v1/addresses/{id}\n  method: put\n  operationId: updateAddress\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /dispatchpreparation/v1/addresses/{id}\n  method: delete\n  operationId: deleteAddress\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n\
+  \    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /dispatchpreparation/v1/addresses\n  method: get\n  operationId: getAddresses\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dispatchpreparation/v1/addresses\n  method: post\n  operationId: createAddress\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /\n  method: get\n  operationId: apiVersion\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
+  - path: /app/wallet\n  method: put\n  operationId: chargeWallet\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /app/shoppingcart\n  method: post\n  operationId: initShoppingCartApp\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /app/shoppingcart/png\n  method: post\n  operationId: checkoutShoppingCartPNGApp\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience:\
+  \ null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /app/shoppingcart/pdf\n  method: post\n  operationId: checkoutShoppingCartPDFApp\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /app/retoure\n  method: get\n  operationId: retrieveRetoureStateApp\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /app/retoure\n  method: post\n  operationId: retoureVouchersApp\n  x-agentic-access:\n    action-class: acting\n    consequence:\
+  \ physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /app/shoppingcart/{shopOrderId}\n  method: get\n  operationId: retrieveShoppingCartApp\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /app/catalog\n  method: get\n  operationId: retrieveCatalogApp\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/at/buildings\n  method: get\n  operationId: getAtBuildings\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/at/cities\n  method: get\n  operationId:\
+  \ getAtCities\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/at/postalcodes\n  method: get\n  operationId: getAtPostalCodes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/at/postalcodes_cities\n  method: get\n  operationId: getAtPostalCodeCities\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/at/postalcodes_cities_streets\n  method: get\n  operationId: getAtPostalCodeCityStreets\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/at/streets\n  method: get\n  operationId: getAtStreets\n  x-agentic-access:\n    action-class: connected\n \
+  \   consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /auth/v4/accesstoken\n  method: post\n  operationId: postAuthV4Accesstoken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /authenticate/refresh-token\n  method: post\n  operationId: refreshToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /authenticate/api-key\n  method: post\n  operationId: apiKey\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n\
+  \    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /authenticate/api-key/account-numbers\n  method: post\n  operationId: accountNumbers\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dpi/v1/auth/accesstoken\n  method: get\n  operationId: getAccessToken\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dpi/v1/auth/accesstoken/info\n  method: get\n  operationId: getAccessTokenInfo\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dpi/v1/auth/accesstoken/revoke\n  method: get\n  operationId: revokeAccessToken\n  x-agentic-access:\n    action-class: connected\n\
+  \    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /token\n  method: post\n  operationId: DispenseToken\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1/authentication/postshoplogin\n  method: post\n  operationId: loginPostShopUser\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1/authentication/gkplogin\n  method: post\n  operationId: loginGkpUser\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience:\
+  \ null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1/authentication/businesslogin\n  method: post\n  operationId: loginBusinessUser\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /user/v1/authentication/reauth\n  method: get\n  operationId: reauth\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dpi/shipping/v1/awbs\n  method: post\n  operationId: createAwb\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange:\
+  \ true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /search/de/buildings\n  method: get\n  operationId: getBuildings\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /select/de/buildings\n  method: get\n  operationId: logSelectedBuildings\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dpi/shipping/v1/bulk/{customerEkp}/orders\n  method: post\n  operationId: createBulkOrder\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
+  \      - high-value\n    audit: required\n- path: /dpi/shipping/v1/bulk/{customerEkp}/orders/{orderId}\n  method: get\n  operationId: getBulkOrder\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dpi/shipping/v1/bulk/{customerEkp}/orders/{orderId}/paperwork\n  method: get\n  operationId: downloadBulkPaperwork\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dpi/shipping/v1/bulk/label\n  method: get\n  operationId: getBagTagLabel\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /dpi/shipping/v1/bulk/{customerEkp}/mixedorders\n  method: post\n  operationId: createMixedOrder\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n  \
+  \  audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /search/de/bulkrecipients\n  method: get\n  operationId: getBulkRecipients\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /select/de/bulkrecipients\n  method: get\n  operationId: logSelectedBulkRecipient\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /hello\n  method: get\n  operationId: hello\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/Campaign/CostEstimate\n  method: post\n  operationId: Campaign_CostEstimate\n  x-agentic-access:\n\
+  \    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Campaign/SampleRequest\n  method: post\n  operationId: Campaign_SampleRequest\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Campaign/SampleData\n  method: post\n  operationId: Campaign_SampleData\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Campaign/Open\n\
+  \  method: post\n  operationId: Campaign_OpenCampaign\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Campaign/{id}/ConfirmRequest\n  method: post\n  operationId: Campaign_ConfirmRequest\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Campaign/{id}/ConfirmData\n  method: get\n  operationId: Campaign_ConfirmData\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/Campaign/{id}/FinalizeInfo\n  method: post\n\
+  \  operationId: Campaign_FinalizeInfo\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Campaign/{id}/Finalize\n  method: post\n  operationId: Campaign_Finalize\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Campaign/{id}/Cancel\n  method: post\n  operationId: Campaign_Cancel\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n\
+  \      - high-value\n    audit: required\n- path: /api/Campaign/{id}/Status\n  method: get\n  operationId: Campaign_Status\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/Campaign/Date\n  method: get\n  operationId: Campaign_Date\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/Campaign/StatusQuery\n  method: post\n  operationId: Campaign_StatusQuery\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /CancelPickup\n  method: post\n  operationId: postCancelPickup\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n  \
+  \  subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /CancelWaybill\n  method: post\n  operationId: postCancelWaybill\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /capabilities/{senderType}\n  method: get\n  operationId: capabilities\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/ch/buildings\n  method: get\n  operationId: getChBuildings\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n\
+  - path: /search/ch/cities\n  method: get\n  operationId: getChCities\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/ch/postalcodes\n  method: get\n  operationId: getChPostalCodes\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/ch/postalcodes_cities\n  method: get\n  operationId: getChPostalCodeCities\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/ch/postalcodes_cities_streets\n  method: get\n  operationId: getChPostalCodeCityStreets\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /search/ch/streets\n  method: get\n  operationId: getChStreets\n\
+  \  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /select/ch/buildings\n  method: get\n  operationId: logSelectedChBuildings\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /select/ch/cities\n  method: get\n  operationId: logSelectedChCity\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /select/ch/postalcodes\n  method: get\n  operationId: logSelectedChPostalCode\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /select/ch/postalcodes_cities\n  method: get\n  operationId: logSelectedChPostalCodeCity\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n\
+  \    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /select/ch/postalcodes_cities_streets\n  method: get\n  operationId: logSelectedChPostalCodeCityStreet\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /select/ch/streets\n  method: get\n  operationId: logSelectedChStreet\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/Client/EMailRequest\n  method: post\n  operationId: Client_PostEMailRequest\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Client/SetEMail\n  method: post\n  operationId: Client_PostSetEMail\n\
+  \  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Client/MobileRequest\n  method: post\n  operationId: Client_PostMobileRequest\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Client/SetMobile\n  method: post\n  operationId: Client_PostSetMobile\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\
+  - path: /api/Client/TestEMail\n  method: post\n  operationId: Client_PostTestEMail\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/Client/TestMobile\n  method: post\n  operationId: Client_PostTestMobile\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /shipping/v4/containers\n  method: post\n  operationId: createContainer\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required:\
+  \ true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /shipping/v4/containers/{containerId}/packages\n  method: post\n  operationId: managePackages\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange: true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n\n\n# --- truncated at 32 KB (151 KB total) ---\n# Full source: https://artifacts.apis.io/dhl/agentic-access/dhl-agentic-access.yml\n"
 source_yaml_url: https://artifacts.apis.io/dhl/agentic-access/dhl-agentic-access.yml
-summary_line: 4 operations
+summary_line: 506 operations · 224 acting · 2 human-in-the-loop
 tags:
 - Freight
 - Logistics

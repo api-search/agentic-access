@@ -118,12 +118,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/tablej
 source_yaml_url: https://artifacts.apis.io/tablejourney-com/agentic-access/tablejourney-com-agentic-access.yml
 summary_line: 36 operations · 18 acting · 2 human-in-the-loop
 tags:
-- Food Guides
 - Travel
-- Food Tours
-- Cooking Classes
-- Festivals
-- Hotels
-- Restaurants
+- Food
+- Experience
+- Guides
 - Booking
 ---

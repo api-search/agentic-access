@@ -1654,12 +1654,6 @@ api_specs:
   slug: oracle-subscribers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-subscribers-api-openapi.yml
-- filename: oracle-subscription-api-openapi.yml
-  format: yaml
-  label: Oracle Subscription API
-  slug: oracle-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle/openapi/oracle-subscription-api-openapi.yml
 - filename: oracle-suppression-tag-api-openapi.yml
   format: yaml
   label: Oracle ${suppression Tag} API
@@ -1756,12 +1750,6 @@ api_specs:
   slug: oracle-work-request-tag-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-work-request-tag-api-openapi.yml
-- filename: oracle-workrequest-api-openapi.yml
-  format: yaml
-  label: Oracle Work Request API
-  slug: oracle-workrequest-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle/openapi/oracle-workrequest-api-openapi.yml
 - filename: oracle-zpr-api-openapi.yml
   format: yaml
   label: Oracle Zpr API
@@ -1894,6 +1882,12 @@ api_specs:
   slug: oracle-service-catalog-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-service-catalog-api-openapi.yml
+- filename: oracle-subscription-api-openapi.yml
+  format: yaml
+  label: Oracle Subscription API
+  slug: oracle-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle/openapi/oracle-subscription-api-openapi.yml
 - filename: oracle-threat-intel-api-openapi.yml
   format: yaml
   label: Oracle Threat Intel API
@@ -1924,6 +1918,12 @@ api_specs:
   slug: oracle-work-requests-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-work-requests-api-openapi.yml
+- filename: oracle-workrequest-api-openapi.yml
+  format: yaml
+  label: Oracle Work Request API
+  slug: oracle-workrequest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle/openapi/oracle-workrequest-api-openapi.yml
 consequence_counts:
   physical: 198
   read: 3509

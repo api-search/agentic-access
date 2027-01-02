@@ -88,7 +88,7 @@ tags:
 - Blockchain
 - DeFi
 - NFT
-- GameFi
+- Game FI
 - Token Analytics
 - On-Chain Data
 - Web3

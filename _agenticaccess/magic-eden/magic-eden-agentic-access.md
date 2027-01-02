@@ -22,12 +22,6 @@ api_specs:
   slug: magic-eden-blocks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/magic-eden/openapi/magic-eden-blocks-api-openapi.yml
-- filename: magic-eden-collections-api-openapi.yml
-  format: yaml
-  label: Magic Eden Collections API
-  slug: magic-eden-collections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/magic-eden/openapi/magic-eden-collections-api-openapi.yml
 - filename: magic-eden-instructions-api-openapi.yml
   format: yaml
   label: Magic Eden Instructions API
@@ -106,18 +100,24 @@ api_specs:
   slug: magic-eden-runes-sweeping-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/magic-eden/openapi/magic-eden-runes-sweeping-api-openapi.yml
-- filename: magic-eden-tokens-api-openapi.yml
-  format: yaml
-  label: Magic Eden Tokens API
-  slug: magic-eden-tokens-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/magic-eden/openapi/magic-eden-tokens-api-openapi.yml
 - filename: magic-eden-wallets-api-openapi.yml
   format: yaml
   label: Magic Eden Wallets API
   slug: magic-eden-wallets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/magic-eden/openapi/magic-eden-wallets-api-openapi.yml
+- filename: magic-eden-collections-api-openapi.yml
+  format: yaml
+  label: Magic Eden Collections API
+  slug: magic-eden-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/magic-eden/openapi/magic-eden-collections-api-openapi.yml
+- filename: magic-eden-tokens-api-openapi.yml
+  format: yaml
+  label: Magic Eden Tokens API
+  slug: magic-eden-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/magic-eden/openapi/magic-eden-tokens-api-openapi.yml
 consequence_counts:
   physical: 8
   read: 77

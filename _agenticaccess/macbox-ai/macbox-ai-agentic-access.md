@@ -50,7 +50,7 @@ tags:
 - Coding Agents
 - MCP
 - Xcode
-- Simulators
-- TestFlight
+- Simulator
+- Test Flight
 - Developer Tools
 ---

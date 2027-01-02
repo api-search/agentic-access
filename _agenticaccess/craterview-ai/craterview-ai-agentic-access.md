@@ -99,7 +99,7 @@ summary_line: 24 operations · 13 acting · 2 human-in-the-loop
 tags:
 - Image Processing
 - Artificial Intelligence
-- PhotoRestoration
+- Photo Restoration
 - Upscaling
 - Multimedia
 ---

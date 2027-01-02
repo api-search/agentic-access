@@ -28,6 +28,12 @@ api_specs:
   slug: rubiconnect-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rubiconnect/openapi/rubiconnect-webhooks-api-openapi.yml
+- filename: rubiconnect-flows-api-openapi.yml
+  format: yaml
+  label: RubiConnect Flows API
+  slug: rubiconnect-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rubiconnect/openapi/rubiconnect-flows-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 1

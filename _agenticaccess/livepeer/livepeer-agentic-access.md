@@ -10,12 +10,6 @@ api_specs:
   slug: livepeer-asset-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/livepeer/openapi/livepeer-asset-api-openapi.yml
-- filename: livepeer-generate-api-openapi.yml
-  format: yaml
-  label: Livepeer Generate API
-  slug: livepeer-generate-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/livepeer/openapi/livepeer-generate-api-openapi.yml
 - filename: livepeer-metrics-api-openapi.yml
   format: yaml
   label: Livepeer Metrics API
@@ -118,6 +112,12 @@ api_specs:
   slug: livepeer-access-control-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/livepeer/openapi/livepeer-access-control-api-openapi.yml
+- filename: livepeer-generate-api-openapi.yml
+  format: yaml
+  label: Livepeer Generate API
+  slug: livepeer-generate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/livepeer/openapi/livepeer-generate-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 33

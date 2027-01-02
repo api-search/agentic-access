@@ -52,8 +52,8 @@ tags:
 - Connected Vehicles
 - Telematics
 - Vehicle Data
-- CarData
-- ConnectedDrive
+- Car Data
+- Connected Drive
 - Electric Vehicles
 - Charging
 - MQTT

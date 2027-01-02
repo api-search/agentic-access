@@ -165,7 +165,7 @@ summary_line: 35 operations · 11 acting
 tags:
 - Virtual Assistant
 - Outsourcing
-- FilipinoTalent
+- Filipino Talent
 - AI-enhanced
 - Contact Center
 ---

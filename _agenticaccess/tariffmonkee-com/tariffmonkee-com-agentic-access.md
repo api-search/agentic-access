@@ -59,9 +59,8 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/tariff
 source_yaml_url: https://artifacts.apis.io/tariffmonkee-com/agentic-access/tariffmonkee-com-agentic-access.yml
 summary_line: 39 operations · 11 acting
 tags:
-- APIs
-- AI agents
-- Pay‑per‑call
-- Web data
+- AI Agents
+- Pay-per-call
+- Web Data
 - x402 protocol
 ---

@@ -96,4 +96,5 @@ tags:
 - Investment
 - Japan
 - Stock Market
+- Data Platform
 ---

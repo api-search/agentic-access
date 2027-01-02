@@ -45,6 +45,30 @@ api_specs:
   slug: ticketmaster-venues-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ticketmaster/openapi/ticketmaster-venues-api-openapi.yml
+- filename: live-nation-entertainment-attractions-api-openapi.yml
+  format: yaml
+  label: Ticketmaster Discovery Attractions API
+  slug: live-nation-entertainment-attractions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ticketmaster/openapi/live-nation-entertainment-attractions-api-openapi.yml
+- filename: live-nation-entertainment-classifications-api-openapi.yml
+  format: yaml
+  label: Ticketmaster Discovery Classifications API
+  slug: live-nation-entertainment-classifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ticketmaster/openapi/live-nation-entertainment-classifications-api-openapi.yml
+- filename: live-nation-entertainment-events-api-openapi.yml
+  format: yaml
+  label: Ticketmaster Discovery Events API
+  slug: live-nation-entertainment-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ticketmaster/openapi/live-nation-entertainment-events-api-openapi.yml
+- filename: live-nation-entertainment-venues-api-openapi.yml
+  format: yaml
+  label: Ticketmaster Discovery Venues API
+  slug: live-nation-entertainment-venues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ticketmaster/openapi/live-nation-entertainment-venues-api-openapi.yml
 consequence_counts:
   read: 11
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

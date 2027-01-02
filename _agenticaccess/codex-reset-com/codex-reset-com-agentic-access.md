@@ -114,7 +114,7 @@ summary_line: 16 operations
 tags:
 - Company
 - OpenAI Codex
-- usage-limits
+- Usage Limits
 - Forecasting
 - Alerts
 - MCP

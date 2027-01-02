@@ -49,7 +49,7 @@ summary_line: 20 operations
 tags:
 - Analytics
 - Cryptocurrency
-- MarketData
-- RealTime
+- Market Data
+- Real-Time
 - Finance
 ---

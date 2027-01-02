@@ -66,7 +66,7 @@ source_yaml_url: https://artifacts.apis.io/bolotstudio-com/agentic-access/bolots
 summary_line: 6 operations · 2 acting
 tags:
 - Print Shop
-- CustomPrints
+- Custom Prints
 - E-Commerce
 - Photography
 - Aluminium

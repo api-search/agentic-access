@@ -562,6 +562,12 @@ api_specs:
   slug: clio-safe-custody-records-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/clio/openapi/clio-safe-custody-records-api-openapi.yml
+- filename: clio-fixed-fee-categories-api-openapi.yml
+  format: yaml
+  label: Clio Fixed Fee Categories API
+  slug: clio-fixed-fee-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/clio/openapi/clio-fixed-fee-categories-api-openapi.yml
 consequence_counts:
   physical: 5
   read: 155

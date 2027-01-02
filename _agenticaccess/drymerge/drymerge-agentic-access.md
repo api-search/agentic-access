@@ -57,5 +57,5 @@ tags:
 - CRM
 - Sales Automation
 - Data Entry Automation
-- Integrations
+- Integration
 ---

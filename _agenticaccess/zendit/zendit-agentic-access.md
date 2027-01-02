@@ -52,6 +52,12 @@ api_specs:
   slug: zendit-vouchers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendit/openapi/zendit-vouchers-api-openapi.yml
+- filename: zendit-zendit-api-openapi.yml
+  format: yaml
+  label: Zendit Zendit API
+  slug: zendit-zendit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendit/openapi/zendit-zendit-api-openapi.yml
 consequence_counts:
   physical: 4
   read: 24

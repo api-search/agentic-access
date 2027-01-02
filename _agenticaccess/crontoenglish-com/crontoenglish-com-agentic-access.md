@@ -52,6 +52,6 @@ summary_line: 3 operations
 tags:
 - Cron
 - Translator
-- CronExpressions
+- Cron Expressions
 - Scheduler
 ---

@@ -4,24 +4,6 @@ action_class_counts:
   acting: 91
   connected: 188
 api_specs:
-- filename: databento-metadata-api-openapi.yml
-  format: yaml
-  label: Databento Metadata API
-  slug: databento-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/databento/openapi/databento-metadata-api-openapi.yml
-- filename: databento-symbology-api-openapi.yml
-  format: yaml
-  label: Databento Symbology API
-  slug: databento-symbology-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/databento/openapi/databento-symbology-api-openapi.yml
-- filename: databento-batch-api-openapi.yml
-  format: yaml
-  label: Databento Batch API
-  slug: databento-batch-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/databento/openapi/databento-batch-api-openapi.yml
 - filename: databento-reference-api-openapi.yml
   format: yaml
   label: Databento Reference API
@@ -136,6 +118,36 @@ api_specs:
   slug: databento-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/databento/openapi/databento-users-api-openapi.yml
+- filename: databento-oauth-api-openapi.yml
+  format: yaml
+  label: Databento OAuth API
+  slug: databento-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-oauth-api-openapi.yml
+- filename: databento-well-known-api-openapi.yml
+  format: yaml
+  label: Databento .well Known API
+  slug: databento-well-known-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-well-known-api-openapi.yml
+- filename: databento-batch-api-openapi.yml
+  format: yaml
+  label: Databento Batch API
+  slug: databento-batch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-batch-api-openapi.yml
+- filename: databento-metadata-api-openapi.yml
+  format: yaml
+  label: Databento Metadata API
+  slug: databento-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-metadata-api-openapi.yml
+- filename: databento-symbology-api-openapi.yml
+  format: yaml
+  label: Databento Symbology API
+  slug: databento-symbology-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-symbology-api-openapi.yml
 - filename: databento-time-series-api-openapi.yml
   format: yaml
   label: Databento Time Series API

@@ -35,7 +35,7 @@ summary_line: 4 operations · 2 acting
 tags:
 - Open Source
 - Visual Language
-- AgenticEconomy
+- Agentic Economy
 - Tokenization
 - Artificial Intelligence
 ---

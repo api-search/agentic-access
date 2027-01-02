@@ -70,14 +70,14 @@ source_yaml_url: https://artifacts.apis.io/nowsta/agentic-access/nowsta-agentic-
 summary_line: 6 operations · 6 acting
 tags:
 - Workforce Management
-- staff-scheduling
-- shift-scheduling
+- Staff Scheduling
+- Shift Scheduling
 - Time and Attendance
 - Hourly Workforce
-- GigWork
-- event-staffing
+- Gig Work
+- Event Staffing
 - Hospitality
-- staffing-agency
+- Staffing Agency
 - Vendor Management
 - Payroll
 - Human Resources

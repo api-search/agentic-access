@@ -30,7 +30,7 @@ source_yaml: "generated: '2026-11-09'\nmethod: generated\nsource: openapi/genesi
 source_yaml_url: https://artifacts.apis.io/genesisre-io/agentic-access/genesisre-io-agentic-access.yml
 summary_line: 2 operations
 tags:
-- GENESIS
+- Genesis
 - Evidence
 - Workflows
 - Real Estate

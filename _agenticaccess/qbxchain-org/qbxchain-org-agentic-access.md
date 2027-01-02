@@ -55,5 +55,5 @@ tags:
 - Testnet
 - Post-Quantum Cryptography
 - Block Explorer
-- Read-Only API
+- read-only API
 ---

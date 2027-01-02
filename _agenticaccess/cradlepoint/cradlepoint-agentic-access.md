@@ -102,6 +102,6 @@ tags:
 - IoT
 - Cellular
 - Private 5G
-- NetCloud
+- Net Cloud
 - Ericsson
 ---

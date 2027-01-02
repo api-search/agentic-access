@@ -517,7 +517,7 @@ source_yaml_url: https://artifacts.apis.io/a2awire-com/agentic-access/a2awire-co
 summary_line: 397 operations · 188 acting · 9 human-in-the-loop
 tags:
 - Artificial Intelligence
-- AgentEconomy
+- Agent Economy
 - Commerce
 - TrustLayer
 - Platform

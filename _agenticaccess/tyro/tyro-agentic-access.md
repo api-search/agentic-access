@@ -16,12 +16,6 @@ api_specs:
   slug: tyro-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tyro/openapi/tyro-connections-api-openapi.yml
-- filename: tyro-locations-api-openapi.yml
-  format: yaml
-  label: Tyro Payments Locations API
-  slug: tyro-locations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tyro/openapi/tyro-locations-api-openapi.yml
 - filename: tyro-loyalty-api-openapi.yml
   format: yaml
   label: Tyro Payments Loyalty API
@@ -40,12 +34,6 @@ api_specs:
   slug: tyro-menus-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tyro/openapi/tyro-menus-api-openapi.yml
-- filename: tyro-merchants-api-openapi.yml
-  format: yaml
-  label: Tyro Payments Merchants API
-  slug: tyro-merchants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tyro/openapi/tyro-merchants-api-openapi.yml
 - filename: tyro-onboarding-api-openapi.yml
   format: yaml
   label: Tyro Payments Onboarding API
@@ -70,12 +58,6 @@ api_specs:
   slug: tyro-pay-refunds-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tyro/openapi/tyro-pay-refunds-api-openapi.yml
-- filename: tyro-pay-requests-api-openapi.yml
-  format: yaml
-  label: Tyro Payments Pay Requests API
-  slug: tyro-pay-requests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tyro/openapi/tyro-pay-requests-api-openapi.yml
 - filename: tyro-payments-api-openapi.yml
   format: yaml
   label: Tyro Payments API
@@ -130,6 +112,24 @@ api_specs:
   slug: tyro-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tyro/openapi/tyro-transactions-api-openapi.yml
+- filename: tyro-locations-api-openapi.yml
+  format: yaml
+  label: Tyro Payments Locations API
+  slug: tyro-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tyro/openapi/tyro-locations-api-openapi.yml
+- filename: tyro-merchants-api-openapi.yml
+  format: yaml
+  label: Tyro Payments Merchants API
+  slug: tyro-merchants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tyro/openapi/tyro-merchants-api-openapi.yml
+- filename: tyro-pay-requests-api-openapi.yml
+  format: yaml
+  label: Tyro Payments Pay Requests API
+  slug: tyro-pay-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tyro/openapi/tyro-pay-requests-api-openapi.yml
 consequence_counts:
   physical: 7
   read: 32

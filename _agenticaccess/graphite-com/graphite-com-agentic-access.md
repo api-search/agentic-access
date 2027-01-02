@@ -61,7 +61,7 @@ summary_line: 7 operations · 5 acting
 tags:
 - Code Review
 - Stacked PRs
-- merge-queue
+- Merge Queue
 - AI Code Review
 - Developer Tools
 - GitHub

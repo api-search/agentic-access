@@ -71,7 +71,7 @@ source_yaml: "generated: '2026-11-09'\nmethod: generated\nsource: openapi/gentec
 source_yaml_url: https://artifacts.apis.io/gentechlabs-net/agentic-access/gentechlabs-net-agentic-access.yml
 summary_line: 17 operations
 tags:
-- AgentEconomy
+- Agent Economy
 - Blockchain
 - Payments
 - USDC

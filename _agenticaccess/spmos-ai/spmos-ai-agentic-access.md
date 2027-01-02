@@ -84,9 +84,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/spmos-
 source_yaml_url: https://artifacts.apis.io/spmos-ai/agentic-access/spmos-ai-agentic-access.yml
 summary_line: 12 operations · 3 acting
 tags:
-- AI
+- Artificial Intelligence
 - Memory
 - Governance
 - Enterprise
-- Long-Term
+- Long Term
 ---

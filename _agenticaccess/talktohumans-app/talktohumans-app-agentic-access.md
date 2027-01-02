@@ -119,7 +119,7 @@ source_yaml_url: https://artifacts.apis.io/talktohumans-app/agentic-access/talkt
 summary_line: 46 operations · 24 acting
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - LinkedIn
 - MCP
 - Automation

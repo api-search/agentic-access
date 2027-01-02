@@ -3,6 +3,37 @@ acting_count: 1
 action_class_counts:
   acting: 1
   connected: 4
+api_specs:
+- filename: agentpassport-getingeniousai-com-lookup-api-openapi.yml
+  format: yaml
+  label: Agent Passport (Ingenious AI) Lookup API
+  slug: agentpassport-getingeniousai-com-lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentpassport-getingeniousai-com/openapi/agentpassport-getingeniousai-com-lookup-api-openapi.yml
+- filename: agentpassport-getingeniousai-com-passports-api-openapi.yml
+  format: yaml
+  label: Agent Passport (Ingenious AI) Passports API
+  slug: agentpassport-getingeniousai-com-passports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentpassport-getingeniousai-com/openapi/agentpassport-getingeniousai-com-passports-api-openapi.yml
+- filename: agentpassport-getingeniousai-com-reports-api-openapi.yml
+  format: yaml
+  label: Agent Passport (Ingenious AI) Reports API
+  slug: agentpassport-getingeniousai-com-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentpassport-getingeniousai-com/openapi/agentpassport-getingeniousai-com-reports-api-openapi.yml
+- filename: agentpassport-getingeniousai-com-usage-api-openapi.yml
+  format: yaml
+  label: Agent Passport (Ingenious AI) Usage API
+  slug: agentpassport-getingeniousai-com-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentpassport-getingeniousai-com/openapi/agentpassport-getingeniousai-com-usage-api-openapi.yml
+- filename: agentpassport-getingeniousai-com-verify-api-openapi.yml
+  format: yaml
+  label: Agent Passport (Ingenious AI) Verify API
+  slug: agentpassport-getingeniousai-com-verify-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentpassport-getingeniousai-com/openapi/agentpassport-getingeniousai-com-verify-api-openapi.yml
 consequence_counts:
   read: 4
   write: 1

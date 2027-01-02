@@ -1017,13 +1017,13 @@ summary_line: 383 operations · 179 acting
 tags:
 - Pensions
 - Retirement
-- workplace-pension
-- auto-enrolment
+- Workplace Pension
+- Auto-Enrolment
 - Payroll
 - Fintech
 - Financial Services
 - United Kingdom
-- master-trust
+- Master Trust
 - Employee Benefits
 - Contributions
 - papdis

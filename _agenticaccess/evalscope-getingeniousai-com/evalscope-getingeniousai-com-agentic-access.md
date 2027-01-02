@@ -3,6 +3,13 @@ acting_count: 1
 action_class_counts:
   acting: 1
   connected: 4
+api_specs:
+- filename: evalscope-getingeniousai-com-openapi.yml
+  format: yaml
+  label: EvalScope API
+  slug: evalscope-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/evalscope-getingeniousai-com/openapi/evalscope-getingeniousai-com-openapi.yml
 consequence_counts:
   read: 4
   write: 1

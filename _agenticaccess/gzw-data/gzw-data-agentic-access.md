@@ -636,14 +636,14 @@ summary_line: 362 operations
 tags:
 - Gaming
 - Video Games
-- gray-zone-warfare
+- Gray Zone Warfare
 - Game Data
 - Developer Tools
 - Open Data
 - OpenAPI
 - Weapons
 - Missions
-- loot
+- Loot
 - REST API
 - Public APIs
 - No Auth

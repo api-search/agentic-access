@@ -85,11 +85,11 @@ summary_line: 11 operations · 5 acting
 tags:
 - Company
 - Agriculture
-- Agritech
+- AgTech
 - Supply Chain
 - Food
 - Grocery
 - B2B
-- Restaurants
+- Restaurant
 - Indonesia
 ---

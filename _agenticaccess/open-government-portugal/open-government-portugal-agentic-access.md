@@ -235,6 +235,6 @@ tags:
 - Open Data
 - Portugal
 - Data Catalog
-- uData
+- U Data
 - Public Sector
 ---

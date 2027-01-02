@@ -615,5 +615,5 @@ tags:
 - Restaurant
 - Education
 - Corporate
-- hardware integration
+- Hardware Integration
 ---

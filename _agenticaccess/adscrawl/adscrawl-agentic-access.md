@@ -77,7 +77,7 @@ summary_line: 15 operations · 10 acting · 3 human-in-the-loop
 tags:
 - Company
 - Browser Automation
-- WebDataExtraction
+- Web Data Extraction
 - Playwright
 - Puppeteer
 - Chrome DevTools Protocol

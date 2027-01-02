@@ -97,8 +97,8 @@ source_yaml_url: https://artifacts.apis.io/synergieloc-fr/agentic-access/synergi
 summary_line: 176 operations · 109 acting
 tags:
 - Company
-- RealEstate
-- SaaS
-- PropertyManagement
-- Rental
+- Real Estate
+- Software-as-a-Service
+- Property Management
+- Rentals
 ---

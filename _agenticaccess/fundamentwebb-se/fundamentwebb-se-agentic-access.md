@@ -50,7 +50,7 @@ source_yaml: "generated: '2026-11-09'\nmethod: generated\nsource: openapi/fundam
 source_yaml_url: https://artifacts.apis.io/fundamentwebb-se/agentic-access/fundamentwebb-se-agentic-access.yml
 summary_line: 4 operations
 tags:
-- WebAgency
+- Web Agency
 - Web Design
 - Small Business
 - Sweden

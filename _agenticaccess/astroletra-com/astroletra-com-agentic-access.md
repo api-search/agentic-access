@@ -3,18 +3,12 @@ acting_count: 0
 action_class_counts:
   connected: 2
 api_specs:
-- filename: astroletra-com-cielo-api-openapi.yml
+- filename: astroletra-com-openapi.yml
   format: yaml
-  label: Astroletra Cielo API
-  slug: astroletra-com-cielo-api
+  label: API del cielo de Astroletra (Astroletra Sky API)
+  slug: astroletra-sky-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/astroletra-com/openapi/astroletra-com-cielo-api-openapi.yml
-- filename: astroletra-com-datos-api-openapi.yml
-  format: yaml
-  label: Astroletra Datos API
-  slug: astroletra-com-datos-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/astroletra-com/openapi/astroletra-com-datos-api-openapi.yml
+  url: https://artifacts.apis.io/astroletra-com/openapi/astroletra-com-openapi.yml
 consequence_counts:
   read: 2
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

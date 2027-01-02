@@ -3,12 +3,6 @@ acting_count: 0
 action_class_counts:
   connected: 312
 api_specs:
-- filename: elexon-balancing-mechanism-dynamic-api-openapi.yml
-  format: yaml
-  label: Elexon Balancing Mechanism Dynamic API
-  slug: elexon-balancing-mechanism-dynamic-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/elexon/openapi/elexon-balancing-mechanism-dynamic-api-openapi.yml
 - filename: elexon-balancing-mechanism-physical-api-openapi.yml
   format: yaml
   label: Elexon Balancing Mechanism Physical API
@@ -195,6 +189,18 @@ api_specs:
   slug: elexon-temperature-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elexon/openapi/elexon-temperature-api-openapi.yml
+- filename: elexon-balancing-mechanism-dynamic-api-openapi.yml
+  format: yaml
+  label: Elexon Balancing Mechanism Dynamic API
+  slug: elexon-balancing-mechanism-dynamic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elexon/openapi/elexon-balancing-mechanism-dynamic-api-openapi.yml
+- filename: elexon-saa-market-reports-api-openapi.yml
+  format: yaml
+  label: Elexon SAA Market Reports API
+  slug: elexon-saa-market-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elexon/openapi/elexon-saa-market-reports-api-openapi.yml
 consequence_counts:
   read: 312
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

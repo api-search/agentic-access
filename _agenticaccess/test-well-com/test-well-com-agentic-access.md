@@ -125,9 +125,8 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/test-w
 source_yaml_url: https://artifacts.apis.io/test-well-com/agentic-access/test-well-com-agentic-access.yml
 summary_line: 21 operations · 11 acting
 tags:
-- Medical
-- Direct-to-Consumer
-- LabTesting
 - Healthcare
-- US
+- Lab Testing
+- Direct to Consumer
+- Diagnostics
 ---

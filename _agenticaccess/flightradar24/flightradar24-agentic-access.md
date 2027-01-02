@@ -51,6 +51,90 @@ api_specs:
   slug: flightradar24-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-usage-api-openapi.yml
+- filename: flightradar24-airlines-light-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Airlines light API
+  slug: flightradar24-airlines-light-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-airlines-light-api-openapi.yml
+- filename: flightradar24-airports-full-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Airports full API
+  slug: flightradar24-airports-full-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-airports-full-api-openapi.yml
+- filename: flightradar24-airports-light-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Airports light API
+  slug: flightradar24-airports-light-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-airports-light-api-openapi.yml
+- filename: flightradar24-flight-summary-count-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Flight summary count API
+  slug: flightradar24-flight-summary-count-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-flight-summary-count-api-openapi.yml
+- filename: flightradar24-flight-summary-full-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Flight summary full API
+  slug: flightradar24-flight-summary-full-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-flight-summary-full-api-openapi.yml
+- filename: flightradar24-flight-summary-light-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Flight summary light API
+  slug: flightradar24-flight-summary-light-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-flight-summary-light-api-openapi.yml
+- filename: flightradar24-historic-flight-events-full-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Historic flight events full API
+  slug: flightradar24-historic-flight-events-full-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-historic-flight-events-full-api-openapi.yml
+- filename: flightradar24-historic-flight-events-light-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Historic flight events light API
+  slug: flightradar24-historic-flight-events-light-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-historic-flight-events-light-api-openapi.yml
+- filename: flightradar24-historic-flight-positions-count-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Historic flight positions count API
+  slug: flightradar24-historic-flight-positions-count-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-historic-flight-positions-count-api-openapi.yml
+- filename: flightradar24-historic-flight-positions-full-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Historic flight positions full API
+  slug: flightradar24-historic-flight-positions-full-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-historic-flight-positions-full-api-openapi.yml
+- filename: flightradar24-historic-flight-positions-light-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Historic flight positions light API
+  slug: flightradar24-historic-flight-positions-light-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-historic-flight-positions-light-api-openapi.yml
+- filename: flightradar24-live-flight-positions-count-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Live flight positions count API
+  slug: flightradar24-live-flight-positions-count-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-live-flight-positions-count-api-openapi.yml
+- filename: flightradar24-live-flight-positions-full-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Live flight positions full API
+  slug: flightradar24-live-flight-positions-full-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-live-flight-positions-full-api-openapi.yml
+- filename: flightradar24-live-flight-positions-light-api-openapi.yml
+  format: yaml
+  label: Flightradar24 Live flight positions light API
+  slug: flightradar24-live-flight-positions-light-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flightradar24/openapi/flightradar24-live-flight-positions-light-api-openapi.yml
 consequence_counts:
   read: 16
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

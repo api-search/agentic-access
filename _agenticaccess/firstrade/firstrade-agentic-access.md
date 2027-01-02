@@ -20,7 +20,7 @@ human_in_the_loop: 9
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: Firstrade Agentic Access
+name: Firstrade Securities Inc. Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -149,7 +149,7 @@ notable_actions:
   method: POST
   path: /payment_initiation/payment/token/create
 operation_count: 350
-overview: 'Firstrade exposes 350 API operations that an AI agent could call, of which 235 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Firstrade Securities Inc. exposes 350 API operations that an AI agent could call, of which 235 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 115 read, 157 write, 69 physical, and 9 safety-critical.
@@ -159,7 +159,7 @@ overview: 'Firstrade exposes 350 API operations that an AI agent could call, of 
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: Firstrade
+provider_name: Firstrade Securities Inc.
 provider_slug: firstrade
 slug: firstrade-agentic-access
 source_filename: firstrade-agentic-access.yml

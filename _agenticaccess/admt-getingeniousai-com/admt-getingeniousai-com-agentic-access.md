@@ -2,6 +2,13 @@
 acting_count: 0
 action_class_counts:
   connected: 2
+api_specs:
+- filename: admt-getingeniousai-com-openapi.yml
+  format: yaml
+  label: ADMT API
+  slug: admt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/admt-getingeniousai-com/openapi/admt-getingeniousai-com-openapi.yml
 consequence_counts:
   read: 2
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

@@ -197,7 +197,7 @@ tags:
 - Company
 - Akka
 - Distributed Systems
-- Agentic AI
+- AI Agents
 - JVM
 - Reactive
 - Microservices

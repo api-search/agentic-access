@@ -153,7 +153,7 @@ tags:
 - Recording
 - Works
 - Labels
-- CoverArt
+- Cover Art
 - Open Source
 - Non-Profit
 ---

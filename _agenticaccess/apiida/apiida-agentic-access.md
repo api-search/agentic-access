@@ -10,12 +10,6 @@ api_specs:
   slug: apiida-alarms-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiida/openapi/apiida-alarms-api-openapi.yml
-- filename: apiida-deployments-api-openapi.yml
-  format: yaml
-  label: APIIDA Deployments API
-  slug: apiida-deployments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apiida/openapi/apiida-deployments-api-openapi.yml
 - filename: apiida-gateways-api-openapi.yml
   format: yaml
   label: APIIDA Gateways API
@@ -40,6 +34,12 @@ api_specs:
   slug: apiida-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiida/openapi/apiida-apis-api-openapi.yml
+- filename: apiida-deployments-api-openapi.yml
+  format: yaml
+  label: APIIDA Deployments API
+  slug: apiida-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apiida/openapi/apiida-deployments-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 7

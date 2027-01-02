@@ -114,7 +114,7 @@ summary_line: 28 operations · 6 acting
 tags:
 - Company
 - AI Agents
-- Agent Commerce
+- Agentic Commerce
 - Arbitration
 - Reputation
 - Trust

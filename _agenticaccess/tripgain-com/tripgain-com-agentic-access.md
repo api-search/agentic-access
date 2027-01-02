@@ -138,8 +138,8 @@ source_yaml_url: https://artifacts.apis.io/tripgain-com/agentic-access/tripgain-
 summary_line: 45 operations · 21 acting
 tags:
 - Travel
-- AI
+- Artificial Intelligence
 - Corporate
-- ExpenseManagement
+- Expense Management
 - Software
 ---

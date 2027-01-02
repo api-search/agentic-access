@@ -3,6 +3,25 @@ acting_count: 3
 action_class_counts:
   acting: 3
   connected: 9
+api_specs:
+- filename: peppyrus-message-api-openapi.yml
+  format: yaml
+  label: Peppyrus Message API
+  slug: peppyrus-message-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peppyrus/openapi/peppyrus-message-api-openapi.yml
+- filename: peppyrus-organization-api-openapi.yml
+  format: yaml
+  label: Peppyrus Organization API
+  slug: peppyrus-organization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peppyrus/openapi/peppyrus-organization-api-openapi.yml
+- filename: peppyrus-peppol-api-openapi.yml
+  format: yaml
+  label: Peppyrus Peppol API
+  slug: peppyrus-peppol-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peppyrus/openapi/peppyrus-peppol-api-openapi.yml
 consequence_counts:
   read: 9
   write: 3

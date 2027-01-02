@@ -22,12 +22,6 @@ api_specs:
   slug: 8x8-agent-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-agent-status-api-openapi.yml
-- filename: 8x8-agents-api-openapi.yml
-  format: yaml
-  label: 8x8 Agents API
-  slug: 8x8-agents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-agents-api-openapi.yml
 - filename: 8x8-analytics-api-openapi.yml
   format: yaml
   label: 8x8 Analytics API
@@ -46,12 +40,6 @@ api_specs:
   slug: 8x8-audit-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-audit-api-openapi.yml
-- filename: 8x8-authentication-api-openapi.yml
-  format: yaml
-  label: 8x8 Authentication API
-  slug: 8x8-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-authentication-api-openapi.yml
 - filename: 8x8-batch-api-api-openapi.yml
   format: yaml
   label: 8x8 Batch API
@@ -100,12 +88,6 @@ api_specs:
   slug: 8x8-cards-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-cards-api-openapi.yml
-- filename: 8x8-channels-api-openapi.yml
-  format: yaml
-  label: 8x8 Channels API
-  slug: 8x8-channels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-channels-api-openapi.yml
 - filename: 8x8-chat-api-openapi.yml
   format: yaml
   label: 8x8 Chat API
@@ -124,12 +106,6 @@ api_specs:
   slug: 8x8-contacts-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-contacts-api-api-openapi.yml
-- filename: 8x8-conversations-api-openapi.yml
-  format: yaml
-  label: 8x8 Conversations API
-  slug: 8x8-conversations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-conversations-api-openapi.yml
 - filename: 8x8-engage-api-api-openapi.yml
   format: yaml
   label: 8x8 Engage API
@@ -178,18 +154,6 @@ api_specs:
   slug: 8x8-interactions-insight-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-interactions-insight-api-openapi.yml
-- filename: 8x8-jwkkeys-api-openapi.yml
-  format: yaml
-  label: 8x8 Jwk Keys API
-  slug: 8x8-jwkkeys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-jwkkeys-api-openapi.yml
-- filename: 8x8-management-api-api-openapi.yml
-  format: yaml
-  label: 8x8 Management API
-  slug: 8x8-management-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-management-api-api-openapi.yml
 - filename: 8x8-messages-api-openapi.yml
   format: yaml
   label: 8x8 Messages API
@@ -286,12 +250,6 @@ api_specs:
   slug: 8x8-report-defintions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-report-defintions-api-openapi.yml
-- filename: 8x8-reporting-api-api-openapi.yml
-  format: yaml
-  label: 8x8 Reporting API
-  slug: 8x8-reporting-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-reporting-api-api-openapi.yml
 - filename: 8x8-ringgroups-api-openapi.yml
   format: yaml
   label: 8x8 Ring Groups API
@@ -316,12 +274,6 @@ api_specs:
   slug: 8x8-send-sms-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-send-sms-api-api-openapi.yml
-- filename: 8x8-sites-api-openapi.yml
-  format: yaml
-  label: 8x8 Sites API
-  slug: 8x8-sites-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-sites-api-openapi.yml
 - filename: 8x8-speech-analytics-api-openapi.yml
   format: yaml
   label: 8x8 Speech Analytics API
@@ -334,12 +286,6 @@ api_specs:
   slug: 8x8-transcript-summaries-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-transcript-summaries-api-openapi.yml
-- filename: 8x8-users-api-openapi.yml
-  format: yaml
-  label: 8x8 Users API
-  slug: 8x8-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-users-api-openapi.yml
 - filename: 8x8-verification-api-api-openapi.yml
   format: yaml
   label: 8x8 Verification API
@@ -364,24 +310,12 @@ api_specs:
   slug: 8x8-voice-profile-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-voice-profile-api-api-openapi.yml
-- filename: 8x8-webhook-configuration-api-api-openapi.yml
-  format: yaml
-  label: 8x8 Webhook Configuration API
-  slug: 8x8-webhook-configuration-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-webhook-configuration-api-api-openapi.yml
 - filename: 8x8-webhooks-api-api-openapi.yml
   format: yaml
   label: 8x8 Webhooks API
   slug: 8x8-webhooks-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-api-openapi.yml
-- filename: 8x8-webhooks-api-openapi.yml
-  format: yaml
-  label: 8x8 Web Hooks API
-  slug: 8x8-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-openapi.yml
 - filename: 8x8-workflow-definition-management-api-openapi.yml
   format: yaml
   label: 8x8 Workflow Definition Management API
@@ -400,12 +334,78 @@ api_specs:
   slug: 8x8-workflow-triggers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-workflow-triggers-api-openapi.yml
+- filename: 8x8-agents-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Agents API
+  slug: 8x8-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-agents-api-openapi.yml
+- filename: 8x8-authentication-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Authentication API
+  slug: 8x8-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-authentication-api-openapi.yml
+- filename: 8x8-channels-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Channels API
+  slug: 8x8-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-channels-api-openapi.yml
+- filename: 8x8-conversations-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Conversations API
+  slug: 8x8-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-conversations-api-openapi.yml
+- filename: 8x8-jwkkeys-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Jwk Keys API
+  slug: 8x8-jwkkeys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-jwkkeys-api-openapi.yml
+- filename: 8x8-management-api-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Management API
+  slug: 8x8-management-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-management-api-api-openapi.yml
 - filename: 8x8-phone-numbers-api-openapi.yml
   format: yaml
-  label: 8x8 Phone Numbers API
+  label: 8x8, Inc. Phone Numbers API
   slug: 8x8-phone-numbers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-phone-numbers-api-openapi.yml
+- filename: 8x8-reporting-api-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Reporting API
+  slug: 8x8-reporting-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-reporting-api-api-openapi.yml
+- filename: 8x8-sites-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Sites API
+  slug: 8x8-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-sites-api-openapi.yml
+- filename: 8x8-users-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Users API
+  slug: 8x8-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-users-api-openapi.yml
+- filename: 8x8-webhook-configuration-api-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Webhook Configuration API
+  slug: 8x8-webhook-configuration-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-webhook-configuration-api-api-openapi.yml
+- filename: 8x8-webhooks-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Webhooks API
+  slug: 8x8-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-openapi.yml
 consequence_counts:
   physical: 24
   read: 145
@@ -416,7 +416,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 8x8 Agentic Access
+name: 8x8, Inc. Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -545,7 +545,7 @@ notable_actions:
   method: POST
   path: /vcc/{region}/chat/v2/tenant/{tenant-id}/conversations/{conversation-id}/messages
 operation_count: 269
-overview: '8x8 exposes 269 API operations that an AI agent could call, of which 124 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: '8x8, Inc. exposes 269 API operations that an AI agent could call, of which 124 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 145 read, 99 write, 24 physical, and 1 safety-critical.
@@ -555,7 +555,7 @@ overview: '8x8 exposes 269 API operations that an AI agent could call, of which 
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: 8x8
+provider_name: 8x8, Inc.
 provider_slug: 8x8
 slug: 8x8-agentic-access
 source_filename: 8x8-agentic-access.yml

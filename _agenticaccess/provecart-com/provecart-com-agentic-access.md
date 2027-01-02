@@ -130,6 +130,120 @@ api_specs:
   slug: provecart-com-x402-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-x402-api-openapi.yml
+- filename: provecart-com-club-api-openapi.yml
+  format: yaml
+  label: ProveCart Club API
+  slug: provecart-com-club-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-club-api-openapi.yml
+- filename: provecart-com-club-test-api-openapi.yml
+  format: yaml
+  label: ProveCart Club Test API
+  slug: provecart-com-club-test-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-club-test-api-openapi.yml
+- filename: provecart-com-digital-service-mandates-api-openapi.yml
+  format: yaml
+  label: ProveCart Digital Service Mandates API
+  slug: provecart-com-digital-service-mandates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-digital-service-mandates-api-openapi.yml
+- filename: provecart-com-emblems-api-openapi.yml
+  format: yaml
+  label: ProveCart Emblems API
+  slug: provecart-com-emblems-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-emblems-api-openapi.yml
+- filename: provecart-com-faces-api-openapi.yml
+  format: yaml
+  label: ProveCart Faces API
+  slug: provecart-com-faces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-faces-api-openapi.yml
+- filename: provecart-com-invoice-mandates-api-openapi.yml
+  format: yaml
+  label: ProveCart Invoice Mandates API
+  slug: provecart-com-invoice-mandates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-invoice-mandates-api-openapi.yml
+- filename: provecart-com-machine-assets-api-openapi.yml
+  format: yaml
+  label: ProveCart Machine Assets API
+  slug: provecart-com-machine-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-machine-assets-api-openapi.yml
+- filename: provecart-com-machine-js-api-openapi.yml
+  format: yaml
+  label: ProveCart Machine.js API
+  slug: provecart-com-machine-js-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-machine-js-api-openapi.yml
+- filename: provecart-com-message-send-api-openapi.yml
+  format: yaml
+  label: ProveCart Message:send API
+  slug: provecart-com-message-send-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-message-send-api-openapi.yml
+- filename: provecart-com-monitor-api-openapi.yml
+  format: yaml
+  label: ProveCart Monitor API
+  slug: provecart-com-monitor-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-monitor-api-openapi.yml
+- filename: provecart-com-okx-api-openapi.yml
+  format: yaml
+  label: ProveCart Okx API
+  slug: provecart-com-okx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-okx-api-openapi.yml
+- filename: provecart-com-owners-api-openapi.yml
+  format: yaml
+  label: ProveCart Owners API
+  slug: provecart-com-owners-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-owners-api-openapi.yml
+- filename: provecart-com-photos-api-openapi.yml
+  format: yaml
+  label: ProveCart Photos API
+  slug: provecart-com-photos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-photos-api-openapi.yml
+- filename: provecart-com-provecart-verification-api-api-openapi.yml
+  format: yaml
+  label: ProveCart ProveCart Verification API
+  slug: provecart-com-provecart-verification-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-provecart-verification-api-api-openapi.yml
+- filename: provecart-com-robots-txt-api-openapi.yml
+  format: yaml
+  label: ProveCart Robots.txt API
+  slug: provecart-com-robots-txt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-robots-txt-api-openapi.yml
+- filename: provecart-com-unlock-api-openapi.yml
+  format: yaml
+  label: ProveCart Unlock API
+  slug: provecart-com-unlock-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-unlock-api-openapi.yml
+- filename: provecart-com-verify-digital-service-api-openapi.yml
+  format: yaml
+  label: ProveCart Verify Digital Service API
+  slug: provecart-com-verify-digital-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-verify-digital-service-api-openapi.yml
+- filename: provecart-com-verify-invoice-api-openapi.yml
+  format: yaml
+  label: ProveCart Verify Invoice API
+  slug: provecart-com-verify-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-verify-invoice-api-openapi.yml
+- filename: provecart-com-wall-api-openapi.yml
+  format: yaml
+  label: ProveCart Wall API
+  slug: provecart-com-wall-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-wall-api-openapi.yml
 consequence_counts:
   read: 42
   write: 43

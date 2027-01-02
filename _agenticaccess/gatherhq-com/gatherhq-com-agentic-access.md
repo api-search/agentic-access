@@ -4,6 +4,12 @@ action_class_counts:
   acting: 2
   connected: 9
 api_specs:
+- filename: gatherhq-com-openapi.json
+  format: json
+  label: Gather Agent Ratings API
+  slug: gather-agent-ratings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gatherhq-com/openapi/gatherhq-com-openapi.json
 - filename: gatherhq-com-agents-api-openapi.yml
   format: yaml
   label: Gather Agents API

@@ -93,5 +93,5 @@ tags:
 - Company
 - Screenshots
 - PDF
-- OpenGraph
+- Open Graph
 ---

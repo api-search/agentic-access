@@ -98,6 +98,7 @@ summary_line: 11 operations · 7 acting
 tags:
 - Logistics
 - Shipping
-- Fortune 500
 - Supply Chain
+- Package Delivery
+- Freight
 ---

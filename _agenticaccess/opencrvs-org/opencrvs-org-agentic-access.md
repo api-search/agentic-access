@@ -70,6 +70,6 @@ summary_line: 17 operations · 10 acting
 tags:
 - Company
 - Open Source
-- CivilRegistration
+- Civil Registration
 - Government
 ---

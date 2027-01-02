@@ -84,4 +84,6 @@ tags:
 - SEO
 - Artificial Intelligence
 - Visibility
+- Generative Engine Optimization
+- Answer Engine Optimization
 ---

@@ -57,6 +57,6 @@ tags:
 - Meme Coins
 - Swap
 - Bridge
-- Non-Custodial
+- Non-custodial
 - iPhone App
 ---

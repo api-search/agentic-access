@@ -59,9 +59,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: generated\nsource: openapi/sympho
 source_yaml_url: https://artifacts.apis.io/symphony-fr/agentic-access/symphony-fr-agentic-access.yml
 summary_line: 9 operations · 3 acting
 tags:
+- Food
 - Meal Delivery
 - Nutrition
-- Personalized Meals
-- French Startup
-- Health Tech
+- Artificial Intelligence
+- France
 ---

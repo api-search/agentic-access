@@ -61,7 +61,7 @@ source_yaml_url: https://artifacts.apis.io/vidmob/agentic-access/vidmob-agentic-
 summary_line: 11 operations · 2 acting
 tags:
 - Creative Intelligence
-- creative-data
+- Creative Data
 - Advertising
 - Marketing
 - Media Measurement

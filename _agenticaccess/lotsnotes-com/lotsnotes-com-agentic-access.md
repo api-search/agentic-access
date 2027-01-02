@@ -1,0 +1,74 @@
+---
+acting_count: 24
+action_class_counts:
+  acting: 24
+  connected: 9
+api_specs:
+- filename: lotsnotes-com-openapi.yml
+  format: yaml
+  label: LotsNotes API
+  slug: lotsnotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lotsnotes-com/openapi/lotsnotes-com-openapi.yml
+consequence_counts:
+  physical: 1
+  read: 9
+  safety-critical: 1
+  write: 22
+description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
+human_in_the_loop: 1
+kind: agentic-access
+layout: agentic-access
+method: generated
+name: LotsNotes Agentic Access
+name_suffix: Agentic Access
+notable_actions:
+- action_class: acting
+  consequence: safety-critical
+  human_in_the_loop: required
+  method: DELETE
+  path: /api/v1/lotsnotes/workspaces/{workspace_id}/support-access
+- action_class: acting
+  consequence: physical
+  human_in_the_loop: conditional
+  method: POST
+  path: /api/v1/lotsnotes/checkout
+operation_count: 33
+overview: 'LotsNotes exposes 33 API operations that an AI agent could call, of which 24 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+
+
+  By consequence: 9 read, 22 write, 1 physical, and 1 safety-critical.
+
+
+  1 operation are classed safety-critical and should require human-in-the-loop approval at runtime.
+
+
+  Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
+provider_name: LotsNotes
+provider_slug: lotsnotes-com
+slug: lotsnotes-com-agentic-access
+source_filename: lotsnotes-com-agentic-access.yml
+source_heading: Agentic Access
+source_url: ''
+source_yaml: "generated: '2026-12-18'\nmethod: generated\nsource: openapi/lotsnotes-com-openapi.yml\ndescription: Recommended x-agentic-access execution contracts, classified heuristically from\n  the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind\n  audience per deployment. See research/curity/agentic-governance/.\nsummary:\n  operations: 33\n  by_action_class:\n    acting: 24\n    connected: 9\n  by_consequence:\n    write: 22\n    read: 9\n    safety-critical: 1\n    physical: 1\n  human_in_the_loop_required: 1\noperations:\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/support-access\n  method: post\n  operationId: grant_support_access\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/support-access\n\
+  \  method: get\n  operationId: list_support_access\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/support-access\n  method: delete\n  operationId: revoke_support_access\n  x-agentic-access:\n    action-class: acting\n    consequence: safety-critical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 120\n      exchange: true\n      purpose-required: true\n      proof-of-possession: true\n    escalation:\n      human-in-the-loop: required\n    audit: required\n- path: /api/v1/lotsnotes/context/notes/{note_id}/archive\n  method: post\n  operationId: lotsnotes_archive_context_note\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n     \
+  \ - high-value\n    audit: required\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/archive\n  method: post\n  operationId: lotsnotes_archive_workspace\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/folders\n  method: post\n  operationId: lotsnotes_create_folder\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/folders\n  method: get\n  operationId: lotsnotes_list_folders\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n\
+  \      max-ttl: 3600\n    audit: none\n- path: /api/v1/lotsnotes/context/notes\n  method: post\n  operationId: lotsnotes_create_context_note\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/workspaces\n  method: post\n  operationId: lotsnotes_create_workspace\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/workspaces\n  method: get\n  operationId: lotsnotes_list_workspaces\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n   \
+  \   max-ttl: 3600\n    audit: none\n- path: /api/v1/lotsnotes/folders/{folder_id}\n  method: delete\n  operationId: lotsnotes_delete_folder\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/folders/{folder_id}\n  method: patch\n  operationId: lotsnotes_update_folder\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/context/notes/{note_id}/edit\n  method: post\n  operationId: lotsnotes_edit_note\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n\
+  \    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/context\n  method: get\n  operationId: lotsnotes_find_context\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/lotsnotes/plan\n  method: get\n  operationId: lotsnotes_get_plan\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/invitations\n  method: post\n  operationId: lotsnotes_invite_workspace_member\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n   \
+  \   - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/leave\n  method: post\n  operationId: lotsnotes_leave_workspace\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/context/notes/{note_id}/versions\n  method: get\n  operationId: lotsnotes_list_context_versions\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/members\n  method: get\n  operationId: lotsnotes_list_workspace_members\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/lotsnotes/context/notes/{note_id}\n\
+  \  method: delete\n  operationId: lotsnotes_trash_note\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/context/notes/{note_id}\n  method: get\n  operationId: lotsnotes_read_note\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/lotsnotes/context/notes/{note_id}\n  method: put\n  operationId: lotsnotes_save_context_note\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/folders/{folder_id}/move\n\
+  \  method: post\n  operationId: lotsnotes_move_folder\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/context/notes/{note_id}/move\n  method: post\n  operationId: lotsnotes_move_context_note\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/context/versions/{version_id}\n  method: get\n  operationId: lotsnotes_get_context_version\n  x-agentic-access:\n    action-class: connected\n    consequence: read\n    subject: optional\n    token:\n      max-ttl: 3600\n    audit: none\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/members/{member_id}\n\
+  \  method: delete\n  operationId: lotsnotes_remove_workspace_member\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/members/{member_id}\n  method: patch\n  operationId: lotsnotes_update_workspace_member\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}\n  method: patch\n  operationId: lotsnotes_update_workspace\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n\
+  \      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/context/notes/{note_id}/restore\n  method: post\n  operationId: lotsnotes_restore_context_note\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/folders/{folder_id}/restore\n  method: post\n  operationId: lotsnotes_restore_folder\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/context/notes/{note_id}/versions/{version_id}/restore\n\
+  \  method: post\n  operationId: lotsnotes_restore_context_version\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/workspaces/{workspace_id}/restore\n  method: post\n  operationId: lotsnotes_restore_workspace\n  x-agentic-access:\n    action-class: acting\n    consequence: write\n    subject: required\n    audience: null\n    token:\n      max-ttl: 900\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n- path: /api/v1/lotsnotes/checkout\n  method: post\n  operationId: lotsnotes_create_checkout\n  x-agentic-access:\n    action-class: acting\n    consequence: physical\n    subject: required\n    audience: null\n    token:\n      max-ttl: 300\n      exchange:\
+  \ true\n      purpose-required: true\n    escalation:\n      human-in-the-loop: conditional\n      triggers:\n      - abnormal\n      - high-value\n    audit: required\n"
+source_yaml_url: https://artifacts.apis.io/lotsnotes-com/agentic-access/lotsnotes-com-agentic-access.yml
+summary_line: 33 operations · 24 acting · 1 human-in-the-loop
+tags:
+- Artificial Intelligence
+- Knowledge Base
+- Business Tools
+- Collaboration
+- Software-as-a-Service
+---

@@ -69,6 +69,6 @@ tags:
 - OAuth
 - Open Source
 - Tool Calling
-- VibeOps
+- Vibe Ops
 - Authentication
 ---

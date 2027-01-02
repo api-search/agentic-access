@@ -45,5 +45,5 @@ summary_line: 13 operations · 4 acting
 tags:
 - Domain Registration
 - DNS
-- Customer Support
+- Customer Service
 ---

@@ -4,12 +4,6 @@ action_class_counts:
   acting: 12
   connected: 20
 api_specs:
-- filename: lawvu-contracts-api-openapi.yml
-  format: yaml
-  label: LawVu Contracts API
-  slug: lawvu-contracts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lawvu/openapi/lawvu-contracts-api-openapi.yml
 - filename: lawvu-fields-api-openapi.yml
   format: yaml
   label: LawVu Fields API
@@ -46,6 +40,12 @@ api_specs:
   slug: lawvu-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lawvu/openapi/lawvu-users-api-openapi.yml
+- filename: lawvu-contracts-api-openapi.yml
+  format: yaml
+  label: LawVu Contracts API
+  slug: lawvu-contracts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lawvu/openapi/lawvu-contracts-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 20

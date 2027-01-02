@@ -182,7 +182,7 @@ summary_line: 167 operations · 115 acting · 4 human-in-the-loop
 tags:
 - Company
 - AI Agents
-- Webhooks
+- Webhook
 - Agent Skills
 - Claude Code
 - Codex

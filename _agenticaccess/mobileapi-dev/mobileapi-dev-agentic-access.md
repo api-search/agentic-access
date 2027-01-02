@@ -58,6 +58,12 @@ api_specs:
   slug: mobileapi-dev-firewall-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mobileapi-dev/openapi/mobileapi-dev-firewall-api-openapi.yml
+- filename: mobileapi-dev-demo-sz2zkovbxftxfaruqovjvt5wtez7vd-api-openapi.yml
+  format: yaml
+  label: MobileAPI.dev Demo Sz2 ZK Ov Bxf TXF Ar UQOV Jvt5 W Te Z7Vd API
+  slug: mobileapi-dev-demo-sz2zkovbxftxfaruqovjvt5wtez7vd-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mobileapi-dev/openapi/mobileapi-dev-demo-sz2zkovbxftxfaruqovjvt5wtez7vd-api-openapi.yml
 consequence_counts:
   read: 56
   write: 1

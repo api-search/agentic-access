@@ -282,7 +282,7 @@ tags:
 - Proof of Stake
 - Validator
 - Institutional Finance
-- rewards-reporting
+- Rewards Reporting
 - Ethereum
 - Solana
 - Web3 Infrastructure

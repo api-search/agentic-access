@@ -96,7 +96,7 @@ source_yaml: "generated: '2026-11-13'\nmethod: generated\nsource: openapi/kaitoi
 source_yaml_url: https://artifacts.apis.io/kaitoi-io/agentic-access/kaitoi-io-agentic-access.yml
 summary_line: 50 operations · 22 acting
 tags:
-- AI production
+- AI Production
 - Creative Platform
 - Studio workspace
 - Core API

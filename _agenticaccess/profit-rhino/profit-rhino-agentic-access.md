@@ -103,5 +103,5 @@ tags:
 - Contractor
 - HVAC
 - Software
-- sales-tool
+- Sales Tool
 ---

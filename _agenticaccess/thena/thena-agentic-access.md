@@ -423,7 +423,7 @@ source_yaml_url: https://artifacts.apis.io/thena/agentic-access/thena-agentic-ac
 summary_line: 480 operations · 285 acting · 1 human-in-the-loop
 tags:
 - Company
-- Customer Support
+- Customer Service
 - Help Desk
 - Ticketing
 - Slack

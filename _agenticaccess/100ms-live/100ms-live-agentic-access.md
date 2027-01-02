@@ -86,7 +86,7 @@ human_in_the_loop: 8
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 100ms Agentic Access
+name: 100ms.live Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -140,7 +140,7 @@ notable_actions:
   method: POST
   path: /live-streams/{stream_id}/timed-metadata
 operation_count: 63
-overview: '100ms exposes 63 API operations that an AI agent could call, of which 34 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: '100ms.live exposes 63 API operations that an AI agent could call, of which 34 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 29 read, 24 write, 2 physical, and 8 safety-critical.
@@ -150,7 +150,7 @@ overview: '100ms exposes 63 API operations that an AI agent could call, of which
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: 100ms
+provider_name: 100ms.live
 provider_slug: 100ms-live
 slug: 100ms-live-agentic-access
 source_filename: 100ms-live-agentic-access.yml

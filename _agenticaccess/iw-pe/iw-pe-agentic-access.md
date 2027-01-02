@@ -39,7 +39,7 @@ summary_line: 1 operation
 tags:
 - Artificial Intelligence
 - Website Builder
-- BusinessTools
+- Business Tools
 - Multi-language
-- PrivacyFocused
+- Privacy-Focused
 ---

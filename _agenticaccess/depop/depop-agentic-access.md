@@ -76,12 +76,6 @@ api_specs:
   slug: depop-shop-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/depop/openapi/depop-shop-management-api-openapi.yml
-- filename: depop-seller-api-api-openapi.yml
-  format: yaml
-  label: depop Seller API
-  slug: depop-seller-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/depop/openapi/depop-seller-api-api-openapi.yml
 - filename: depop-webhook-configuration-api-openapi.yml
   format: yaml
   label: depop Webhook Configuration API

@@ -124,8 +124,7 @@ source_yaml_url: https://artifacts.apis.io/tamgara-com/agentic-access/tamgara-co
 summary_line: 35 operations · 26 acting
 tags:
 - PDF
-- FreeTool
-- DocumentSigning
+- E-Signature
 - Multilingual
 - Privacy
 ---

@@ -4,24 +4,6 @@ action_class_counts:
   acting: 215
   connected: 224
 api_specs:
-- filename: alayacare-tasks-api-openapi.yml
-  format: yaml
-  label: AlayaCare Tasks API
-  slug: alayacare-tasks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-tasks-api-openapi.yml
-- filename: alayacare-forms-api-openapi.yml
-  format: yaml
-  label: AlayaCare Forms API
-  slug: alayacare-forms-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-forms-api-openapi.yml
-- filename: alayacare-medication-api-openapi.yml
-  format: yaml
-  label: AlayaCare Medication API
-  slug: alayacare-medication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-medication-api-openapi.yml
 - filename: alayacare-accounts-api-openapi.yml
   format: yaml
   label: AlayaCare Accounts API
@@ -82,12 +64,6 @@ api_specs:
   slug: alayacare-billing-periods-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-billing-periods-api-openapi.yml
-- filename: alayacare-branches-api-openapi.yml
-  format: yaml
-  label: AlayaCare Branches API
-  slug: alayacare-branches-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-branches-api-openapi.yml
 - filename: alayacare-bulk-actions-api-openapi.yml
   format: yaml
   label: AlayaCare Bulk Actions API
@@ -274,12 +250,6 @@ api_specs:
   slug: alayacare-form-template-inbox-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-form-template-inbox-api-openapi.yml
-- filename: alayacare-forms-api-openapi.yml
-  format: yaml
-  label: AlayaCare Forms API
-  slug: alayacare-forms-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-forms-api-openapi.yml
 - filename: alayacare-funders-api-openapi.yml
   format: yaml
   label: AlayaCare Funders API
@@ -292,12 +262,6 @@ api_specs:
   slug: alayacare-goals-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-goals-api-openapi.yml
-- filename: alayacare-groups-api-openapi.yml
-  format: yaml
-  label: AlayaCare Groups API
-  slug: alayacare-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-groups-api-openapi.yml
 - filename: alayacare-interventions-api-openapi.yml
   format: yaml
   label: AlayaCare Interventions API
@@ -328,12 +292,6 @@ api_specs:
   slug: alayacare-medication-administration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-medication-administration-api-openapi.yml
-- filename: alayacare-medication-api-openapi.yml
-  format: yaml
-  label: AlayaCare Medication API
-  slug: alayacare-medication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-medication-api-openapi.yml
 - filename: alayacare-medication-settings-api-openapi.yml
   format: yaml
   label: AlayaCare Medication settings API
@@ -358,12 +316,6 @@ api_specs:
   slug: alayacare-message-sys-admin-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-message-sys-admin-api-openapi.yml
-- filename: alayacare-note-types-api-openapi.yml
-  format: yaml
-  label: AlayaCare Note Types API
-  slug: alayacare-note-types-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-note-types-api-openapi.yml
 - filename: alayacare-offer-inbox-api-openapi.yml
   format: yaml
   label: AlayaCare offer inbox API
@@ -418,12 +370,6 @@ api_specs:
   slug: alayacare-premiums-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-premiums-api-openapi.yml
-- filename: alayacare-profile-api-openapi.yml
-  format: yaml
-  label: AlayaCare Profile API
-  slug: alayacare-profile-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-profile-api-openapi.yml
 - filename: alayacare-progress-notes-api-openapi.yml
   format: yaml
   label: AlayaCare Progress Notes API
@@ -472,12 +418,6 @@ api_specs:
   slug: alayacare-sequence-sys-admin-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-sequence-sys-admin-api-openapi.yml
-- filename: alayacare-service-codes-api-openapi.yml
-  format: yaml
-  label: AlayaCare Service Codes API
-  slug: alayacare-service-codes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-service-codes-api-openapi.yml
 - filename: alayacare-service-forms-api-openapi.yml
   format: yaml
   label: AlayaCare Service Forms API
@@ -616,12 +556,6 @@ api_specs:
   slug: alayacare-visit-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-visit-verification-api-openapi.yml
-- filename: alayacare-visits-api-openapi.yml
-  format: yaml
-  label: AlayaCare Visits API
-  slug: alayacare-visits-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-visits-api-openapi.yml
 - filename: alayacare-vital-metadata-api-openapi.yml
   format: yaml
   label: AlayaCare Vital Metadata API
@@ -646,6 +580,54 @@ api_specs:
   slug: alayacare-work-session-outbox-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-work-session-outbox-api-openapi.yml
+- filename: alayacare-branches-api-openapi.yml
+  format: yaml
+  label: AlayaCare Branches API
+  slug: alayacare-branches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-branches-api-openapi.yml
+- filename: alayacare-forms-api-openapi.yml
+  format: yaml
+  label: AlayaCare Forms API
+  slug: alayacare-forms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-forms-api-openapi.yml
+- filename: alayacare-groups-api-openapi.yml
+  format: yaml
+  label: AlayaCare Groups API
+  slug: alayacare-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-groups-api-openapi.yml
+- filename: alayacare-medication-api-openapi.yml
+  format: yaml
+  label: AlayaCare Medication API
+  slug: alayacare-medication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-medication-api-openapi.yml
+- filename: alayacare-note-types-api-openapi.yml
+  format: yaml
+  label: AlayaCare Note Types API
+  slug: alayacare-note-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-note-types-api-openapi.yml
+- filename: alayacare-profile-api-openapi.yml
+  format: yaml
+  label: AlayaCare Profile API
+  slug: alayacare-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-profile-api-openapi.yml
+- filename: alayacare-service-codes-api-openapi.yml
+  format: yaml
+  label: AlayaCare Service Codes API
+  slug: alayacare-service-codes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-service-codes-api-openapi.yml
+- filename: alayacare-visits-api-openapi.yml
+  format: yaml
+  label: AlayaCare Visits API
+  slug: alayacare-visits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-visits-api-openapi.yml
 consequence_counts:
   read: 224
   safety-critical: 1

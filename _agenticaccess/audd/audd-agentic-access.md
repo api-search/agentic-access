@@ -4,15 +4,27 @@ action_class_counts:
   acting: 5
   connected: 6
 api_specs:
+- filename: audd-account-api-oauth-api-openapi.yml
+  format: yaml
+  label: AudD Account API (OAuth)
+  slug: audd-account-api-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audd/openapi/audd-account-api-oauth-api-openapi.yml
 - filename: audd-recognition-api-openapi.yml
   format: yaml
   label: AudD Recognition API
   slug: audd-recognition-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audd/openapi/audd-recognition-api-openapi.yml
+- filename: audd-agent-payments-api-openapi.yml
+  format: yaml
+  label: AudD Agent payments API
+  slug: audd-agent-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audd/openapi/audd-agent-payments-api-openapi.yml
 - filename: audd-custom-catalog-api-openapi.yml
   format: yaml
-  label: AudD Custom Catalog API
+  label: AudD Custom catalog API
   slug: audd-custom-catalog-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audd/openapi/audd-custom-catalog-api-openapi.yml
@@ -22,12 +34,6 @@ api_specs:
   slug: audd-streams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audd/openapi/audd-streams-api-openapi.yml
-- filename: audd-agent-payments-api-openapi.yml
-  format: yaml
-  label: AudD Agent payments API
-  slug: audd-agent-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/audd/openapi/audd-agent-payments-api-openapi.yml
 consequence_counts:
   read: 6
   write: 5
@@ -64,4 +70,11 @@ tags:
 - Music Recognition
 - Audio
 - Fingerprinting
+- Audio Identification
+- Content Analysis
+- Copyright Protection
+- Stream Monitoring
+- AI Agents
+- MCP
+- Agentic Commerce
 ---

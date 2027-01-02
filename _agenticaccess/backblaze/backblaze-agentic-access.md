@@ -82,4 +82,8 @@ tags:
 - Object Storage
 - Storage
 - Backup
+- Artificial Intelligence
+- S3 Compatible
+- Media
+- Enterprise
 ---

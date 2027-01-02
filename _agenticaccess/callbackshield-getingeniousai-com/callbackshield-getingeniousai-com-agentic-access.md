@@ -3,6 +3,13 @@ acting_count: 3
 action_class_counts:
   acting: 3
   connected: 4
+api_specs:
+- filename: callbackshield-getingeniousai-com-openapi.yml
+  format: yaml
+  label: CallbackShield API
+  slug: callbackshield-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/callbackshield-getingeniousai-com/openapi/callbackshield-getingeniousai-com-openapi.yml
 consequence_counts:
   read: 4
   safety-critical: 1
@@ -47,4 +54,6 @@ tags:
 - Finance
 - Fraud Prevention
 - Payments
+- Security
+- Business Email Compromise
 ---

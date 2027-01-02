@@ -136,6 +136,18 @@ api_specs:
   slug: dnsofmoney-com-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-system-api-openapi.yml
+- filename: dnsofmoney-com-health-api-openapi.yml
+  format: yaml
+  label: DNS://Money Health API
+  slug: dnsofmoney-com-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-health-api-openapi.yml
+- filename: dnsofmoney-com-nft-api-openapi.yml
+  format: yaml
+  label: DNS://Money Nft API
+  slug: dnsofmoney-com-nft-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dnsofmoney-com/openapi/dnsofmoney-com-nft-api-openapi.yml
 consequence_counts:
   physical: 7
   read: 42
@@ -249,5 +261,5 @@ tags:
 - Fintech
 - Payments
 - Blockchain
-- FinancialAddressResolution
+- Financial Address Resolution
 ---

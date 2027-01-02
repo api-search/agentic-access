@@ -69,7 +69,7 @@ source_yaml_url: https://artifacts.apis.io/lexbase-pt/agentic-access/lexbase-pt-
 summary_line: 7 operations
 tags:
 - Legal Tech
-- PortugueseLaw
+- Portuguese Law
 - Search
 - AI Integration
 ---

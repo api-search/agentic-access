@@ -148,12 +148,6 @@ api_specs:
   slug: oracle-goldengate-monitoring-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-goldengate/openapi/oracle-goldengate-monitoring-api-openapi.yml
-- filename: oracle-goldengate-pipelines-api-openapi.yml
-  format: yaml
-  label: Oracle GoldenGate Pipelines API
-  slug: oracle-goldengate-pipelines-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-goldengate/openapi/oracle-goldengate-pipelines-api-openapi.yml
 - filename: oracle-goldengate-profiles-api-openapi.yml
   format: yaml
   label: Oracle GoldenGate Profiles API
@@ -226,6 +220,12 @@ api_specs:
   slug: oracle-goldengate-async-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-goldengate/openapi/oracle-goldengate-async-api-api-openapi.yml
+- filename: oracle-goldengate-pipelines-api-openapi.yml
+  format: yaml
+  label: Oracle GoldenGate Pipelines API
+  slug: oracle-goldengate-pipelines-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-goldengate/openapi/oracle-goldengate-pipelines-api-openapi.yml
 consequence_counts:
   physical: 17
   read: 134

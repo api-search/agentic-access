@@ -46,9 +46,9 @@ summary_line: 5 operations
 tags:
 - Minecraft
 - Gaming
-- server-directory
+- Server Directory
 - Game Servers
-- status-monitoring
+- Status Monitoring
 - Public APIs
 - Read Only
 - JSON

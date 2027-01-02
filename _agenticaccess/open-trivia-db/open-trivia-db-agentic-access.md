@@ -54,4 +54,8 @@ tags:
 - Games
 - Questions
 - Trivia
+- Quiz
+- Open Data
+- Public APIs
+- Open Source
 ---

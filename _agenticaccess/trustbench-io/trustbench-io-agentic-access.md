@@ -59,7 +59,7 @@ source_yaml: "generated: '2026-11-27'\nmethod: generated\nsource: openapi/trustb
 source_yaml_url: https://artifacts.apis.io/trustbench-io/agentic-access/trustbench-io-agentic-access.yml
 summary_line: 7 operations · 3 acting
 tags:
-- FinTech
+- Fintech
 - Payments
 - Blockchain
 - Registry

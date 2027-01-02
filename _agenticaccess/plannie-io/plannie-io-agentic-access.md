@@ -120,6 +120,6 @@ tags:
 - Calendar Sync
 - Household Organization
 - Productivity
-- Model Context Protocol
-- AI Assistants
+- MCP
+- AI Assistant
 ---

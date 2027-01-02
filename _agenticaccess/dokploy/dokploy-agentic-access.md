@@ -334,6 +334,66 @@ api_specs:
   slug: dokploy-vaultprovider-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dokploy/openapi/dokploy-vaultprovider-api-openapi.yml
+- filename: dokploy-azuredevops-api-openapi.yml
+  format: yaml
+  label: Dokploy Azure Devops API
+  slug: dokploy-azuredevops-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-azuredevops-api-openapi.yml
+- filename: dokploy-cloudserver-api-openapi.yml
+  format: yaml
+  label: Dokploy Cloud Server API
+  slug: dokploy-cloudserver-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-cloudserver-api-openapi.yml
+- filename: dokploy-mcp-api-openapi.yml
+  format: yaml
+  label: Dokploy MCP API
+  slug: dokploy-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-mcp-api-openapi.yml
+- filename: dokploy-ownershiptransfer-api-openapi.yml
+  format: yaml
+  label: Dokploy Ownership Transfer API
+  slug: dokploy-ownershiptransfer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-ownershiptransfer-api-openapi.yml
+- filename: dokploy-projectexportimport-api-openapi.yml
+  format: yaml
+  label: Dokploy Project Export Import API
+  slug: dokploy-projectexportimport-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-projectexportimport-api-openapi.yml
+- filename: dokploy-resourcelimitprofile-api-openapi.yml
+  format: yaml
+  label: Dokploy Resource Limit Profile API
+  slug: dokploy-resourcelimitprofile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-resourcelimitprofile-api-openapi.yml
+- filename: dokploy-sandbox-api-openapi.yml
+  format: yaml
+  label: Dokploy Sandbox API
+  slug: dokploy-sandbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-sandbox-api-openapi.yml
+- filename: dokploy-sensitiveaction-api-openapi.yml
+  format: yaml
+  label: Dokploy Sensitive Action API
+  slug: dokploy-sensitiveaction-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-sensitiveaction-api-openapi.yml
+- filename: dokploy-serversecurity-api-openapi.yml
+  format: yaml
+  label: Dokploy Server Security API
+  slug: dokploy-serversecurity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-serversecurity-api-openapi.yml
+- filename: dokploy-telemetryprovider-api-openapi.yml
+  format: yaml
+  label: Dokploy Telemetry Provider API
+  slug: dokploy-telemetryprovider-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-telemetryprovider-api-openapi.yml
 - filename: dokploy-audit-log-api-openapi.yml
   format: yaml
   label: Dokploy Audit Log API

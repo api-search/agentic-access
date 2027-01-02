@@ -46,7 +46,7 @@ source_yaml: "generated: '2026-11-03'\nmethod: generated\nsource: openapi/caldog
 source_yaml_url: https://artifacts.apis.io/caldogbiteevidence-com/agentic-access/caldogbiteevidence-com-agentic-access.yml
 summary_line: 3 operations · 2 acting
 tags:
-- DogBite
+- Dog Bite
 - Legal
 - California
 - Checklist

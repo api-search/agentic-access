@@ -348,7 +348,7 @@ summary_line: 337 operations · 208 acting · 6 human-in-the-loop
 tags:
 - Instagram
 - Automation
-- AI
+- Artificial Intelligence
 - Marketing
-- SaaS
+- Software-as-a-Service
 ---

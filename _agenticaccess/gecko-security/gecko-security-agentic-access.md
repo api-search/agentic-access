@@ -87,7 +87,7 @@ summary_line: 36 operations · 11 acting
 tags:
 - Company
 - Application Security
-- AI
+- Artificial Intelligence
 - Code Scanning
 - Vulnerability Management
 - DevSecOps

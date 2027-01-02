@@ -5,8 +5,8 @@ action_class_counts:
 api_specs:
 - filename: fastsocial-co-profiles-api-openapi.yml
   format: yaml
-  label: Instagram Data API
-  slug: instagram-data-api
+  label: FastSocial Profiles API
+  slug: fastsocial-co-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fastsocial-co/openapi/fastsocial-co-profiles-api-openapi.yml
 consequence_counts:

@@ -364,12 +364,6 @@ api_specs:
   slug: workday-integration-prospects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-prospects-api-openapi.yml
-- filename: workday-integration-reference-data-api-openapi.yml
-  format: yaml
-  label: Workday Integration Reference Data API
-  slug: workday-integration-reference-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-reference-data-api-openapi.yml
 - filename: workday-integration-requests-api-openapi.yml
   format: yaml
   label: Workday Integration Requests API
@@ -484,12 +478,6 @@ api_specs:
   slug: workday-integration-validations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-validations-api-openapi.yml
-- filename: workday-integration-workers-api-openapi.yml
-  format: yaml
-  label: Workday Integration Workers API
-  slug: workday-integration-workers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-workers-api-openapi.yml
 - filename: workday-integration-workforce-planning-api-openapi.yml
   format: yaml
   label: Workday Integration Workforce Planning API
@@ -508,6 +496,18 @@ api_specs:
   slug: workday-integration-wql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-wql-api-openapi.yml
+- filename: workday-integration-reference-data-api-openapi.yml
+  format: yaml
+  label: Workday Integration Reference Data API
+  slug: workday-integration-reference-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-reference-data-api-openapi.yml
+- filename: workday-integration-workers-api-openapi.yml
+  format: yaml
+  label: Workday Integration Workers API
+  slug: workday-integration-workers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-workers-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 166

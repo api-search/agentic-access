@@ -117,8 +117,8 @@ source_yaml_url: https://artifacts.apis.io/drillerdb-com/agentic-access/drillerd
 summary_line: 20 operations · 1 acting
 tags:
 - Water Well
-- DrillingSoftware
-- PumpService
+- Drilling Software
+- Pump Service
 - Project Management
 - Software-as-a-Service
 ---

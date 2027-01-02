@@ -6,85 +6,85 @@ action_class_counts:
 api_specs:
 - filename: apiacre-com-advertising-api-openapi.yml
   format: yaml
-  label: apiacre-com Advertising API
+  label: API Acre Advertising API
   slug: apiacre-com-advertising-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-advertising-api-openapi.yml
 - filename: apiacre-com-catalog-api-openapi.yml
   format: yaml
-  label: apiacre-com Catalog API
+  label: API Acre Catalog API
   slug: apiacre-com-catalog-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-catalog-api-openapi.yml
 - filename: apiacre-com-commerce-api-openapi.yml
   format: yaml
-  label: apiacre-com Commerce API
+  label: API Acre Commerce API
   slug: apiacre-com-commerce-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-commerce-api-openapi.yml
 - filename: apiacre-com-crypto-api-openapi.yml
   format: yaml
-  label: apiacre-com Crypto API
+  label: API Acre Crypto API
   slug: apiacre-com-crypto-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-crypto-api-openapi.yml
 - filename: apiacre-com-data-api-openapi.yml
   format: yaml
-  label: apiacre-com Data API
+  label: API Acre Data API
   slug: apiacre-com-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-data-api-openapi.yml
 - filename: apiacre-com-developer-api-openapi.yml
   format: yaml
-  label: apiacre-com Developer API
+  label: API Acre Developer API
   slug: apiacre-com-developer-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-developer-api-openapi.yml
 - filename: apiacre-com-discovery-api-openapi.yml
   format: yaml
-  label: apiacre-com Discovery API
+  label: API Acre Discovery API
   slug: apiacre-com-discovery-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-discovery-api-openapi.yml
 - filename: apiacre-com-document-api-openapi.yml
   format: yaml
-  label: apiacre-com Document API
+  label: API Acre Document API
   slug: apiacre-com-document-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-document-api-openapi.yml
 - filename: apiacre-com-health-api-openapi.yml
   format: yaml
-  label: apiacre-com Health API
+  label: API Acre Health API
   slug: apiacre-com-health-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-health-api-openapi.yml
 - filename: apiacre-com-llms-txt-api-openapi.yml
   format: yaml
-  label: apiacre-com Llms.txt API
+  label: API Acre Llms.txt API
   slug: apiacre-com-llms-txt-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-llms-txt-api-openapi.yml
 - filename: apiacre-com-pixel-acre-api-openapi.yml
   format: yaml
-  label: apiacre-com Pixel Acre API
+  label: API Acre Pixel Acre API
   slug: apiacre-com-pixel-acre-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-pixel-acre-api-openapi.yml
 - filename: apiacre-com-research-api-openapi.yml
   format: yaml
-  label: apiacre-com Research API
+  label: API Acre Research API
   slug: apiacre-com-research-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-research-api-openapi.yml
 - filename: apiacre-com-web-api-openapi.yml
   format: yaml
-  label: apiacre-com Web API
+  label: API Acre Web API
   slug: apiacre-com-web-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-web-api-openapi.yml
 - filename: apiacre-com-well-known-api-openapi.yml
   format: yaml
-  label: apiacre-com .well Known API
+  label: API Acre .well Known API
   slug: apiacre-com-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apiacre-com/openapi/apiacre-com-well-known-api-openapi.yml
@@ -97,7 +97,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: apiacre-com Agentic Access
+name: API Acre Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -106,14 +106,14 @@ notable_actions:
   method: POST
   path: /v1/crypto/base-usdc-transfers
 operation_count: 86
-overview: 'apiacre-com exposes 86 API operations that an AI agent could call, of which 78 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'API Acre exposes 86 API operations that an AI agent could call, of which 78 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 8 read, 77 write, and 1 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: apiacre-com
+provider_name: API Acre
 provider_slug: apiacre-com
 slug: apiacre-com-agentic-access
 source_filename: apiacre-com-agentic-access.yml

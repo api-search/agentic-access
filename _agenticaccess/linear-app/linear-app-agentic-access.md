@@ -2,6 +2,13 @@
 acting_count: 2
 action_class_counts:
   acting: 2
+api_specs:
+- filename: linear-app-openapi-generated.yml
+  format: yaml
+  label: Linear API
+  slug: linear-app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linear-app/openapi/_ae-authored/linear-app-openapi-generated.yml
 consequence_counts:
   write: 2
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

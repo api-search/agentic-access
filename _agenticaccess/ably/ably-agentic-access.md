@@ -134,5 +134,5 @@ tags:
 - Streaming
 - Push Notifications
 - Chat
-- LiveSync
+- Live Sync
 ---

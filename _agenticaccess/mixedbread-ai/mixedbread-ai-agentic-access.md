@@ -16,30 +16,12 @@ api_specs:
   slug: mixedbread-ai-api-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-api-keys-api-openapi.yml
-- filename: mixedbread-ai-billing-api-openapi.yml
-  format: yaml
-  label: Mixedbread Billing API
-  slug: mixedbread-ai-billing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-billing-api-openapi.yml
-- filename: mixedbread-ai-completions-api-openapi.yml
-  format: yaml
-  label: Mixedbread Completions API
-  slug: mixedbread-ai-completions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-completions-api-openapi.yml
 - filename: mixedbread-ai-data-sources-api-openapi.yml
   format: yaml
   label: Mixedbread Data Sources API
   slug: mixedbread-ai-data-sources-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-data-sources-api-openapi.yml
-- filename: mixedbread-ai-deprecated-vector-stores-api-openapi.yml
-  format: yaml
-  label: Mixedbread Deprecated Vector Stores API
-  slug: mixedbread-ai-deprecated-vector-stores-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-deprecated-vector-stores-api-openapi.yml
 - filename: mixedbread-ai-embeddings-api-openapi.yml
   format: yaml
   label: Mixedbread Embeddings API
@@ -58,12 +40,6 @@ api_specs:
   slug: mixedbread-ai-files-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-files-api-openapi.yml
-- filename: mixedbread-ai-mixedbread-embeddings-api-api-openapi.yml
-  format: yaml
-  label: Mixedbread Embeddings API
-  slug: mixedbread-ai-mixedbread-embeddings-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-mixedbread-embeddings-api-api-openapi.yml
 - filename: mixedbread-ai-parsing-api-openapi.yml
   format: yaml
   label: Mixedbread Parsing API
@@ -82,12 +58,78 @@ api_specs:
   slug: mixedbread-ai-schemas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-schemas-api-openapi.yml
+- filename: mixedbread-ai-buckets-api-openapi.yml
+  format: yaml
+  label: Mixedbread Buckets API
+  slug: mixedbread-ai-buckets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-buckets-api-openapi.yml
+- filename: mixedbread-ai-events-api-openapi.yml
+  format: yaml
+  label: Mixedbread Events API
+  slug: mixedbread-ai-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-events-api-openapi.yml
+- filename: mixedbread-ai-integrations-api-openapi.yml
+  format: yaml
+  label: Mixedbread Integrations API
+  slug: mixedbread-ai-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-integrations-api-openapi.yml
+- filename: mixedbread-ai-mxbai-omni-api-openapi.yml
+  format: yaml
+  label: Mixedbread Mxbai Omni API
+  slug: mixedbread-ai-mxbai-omni-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-mxbai-omni-api-openapi.yml
+- filename: mixedbread-ai-responses-api-openapi.yml
+  format: yaml
+  label: Mixedbread Responses API
+  slug: mixedbread-ai-responses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-responses-api-openapi.yml
+- filename: mixedbread-ai-trace-destinations-api-openapi.yml
+  format: yaml
+  label: Mixedbread Trace Destinations API
+  slug: mixedbread-ai-trace-destinations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-trace-destinations-api-openapi.yml
+- filename: mixedbread-ai-billing-api-openapi.yml
+  format: yaml
+  label: Mixedbread Billing API
+  slug: mixedbread-ai-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-billing-api-openapi.yml
+- filename: mixedbread-ai-chat-completions-api-openapi.yml
+  format: yaml
+  label: Mixedbread Chat Completions API
+  slug: mixedbread-ai-chat-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-chat-completions-api-openapi.yml
+- filename: mixedbread-ai-deprecated-vector-stores-api-openapi.yml
+  format: yaml
+  label: Mixedbread Deprecated Vector Stores API
+  slug: mixedbread-ai-deprecated-vector-stores-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-deprecated-vector-stores-api-openapi.yml
 - filename: mixedbread-ai-stores-api-openapi.yml
   format: yaml
   label: Mixedbread Stores API
   slug: mixedbread-ai-stores-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-stores-api-openapi.yml
+- filename: mixedbread-ai-completions-api-openapi.yml
+  format: yaml
+  label: Mixedbread Completions API
+  slug: mixedbread-ai-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-completions-api-openapi.yml
+- filename: mixedbread-ai-mixedbread-embeddings-api-api-openapi.yml
+  format: yaml
+  label: Mixedbread Mixedbread Embeddings API
+  slug: mixedbread-ai-mixedbread-embeddings-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mixedbread-ai/openapi/mixedbread-ai-mixedbread-embeddings-api-api-openapi.yml
 consequence_counts:
   read: 41
   safety-critical: 1

@@ -115,7 +115,6 @@ tags:
 - Link Tracking
 - Commissions
 - MCP
-- Model Context Protocol
 - AI Agents
-- eCommerce
+- E-Commerce
 ---

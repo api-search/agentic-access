@@ -3,6 +3,12 @@ acting_count: 0
 action_class_counts:
   connected: 9
 api_specs:
+- filename: open-library-covers-api-openapi.yml
+  format: yaml
+  label: Open Library Covers API
+  slug: open-library-covers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/open-library/openapi/open-library-covers-api-openapi.yml
 - filename: open-library-authors-api-openapi.yml
   format: yaml
   label: Open Library Authors API
@@ -51,6 +57,12 @@ api_specs:
   slug: open-library-works-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/open-library/openapi/open-library-works-api-openapi.yml
+- filename: open-library-books-api-openapi.yml
+  format: yaml
+  label: Open Library Books API
+  slug: open-library-books-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/open-library/openapi/open-library-books-api-openapi.yml
 consequence_counts:
   read: 9
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

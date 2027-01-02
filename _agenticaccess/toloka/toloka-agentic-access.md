@@ -119,7 +119,7 @@ summary_line: 39 operations · 20 acting
 tags:
 - Data Labeling
 - Crowdsourcing
-- Human-in-the-Loop
+- Human-in-the-loop
 - Training Data
 - Artificial Intelligence
 ---

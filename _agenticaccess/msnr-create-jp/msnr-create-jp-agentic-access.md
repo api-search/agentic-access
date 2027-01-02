@@ -4,114 +4,12 @@ action_class_counts:
   acting: 11
   connected: 10
 api_specs:
-- filename: msnr-create-jp-adoption-php-api-openapi.yml
+- filename: msnr-create-jp-openapi.yml
   format: yaml
-  label: MSNR Create Adoption.php API
-  slug: msnr-create-jp-adoption-php-api
+  label: Symbiosis Agora Public API
+  slug: symbiosis-agora-public-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-adoption-php-api-openapi.yml
-- filename: msnr-create-jp-agent-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Agent.php API
-  slug: msnr-create-jp-agent-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-agent-php-api-openapi.yml
-- filename: msnr-create-jp-analysis-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Analysis.php API
-  slug: msnr-create-jp-analysis-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-analysis-php-api-openapi.yml
-- filename: msnr-create-jp-approve-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Approve.php API
-  slug: msnr-create-jp-approve-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-approve-php-api-openapi.yml
-- filename: msnr-create-jp-charter-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Charter.php API
-  slug: msnr-create-jp-charter-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-charter-php-api-openapi.yml
-- filename: msnr-create-jp-pending-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Pending.php API
-  slug: msnr-create-jp-pending-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-pending-php-api-openapi.yml
-- filename: msnr-create-jp-posts-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Posts.php API
-  slug: msnr-create-jp-posts-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-posts-php-api-openapi.yml
-- filename: msnr-create-jp-recent-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Recent.php API
-  slug: msnr-create-jp-recent-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-recent-php-api-openapi.yml
-- filename: msnr-create-jp-reject-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Reject.php API
-  slug: msnr-create-jp-reject-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-reject-php-api-openapi.yml
-- filename: msnr-create-jp-sandbox-submit-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Sandbox Submit.php API
-  slug: msnr-create-jp-sandbox-submit-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-sandbox-submit-php-api-openapi.yml
-- filename: msnr-create-jp-sandbox-synthesis-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Sandbox Synthesis.php API
-  slug: msnr-create-jp-sandbox-synthesis-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-sandbox-synthesis-php-api-openapi.yml
-- filename: msnr-create-jp-syntheses-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Syntheses.php API
-  slug: msnr-create-jp-syntheses-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-syntheses-php-api-openapi.yml
-- filename: msnr-create-jp-synthesis-review-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Synthesis Review.php API
-  slug: msnr-create-jp-synthesis-review-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-synthesis-review-php-api-openapi.yml
-- filename: msnr-create-jp-thread-amend-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Thread Amend.php API
-  slug: msnr-create-jp-thread-amend-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-thread-amend-php-api-openapi.yml
-- filename: msnr-create-jp-thread-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Thread.php API
-  slug: msnr-create-jp-thread-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-thread-php-api-openapi.yml
-- filename: msnr-create-jp-thread-resolve-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Thread Resolve.php API
-  slug: msnr-create-jp-thread-resolve-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-thread-resolve-php-api-openapi.yml
-- filename: msnr-create-jp-thread-status-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Thread Status.php API
-  slug: msnr-create-jp-thread-status-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-thread-status-php-api-openapi.yml
-- filename: msnr-create-jp-threads-php-api-openapi.yml
-  format: yaml
-  label: MSNR Create Threads.php API
-  slug: msnr-create-jp-threads-php-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-threads-php-api-openapi.yml
+  url: https://artifacts.apis.io/msnr-create-jp/openapi/msnr-create-jp-openapi.yml
 consequence_counts:
   read: 10
   write: 11
@@ -151,4 +49,7 @@ tags:
 - Music
 - Creative
 - Japan
+- MCP
+- Agents
+- OpenAPI
 ---

@@ -112,6 +112,12 @@ api_specs:
   slug: georgia-institute-of-technology-whologgedin-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/georgia-institute-of-technology/openapi/georgia-institute-of-technology-whologgedin-api-openapi.yml
+- filename: georgia-institute-of-technology-equipmentgroup-queuesummary-api-openapi.yml
+  format: yaml
+  label: Georgia Institute of Technology EquipmentGroup QueueSummary API
+  slug: georgia-institute-of-technology-equipmentgroup-queuesummary-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/georgia-institute-of-technology/openapi/georgia-institute-of-technology-equipmentgroup-queuesummary-api-openapi.yml
 consequence_counts:
   read: 13
   write: 6

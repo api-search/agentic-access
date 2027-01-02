@@ -9,7 +9,7 @@ api_specs:
   label: Vercel Webhooks
   slug: vercel-webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/vercel/asyncapi/vercel-webhooks-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/vercel/refs/heads/main/asyncapi/vercel-webhooks-asyncapi.yml
 - filename: vercel-chats-api-openapi.yml
   format: yaml
   label: Vercel Chats API
@@ -28,6 +28,12 @@ api_specs:
   slug: vercel-models-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vercel/openapi/vercel-models-api-openapi.yml
+- filename: vercel-perimeters-api-openapi.yml
+  format: yaml
+  label: Vercel Perimeters API
+  slug: vercel-perimeters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vercel/openapi/vercel-perimeters-api-openapi.yml
 - filename: vercel-chat-completions-api-openapi.yml
   format: yaml
   label: Vercel Chat Completions API

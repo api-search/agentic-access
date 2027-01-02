@@ -188,6 +188,6 @@ summary_line: 34 operations · 4 acting
 tags:
 - Artificial Intelligence
 - Open Data
-- WebScanning
+- Web Scanning
 - Indexing
 ---

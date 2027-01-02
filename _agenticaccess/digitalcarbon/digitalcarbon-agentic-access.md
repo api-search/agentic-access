@@ -60,5 +60,5 @@ tags:
 - Artificial Intelligence
 - Video Generation
 - Computer Vision
-- Digital Twins
+- Digital Twin
 ---

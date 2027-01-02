@@ -83,7 +83,7 @@ source_yaml_url: https://artifacts.apis.io/einvoicewiz-com/agentic-access/einvoi
 summary_line: 7 operations · 5 acting
 tags:
 - Invoicing
-- e-invoice
+- E-invoice
 - Conversion
 - European
 - Compliance

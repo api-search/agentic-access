@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/tandiu-cn/agentic-access/tandiu-cn-ag
 summary_line: 1 operation
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Infrastructure
 - Pricing
 - Data

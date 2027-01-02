@@ -55,6 +55,6 @@ tags:
 - Artificial Intelligence
 - Data Extraction
 - Tagging
-- CanonicalDatasets
+- Canonical Datasets
 - Automation
 ---

@@ -16,6 +16,12 @@ api_specs:
   slug: flautoquotes-com-quotes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flautoquotes-com/openapi/flautoquotes-com-quotes-api-openapi.yml
+- filename: flautoquotes-com-contact-api-openapi.yml
+  format: yaml
+  label: flautoquotes-com Contact API
+  slug: flautoquotes-com-contact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flautoquotes-com/openapi/flautoquotes-com-contact-api-openapi.yml
 consequence_counts:
   read: 1
   write: 2

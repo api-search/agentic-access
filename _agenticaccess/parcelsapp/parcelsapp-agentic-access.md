@@ -4,24 +4,30 @@ action_class_counts:
   acting: 2
   connected: 2
 api_specs:
-- filename: parcelsapp-account-api-openapi.yml
-  format: yaml
-  label: Parcels App Account API
-  slug: parcelsapp-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-account-api-openapi.yml
-- filename: parcelsapp-tracking-api-openapi.yml
-  format: yaml
-  label: Parcels App Tracking API
-  slug: parcelsapp-tracking-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-tracking-api-openapi.yml
 - filename: parcelsapp-webhooks-api-openapi.yml
   format: yaml
   label: Parcels App Webhooks API
   slug: parcelsapp-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-webhooks-api-openapi.yml
+- filename: parcelsapp-account-api-openapi.yml
+  format: yaml
+  label: Parcels App Account API
+  slug: parcelsapp-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-account-api-openapi.yml
+- filename: parcelsapp-delivery-estimates-api-openapi.yml
+  format: yaml
+  label: Parcels App Delivery Estimates API
+  slug: parcelsapp-delivery-estimates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-delivery-estimates-api-openapi.yml
+- filename: parcelsapp-tracking-api-openapi.yml
+  format: yaml
+  label: Parcels App Tracking API
+  slug: parcelsapp-tracking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-tracking-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 2

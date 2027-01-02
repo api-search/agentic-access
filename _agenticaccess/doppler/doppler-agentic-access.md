@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/doppler/agentic-access/doppler-agenti
 summary_line: 2 operations
 tags:
 - Secrets Management
-- SecretOps
+- Secret Ops
 - DevOps
 - Configuration Management
 - Security

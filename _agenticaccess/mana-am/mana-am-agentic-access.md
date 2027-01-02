@@ -71,7 +71,7 @@ summary_line: 22 operations · 9 acting
 tags:
 - Artificial Intelligence
 - Personal Agent
-- iPhone
+- I Phone
 - No-Code
 - Creative Tools
 ---

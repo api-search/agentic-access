@@ -70,12 +70,6 @@ api_specs:
   slug: arcmira-transcripts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arcmira/openapi/arcmira-transcripts-api-openapi.yml
-- filename: arcmira-channels-api-openapi.yml
-  format: yaml
-  label: Arcmira Channels API
-  slug: arcmira-channels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arcmira/openapi/arcmira-channels-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 23

@@ -3,6 +3,12 @@ acting_count: 0
 action_class_counts:
   connected: 4
 api_specs:
+- filename: cyberjobs-cc-pay-json-api-openapi.yml
+  format: yaml
+  label: CyberJobs.cc Pay.json API
+  slug: cyberjobs-cc-pay-json-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cyberjobs-cc/openapi/cyberjobs-cc-pay-json-api-openapi.yml
 - filename: cyberjobs-cc-jobs-api-openapi.yml
   format: yaml
   label: CyberJobs.cc Jobs API
@@ -15,12 +21,6 @@ api_specs:
   slug: cyberjobs-cc-pay-csv-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cyberjobs-cc/openapi/cyberjobs-cc-pay-csv-api-openapi.yml
-- filename: cyberjobs-cc-pay-json-api-openapi.yml
-  format: yaml
-  label: CyberJobs.cc Pay.json API
-  slug: cyberjobs-cc-pay-json-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cyberjobs-cc/openapi/cyberjobs-cc-pay-json-api-openapi.yml
 - filename: cyberjobs-cc-roles-json-api-openapi.yml
   format: yaml
   label: CyberJobs.cc Roles.json API

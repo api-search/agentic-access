@@ -4,36 +4,6 @@ action_class_counts:
   acting: 88
   connected: 116
 api_specs:
-- filename: apache-airflow-experimental-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Experimental API (Deprecated)
-  slug: apache-airflow-experimental-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-experimental-api-openapi.yml
-- filename: apache-airflow-config-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Config API
-  slug: apache-airflow-config-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-config-api-openapi.yml
-- filename: apache-airflow-connection-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Connection API
-  slug: apache-airflow-connection-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-connection-api-openapi.yml
-- filename: apache-airflow-dag-api-openapi.yml
-  format: yaml
-  label: Apache Airflow DAG API
-  slug: apache-airflow-dag-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dag-api-openapi.yml
-- filename: apache-airflow-dagwarning-api-openapi.yml
-  format: yaml
-  label: Apache Airflow DagWarning API
-  slug: apache-airflow-dagwarning-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dagwarning-api-openapi.yml
 - filename: apache-airflow-dataset-api-openapi.yml
   format: yaml
   label: Apache Airflow Dataset API
@@ -52,24 +22,6 @@ api_specs:
   slug: apache-airflow-permission-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-permission-api-openapi.yml
-- filename: apache-airflow-plugin-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Plugin API
-  slug: apache-airflow-plugin-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-plugin-api-openapi.yml
-- filename: apache-airflow-pool-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Pool API
-  slug: apache-airflow-pool-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-pool-api-openapi.yml
-- filename: apache-airflow-provider-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Provider API
-  slug: apache-airflow-provider-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-provider-api-openapi.yml
 - filename: apache-airflow-role-api-openapi.yml
   format: yaml
   label: Apache Airflow Role API
@@ -82,18 +34,6 @@ api_specs:
   slug: apache-airflow-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-user-api-openapi.yml
-- filename: apache-airflow-variable-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Variable API
-  slug: apache-airflow-variable-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-variable-api-openapi.yml
-- filename: apache-airflow-xcom-api-openapi.yml
-  format: yaml
-  label: Apache Airflow XCom API
-  slug: apache-airflow-xcom-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-xcom-api-openapi.yml
 - filename: apache-airflow-event-log-api-openapi.yml
   format: yaml
   label: Apache Airflow Event Log API
@@ -186,7 +126,7 @@ api_specs:
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-asset-state-store-api-openapi.yml
 - filename: apache-airflow-experimental-api-openapi.yml
   format: yaml
-  label: Apache Airflow Experimental API
+  label: Apache Airflow Experimental API (Deprecated)
   slug: apache-airflow-experimental-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-experimental-api-openapi.yml
@@ -202,12 +142,78 @@ api_specs:
   slug: apache-airflow-task-state-store-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-task-state-store-api-openapi.yml
+- filename: apache-airflow-dag-bundle-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Dag Bundle API
+  slug: apache-airflow-dag-bundle-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dag-bundle-api-openapi.yml
+- filename: apache-airflow-trigger-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Trigger API
+  slug: apache-airflow-trigger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-trigger-api-openapi.yml
+- filename: apache-airflow-config-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Config API
+  slug: apache-airflow-config-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-config-api-openapi.yml
+- filename: apache-airflow-connection-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Connection API
+  slug: apache-airflow-connection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-connection-api-openapi.yml
+- filename: apache-airflow-dag-api-openapi.yml
+  format: yaml
+  label: Apache Airflow DAG API
+  slug: apache-airflow-dag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dag-api-openapi.yml
 - filename: apache-airflow-dag-run-api-openapi.yml
   format: yaml
   label: Apache Airflow DAG Run API
   slug: apache-airflow-dag-run-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dag-run-api-openapi.yml
+- filename: apache-airflow-dagwarning-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Dag Warning API
+  slug: apache-airflow-dagwarning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dagwarning-api-openapi.yml
+- filename: apache-airflow-plugin-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Plugin API
+  slug: apache-airflow-plugin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-plugin-api-openapi.yml
+- filename: apache-airflow-pool-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Pool API
+  slug: apache-airflow-pool-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-pool-api-openapi.yml
+- filename: apache-airflow-provider-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Provider API
+  slug: apache-airflow-provider-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-provider-api-openapi.yml
+- filename: apache-airflow-variable-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Variable API
+  slug: apache-airflow-variable-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-variable-api-openapi.yml
+- filename: apache-airflow-xcom-api-openapi.yml
+  format: yaml
+  label: Apache Airflow X Com API
+  slug: apache-airflow-xcom-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-xcom-api-openapi.yml
 consequence_counts:
   read: 116
   write: 88

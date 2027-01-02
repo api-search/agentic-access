@@ -274,6 +274,6 @@ summary_line: 217 operations · 118 acting
 tags:
 - Email
 - Hosting
-- CustomDomain
+- Custom-Domain
 - MCP
 ---

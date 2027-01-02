@@ -101,12 +101,12 @@ summary_line: 33 operations · 20 acting · 2 human-in-the-loop
 tags:
 - Agent Infrastructure
 - Multi‑Agent Coordination
-- concurrency-control
+- Concurrency Control
 - State Management
 - Database
 - PostgreSQL
 - Real-time Sync
 - MCP
 - Developer Tools
-- backend-infrastructure
+- Backend Infrastructure
 ---

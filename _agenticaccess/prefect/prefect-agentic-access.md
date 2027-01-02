@@ -364,6 +364,24 @@ api_specs:
   slug: prefect-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prefect/openapi/prefect-workspaces-api-openapi.yml
+- filename: prefect-admin-api-openapi.yml
+  format: yaml
+  label: Prefect Admin API
+  slug: prefect-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prefect/openapi/prefect-admin-api-openapi.yml
+- filename: prefect-csrf-token-api-openapi.yml
+  format: yaml
+  label: Prefect Csrf Token API
+  slug: prefect-csrf-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prefect/openapi/prefect-csrf-token-api-openapi.yml
+- filename: prefect-flow-run-notification-policies-api-openapi.yml
+  format: yaml
+  label: Prefect Flow Run Notification Policies API
+  slug: prefect-flow-run-notification-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prefect/openapi/prefect-flow-run-notification-policies-api-openapi.yml
 - filename: prefect-saved-searches-api-openapi.yml
   format: yaml
   label: Prefect Saved Searches API

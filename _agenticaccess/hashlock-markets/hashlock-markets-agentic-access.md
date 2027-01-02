@@ -132,7 +132,7 @@ summary_line: 37 operations · 24 acting
 tags:
 - Finance
 - Cryptocurrency
-- AtomicSwap
-- Non-Custodial
+- Atomic Swap
+- Non-custodial
 - Cross-Chain
 ---

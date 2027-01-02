@@ -33,7 +33,7 @@ summary_line: 4 operations
 tags:
 - E-Commerce
 - Parody
-- FakeProducts
+- Fake Products
 - Shopping
 - Dopamine
 ---

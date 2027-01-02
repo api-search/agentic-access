@@ -51,7 +51,7 @@ source_yaml_url: https://artifacts.apis.io/haddock/agentic-access/haddock-agenti
 summary_line: 2 operations · 2 acting
 tags:
 - Company
-- Restaurants
+- Restaurant
 - Hospitality
 - Artificial Intelligence
 - Restaurant Management

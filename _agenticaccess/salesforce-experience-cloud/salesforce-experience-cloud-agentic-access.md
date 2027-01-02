@@ -184,12 +184,6 @@ api_specs:
   slug: salesforce-experience-cloud-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-templates-api-openapi.yml
-- filename: salesforce-experience-cloud-themes-api-openapi.yml
-  format: yaml
-  label: Salesforce Experience Cloud Themes API
-  slug: salesforce-experience-cloud-themes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-themes-api-openapi.yml
 - filename: salesforce-experience-cloud-topics-api-openapi.yml
   format: yaml
   label: Salesforce Experience Cloud Topics API
@@ -214,6 +208,12 @@ api_specs:
   slug: salesforce-experience-cloud-s-objects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-s-objects-api-openapi.yml
+- filename: salesforce-experience-cloud-themes-api-openapi.yml
+  format: yaml
+  label: Salesforce Experience Cloud Themes API
+  slug: salesforce-experience-cloud-themes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-themes-api-openapi.yml
 consequence_counts:
   read: 61
   write: 28

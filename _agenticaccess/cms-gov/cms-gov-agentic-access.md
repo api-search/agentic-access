@@ -10,42 +10,12 @@ api_specs:
   slug: cms-gov-articles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-articles-api-openapi.yml
-- filename: cms-gov-auth-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Auth API
-  slug: cms-gov-auth-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-auth-api-openapi.yml
 - filename: cms-gov-benchmarks-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services Benchmarks API
   slug: cms-gov-benchmarks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-benchmarks-api-openapi.yml
-- filename: cms-gov-bulk-export-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Bulk Export API
-  slug: cms-gov-bulk-export-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-bulk-export-api-openapi.yml
-- filename: cms-gov-catalog-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Catalog API
-  slug: cms-gov-catalog-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-catalog-api-openapi.yml
-- filename: cms-gov-coverage-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Coverage API
-  slug: cms-gov-coverage-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-coverage-api-openapi.yml
-- filename: cms-gov-data-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Data API
-  slug: cms-gov-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-data-api-openapi.yml
 - filename: cms-gov-drugs-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services Drugs API
@@ -58,24 +28,6 @@ api_specs:
   slug: cms-gov-eligibility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-eligibility-api-openapi.yml
-- filename: cms-gov-explanationofbenefit-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services ExplanationOfBenefit API
-  slug: cms-gov-explanationofbenefit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-explanationofbenefit-api-openapi.yml
-- filename: cms-gov-geography-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Geography API
-  slug: cms-gov-geography-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-geography-api-openapi.yml
-- filename: cms-gov-group-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Group API
-  slug: cms-gov-group-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-group-api-openapi.yml
 - filename: cms-gov-issuers-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services Issuers API
@@ -100,12 +52,6 @@ api_specs:
   slug: cms-gov-medcac-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-medcac-api-openapi.yml
-- filename: cms-gov-metadata-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Metadata API
-  slug: cms-gov-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-metadata-api-openapi.yml
 - filename: cms-gov-ncd-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services NCD API
@@ -118,18 +64,6 @@ api_specs:
   slug: cms-gov-organization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-organization-api-openapi.yml
-- filename: cms-gov-patient-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Patient API
-  slug: cms-gov-patient-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-patient-api-openapi.yml
-- filename: cms-gov-plans-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Plans API
-  slug: cms-gov-plans-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-plans-api-openapi.yml
 - filename: cms-gov-practitioner-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services Practitioner API
@@ -286,6 +220,72 @@ api_specs:
   slug: cms-gov-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-status-api-openapi.yml
+- filename: cms-gov-auth-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Auth API
+  slug: cms-gov-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-auth-api-openapi.yml
+- filename: cms-gov-bulk-export-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Bulk Export API
+  slug: cms-gov-bulk-export-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-bulk-export-api-openapi.yml
+- filename: cms-gov-catalog-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Catalog API
+  slug: cms-gov-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-catalog-api-openapi.yml
+- filename: cms-gov-coverage-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Coverage API
+  slug: cms-gov-coverage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-coverage-api-openapi.yml
+- filename: cms-gov-data-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Data API
+  slug: cms-gov-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-data-api-openapi.yml
+- filename: cms-gov-explanationofbenefit-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Explanation Of Benefit API
+  slug: cms-gov-explanationofbenefit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-explanationofbenefit-api-openapi.yml
+- filename: cms-gov-geography-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Geography API
+  slug: cms-gov-geography-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-geography-api-openapi.yml
+- filename: cms-gov-group-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Group API
+  slug: cms-gov-group-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-group-api-openapi.yml
+- filename: cms-gov-metadata-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Metadata API
+  slug: cms-gov-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-metadata-api-openapi.yml
+- filename: cms-gov-patient-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Patient API
+  slug: cms-gov-patient-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-patient-api-openapi.yml
+- filename: cms-gov-plans-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Plans API
+  slug: cms-gov-plans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-plans-api-openapi.yml
 consequence_counts:
   read: 129
   safety-critical: 1

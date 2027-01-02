@@ -166,7 +166,7 @@ summary_line: 83 operations · 48 acting · 3 human-in-the-loop
 tags:
 - Company
 - Developer Tools
-- NewsAggregator
+- News Aggregator
 - Artificial Intelligence
 - Community
 ---

@@ -369,7 +369,7 @@ summary_line: 230 operations · 127 acting · 4 human-in-the-loop
 tags:
 - AI Recruiting
 - Data Enrichment
-- Outreach sequences
+- Outreach Sequences
 - Skill plays
 - CRM Integration
 - Business Development

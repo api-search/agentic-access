@@ -67,7 +67,7 @@ summary_line: 6 operations · 2 acting
 tags:
 - Company
 - Music
-- Price-Tracking
+- Price Tracking
 - Japanese
 - Plugins
 ---

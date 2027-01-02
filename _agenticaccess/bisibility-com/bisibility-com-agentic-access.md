@@ -241,7 +241,7 @@ summary_line: 161 operations · 86 acting · 6 human-in-the-loop
 tags:
 - SEO
 - Open Source
-- KeywordTracking
-- BacklinkMonitoring
+- Keyword Tracking
+- Backlink Monitoring
 - Cloud
 ---

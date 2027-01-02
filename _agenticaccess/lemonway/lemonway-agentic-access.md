@@ -4,12 +4,6 @@ action_class_counts:
   acting: 60
   connected: 28
 api_specs:
-- filename: lemonway-onboarding-api-openapi.yml
-  format: yaml
-  label: Lemonway Onboarding API
-  slug: lemonway-onboarding-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lemonway/openapi/lemonway-onboarding-api-openapi.yml
 - filename: lemonway-accounts-admin-api-openapi.yml
   format: yaml
   label: Lemonway Accounts | Admin API

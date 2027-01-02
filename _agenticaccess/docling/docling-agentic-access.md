@@ -10,12 +10,6 @@ api_specs:
   slug: docling-async-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docling/openapi/docling-async-api-openapi.yml
-- filename: docling-convert-api-openapi.yml
-  format: yaml
-  label: Docling Convert API
-  slug: docling-convert-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/docling/openapi/docling-convert-api-openapi.yml
 - filename: docling-system-api-openapi.yml
   format: yaml
   label: Docling System API
@@ -28,6 +22,12 @@ api_specs:
   slug: docling-tasks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docling/openapi/docling-tasks-api-openapi.yml
+- filename: docling-convert-api-openapi.yml
+  format: yaml
+  label: Docling Convert API
+  slug: docling-convert-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docling/openapi/docling-convert-api-openapi.yml
 consequence_counts:
   read: 4
   write: 5

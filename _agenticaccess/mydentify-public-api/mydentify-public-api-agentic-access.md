@@ -80,13 +80,13 @@ source_yaml_url: https://artifacts.apis.io/mydentify-public-api/agentic-access/m
 summary_line: 14 operations · 6 acting
 tags:
 - Product Discovery
-- startup directories
+- Startup Directories
 - Leaderboards
 - Research
 - Software-as-a-Service
 - Developer Tools
 - Agent-Native
-- Llms.txt
+- llms.txt
 - Agent Skills
 - Directories
 ---

@@ -226,6 +226,12 @@ api_specs:
   slug: agenta-test-sets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agenta/openapi/agenta-test-sets-api-openapi.yml
+- filename: agenta-configs-api-openapi.yml
+  format: yaml
+  label: Agenta Configs API
+  slug: agenta-configs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agenta/openapi/agenta-configs-api-openapi.yml
 consequence_counts:
   physical: 8
   read: 182

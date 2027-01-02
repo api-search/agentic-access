@@ -21,6 +21,12 @@ api_specs:
   slug: wageningen-university-research-raster-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wageningen-university-research/openapi/wageningen-university-research-raster-api-openapi.yml
+- filename: wageningen-university-research-oai-pmh-api-openapi.yml
+  format: yaml
+  label: Wageningen University & Research OAI PMH API
+  slug: wageningen-university-research-oai-pmh-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wageningen-university-research/openapi/wageningen-university-research-oai-pmh-api-openapi.yml
 - filename: wageningen-university-research-retrieve-api-openapi.yml
   format: yaml
   label: Wageningen University & Research Retrieve API
@@ -33,12 +39,6 @@ api_specs:
   slug: wageningen-university-research-return-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wageningen-university-research/openapi/wageningen-university-research-return-api-openapi.yml
-- filename: wageningen-university-research-oai-pmh-api-openapi.yml
-  format: yaml
-  label: Wageningen University & Research OAI PMH API
-  slug: wageningen-university-research-oai-pmh-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wageningen-university-research/openapi/wageningen-university-research-oai-pmh-api-openapi.yml
 consequence_counts:
   read: 37
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

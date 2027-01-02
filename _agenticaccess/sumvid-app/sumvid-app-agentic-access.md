@@ -163,9 +163,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: generated\nsource: openapi/sumvid
 source_yaml_url: https://artifacts.apis.io/sumvid-app/agentic-access/sumvid-app-agentic-access.yml
 summary_line: 71 operations · 24 acting · 1 human-in-the-loop
 tags:
-- AI
-- VideoSummarization
+- Artificial Intelligence
+- Video Summarization
 - Multilingual
-- SaaS
+- Software-as-a-Service
 - Productivity
 ---

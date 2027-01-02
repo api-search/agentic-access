@@ -82,9 +82,8 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/taparc
 source_yaml_url: https://artifacts.apis.io/taparcelle-ca/agentic-access/taparcelle-ca-agentic-access.yml
 summary_line: 11 operations
 tags:
-- RealEstate
-- DataAggregation
+- Real Estate
+- Data Aggregation
 - Quebec
 - Property
-- API
 ---

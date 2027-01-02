@@ -245,5 +245,5 @@ tags:
 - Hosting
 - Backups
 - Supabase
-- European hosting
+- European Hosting
 ---

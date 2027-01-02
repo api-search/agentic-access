@@ -152,8 +152,8 @@ source_yaml_url: https://artifacts.apis.io/usertour-io/agentic-access/usertour-i
 summary_line: 79 operations · 50 acting
 tags:
 - Company
-- OpenSource
-- UserOnboarding
-- SaaS
-- DeveloperTools
+- Open Source
+- User Onboarding
+- Software-as-a-Service
+- Developer Tools
 ---

@@ -112,6 +112,12 @@ api_specs:
   slug: browserless-websocket-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/browserless/openapi/browserless-websocket-apis-api-openapi.yml
+- filename: browserless-browser-websocket-apis-api-openapi.yml
+  format: yaml
+  label: Browserless Browser WebSocket APIs API
+  slug: browserless-browser-websocket-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/browserless/openapi/browserless-browser-websocket-apis-api-openapi.yml
 consequence_counts:
   read: 79
   write: 98

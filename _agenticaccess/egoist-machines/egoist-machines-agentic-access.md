@@ -90,7 +90,7 @@ tags:
 - Company
 - Artificial Intelligence
 - AI Writing
-- Personal Context
+- Personal-Context
 - MCP
 - Identity
 - Y Combinator

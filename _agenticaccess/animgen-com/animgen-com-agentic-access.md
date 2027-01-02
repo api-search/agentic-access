@@ -252,7 +252,7 @@ summary_line: 160 operations · 81 acting · 4 human-in-the-loop
 tags:
 - Artificial Intelligence
 - Animation
-- GameDev
+- Game Dev
 - Sprite
 - Software-as-a-Service
 ---

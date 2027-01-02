@@ -52,7 +52,6 @@ summary_line: 7 operations
 tags:
 - Game of Thrones
 - ASOIAF
-- A Song of Ice and Fire
 - Books
 - Characters
 - Houses

@@ -1,6 +1,13 @@
 ---
 acting_count: 0
 action_class_counts: {}
+api_specs:
+- filename: admakeai-openapi.yml
+  format: yaml
+  label: AdMakeAI REST API
+  slug: admakeai-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/admakeai/openapi/admakeai-openapi.yml
 consequence_counts: {}
 description: ''
 human_in_the_loop: 0

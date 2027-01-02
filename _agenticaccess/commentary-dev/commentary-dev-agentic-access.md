@@ -295,7 +295,7 @@ summary_line: 327 operations · 159 acting · 6 human-in-the-loop
 tags:
 - Company
 - AI Agents
-- Human-in-the-Loop
+- Human-in-the-loop
 - Code Review
 - Document Review
 - Markdown

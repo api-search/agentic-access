@@ -98,9 +98,10 @@ source_yaml: "generated: '2026-11-25'\nmethod: generated\nsource: openapi/synchr
 source_yaml_url: https://artifacts.apis.io/synchronity-app/agentic-access/synchronity-app-agentic-access.yml
 summary_line: 23 operations · 14 acting
 tags:
-- Commerce
-- AI
-- Agents
-- Integration
-- E-commerce
+- Commerce Infrastructure
+- AI Assistant
+- Storefront Integration
+- Identity Tokens
+- Human Delegation
+- Unified Gateway
 ---

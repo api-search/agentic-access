@@ -4,24 +4,24 @@ action_class_counts:
   acting: 1
   connected: 3
 api_specs:
-- filename: notfair-co-health-api-openapi.yml
-  format: yaml
-  label: notfair-co Health API
-  slug: notfair-co-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-health-api-openapi.yml
-- filename: notfair-co-mcp-api-openapi.yml
-  format: yaml
-  label: notfair-co MCP API
-  slug: notfair-co-mcp-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-mcp-api-openapi.yml
 - filename: notfair-co-well-known-api-openapi.yml
   format: yaml
   label: notfair-co .well Known API
   slug: notfair-co-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-well-known-api-openapi.yml
+- filename: notfair-co-health-api-openapi.yml
+  format: yaml
+  label: NotFair Health API
+  slug: notfair-co-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-health-api-openapi.yml
+- filename: notfair-co-mcp-api-openapi.yml
+  format: yaml
+  label: NotFair MCP API
+  slug: notfair-co-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-mcp-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 3
@@ -30,7 +30,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: notfair-co Agentic Access
+name: NotFair Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -39,14 +39,14 @@ notable_actions:
   method: POST
   path: /api/mcp/notfair
 operation_count: 4
-overview: 'notfair-co exposes 4 API operations that an AI agent could call, of which 1 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'NotFair exposes 4 API operations that an AI agent could call, of which 1 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 3 read and 1 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: notfair-co
+provider_name: NotFair
 provider_slug: notfair-co
 slug: notfair-co-agentic-access
 source_filename: notfair-co-agentic-access.yml

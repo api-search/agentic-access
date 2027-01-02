@@ -93,7 +93,6 @@ source_yaml_url: https://artifacts.apis.io/hunterkiller-io/agentic-access/hunter
 summary_line: 22 operations · 3 acting
 tags:
 - Company
-- Crypto
 - Cryptocurrency
 - Derivatives
 - Liquidations

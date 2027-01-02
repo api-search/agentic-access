@@ -56,7 +56,7 @@ source_yaml: "generated: '2026-11-01'\nmethod: generated\nsource: openapi/anahan
 source_yaml_url: https://artifacts.apis.io/anahana-com/agentic-access/anahana-com-agentic-access.yml
 summary_line: 20 operations · 3 acting
 tags:
-- SpiritualWellness
+- Spiritual Wellness
 - Personal Growth
 - Astrology
 - Meditation

@@ -4,12 +4,6 @@ action_class_counts:
   acting: 63
   connected: 72
 api_specs:
-- filename: kombo-ai-apply-api-openapi.yml
-  format: yaml
-  label: Kombo AI Apply API
-  slug: kombo-ai-apply-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kombo/openapi/kombo-ai-apply-api-openapi.yml
 - filename: kombo-custom-endpoints-api-openapi.yml
   format: yaml
   label: Kombo Custom Endpoints API
@@ -52,12 +46,12 @@ api_specs:
   slug: kombo-unified-lms-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kombo/openapi/kombo-unified-lms-api-api-openapi.yml
-- filename: kombo-kombo-api-api-openapi.yml
+- filename: kombo-ai-apply-api-openapi.yml
   format: yaml
-  label: Kombo API
-  slug: kombo-kombo-api-api
+  label: Kombo AI Apply API
+  slug: kombo-ai-apply-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/kombo/openapi/kombo-kombo-api-api-openapi.yml
+  url: https://artifacts.apis.io/kombo/openapi/kombo-ai-apply-api-openapi.yml
 consequence_counts:
   physical: 3
   read: 72

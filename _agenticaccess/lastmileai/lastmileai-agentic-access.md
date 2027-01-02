@@ -95,6 +95,6 @@ tags:
 - Company
 - Artificial Intelligence
 - Generative AI
-- CognitiveComputing
+- Cognitive Computing
 - Platform
 ---

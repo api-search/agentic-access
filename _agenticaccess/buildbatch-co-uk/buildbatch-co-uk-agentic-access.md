@@ -45,7 +45,7 @@ summary_line: 2 operations
 tags:
 - Home Improvement
 - DIY
-- MaterialsCalculator
+- Materials Calculator
 - United Kingdom
 - Construction
 ---

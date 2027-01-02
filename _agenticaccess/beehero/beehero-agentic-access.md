@@ -65,7 +65,7 @@ tags:
 - Agriculture
 - AgTech
 - Pollination
-- beekeeping
+- Beekeeping
 - Precision Agriculture
 - IoT
 - Sensors

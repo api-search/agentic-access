@@ -46,12 +46,6 @@ api_specs:
   slug: purplebricks-auth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-auth-api-openapi.yml
-- filename: purplebricks-bland-api-openapi.yml
-  format: yaml
-  label: Purplebricks Bland API
-  slug: purplebricks-bland-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-bland-api-openapi.yml
 - filename: purplebricks-conveyancingquote-api-openapi.yml
   format: yaml
   label: Purplebricks Conveyancing Quote API
@@ -208,12 +202,6 @@ api_specs:
   slug: purplebricks-properties-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-properties-api-openapi.yml
-- filename: purplebricks-property-api-openapi.yml
-  format: yaml
-  label: Purplebricks Property API
-  slug: purplebricks-property-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-property-api-openapi.yml
 - filename: purplebricks-propertybox-api-openapi.yml
   format: yaml
   label: Purplebricks Property Box API
@@ -298,12 +286,6 @@ api_specs:
   slug: purplebricks-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-user-api-openapi.yml
-- filename: purplebricks-users-api-openapi.yml
-  format: yaml
-  label: Purplebricks Users API
-  slug: purplebricks-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-users-api-openapi.yml
 - filename: purplebricks-valuation-api-openapi.yml
   format: yaml
   label: Purplebricks Valuation API
@@ -334,6 +316,18 @@ api_specs:
   slug: purplebricks-zooplabranch-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-zooplabranch-api-openapi.yml
+- filename: purplebricks-buyerscore-api-openapi.yml
+  format: yaml
+  label: Purplebricks Buyer Score API
+  slug: purplebricks-buyerscore-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-buyerscore-api-openapi.yml
+- filename: purplebricks-bland-api-openapi.yml
+  format: yaml
+  label: Purplebricks Bland API
+  slug: purplebricks-bland-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-bland-api-openapi.yml
 - filename: purplebricks-contact-us-api-openapi.yml
   format: yaml
   label: Purplebricks Contact Us API
@@ -352,6 +346,24 @@ api_specs:
   slug: purplebricks-post-code-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-post-code-api-openapi.yml
+- filename: purplebricks-property-api-openapi.yml
+  format: yaml
+  label: Purplebricks Property API
+  slug: purplebricks-property-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-property-api-openapi.yml
+- filename: purplebricks-sign-in-api-openapi.yml
+  format: yaml
+  label: Purplebricks Sign In API
+  slug: purplebricks-sign-in-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-sign-in-api-openapi.yml
+- filename: purplebricks-users-api-openapi.yml
+  format: yaml
+  label: Purplebricks Users API
+  slug: purplebricks-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-users-api-openapi.yml
 consequence_counts:
   physical: 6
   read: 129

@@ -75,7 +75,7 @@ tags:
 - DAO
 - Validator
 - Searcher
-- ShredStream
+- Shred Stream
 - Cryptocurrency
 - DeFi
 - Real-Time

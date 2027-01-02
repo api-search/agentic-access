@@ -45,12 +45,6 @@ api_specs:
   slug: 5dollarfootballapi-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/5dollarfootballapi/openapi/5dollarfootballapi-teams-api-openapi.yml
-- filename: 5dollarfootballapi-bookmakers-api-openapi.yml
-  format: yaml
-  label: 5DollarFootballAPI Bookmakers API
-  slug: 5dollarfootballapi-bookmakers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/5dollarfootballapi/openapi/5dollarfootballapi-bookmakers-api-openapi.yml
 consequence_counts:
   read: 15
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

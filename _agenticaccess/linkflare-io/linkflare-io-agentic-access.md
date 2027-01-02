@@ -31,7 +31,7 @@ source_yaml: "generated: '2026-11-17'\nmethod: generated\nsource: openapi/linkfl
 source_yaml_url: https://artifacts.apis.io/linkflare-io/agentic-access/linkflare-io-agentic-access.yml
 summary_line: 5 operations
 tags:
-- Bookmark manager
+- Bookmark Manager
 - Knowledge Base
 - Wishlist
 - Reading

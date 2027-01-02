@@ -3,6 +3,25 @@ acting_count: 2
 action_class_counts:
   acting: 2
   connected: 5
+api_specs:
+- filename: auditexchange-getingeniousai-com-auditexchange-openapi.yml
+  format: yaml
+  label: AI Audit Exchange API
+  slug: ai-audit-exchange-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auditexchange-getingeniousai-com/openapi/auditexchange-getingeniousai-com-auditexchange-openapi.yml
+- filename: auditexchange-getingeniousai-com-admt-openapi.yml
+  format: yaml
+  label: ADMT API
+  slug: admt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auditexchange-getingeniousai-com/openapi/auditexchange-getingeniousai-com-admt-openapi.yml
+- filename: auditexchange-getingeniousai-com-agentblock-openapi.yml
+  format: yaml
+  label: AgentBlock API
+  slug: agentblock-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auditexchange-getingeniousai-com/openapi/auditexchange-getingeniousai-com-agentblock-openapi.yml
 consequence_counts:
   read: 5
   safety-critical: 1

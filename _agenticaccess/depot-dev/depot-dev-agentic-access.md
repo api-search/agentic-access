@@ -67,7 +67,7 @@ summary_line: 14 operations · 9 acting · 1 human-in-the-loop
 tags:
 - Container Builds
 - Docker
-- BuildKit
+- Build Kit
 - Remote Cache
 - CI/CD
 - GitHub Actions

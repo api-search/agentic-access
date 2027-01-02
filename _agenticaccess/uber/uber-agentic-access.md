@@ -34,12 +34,6 @@ api_specs:
   slug: uber-menus-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/uber/openapi/uber-menus-api-openapi.yml
-- filename: uber-orders-api-openapi.yml
-  format: yaml
-  label: Uber Orders API
-  slug: uber-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/uber/openapi/uber-orders-api-openapi.yml
 - filename: uber-organizations-api-openapi.yml
   format: yaml
   label: Uber Organizations API
@@ -118,6 +112,12 @@ api_specs:
   slug: uber-trips-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/uber/openapi/uber-trips-api-openapi.yml
+- filename: uber-orders-api-openapi.yml
+  format: yaml
+  label: Uber Orders API
+  slug: uber-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/uber/openapi/uber-orders-api-openapi.yml
 consequence_counts:
   physical: 5
   read: 32
@@ -197,4 +197,16 @@ tags:
 - Delivery
 - Logistics
 - Mobility
+- Grocery Delivery
+- On-Demand Delivery
+- Last Mile Delivery
+- Consumer App
+- E-Commerce
+- Marketplace
+- Latin America
+- Chile
+- Mexico
+- Uber
+- Uber Eats
+- Retail
 ---

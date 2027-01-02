@@ -62,7 +62,7 @@ summary_line: 11 operations · 6 acting
 tags:
 - Apple
 - Design
-- iWork
+- I Work
 - Presentations
 - Productivity
 - Slides

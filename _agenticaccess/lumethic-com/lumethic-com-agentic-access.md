@@ -101,9 +101,9 @@ source_yaml: "generated: '2026-11-17'\nmethod: generated\nsource: openapi/lumeth
 source_yaml_url: https://artifacts.apis.io/lumethic-com/agentic-access/lumethic-com-agentic-access.yml
 summary_line: 48 operations · 26 acting · 1 human-in-the-loop
 tags:
-- PhotoVerification
-- ImageAuthentication
+- Photo Verification
+- Image Authentication
 - AI Detection
-- ForensicAnalysis
-- MediaIntegrity
+- Forensic Analysis
+- Media Integrity
 ---

@@ -10,12 +10,6 @@ api_specs:
   slug: mnemoverse-com-health-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mnemoverse-com/openapi/mnemoverse-com-health-api-openapi.yml
-- filename: mnemoverse-com-memory-api-openapi.yml
-  format: yaml
-  label: Mnemoverse Memory API
-  slug: mnemoverse-com-memory-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mnemoverse-com/openapi/mnemoverse-com-memory-api-openapi.yml
 - filename: mnemoverse-com-memory-v1-api-openapi.yml
   format: yaml
   label: Mnemoverse Memory V1 API
@@ -28,6 +22,12 @@ api_specs:
   slug: mnemoverse-com-vault-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mnemoverse-com/openapi/mnemoverse-com-vault-api-openapi.yml
+- filename: mnemoverse-com-memory-api-openapi.yml
+  format: yaml
+  label: Mnemoverse Memory API
+  slug: mnemoverse-com-memory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mnemoverse-com/openapi/mnemoverse-com-memory-api-openapi.yml
 consequence_counts:
   read: 16
   safety-critical: 1

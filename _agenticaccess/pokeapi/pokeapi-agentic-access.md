@@ -57,18 +57,24 @@ api_specs:
   slug: pokeapi-moves-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-moves-api-openapi.yml
-- filename: pokeapi-pok-mon-api-openapi.yml
-  format: yaml
-  label: PokéAPI Pokémon API
-  slug: pokeapi-pok-mon-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-pok-mon-api-openapi.yml
 - filename: pokeapi-utility-api-openapi.yml
   format: yaml
   label: PokéAPI Utility API
   slug: pokeapi-utility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-utility-api-openapi.yml
+- filename: pokeapi-pokemon-api-openapi.yml
+  format: yaml
+  label: PokéAPI Pokémon API
+  slug: pokeapi-pokemon-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-pokemon-api-openapi.yml
+- filename: pokeapi-location-api-openapi.yml
+  format: yaml
+  label: PokéAPI Location API
+  slug: pokeapi-location-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-location-api-openapi.yml
 consequence_counts:
   read: 86
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.
@@ -124,4 +130,7 @@ tags:
 - Gaming
 - Educational
 - Community
+- Pokemon
+- Hasura
+- Developer Tools
 ---

@@ -4,12 +4,6 @@ action_class_counts:
   acting: 52
   connected: 155
 api_specs:
-- filename: audius-challenges-api-openapi.yml
-  format: yaml
-  label: Audius Challenges API
-  slug: audius-challenges-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/audius/openapi/audius-challenges-api-openapi.yml
 - filename: audius-cid-data-api-openapi.yml
   format: yaml
   label: Audius Cid Data API
@@ -100,12 +94,6 @@ api_specs:
   slug: audius-tips-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audius/openapi/audius-tips-api-openapi.yml
-- filename: audius-tracks-api-openapi.yml
-  format: yaml
-  label: Audius Tracks API
-  slug: audius-tracks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/audius/openapi/audius-tracks-api-openapi.yml
 - filename: audius-transactions-api-openapi.yml
   format: yaml
   label: Audius Transactions API
@@ -124,6 +112,24 @@ api_specs:
   slug: audius-wallet-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audius/openapi/audius-wallet-api-openapi.yml
+- filename: audius-challenges-api-openapi.yml
+  format: yaml
+  label: Audius Challenges API
+  slug: audius-challenges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audius/openapi/audius-challenges-api-openapi.yml
+- filename: audius-fan-club-api-openapi.yml
+  format: yaml
+  label: Audius Fan Club API
+  slug: audius-fan-club-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audius/openapi/audius-fan-club-api-openapi.yml
+- filename: audius-tracks-api-openapi.yml
+  format: yaml
+  label: Audius Tracks API
+  slug: audius-tracks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audius/openapi/audius-tracks-api-openapi.yml
 consequence_counts:
   read: 155
   safety-critical: 1

@@ -33,7 +33,7 @@ summary_line: 4 operations
 tags:
 - Cryptocurrency
 - Analytics
-- GasFees
+- Gas Fees
 - Dashboards
 - Real-Time
 - Free

@@ -82,9 +82,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/takibi
 source_yaml_url: https://artifacts.apis.io/takibibase-com/agentic-access/takibibase-com-agentic-access.yml
 summary_line: 23 operations · 12 acting
 tags:
-- AI
+- Artificial Intelligence
 - Automation
-- SaaS
+- Software-as-a-Service
 - Solo Professionals
 - Productivity
 ---

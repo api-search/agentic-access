@@ -6,7 +6,7 @@ action_class_counts:
 api_specs:
 - filename: lots-link-lotslink-api-openapi.yml
   format: yaml
-  label: LotsLink Lots Link API
+  label: LotsLink API
   slug: lots-link-lotslink-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lots-link/openapi/lots-link-lotslink-api-openapi.yml

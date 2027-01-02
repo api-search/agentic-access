@@ -49,7 +49,7 @@ summary_line: 8 operations · 2 acting
 tags:
 - Nutrition
 - Food
-- food-composition
+- Food Composition
 - Nutrients
 - Data
 - Open Data

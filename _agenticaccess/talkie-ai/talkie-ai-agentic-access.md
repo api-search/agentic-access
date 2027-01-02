@@ -60,6 +60,6 @@ tags:
 - Company
 - Artificial Intelligence
 - Healthcare
-- MedicalReceptionist
+- Medical Receptionist
 - HIPAA
 ---

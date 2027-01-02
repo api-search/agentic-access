@@ -4,18 +4,6 @@ action_class_counts:
   acting: 6
   connected: 9
 api_specs:
-- filename: 46elks-calls-api-openapi.yml
-  format: yaml
-  label: 46elks Calls API
-  slug: 46elks-calls-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/46elks/openapi/46elks-calls-api-openapi.yml
-- filename: 46elks-media-api-openapi.yml
-  format: yaml
-  label: 46elks Media API
-  slug: 46elks-media-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/46elks/openapi/46elks-media-api-openapi.yml
 - filename: 46elks-mms-api-openapi.yml
   format: yaml
   label: 46elks MMS API
@@ -34,6 +22,30 @@ api_specs:
   slug: 46elks-sms-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/46elks/openapi/46elks-sms-api-openapi.yml
+- filename: 46elks-account-api-openapi.yml
+  format: yaml
+  label: 46elks AB Account API
+  slug: 46elks-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/46elks/openapi/46elks-account-api-openapi.yml
+- filename: 46elks-calls-api-openapi.yml
+  format: yaml
+  label: 46elks AB Calls API
+  slug: 46elks-calls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/46elks/openapi/46elks-calls-api-openapi.yml
+- filename: 46elks-media-api-openapi.yml
+  format: yaml
+  label: 46elks AB Media API
+  slug: 46elks-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/46elks/openapi/46elks-media-api-openapi.yml
+- filename: 46elks-sub-account-api-openapi.yml
+  format: yaml
+  label: 46elks AB Sub Account API
+  slug: 46elks-sub-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/46elks/openapi/46elks-sub-account-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 9
@@ -43,7 +55,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: 46elks Agentic Access
+name: 46elks AB Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -57,14 +69,14 @@ notable_actions:
   method: POST
   path: /sms
 operation_count: 15
-overview: '46elks exposes 15 API operations that an AI agent could call, of which 6 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: '46elks AB exposes 15 API operations that an AI agent could call, of which 6 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 9 read, 4 write, and 2 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: 46elks
+provider_name: 46elks AB
 provider_slug: 46elks
 slug: 46elks-agentic-access
 source_filename: 46elks-agentic-access.yml

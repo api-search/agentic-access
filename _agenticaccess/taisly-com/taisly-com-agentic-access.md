@@ -69,9 +69,8 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/taisly
 source_yaml_url: https://artifacts.apis.io/taisly-com/agentic-access/taisly-com-agentic-access.yml
 summary_line: 11 operations · 6 acting · 1 human-in-the-loop
 tags:
-- VideoPosting
-- SocialMedia
+- Video Posting
+- Social Media
 - Automation
-- API
 - Scheduling
 ---

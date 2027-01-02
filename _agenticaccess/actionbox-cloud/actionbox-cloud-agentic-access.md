@@ -209,7 +209,7 @@ source_yaml_url: https://artifacts.apis.io/actionbox-cloud/agentic-access/action
 summary_line: 145 operations · 95 acting · 6 human-in-the-loop
 tags:
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Automation
 - Approval
 - Cloud

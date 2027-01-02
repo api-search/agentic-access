@@ -4,12 +4,6 @@ action_class_counts:
   acting: 28
   connected: 38
 api_specs:
-- filename: browserbase-contexts-api-openapi.yml
-  format: yaml
-  label: Browserbase Contexts API
-  slug: browserbase-contexts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/browserbase/openapi/browserbase-contexts-api-openapi.yml
 - filename: browserbase-extensions-api-openapi.yml
   format: yaml
   label: Browserbase Extensions API
@@ -76,6 +70,24 @@ api_specs:
   slug: browserbase-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/browserbase/openapi/browserbase-webhooks-api-openapi.yml
+- filename: browserbase-contexts-api-openapi.yml
+  format: yaml
+  label: Browserbase Contexts API
+  slug: browserbase-contexts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/browserbase/openapi/browserbase-contexts-api-openapi.yml
+- filename: browserbase-labels-api-openapi.yml
+  format: yaml
+  label: Browserbase Labels API
+  slug: browserbase-labels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/browserbase/openapi/browserbase-labels-api-openapi.yml
+- filename: browserbase-navigation-policies-api-openapi.yml
+  format: yaml
+  label: Browserbase Navigation Policies API
+  slug: browserbase-navigation-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/browserbase/openapi/browserbase-navigation-policies-api-openapi.yml
 consequence_counts:
   read: 38
   safety-critical: 1

@@ -73,7 +73,7 @@ human_in_the_loop: 0
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: insumermodel-com Agentic Access
+name: InsumerAPI Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -92,14 +92,14 @@ notable_actions:
   method: POST
   path: /v1/payment/confirm
 operation_count: 46
-overview: 'insumermodel-com exposes 46 API operations that an AI agent could call, of which 30 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'InsumerAPI exposes 46 API operations that an AI agent could call, of which 30 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 16 read, 27 write, and 3 physical.
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: insumermodel-com
+provider_name: InsumerAPI
 provider_slug: insumermodel-com
 slug: insumermodel-com-agentic-access
 source_filename: insumermodel-com-agentic-access.yml
@@ -130,4 +130,5 @@ tags:
 - Condition-Based Access
 - Cryptocurrency
 - Developer Tools
+- x402
 ---

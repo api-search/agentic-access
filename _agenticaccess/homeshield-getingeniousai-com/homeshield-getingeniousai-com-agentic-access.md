@@ -3,6 +3,13 @@ acting_count: 1
 action_class_counts:
   acting: 1
   connected: 2
+api_specs:
+- filename: homeshield-getingeniousai-com-openapi.yml
+  format: yaml
+  label: HomeShield MCP API
+  slug: homeshield-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/homeshield-getingeniousai-com/openapi/homeshield-getingeniousai-com-openapi.yml
 consequence_counts:
   read: 2
   write: 1
@@ -37,4 +44,5 @@ tags:
 - Security
 - Privacy
 - Monitoring
+- Exposure
 ---

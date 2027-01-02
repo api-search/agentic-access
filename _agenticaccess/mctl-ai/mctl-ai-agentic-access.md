@@ -349,10 +349,10 @@ summary_line: 196 operations · 102 acting · 10 human-in-the-loop
 tags:
 - Company
 - MCP
-- AI Assistants
+- AI Assistant
 - AI Agents
 - Telegram
 - Smart Home
 - Education
-- Jobs
+- Job
 ---

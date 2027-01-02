@@ -4,18 +4,6 @@ action_class_counts:
   acting: 16
   connected: 27
 api_specs:
-- filename: zambo-dev-capabilities-api-openapi.yml
-  format: yaml
-  label: zambo-dev Capabilities API
-  slug: zambo-dev-capabilities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-capabilities-api-openapi.yml
-- filename: zambo-dev-day-pass-api-openapi.yml
-  format: yaml
-  label: zambo-dev Day Pass API
-  slug: zambo-dev-day-pass-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-day-pass-api-openapi.yml
 - filename: zambo-dev-discovery-api-openapi.yml
   format: yaml
   label: zambo-dev Discovery API
@@ -70,6 +58,18 @@ api_specs:
   slug: zambo-dev-zambro-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-zambro-api-openapi.yml
+- filename: zambo-dev-capabilities-api-openapi.yml
+  format: yaml
+  label: Zambo Capabilities API
+  slug: zambo-dev-capabilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-capabilities-api-openapi.yml
+- filename: zambo-dev-day-pass-api-openapi.yml
+  format: yaml
+  label: Zambo Day Pass API
+  slug: zambo-dev-day-pass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-day-pass-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 27
@@ -80,7 +80,7 @@ human_in_the_loop: 1
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: zambo-dev Agentic Access
+name: Zambo Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -94,7 +94,7 @@ notable_actions:
   method: POST
   path: /api/v1/today/limits
 operation_count: 43
-overview: 'zambo-dev exposes 43 API operations that an AI agent could call, of which 16 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'Zambo exposes 43 API operations that an AI agent could call, of which 16 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 27 read, 14 write, 1 physical, and 1 safety-critical.
@@ -104,7 +104,7 @@ overview: 'zambo-dev exposes 43 API operations that an AI agent could call, of w
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: zambo-dev
+provider_name: Zambo
 provider_slug: zambo-dev
 slug: zambo-dev-agentic-access
 source_filename: zambo-dev-agentic-access.yml

@@ -212,7 +212,7 @@ summary_line: 98 operations · 60 acting · 4 human-in-the-loop
 tags:
 - Company
 - Drones
-- ArduPilot
+- Ardu Pilot
 - Ground Control Station
 - Robotics
 - Flight Testing

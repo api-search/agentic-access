@@ -96,7 +96,7 @@ source_yaml: "generated: '2026-11-03'\nmethod: generated\nsource: openapi/botfri
 source_yaml_url: https://artifacts.apis.io/botfriendly-xyz/agentic-access/botfriendly-xyz-agentic-access.yml
 summary_line: 11 operations · 2 acting
 tags:
-- BotFriendly
+- Bot Friendly
 - AI Agents
 - Machine-to-Machine
 - API Directory

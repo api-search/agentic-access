@@ -2,6 +2,13 @@
 acting_count: 1
 action_class_counts:
   acting: 1
+api_specs:
+- filename: paintdial-co-uk-openapi.yml
+  format: yaml
+  label: PaintDial API
+  slug: paintdial-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paintdial-co-uk/openapi/paintdial-co-uk-openapi.yml
 consequence_counts:
   write: 1
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

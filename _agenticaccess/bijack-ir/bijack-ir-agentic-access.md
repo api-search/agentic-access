@@ -9,6 +9,36 @@ api_specs:
   slug: bijack-ir-loadboard-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bijack-ir/openapi/bijack-ir-loadboard-api-openapi.yml
+- filename: bijack-ir-blacklist-api-openapi.yml
+  format: yaml
+  label: Bijack Blacklist API
+  slug: bijack-ir-blacklist-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bijack-ir/openapi/bijack-ir-blacklist-api-openapi.yml
+- filename: bijack-ir-customers-api-openapi.yml
+  format: yaml
+  label: Bijack Customers API
+  slug: bijack-ir-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bijack-ir/openapi/bijack-ir-customers-api-openapi.yml
+- filename: bijack-ir-detention-api-openapi.yml
+  format: yaml
+  label: Bijack Detention API
+  slug: bijack-ir-detention-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bijack-ir/openapi/bijack-ir-detention-api-openapi.yml
+- filename: bijack-ir-pricing-api-openapi.yml
+  format: yaml
+  label: Bijack Pricing API
+  slug: bijack-ir-pricing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bijack-ir/openapi/bijack-ir-pricing-api-openapi.yml
+- filename: bijack-ir-cargo-api-openapi.yml
+  format: yaml
+  label: Bijack Cargo API
+  slug: bijack-ir-cargo-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bijack-ir/openapi/bijack-ir-cargo-api-openapi.yml
 consequence_counts:
   write: 1
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

@@ -103,8 +103,8 @@ source_yaml_url: https://artifacts.apis.io/macfax-com/agentic-access/macfax-com-
 summary_line: 11 operations · 2 acting
 tags:
 - Apple
-- SerialLookup
-- DeviceVerification
+- Serial Lookup
+- Device Verification
 - Marketplace
 - E-Commerce
 ---

@@ -122,6 +122,5 @@ tags:
 - Agent Negotiation
 - Agentic Commerce
 - MCP
-- Model Context Protocol
 - Transparency Log
 ---

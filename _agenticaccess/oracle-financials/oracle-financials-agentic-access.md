@@ -4,12 +4,6 @@ action_class_counts:
   acting: 11
   connected: 21
 api_specs:
-- filename: oracle-financials-budgetary-control-api-openapi.yml
-  format: yaml
-  label: Oracle Financials Budgetary Control API
-  slug: oracle-financials-budgetary-control-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-financials/openapi/oracle-financials-budgetary-control-api-openapi.yml
 - filename: oracle-financials-chart-of-accounts-api-openapi.yml
   format: yaml
   label: Oracle Financials Chart of Accounts API
@@ -22,18 +16,6 @@ api_specs:
   slug: oracle-financials-currency-rates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-financials/openapi/oracle-financials-currency-rates-api-openapi.yml
-- filename: oracle-financials-journal-batches-api-openapi.yml
-  format: yaml
-  label: Oracle Financials Journal Batches API
-  slug: oracle-financials-journal-batches-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-financials/openapi/oracle-financials-journal-batches-api-openapi.yml
-- filename: oracle-financials-ledger-balances-api-openapi.yml
-  format: yaml
-  label: Oracle Financials Ledger Balances API
-  slug: oracle-financials-ledger-balances-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-financials/openapi/oracle-financials-ledger-balances-api-openapi.yml
 - filename: oracle-financials-accounting-periods-api-openapi.yml
   format: yaml
   label: Oracle Financials Accounting Periods API
@@ -88,6 +70,24 @@ api_specs:
   slug: oracle-financials-receivables-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-financials/openapi/oracle-financials-receivables-api-openapi.yml
+- filename: oracle-financials-budgetary-control-api-openapi.yml
+  format: yaml
+  label: Oracle Financials Budgetary Control API
+  slug: oracle-financials-budgetary-control-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-financials/openapi/oracle-financials-budgetary-control-api-openapi.yml
+- filename: oracle-financials-journal-batches-api-openapi.yml
+  format: yaml
+  label: Oracle Financials Journal Batches API
+  slug: oracle-financials-journal-batches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-financials/openapi/oracle-financials-journal-batches-api-openapi.yml
+- filename: oracle-financials-ledger-balances-api-openapi.yml
+  format: yaml
+  label: Oracle Financials Ledger Balances API
+  slug: oracle-financials-ledger-balances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-financials/openapi/oracle-financials-ledger-balances-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 21

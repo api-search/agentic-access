@@ -115,8 +115,15 @@ source_yaml_url: https://artifacts.apis.io/ibanforge/agentic-access/ibanforge-ag
 summary_line: 42 operations · 17 acting · 1 human-in-the-loop
 tags:
 - Finance
-- Banking
 - Compliance
 - MCP
 - A2A
+- IBAN Validation
+- BIC
+- SEPA
+- Sanctions Screening
+- Verification of Payee
+- Swiss QR-bill
+- x402
+- Switzerland
 ---

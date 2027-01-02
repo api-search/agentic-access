@@ -3,6 +3,13 @@ acting_count: 1
 action_class_counts:
   acting: 1
   connected: 6
+api_specs:
+- filename: termswatch-getingeniousai-com-openapi.yml
+  format: yaml
+  label: TermsWatch API
+  slug: termswatch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/termswatch-getingeniousai-com/openapi/termswatch-getingeniousai-com-openapi.yml
 consequence_counts:
   read: 6
   write: 1

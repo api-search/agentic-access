@@ -104,8 +104,8 @@ source_yaml_url: https://artifacts.apis.io/pagegoat-com/agentic-access/pagegoat-
 summary_line: 51 operations · 29 acting · 3 human-in-the-loop
 tags:
 - File Sharing
-- LinkGeneration
-- ContentHosting
+- Link Generation
+- Content Hosting
 - Developer Tools
 - Software-as-a-Service
 ---

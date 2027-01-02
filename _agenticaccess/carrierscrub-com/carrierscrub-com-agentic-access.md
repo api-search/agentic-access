@@ -58,7 +58,7 @@ source_yaml: "generated: '2026-11-03'\nmethod: generated\nsource: openapi/carrie
 source_yaml_url: https://artifacts.apis.io/carrierscrub-com/agentic-access/carrierscrub-com-agentic-access.yml
 summary_line: 4 operations · 1 acting
 tags:
-- carrier-vetting
+- Carrier Vetting
 - Freight Brokerage
 - FMCSA Data
 ---

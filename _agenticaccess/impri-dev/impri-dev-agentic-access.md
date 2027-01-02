@@ -117,7 +117,7 @@ source_yaml_url: https://artifacts.apis.io/impri-dev/agentic-access/impri-dev-ag
 summary_line: 34 operations · 22 acting · 1 human-in-the-loop
 tags:
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Approval
 - Automation
 - Software-as-a-Service

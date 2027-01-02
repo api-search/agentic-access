@@ -58,6 +58,18 @@ api_specs:
   slug: lazybird-app-voices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lazybird-app/openapi/lazybird-app-voices-api-openapi.yml
+- filename: lazybird-app-jobs-api-openapi.yml
+  format: yaml
+  label: Lazybird Jobs API
+  slug: lazybird-app-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lazybird-app/openapi/lazybird-app-jobs-api-openapi.yml
+- filename: lazybird-app-avatars-api-openapi.yml
+  format: yaml
+  label: Lazybird Avatars API
+  slug: lazybird-app-avatars-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lazybird-app/openapi/lazybird-app-avatars-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 14
@@ -115,4 +127,6 @@ tags:
 - Text-to-Speech
 - Creator Tools
 - Multilingual
+- MCP
+- Voice Cloning
 ---

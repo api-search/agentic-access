@@ -39,7 +39,7 @@ summary_line: 1 operation · 1 acting
 tags:
 - Law
 - Personal Injury
-- EvidenceChecker
+- Evidence Checker
 - California
-- SlipAndFall
+- Slip and Fall
 ---

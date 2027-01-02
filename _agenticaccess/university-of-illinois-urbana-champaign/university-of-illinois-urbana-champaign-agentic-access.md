@@ -16,6 +16,60 @@ api_specs:
   slug: rokwire-gateway-building-block
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-client-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-app-configuration-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign App Configuration API
+  slug: university-of-illinois-urbana-champaign-app-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-app-configuration-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-capabilities-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Capabilities API
+  slug: university-of-illinois-urbana-champaign-capabilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-capabilities-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-catalog-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Catalog API
+  slug: university-of-illinois-urbana-champaign-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-catalog-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-contributions-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Contributions API
+  slug: university-of-illinois-urbana-champaign-contributions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-contributions-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-schedule-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Schedule API
+  slug: university-of-illinois-urbana-champaign-schedule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-schedule-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-talents-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Talents API
+  slug: university-of-illinois-urbana-champaign-talents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-talents-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-admin-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign Admin API
+  slug: university-of-illinois-urbana-champaign-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-admin-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-bbs-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign BBs API
+  slug: university-of-illinois-urbana-champaign-bbs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-bbs-api-openapi.yml
+- filename: university-of-illinois-urbana-champaign-system-api-openapi.yml
+  format: yaml
+  label: University of Illinois Urbana-Champaign System API
+  slug: university-of-illinois-urbana-champaign-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/university-of-illinois-urbana-champaign/openapi/university-of-illinois-urbana-champaign-system-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 82

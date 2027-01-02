@@ -110,6 +110,6 @@ tags:
 - Load Management
 - 3PL
 - Customs Brokerage
-- carrier API
-- shipper API
+- Carrier API
+- Shipper API
 ---

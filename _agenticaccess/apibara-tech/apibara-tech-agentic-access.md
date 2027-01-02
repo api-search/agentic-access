@@ -107,10 +107,10 @@ source_yaml_url: https://artifacts.apis.io/apibara-tech/agentic-access/apibara-t
 summary_line: 13 operations
 tags:
 - Automotive
-- vehicle-auction-data
+- Vehicle Auction Data
 - Copart
 - IAAI
-- vin-history
+- Vin History
 - Marketplace
 - REST API
 - Vehicle Auctions

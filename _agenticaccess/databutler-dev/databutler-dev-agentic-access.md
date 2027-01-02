@@ -9,6 +9,12 @@ api_specs:
   slug: databutler-dev-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/databutler-dev/openapi/_ae-authored/databutler-dev-openapi-generated.yml
+- filename: databutler-dev-f-api-openapi.yml
+  format: yaml
+  label: databutler-dev F API
+  slug: databutler-dev-f-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databutler-dev/openapi/databutler-dev-f-api-openapi.yml
 consequence_counts:
   read: 2
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

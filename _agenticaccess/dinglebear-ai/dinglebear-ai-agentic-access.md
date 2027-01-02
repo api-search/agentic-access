@@ -224,8 +224,7 @@ summary_line: 119 operations · 71 acting · 11 human-in-the-loop
 tags:
 - Company
 - MCP
-- Model Context Protocol
-- Notifications
+- Notification
 - Apprise
 - Rust
 - CLI

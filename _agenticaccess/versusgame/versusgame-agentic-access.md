@@ -320,7 +320,7 @@ summary_line: 239 operations · 117 acting · 3 human-in-the-loop
 tags:
 - Company
 - Gaming
-- prediction-games
+- Prediction Games
 - Audience Engagement
 - Gamification
 - Media and Entertainment

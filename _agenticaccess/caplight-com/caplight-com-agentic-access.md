@@ -146,7 +146,7 @@ summary_line: 28 operations
 tags:
 - Company
 - Private Markets
-- Secondary Markets
+- Secondary Market
 - Market Data
 - Financial Data
 - Venture Capital

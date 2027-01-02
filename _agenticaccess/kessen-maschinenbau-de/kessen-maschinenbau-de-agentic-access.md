@@ -64,7 +64,7 @@ source_yaml_url: https://artifacts.apis.io/kessen-maschinenbau-de/agentic-access
 summary_line: 4 operations · 1 acting
 tags:
 - Manufacturing
-- FoodIndustry
+- Food Industry
 - Machinery
 - Engineering
 - Custom Solutions

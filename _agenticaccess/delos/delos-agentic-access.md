@@ -126,16 +126,16 @@ source_yaml: "generated: '2026-08-12'\nmethod: generated\nsource: openapi/delos-
 source_yaml_url: https://artifacts.apis.io/delos/agentic-access/delos-agentic-access.yml
 summary_line: 39 operations · 23 acting · 1 human-in-the-loop
 tags:
-- wellness-real-estate
+- Wellness Real Estate
 - Indoor Air Quality
-- indoor-environmental-quality
+- Indoor Environmental Quality
 - IoT
 - Smart Buildings
 - Building Automation
 - Air Purification
 - Environmental Sensors
 - Commercial Real Estate
-- healthy-buildings
+- Healthy Buildings
 - Hospitality
 - ESG
 ---

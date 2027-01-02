@@ -3,6 +3,13 @@ acting_count: 4
 action_class_counts:
   acting: 4
   connected: 4
+api_specs:
+- filename: boundaryvault-getingeniousai-com-openapi.yml
+  format: yaml
+  label: BoundaryVault API
+  slug: boundaryvault-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/boundaryvault-getingeniousai-com/openapi/boundaryvault-getingeniousai-com-openapi.yml
 consequence_counts:
   read: 4
   write: 4

@@ -81,6 +81,12 @@ api_specs:
   slug: transit-trip-planning-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/transit/openapi/transit-trip-planning-api-openapi.yml
+- filename: transit-v4-api-openapi.yml
+  format: yaml
+  label: Transit API v4
+  slug: transit-api-v4
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transit/openapi/transit-v4-api-openapi.yml
 consequence_counts:
   read: 13
 description: Recommended x-agentic-access execution contracts, classified heuristically from the OpenAPI. A governance starting point for exposing this API to AI agents — review and bind audience per deployment. See research/curity/agentic-governance/.

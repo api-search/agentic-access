@@ -3,6 +3,13 @@ acting_count: 1
 action_class_counts:
   acting: 1
   connected: 2
+api_specs:
+- filename: contentcraft-getingeniousai-com-openapi.yml
+  format: yaml
+  label: ContentCraft API
+  slug: contentcraft-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/contentcraft-getingeniousai-com/openapi/contentcraft-getingeniousai-com-openapi.yml
 consequence_counts:
   read: 2
   write: 1

@@ -30,8 +30,8 @@ source_yaml: "generated: '2026-11-04'\nmethod: generated\nsource: openapi/custom
 source_yaml_url: https://artifacts.apis.io/customs-dog/agentic-access/customs-dog-agentic-access.yml
 summary_line: 1 operation · 1 acting
 tags:
-- Pet travel
+- Pet Travel
 - Border crossing
 - Customs
-- Travel app
+- Travel App
 ---

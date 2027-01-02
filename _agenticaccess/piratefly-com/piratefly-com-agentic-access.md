@@ -32,6 +32,6 @@ summary_line: 1 operation
 tags:
 - Travel
 - Flights
-- Price-Tracking
+- Price Tracking
 - Data Analytics
 ---

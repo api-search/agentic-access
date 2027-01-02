@@ -327,7 +327,7 @@ source_yaml_url: https://artifacts.apis.io/bulkurlchecker-com/agentic-access/bul
 summary_line: 186 operations · 88 acting · 5 human-in-the-loop
 tags:
 - Bulk URL Checker
-- Link Checking
+- Link-checking
 - SEO Tools
 - API Service
 - Automation

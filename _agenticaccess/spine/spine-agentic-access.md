@@ -49,7 +49,7 @@ tags:
 - Company
 - Employee Benefits
 - PEO
-- HR
+- Human Resources
 - Compliance
 - Payroll
 - Health Insurance

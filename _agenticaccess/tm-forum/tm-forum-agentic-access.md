@@ -58,30 +58,12 @@ api_specs:
   slug: tm-forum-customer-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-customer-api-openapi.yml
-- filename: tm-forum-events-subscription-api-openapi.yml
-  format: yaml
-  label: TM Forum events subscription API
-  slug: tm-forum-events-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-events-subscription-api-openapi.yml
 - filename: tm-forum-individual-api-openapi.yml
   format: yaml
   label: TM Forum Individual API
   slug: tm-forum-individual-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-individual-api-openapi.yml
-- filename: tm-forum-notification-listener-api-openapi.yml
-  format: yaml
-  label: TM Forum notification listener API
-  slug: tm-forum-notification-listener-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-notification-listener-api-openapi.yml
-- filename: tm-forum-notification-listeners-client-side-api-openapi.yml
-  format: yaml
-  label: TM Forum notification listeners (client side) API
-  slug: tm-forum-notification-listeners-client-side-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-notification-listeners-client-side-api-openapi.yml
 - filename: tm-forum-organization-api-openapi.yml
   format: yaml
   label: TM Forum Organization API
@@ -172,6 +154,12 @@ api_specs:
   slug: tm-forum-billing-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-billing-account-api-openapi.yml
+- filename: tm-forum-events-subscription-api-openapi.yml
+  format: yaml
+  label: TM Forum events subscription API
+  slug: tm-forum-events-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-events-subscription-api-openapi.yml
 - filename: tm-forum-export-job-api-openapi.yml
   format: yaml
   label: TM Forum Export Job API
@@ -190,6 +178,18 @@ api_specs:
   slug: tm-forum-import-job-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-import-job-api-openapi.yml
+- filename: tm-forum-notification-listener-api-openapi.yml
+  format: yaml
+  label: TM Forum notification listener API
+  slug: tm-forum-notification-listener-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-notification-listener-api-openapi.yml
+- filename: tm-forum-notification-listeners-client-side-api-openapi.yml
+  format: yaml
+  label: TM Forum notification listeners (client side) API
+  slug: tm-forum-notification-listeners-client-side-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-notification-listeners-client-side-api-openapi.yml
 - filename: tm-forum-product-catalog-api-openapi.yml
   format: yaml
   label: TM Forum Product Catalog API

@@ -137,7 +137,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-cloudtrail/agentic-access/amaz
 summary_line: 61 operations · 38 acting · 4 human-in-the-loop
 tags:
 - Amazon Web Services
-- CloudTrail
+- Cloud Trail
 - Audit
 - Compliance
 - Governance

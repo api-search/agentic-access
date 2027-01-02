@@ -569,11 +569,11 @@ source_yaml_url: https://artifacts.apis.io/flowresume-io/agentic-access/flowresu
 summary_line: 843 operations · 494 acting · 40 human-in-the-loop
 tags:
 - Company
-- Resumes
+- Resume
 - Careers
 - Job Search
 - Artificial Intelligence
-- Model Context Protocol
+- MCP
 - Cover Letters
 - Productivity
 ---

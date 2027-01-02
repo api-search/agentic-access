@@ -3,6 +3,42 @@ acting_count: 0
 action_class_counts:
   connected: 5
 api_specs:
+- filename: auto-dev-financial-calculations-api-openapi.yml
+  format: yaml
+  label: Auto.dev Financial Calculations API
+  slug: auto-dev-financial-calculations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-financial-calculations-api-openapi.yml
+- filename: auto-dev-pricing-incentives-api-openapi.yml
+  format: yaml
+  label: Auto.dev Pricing & Incentives API
+  slug: auto-dev-pricing-incentives-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-pricing-incentives-api-openapi.yml
+- filename: auto-dev-safety-recalls-api-openapi.yml
+  format: yaml
+  label: Auto.dev Safety & Recalls API
+  slug: auto-dev-safety-recalls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-safety-recalls-api-openapi.yml
+- filename: auto-dev-vehicle-information-api-openapi.yml
+  format: yaml
+  label: Auto.dev Vehicle Information API
+  slug: auto-dev-vehicle-information-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-vehicle-information-api-openapi.yml
+- filename: auto-dev-vehicle-listings-api-openapi.yml
+  format: yaml
+  label: Auto.dev Vehicle Listings API
+  slug: auto-dev-vehicle-listings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-vehicle-listings-api-openapi.yml
+- filename: auto-dev-vehicle-lookup-api-openapi.yml
+  format: yaml
+  label: Auto.dev Vehicle Lookup API
+  slug: auto-dev-vehicle-lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-vehicle-lookup-api-openapi.yml
 - filename: auto-dev-dealers-api-openapi.yml
   format: yaml
   label: Auto.dev Dealers API

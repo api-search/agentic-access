@@ -98,7 +98,7 @@ summary_line: 33 operations · 15 acting
 tags:
 - Developer Relations
 - Community Intelligence
-- DevRel
+- Dev Rel
 - Community Management
 - Member Tracking
 - Community Analytics

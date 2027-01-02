@@ -44,5 +44,5 @@ tags:
 - Security
 - Cloud
 - Artificial Intelligence
-- TrustInfrastructure
+- Trust Infrastructure
 ---

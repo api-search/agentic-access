@@ -28,6 +28,54 @@ api_specs:
   slug: judge-me-widgets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/judge-me/openapi/judge-me-widgets-api-openapi.yml
+- filename: judge-me-main-widgets-api-openapi.yml
+  format: yaml
+  label: Judge.me Main Widgets API
+  slug: judge-me-main-widgets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-main-widgets-api-openapi.yml
+- filename: judge-me-other-widgets-api-openapi.yml
+  format: yaml
+  label: Judge.me Other Widgets API
+  slug: judge-me-other-widgets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-other-widgets-api-openapi.yml
+- filename: judge-me-private-replies-api-openapi.yml
+  format: yaml
+  label: Judge.me Private Replies API
+  slug: judge-me-private-replies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-private-replies-api-openapi.yml
+- filename: judge-me-replies-api-openapi.yml
+  format: yaml
+  label: Judge.me Replies API
+  slug: judge-me-replies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-replies-api-openapi.yml
+- filename: judge-me-reviewers-api-openapi.yml
+  format: yaml
+  label: Judge.me Reviewers API
+  slug: judge-me-reviewers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-reviewers-api-openapi.yml
+- filename: judge-me-settings-api-openapi.yml
+  format: yaml
+  label: Judge.me Settings API
+  slug: judge-me-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-settings-api-openapi.yml
+- filename: judge-me-shops-api-openapi.yml
+  format: yaml
+  label: Judge.me Shops API
+  slug: judge-me-shops-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-shops-api-openapi.yml
+- filename: judge-me-webhooks-api-openapi.yml
+  format: yaml
+  label: Judge.me Webhooks API
+  slug: judge-me-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-webhooks-api-openapi.yml
 consequence_counts:
   physical: 1
   read: 4

@@ -46,9 +46,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/tempor
 source_yaml_url: https://artifacts.apis.io/temporevenue-com/agentic-access/temporevenue-com-agentic-access.yml
 summary_line: 3 operations · 1 acting
 tags:
-- AI
+- Artificial Intelligence
 - Contract
+- Software-as-a-Service
 - Automation
-- Freelance
-- SmallBusiness
+- Freelancers
 ---

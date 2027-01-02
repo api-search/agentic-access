@@ -184,7 +184,7 @@ tags:
 - Charges
 - Tokens
 - Sources
-- PromptPay
+- Prompt Pay
 - Cards
 - Fintech
 ---

@@ -92,7 +92,7 @@ summary_line: 47 operations · 25 acting
 tags:
 - VPN
 - Mesh Networking
-- WireGuard
+- Wire Guard
 - Zero Trust
 - Networking
 - Identity

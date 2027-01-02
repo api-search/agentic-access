@@ -62,7 +62,6 @@ source_yaml_url: https://artifacts.apis.io/redeal-dev/agentic-access/redeal-dev-
 summary_line: 15 operations · 7 acting
 tags:
 - Fairness Computation
-- API
 - Sealed‑Bid Auction
 - Shapley Value
 - Verification

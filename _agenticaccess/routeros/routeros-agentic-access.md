@@ -107,5 +107,5 @@ tags:
 - Router
 - Network Management
 - Firewall
-- MikroTik
+- Mikro Tik
 ---

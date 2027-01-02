@@ -62,9 +62,5 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/tempoa
 source_yaml_url: https://artifacts.apis.io/tempoatlas-net/agentic-access/tempoatlas-net-agentic-access.yml
 summary_line: 6 operations
 tags:
-- Payments
-- Blockchain
-- Data
-- Ecosystem
-- OpenSource
+- Company
 ---

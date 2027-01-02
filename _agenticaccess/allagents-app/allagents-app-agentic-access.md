@@ -28,6 +28,48 @@ api_specs:
   slug: allagents-app-operator-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-operator-api-openapi.yml
+- filename: allagents-app-find-api-openapi.yml
+  format: yaml
+  label: allagents Find API
+  slug: allagents-app-find-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-find-api-openapi.yml
+- filename: allagents-app-list-api-openapi.yml
+  format: yaml
+  label: allagents List API
+  slug: allagents-app-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-list-api-openapi.yml
+- filename: allagents-app-operations-api-openapi.yml
+  format: yaml
+  label: allagents Operations API
+  slug: allagents-app-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-operations-api-openapi.yml
+- filename: allagents-app-prove-api-openapi.yml
+  format: yaml
+  label: allagents Prove API
+  slug: allagents-app-prove-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-prove-api-openapi.yml
+- filename: allagents-app-reach-api-openapi.yml
+  format: yaml
+  label: allagents Reach API
+  slug: allagents-app-reach-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-reach-api-openapi.yml
+- filename: allagents-app-report-api-openapi.yml
+  format: yaml
+  label: allagents Report API
+  slug: allagents-app-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-report-api-openapi.yml
+- filename: allagents-app-trust-api-openapi.yml
+  format: yaml
+  label: allagents Trust API
+  slug: allagents-app-trust-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-trust-api-openapi.yml
 consequence_counts:
   physical: 2
   read: 8
@@ -38,7 +80,7 @@ human_in_the_loop: 2
 kind: agentic-access
 layout: agentic-access
 method: generated
-name: allagents Agentic Access
+name: AllAgents Agentic Access
 name_suffix: Agentic Access
 notable_actions:
 - action_class: acting
@@ -62,7 +104,7 @@ notable_actions:
   method: POST
   path: /delist
 operation_count: 16
-overview: 'allagents exposes 16 API operations that an AI agent could call, of which 8 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
+overview: 'AllAgents exposes 16 API operations that an AI agent could call, of which 8 are state-changing ''acting'' operations. This is a recommended x-agentic-access execution contract — the scope, audience, consequence tier, short-lived token constraints, and escalation each action should carry before it is handed to an autonomous agent.
 
 
   By consequence: 8 read, 4 write, 2 physical, and 2 safety-critical.
@@ -72,7 +114,7 @@ overview: 'allagents exposes 16 API operations that an AI agent could call, of w
 
 
   Contracts are classified heuristically from the provider''s OpenAPI and refresh on every APIs.io network build; audience is bound per deployment. The model follows Curity''s Access Intelligence (apidays Munich 2026). Browse every provider''s agent contracts at [agentic-access.apis.io](https://apis.io/agentic-access/).'
-provider_name: allagents
+provider_name: AllAgents
 provider_slug: allagents-app
 slug: allagents-app-agentic-access
 source_filename: allagents-app-agentic-access.yml

@@ -144,7 +144,7 @@ source_yaml: "generated: '2026-11-26'\nmethod: generated\nsource: openapi/tandem
 source_yaml_url: https://artifacts.apis.io/tandem-cc-com/agentic-access/tandem-cc-com-agentic-access.yml
 summary_line: 54 operations · 33 acting · 1 human-in-the-loop
 tags:
-- Communication
+- Communications
 - Collaboration
 - MCP
 ---

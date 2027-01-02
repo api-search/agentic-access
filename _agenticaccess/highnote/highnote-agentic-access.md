@@ -50,4 +50,9 @@ tags:
 - ACH
 - KYC
 - United States
+- Issuing
+- Acquiring
+- Spend Management
+- Fleet Management
+- Travel
 ---

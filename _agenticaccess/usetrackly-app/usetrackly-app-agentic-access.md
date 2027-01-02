@@ -52,6 +52,6 @@ summary_line: 6 operations
 tags:
 - Job Search
 - Student Recruiting
-- AI Agent
+- AI Agents
 - Career Page Monitoring
 ---

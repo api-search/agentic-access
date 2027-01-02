@@ -55,8 +55,8 @@ source_yaml_url: https://artifacts.apis.io/switchwize-com/agentic-access/switchw
 summary_line: 11 operations · 1 acting
 tags:
 - Finance
-- PersonalFinance
-- RateComparison
-- Savings
-- Mortgages
+- Banking
+- Rates
+- Consumer Tools
+- Financial Technology
 ---

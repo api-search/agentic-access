@@ -326,7 +326,7 @@ summary_line: 174 operations · 100 acting · 6 human-in-the-loop
 tags:
 - Artificial Intelligence
 - Community
-- PhysicalSpace
+- Physical Space
 - Builder
 - Immersive
 ---
